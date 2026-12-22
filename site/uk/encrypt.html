@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Зашифрувати текст і файл паролем онлайн — AES-256 | Solvly</title>
+  <meta name="description" content="Зашифруйте повідомлення або файл паролем за стандартом AES-256-GCM прямо в браузері. Дані не залишають пристрій, підміна та пошкодження виявляються. Безкоштовно, без реєстрації.">
+  <meta name="keywords" content="зашифрувати текст паролем онлайн, aes шифрування, зашифрувати файл, розшифрувати текст паролем, шифрування в браузері, aes-256 онлайн">
+  <link rel="canonical" href="https://solvly.xyz/uk/encrypt.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/encrypt.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/encrypt.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/encrypt.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/encrypt.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/encrypt.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <!-- SEO-OG:start -->
+  <meta property="og:title" content="Зашифрувати текст і файл паролем онлайн — AES-256 | Solvly">
+  <meta property="og:description" content="Зашифруйте повідомлення або файл паролем за стандартом AES-256-GCM прямо в браузері. Дані не залишають пристрій, підміна та пошкодження виявляються. Безкоштовно, без реєстрації.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/encrypt.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Зашифрувати текст і файл паролем онлайн — AES-256 | Solvly">
+  <meta name="twitter:description" content="Зашифруйте повідомлення або файл паролем за стандартом AES-256-GCM прямо в браузері. Дані не залишають пристрій, підміна та пошкодження виявляються. Безкоштовно, без реєстрації.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+  <!-- SEO-OG:end -->
+  <!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Зашифрувати текст або файл",
+      "url": "https://solvly.xyz/uk/encrypt.html",
+      "description": "Зашифруйте повідомлення або файл паролем за стандартом AES-256-GCM прямо в браузері. Дані не залишають пристрій, підміна та пошкодження виявляються. Безкоштовно, без реєстрації.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Шифрування",
+          "item": "https://solvly.xyz/uk/encrypt.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Дані точно нікуди не надсилаються?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Шифрування выполняет криптография, встроенная в сам браузер, — работает она на вашем устройстве. Проверить это может любой: откройте панель разработчика на вкладке «Сеть» и убедитесь, что при нажатии кнопки никаких запросов не уходит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Наскільки це надійно?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сам алгоритм AES-256 на сьогодні зламати не можна — ним захищають державну та банківську інформацію. Слабким місцем лишається пароль: короткий або словниковий підбирається незалежно від алгоритму. Беріть не менше дванадцяти символів, а краще — випадкову фразу з кількох слів."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна розшифрувати іншим сервісом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Усередині стандартний AES-GCM, але пакування своє: підпис, версія, сіль і вектор ініціалізації в певному порядку. Розшифрувати вдасться лише тут, тому для довгого зберігання не покладайтеся на один інструмент."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Пише «розшифрувати не вдалося», хоча пароль правильний",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Найчастіше рядок скопійовано не повністю — наприклад, обрізався під час пересилання в месенджері. Скопіюйте його цілком, від першого символу до останнього. Якщо шифрували файл, перевірте, що його не пошкоджено під час передавання."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому зашифрований текст довший за вихідний?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "До даних додаються службові частини: підпис формату, сіль, вектор ініціалізації та мітка цілісності — близько п’ятдесяти байтів. Плюс результат кодується в текстовий вигляд, що додає приблизно третину довжини. Для файлів приріст непомітний."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Інструмент не працює, пише про криптографію",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Вбудована криптографія доступна лише на сайтах із захищеним з’єднанням. Якщо ви відкрили сторінку як файл із диска або через звичайний http, браузер її вимикає — відкрийте інструмент на solvly.xyz."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- SEO-LD:end -->
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/encrypt.css?v=20261208">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Шифрування</span></nav>
+    <h1 class="tool-title">Зашифрувати текст або файл</h1>
+    <p class="tool-desc">Захистіть повідомлення або файл паролем за стандартом AES-256 — тим самим, що використовують банки та месенджери. Шифрування виконується прямо в браузері: ані дані, ані пароль нікуди не надсилаються. Розшифрувати зможе лише той, хто знає пароль.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="cr-tabs" id="cr-tabs">
+      <button class="cr-tab is-on" data-tab="text" type="button">📝 Текст</button>
+      <button class="cr-tab" data-tab="file" type="button">📁 Файл</button>
+    </div>
+
+    <div class="cr-passbox">
+      <div class="cr-passrow">
+        <label class="cr-field"><span>Пароль</span> <input type="password" id="cr-pass" autocomplete="new-password" placeholder="Придумайте пароль"></label>
+        <label class="cr-field"><span>Повторіть <i>(під час шифрування)</i></span> <input type="password" id="cr-pass2" autocomplete="new-password" placeholder="Ще раз">/label>
+      </div>
+      <label class="pwd-check cr-show"><input type="checkbox" id="cr-showpass"> <span class="pwd-check-box"></span> <span class="pwd-check-label">Показати пароль</span></label>
+      <div class="cr-strength" id="cr-strength"></div>
+      <div class="cr-warn">⚠️ <b>Пароль відновити неможливо.</b> Ми його не зберігаємо й не передаємо — якщо забудете, дані буде втрачено назавжди. Так і має працювати справжнє шифрування.</div>
+    </div>
+
+    <!-- ТЕКСТ -->
+    <div class="cr-pane show" data-pane="text">
+      <label class="cr-area"><span>Вихідний текст або зашифрований рядок</span> <textarea id="cr-in" rows="5" spellcheck="false" placeholder="Введіть текст для шифрування — або вставте зашифрований рядок, щоб розшифрувати"></textarea>el>
+
+      <div class="cr-actions">
+        <button class="cr-btn cr-btn-main" id="cr-encrypt" type="button">🔒 Зашифрувати</button>
+        <button class="cr-btn" id="cr-decrypt" type="button">🔓 Розшифрувати</button>
+      </div>
+
+      <div class="cr-msg" id="cr-msg"></div>
+
+      <label class="cr-area"><span>Результат</span> <textarea id="cr-out" rows="5" spellcheck="false" readonly placeholder="Тут з’явиться результат"></textarea>/label>
+
+      <div class="cr-actions">
+        <button class="cr-btn" id="cr-copy" type="button">Копіювати</button>
+        <button class="cr-btn" id="cr-swap" type="button">↑ Перенести нагору</button>
+      </div>
+    </div>
+
+    <!-- ФАЙЛ -->
+    <div class="cr-pane" data-pane="file">
+      <div class="img-dropzone" id="dropzone">
+        <input type="file" id="file-input">
+        <div class="img-dropzone-icon">🔐</div>
+        <div class="img-dropzone-title">Перетягніть файл сюди</div>
+        <div class="img-dropzone-sub">Будь-який файл до 100 МБ · зашифровані мають розширення .svly</div>
+        <button class="btn-action" style="pointer-events:none;">Вибрати файл</button>
+      </div>
+
+      <div class="cr-filebox" id="cr-filebox">
+        <div class="cr-file">
+          <span class="cr-file-i">📄</span>
+          <div class="cr-file-t">
+            <b id="cr-filename"></b>
+            <span id="cr-filemeta"></span>
+          </div>
+          <button class="cr-newbtn" id="cr-fnew" type="button">Інший файл</button>
+        </div>
+
+        <div class="cr-actions">
+          <button class="cr-btn" id="cr-fenc" type="button">🔒 Зашифрувати файл</button>
+          <button class="cr-btn" id="cr-fdec" type="button">🔓 Розшифрувати файл</button>
+        </div>
+
+        <div class="cr-msg" id="cr-fmsg"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як це працює</h2>
+    <p>Введіть пароль і текст — на виході вийде рядок, з якого без пароля нічого не витягти. Його можна надіслати в месенджері, покласти в нотатки чи зберегти будь-де: без пароля це безглуздий набір символів. Щоб повернути текст, вставте рядок назад, введіть той самий пароль і натисніть «Розшифрувати». Файли шифруються так само й завантажуються з розширенням .svly.</p>
+    <p>Використовується AES-256 у режимі GCM — сучасний стандарт, прийнятий повсюдно від банківських систем до захищених месенджерів. Усе виконується вбудованою в браузер криптографією на вашому пристрої: ані текст, ані файл, ані пароль нікуди не надсилаються.</p>
+
+    <h3>Чому пароль перетворюється на ключ не одразу</h3>
+    <p>Короткий пароль сам по собі — поганий ключ: його підібрали б перебором за хвилини. Тому пароль пропускається через триста десять тисяч повторів спеціальної функції — це робить кожну спробу перебору настільки повільною, що підбір стає недоцільним. До кожного шифрування додається випадкова сіль, тому навіть однакові паролі дають різні ключі: зламавши одне повідомлення, зловмисник не отримує доступу до решти.</p>
+
+    <h3>Що дає режим GCM</h3>
+    <p>Окрім приховування вмісту, він перевіряє цілісність. Якщо зашифрований рядок випадково обріжуть під час копіювання або файл пошкодиться під час передавання, розшифрування чесно завершиться невдачею замість того, щоб видати спотворені дані, які легко сприйняти за справжні. З тієї ж причини інструмент не розрізняє «хибний пароль» і «пошкоджені дані» — інакше така підказка допомагала б підбирати пароль.</p>
+
+    <h3>Що варто пам’ятати</h3>
+    <p>Пароль не відновлюється. Ми його не зберігаємо, не передаємо й не маємо до нього доступу навіть теоретично — забутий пароль означає втрачені дані. Це не недопрацювання, а суть шифрування: якби існував спосіб обійти пароль, ним скористався б і стороння особа.</p>
+    <p>Ще одне: ім’я вихідного файлу до зашифрованого не записується, щоб не видавати вміст. Під час розшифрування воно відновлюється з імені файлу, тож не перейменовуйте його як попало. І пам’ятайте, що шифрування захищає самі дані, але не приховує факт передавання й не врятує, якщо пристрій заражено — пароль можуть перехопити під час введення.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Дані точно нікуди не надсилаються?</div>
+        <div class="faq-a">Так. Шифрування виконує криптографія, вбудована в сам браузер, — вона працює на вашому пристрої. Перевірити це може будь-хто: відкрийте панель розробника на вкладці «Мережа» й переконайтеся, що після натискання кнопки жодні запити не надсилаються.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Наскільки це надійно?</div>
+        <div class="faq-a">Сам алгоритм AES-256 на сьогодні зламати не можна — ним захищають державну та банківську інформацію. Слабким місцем лишається пароль: короткий або словниковий підбирається незалежно від алгоритму. Беріть не менше дванадцяти символів, а краще — випадкову фразу з кількох слів.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна розшифрувати іншим сервісом?</div>
+        <div class="faq-a">Ні. Усередині стандартний AES-GCM, але пакування своє: підпис, версія, сіль і вектор ініціалізації в певному порядку. Розшифрувати вдасться лише тут, тому для довгого зберігання не покладайтеся на один інструмент.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Пише «розшифрувати не вдалося», хоча пароль правильний</div>
+        <div class="faq-a">Найчастіше рядок скопійовано не повністю — наприклад, обрізався під час пересилання в месенджері. Скопіюйте його цілком, від першого символу до останнього. Якщо шифрували файл, перевірте, що його не пошкоджено під час передавання.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому зашифрований текст довший за вихідний?</div>
+        <div class="faq-a">До даних додаються службові частини: підпис формату, сіль, вектор ініціалізації та мітка цілісності — близько п’ятдесяти байтів. Плюс результат кодується в текстовий вигляд, що додає приблизно третину довжини. Для файлів приріст непомітний.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Інструмент не працює, пише про криптографію</div>
+        <div class="faq-a">Вбудована криптографія доступна лише на сайтах із захищеним з’єднанням. Якщо ви відкрили сторінку як файл із диска або через звичайний http, браузер її вимикає — відкрийте інструмент на solvly.xyz.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/encrypt.js?v=20261208"></script>
+</body>
+</html>

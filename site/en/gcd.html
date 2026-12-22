@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCD and LCM Calculator Online — With Prime Factorization | Solvly</title>
+  <meta name="description" content="Find the greatest common divisor and least common multiple of several numbers, plus their prime factorization.">
+  <meta name="keywords" content="gcd calculator, lcm calculator, greatest common divisor, least common multiple, prime factorization">
+  <link rel="canonical" href="https://solvly.xyz/en/gcd.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/gcd.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/gcd.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/gcd.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/gcd.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/gcd.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/gcd.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="GCD and LCM Calculator Online — With Prime Factorization">
+  <meta property="og:description" content="Find the greatest common divisor and least common multiple of several numbers, plus their prime factorization.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/gcd.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GCD and LCM Calculator Online — With Prime Factorization">
+  <meta name="twitter:description" content="Find the greatest common divisor and least common multiple of several numbers, plus their prime factorization.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/gcd.html#app",
+      "name": "GCD & LCM Calculator",
+      "url": "https://solvly.xyz/en/gcd.html",
+      "description": "Find the greatest common divisor and least common multiple of several numbers, plus their prime factorization.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "GCD & LCM Calculator",
+          "item": "https://solvly.xyz/en/gcd.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/gcd.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the GCD of coprime numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One. For example GCD(8, 15) = 1 and the LCM is 120."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many numbers can I enter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From 2 to 20 positive integers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the LCM used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For example, to bring fractions to a common denominator."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>GCD & LCM Calculator</span>
+    </nav>
+    <h1 class="tool-title">GCD & LCM Calculator</h1>
+    <p class="tool-desc">Enter two or more numbers to get the GCD, the LCM and the prime factorization of each.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="gc-wrap">
+      <label class="gc-field"><span>Numbers separated by spaces or commas</span><input type="text" id="gc-in" value="12 18 30" inputmode="numeric" autocomplete="off"></label>
+      <div class="gc-err" id="gc-err" role="alert"></div>
+      <div class="gc-cards">
+        <div class="gc-card gc-main"><span>GCD</span><b id="gc-gcd">—</b></div>
+        <div class="gc-card"><span>LCM</span><b id="gc-lcm">—</b></div>
+      </div>
+      <h2 class="gc-h">Prime factorization</h2>
+      <ul class="gc-fac" id="gc-fac"></ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What are GCD and LCM</h2>
+    <p>The GCD is the largest number that divides all the given numbers without a remainder. The LCM is the smallest number divisible by each of them. For two numbers, GCD × LCM = a × b.</p>
+
+    <h3>How the calculator works</h3>
+    <p>The GCD is found with the Euclidean algorithm and the LCM through the GCD. Prime factorization uses trial division. Positive integers up to 15 digits are supported, with up to 20 numbers.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is the GCD of coprime numbers?</div>
+        <div class="faq-a">One. For example GCD(8, 15) = 1 and the LCM is 120.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many numbers can I enter?</div>
+        <div class="faq-a">From 2 to 20 positive integers.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is the LCM used for?</div>
+        <div class="faq-a">For example, to bring fractions to a common denominator.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Percentage Calculator</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Number Base Converter</span></a>
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Number to Words</span></a>
+      <a class="rel-card" href="roman.html"><span class="rel-icon">🏛️</span><span class="rel-name">Roman Numerals Converter</span></a>
+      <a class="rel-card" href="compound.html"><span class="rel-icon">📈</span><span class="rel-name">Compound Interest Calculator</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/gcd.js?v=20261208"></script>
+</body>
+</html>

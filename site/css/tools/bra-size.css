@@ -1,0 +1,188 @@
+/* ===== РАЗМЕР БЮСТГАЛЬТЕРА ===== */
+/* Общее из tool-base.css (.converter, .vat-mode-tabs, .toast). Специфика ниже. */
+
+.bra-input-box {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+.bra-input-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.bra-field { display: flex; flex-direction: column; gap: 8px; }
+
+.bra-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.bra-input-wrap { position: relative; display: flex; align-items: center; }
+
+.bra-input {
+  width: 180px;
+  padding: 12px 48px 12px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -moz-appearance: textfield;
+}
+
+/* убираем стрелки-спиннеры у number-инпута — мешают суффиксу */
+.bra-input::-webkit-outer-spin-button,
+.bra-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.bra-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+
+.bra-input-suffix {
+  position: absolute;
+  right: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.bra-hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+/* Select для перевода готового размера */
+.bra-select-wrap { position: relative; }
+.bra-select-wrap::after {
+  content: '▾';
+  position: absolute; right: 12px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px; color: var(--muted); pointer-events: none;
+}
+
+.bra-select {
+  appearance: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 34px 11px 14px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+  min-width: 100px;
+}
+
+.bra-select:focus { border-color: var(--accent); }
+
+/* Главный результат */
+.bra-result {
+  display: none;
+  margin-bottom: 24px;
+}
+
+.bra-result.show { display: block; }
+
+.bra-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 26px;
+  background: linear-gradient(135deg, #EFF6FF 0%, #FDF2F8 100%);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+}
+
+.bra-main-icon { font-size: 32px; flex-shrink: 0; }
+
+.bra-main-size {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--accent);
+}
+
+.bra-main-sub {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Карточки перевода по системам */
+.bra-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.bra-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 14px;
+  text-align: center;
+}
+
+.bra-card.accent { background: var(--accent-light); border-color: var(--accent); }
+
+.bra-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.bra-card-value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+
+.bra-card.accent .bra-card-value { color: var(--accent); }
+
+@media (max-width: 560px) {
+  .bra-cards { grid-template-columns: repeat(2, 1fr); }
+  .bra-input { width: 100%; }
+  .bra-field { flex: 1; min-width: 150px; }
+}
+
+/* Предупреждение */
+.bra-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 18px;
+  margin-top: 20px;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: #92400E;
+  line-height: 1.55;
+}
+
+.bra-note-icon { font-size: 16px; flex-shrink: 0; }

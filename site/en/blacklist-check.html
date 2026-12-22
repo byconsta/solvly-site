@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IP and Domain Blacklist Check Online | Solvly</title>
+  <meta name="description" content="Check an IP address or domain against email blacklists: Spamhaus, SpamCop, Barracuda, and more. Links to delisting forms. No registration.">
+  <meta name="keywords" content="check ip in blacklists, dnsbl check, blacklist check, domain in spam list, spamhaus check, emails not arriving">
+  <link rel="canonical" href="https://solvly.xyz/en/blacklist-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/blacklist-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/blacklist-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/blacklist-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/blacklist-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="IP and Domain Blacklist Check Online">
+  <meta property="og:description" content="Check an IP address or domain against email blacklists: Spamhaus, SpamCop, Barracuda, and more. Links to delisting forms. No registration.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/blacklist-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IP and Domain Blacklist Check Online">
+  <meta name="twitter:description" content="Check an IP address or domain against email blacklists: Spamhaus, SpamCop, Barracuda, and more. Links to delisting forms. No registration.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/blacklist-check.html#app",
+      "name": "Blacklist Check",
+      "url": "https://solvly.xyz/en/blacklist-check.html",
+      "description": "Check an IP address or domain against email blacklists: Spamhaus, SpamCop, Barracuda, and more. Links to delisting forms. No registration.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blacklist Check",
+          "item": "https://solvly.xyz/en/blacklist-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/blacklist-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do some lists respond \"Refused\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Major lists — Spamhaus, URIBL, SURBL — don't allow queries through public DNS resolvers. Too many requests come from there, so instead of a reputation answer, these lists return a service refusal code. Our check runs from the browser via public DNS, so these lists usually won't respond. We show this honestly as \"Refused\" rather than \"Not found\": the difference matters, because in the second case you'd assume everything is clean. To check these lists, visit their site directly — a link is next to each one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My IP is on a list — what do I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Find the cause first, or you'll be re-listed: check whether a compromised site or a contact form is sending spam, whether an open relay on the mail server is closed, whether a mailbox password has leaked. Then submit a delisting request — each list has its own form, with a link next to the result. There's no single \"remove from everywhere\" button. If the address is dynamic or assigned by a hosting provider, contact them — the listing might cover the whole subnet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The check said \"not found\" — does that mean everything is fine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only regarding the lists that responded. There are hundreds of blacklists worldwide; this checks fifteen common ones. Also, major mail providers like Gmail keep their own internal reputation scoring, which isn't published anywhere — mail can still land in spam even with clean public lists."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my address get listed if I never sent spam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common causes: the address was inherited from a previous owner with a damaged reputation; a hosting provider assigned an address from a subnet listed for its neighbors; the site was hacked and used to send spam; a contact form allowed sending mail to arbitrary addresses. Some lists block entire ranges of home and dynamic addresses simply because mail isn't normally sent directly from them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The check runs from your browser as ordinary DNS queries over Google's public DNS-over-HTTPS. Our server isn't involved and stores nothing. The address being checked is visible to Google and the list operators — that's how any DNSBL query works, including the one a mail server makes when it receives an email."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Blacklist Check</span>
+    </nav>
+    <h1 class="tool-title">IP and Domain Blacklist Check</h1>
+    <p class="tool-desc">Enter an IP address or a domain — we'll check it against fifteen blacklists used by mail servers. If the address is found, we'll show the reason and a delisting link. The check runs from your browser.</p>
+  </section>
+
+  <section class="converter">
+    <div class="bl-wrap">
+
+      <div class="bl-input-row">
+        <input type="text" id="bl-target" class="bl-input" placeholder="8.8.8.8 or example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Check</button>
+      </div>
+      <p class="bl-hint">For a domain, we first find its IP addresses (up to three) and check both the addresses and the domain itself.</p>
+
+      <div id="bl-loading" class="bl-loading" style="display:none;">
+        <div class="bl-spinner"></div>
+        <span id="bl-loading-text">Checking…</span>
+      </div>
+
+      <div id="bl-error" class="bl-error" style="display:none;"></div>
+
+      <div id="bl-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What email blacklists are</h2>
+    <p>A blacklist (DNSBL) is a list of addresses observed sending spam. When a mail server receives an email, it queries these lists about the sender's address and decides, based on the answer, whether to accept the email, send it to spam, or reject it. The check takes a fraction of a second and happens for every incoming email, so being listed affects delivery immediately.</p>
+
+    <h3>How to read the result</h3>
+    <ul>
+      <li><strong>Not found</strong> — the list responded and your address isn't on it</li>
+      <li><strong>Listed</strong> — the address is listed; a reason and delisting form link are shown</li>
+      <li><strong>Refused</strong> — the list refused to answer a query over public DNS. This is <em>not</em> "clean" — the check against it simply didn't happen</li>
+      <li><strong>No response</strong> — the list is unavailable or silent</li>
+    </ul>
+
+    <h3>Honestly, about the limitations</h3>
+    <p>The check runs from a browser, meaning through a public DNS server. The largest lists — Spamhaus, URIBL, SURBL — don't serve requests from public resolvers and answer with a service refusal code. We detect this and show it as a separate state, because passing a refusal off as a clean result would be misleading. For these lists, a link to their own checking page is shown alongside.</p>
+    <p>The second limitation applies to any tool like this: there are hundreds of lists worldwide, and this checks the common ones. And most importantly — Gmail, Yahoo, and other major providers keep an internal sender reputation that isn't published anywhere. Mail can still be sent to spam even with fully clean public lists.</p>
+
+    <h3>What to do if an address is listed</h3>
+    <ul>
+      <li>Find the source: a hacked site, an unprotected contact form, a leaked mailbox password, an open mail relay</li>
+      <li>Fix the cause — otherwise you'll be re-listed after delisting, and a second delisting request will be harder</li>
+      <li>Check <a href="mail-check.html">SPF, DKIM, and DMARC</a>: without them, your mail raises suspicion even without blacklists</li>
+      <li>Submit a request to each list separately using the link next to the result</li>
+      <li>If the address is assigned by a hosting provider and an entire subnet is listed, the issue can only be resolved through them</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why do some lists respond "Refused"?</div>
+        <div class="faq-a">Major lists — Spamhaus, URIBL, SURBL — don't allow queries through public DNS resolvers. Too many requests come from there, so instead of a reputation answer, these lists return a service refusal code. Our check runs from the browser via public DNS, so these lists usually won't respond. We show this honestly as "Refused" rather than "Not found": the difference matters, because in the second case you'd assume everything is clean. To check these lists, visit their site directly — a link is next to each one.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">My IP is on a list — what do I do?</div>
+        <div class="faq-a">Find the cause first, or you'll be re-listed: check whether a compromised site or a contact form is sending spam, whether an open relay on the mail server is closed, whether a mailbox password has leaked. Then submit a delisting request — each list has its own form, with a link next to the result. There's no single "remove from everywhere" button. If the address is dynamic or assigned by a hosting provider, contact them — the listing might cover the whole subnet.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The check said "not found" — does that mean everything is fine?</div>
+        <div class="faq-a">Only regarding the lists that responded. There are hundreds of blacklists worldwide; this checks fifteen common ones. Also, major mail providers like Gmail keep their own internal reputation scoring, which isn't published anywhere — mail can still land in spam even with clean public lists.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why did my address get listed if I never sent spam?</div>
+        <div class="faq-a">Common causes: the address was inherited from a previous owner with a damaged reputation; a hosting provider assigned an address from a subnet listed for its neighbors; the site was hacked and used to send spam; a contact form allowed sending mail to arbitrary addresses. Some lists block entire ranges of home and dynamic addresses simply because mail isn't normally sent directly from them.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data sent anywhere?</div>
+        <div class="faq-a">The check runs from your browser as ordinary DNS queries over Google's public DNS-over-HTTPS. Our server isn't involved and stores nothing. The address being checked is visible to Google and the list operators — that's how any DNSBL query works, including the one a mail server makes when it receives an email.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="mail-check.html"><span class="rel-icon">📧</span><span class="rel-name">SPF, DKIM, DMARC Check</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">📍</span><span class="rel-name">IP Information</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">SSL Certificate Check</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Code & Link Security Check</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/blacklist-check.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compound Interest Calculator Online — Savings Growth | Solvly</title>
+  <meta name="description" content="Calculate how savings or investments grow with compound interest: initial amount, monthly contribution, rate, term and compounding frequency. Year-by-year table and chart.">
+  <meta name="keywords" content="compound interest calculator, compound interest, savings calculator, investment growth calculator, interest on interest, compound interest formula">
+  <link rel="canonical" href="https://solvly.xyz/en/compound.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/compound.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/compound.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/compound.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/compound.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/compound.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/compound.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Compound Interest Calculator Online — Savings Growth">
+  <meta property="og:description" content="Calculate how savings or investments grow with compound interest: initial amount, monthly contribution, rate, term and compounding frequency. Year-by-year table and chart.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/compound.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Compound Interest Calculator Online — Savings Growth">
+  <meta name="twitter:description" content="Calculate how savings or investments grow with compound interest: initial amount, monthly contribution, rate, term and compounding frequency. Year-by-year table and chart.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/compound.html#app",
+      "name": "Compound Interest Calculator",
+      "url": "https://solvly.xyz/en/compound.html",
+      "description": "Calculate how savings or investments grow with compound interest: initial amount, monthly contribution, rate, term and compounding frequency. Year-by-year table and chart.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Compound Interest Calculator",
+          "item": "https://solvly.xyz/en/compound.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/compound.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between simple and compound interest?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simple interest is paid only on the initial amount; compound interest is paid on the whole accumulated balance, including interest earned earlier. That is why compound interest grows faster over time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should interest compound?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The more often the better, but the gap between monthly and daily compounding is usually small. The rate and the term matter far more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the monthly contribution added?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At the end of each month, after that month's interest has been credited."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a guaranteed return?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculation assumes a constant rate and ignores taxes, fees and inflation. It is an illustration, not investment advice."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Compound Interest Calculator</span>
+    </nav>
+    <h1 class="tool-title">Compound Interest Calculator</h1>
+    <p class="tool-desc">See what your savings grow into with interest on interest: set the amount, contributions, rate and term, and the result updates instantly.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="ci-wrap">
+      <div class="ci-form">
+        <label class="ci-field"><span>Initial amount</span><input type="text" id="ci-init" inputmode="decimal" value="10000"></label>
+        <label class="ci-field"><span>Monthly contribution</span><input type="text" id="ci-monthly" inputmode="decimal" value="500"></label>
+        <label class="ci-field"><span>Annual rate, %</span><input type="text" id="ci-rate" inputmode="decimal" value="8"></label>
+        <label class="ci-field"><span>Term, years</span><input type="number" id="ci-years" min="1" max="60" value="10" inputmode="numeric"></label>
+        <label class="ci-field ci-wide"><span>Compounding</span><select id="ci-freq"><option value="365">Daily</option><option value="12" selected>Monthly</option><option value="4">Quarterly</option><option value="2">Semi-annually</option><option value="1">Annually</option></select></label>
+      </div>
+      <div class="ci-cards">
+        <div class="ci-card ci-main"><span>Final balance</span><b id="ci-final">—</b></div>
+        <div class="ci-card"><span>Total contributed</span><b id="ci-inv">—</b></div>
+        <div class="ci-card"><span>Interest earned</span><b id="ci-int">—</b></div>
+      </div>
+      <div class="ci-bar" aria-hidden="true"><div class="ci-bar-inv" id="ci-bar-inv"></div><div class="ci-bar-int" id="ci-bar-int"></div></div>
+      <div class="ci-legend"><span><i class="ci-dot ci-dot-inv"></i>Contributed</span><span><i class="ci-dot ci-dot-int"></i>Interest</span></div>
+      <h2 class="ci-tbl-title">Growth by year</h2>
+      <div class="ci-tbl-wrap"><table class="ci-tbl"><thead><tr><th>Year</th><th>Contributed</th><th>Interest</th><th>Balance</th></tr></thead><tbody id="ci-rows"></tbody></table></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How compound interest works</h2>
+    <p>With simple interest, earnings accrue only on the original amount. With compound interest, earnings are added to the balance, and in the next period interest is paid on the larger sum — interest on interest. The longer the term, the stronger the effect: over decades it overtakes the contributions themselves.</p>
+
+    <h3>The formula</h3>
+    <p>For a principal P, an annual rate r, n compounding periods per year and t years, the result is P × (1 + r/n)^(n·t). If you also add money regularly, the calculator works month by month: interest for the month is credited first, then the contribution is added.</p>
+
+    <h3>What matters most</h3>
+    <ul>
+      <li>Time: an extra 5–10 years adds more than raising the rate by a couple of points.</li>
+      <li>Regular contributions: small monthly amounts make up most of the result over time.</li>
+      <li>Compounding frequency: moving from annual to monthly helps, but far less than changing the rate or the term.</li>
+    </ul>
+
+    <h3>What the calculation ignores</h3>
+    <p>Taxes, fees and inflation. The real purchasing power of the final amount will be lower than the nominal figure, and real returns fluctuate: the calculation shows a scenario at a constant rate, not a forecast.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is the difference between simple and compound interest?</div>
+        <div class="faq-a">Simple interest is paid only on the initial amount; compound interest is paid on the whole accumulated balance, including interest earned earlier. That is why compound interest grows faster over time.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How often should interest compound?</div>
+        <div class="faq-a">The more often the better, but the gap between monthly and daily compounding is usually small. The rate and the term matter far more.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">When is the monthly contribution added?</div>
+        <div class="faq-a">At the end of each month, after that month&#x27;s interest has been credited.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is this a guaranteed return?</div>
+        <div class="faq-a">No. The calculation assumes a constant rate and ignores taxes, fees and inflation. It is an illustration, not investment advice.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Percentage Calculator</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Loan Calculator</span></a>
+      <a class="rel-card" href="vat.html"><span class="rel-icon">🧾</span><span class="rel-name">VAT Calculator</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference &amp; Age</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Timer &amp; Stopwatch</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/compound.js?v=20261208"></script>
+</body>
+</html>

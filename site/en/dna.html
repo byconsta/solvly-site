@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DNA Online: Complementary Strand, Transcription, Genetic Code | Solvly</title>
+  <meta name="description" content="Build the complementary DNA strand, transcribe it to mRNA, and translate it to protein across all six reading frames. Genetic code table, GC content, open reading frame search. Free, in your browser.">
+  <meta name="keywords" content="complementary dna strand online, dna to rna transcription, genetic code table, protein translation by codon, dna gc content, dna biology problems">
+  <link rel="canonical" href="https://solvly.xyz/en/dna.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dna.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dna.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dna.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dna.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dna.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dna.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="DNA Online: Complementary Strand, Transcription, Genetic Code">
+  <meta property="og:description" content="Build the complementary DNA strand, transcribe it to mRNA, and translate it to protein across all six reading frames. Genetic code table, GC content, open reading frame search. Free, in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/dna.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DNA Online: Complementary Strand, Transcription, Genetic Code">
+  <meta name="twitter:description" content="Build the complementary DNA strand, transcribe it to mRNA, and translate it to protein across all six reading frames. Genetic code table, GC content, open reading frame search. Free, in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/dna.html#app",
+      "name": "DNA & Genetic Code",
+      "url": "https://solvly.xyz/en/dna.html",
+      "description": "Build the complementary DNA strand, transcribe it to mRNA, and translate it to protein across all six reading frames. Genetic code table, GC content, open reading frame search. Free, in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Science",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "DNA & Genetic Code",
+          "item": "https://solvly.xyz/en/dna.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/dna.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I paste a sequence in FASTA format?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a header line starting with a greater-than sign is dropped automatically. Spaces, line breaks, and position numbering are stripped too — you can paste straight from a database or a textbook."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the tool tell DNA from RNA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By the presence of uracil: if the sequence contains U and no T, it's treated as RNA. Otherwise it's DNA. Both are handled, and conversions run in whichever direction is needed automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the letter N in a sequence mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's an undetermined nucleotide: during sequencing, the instrument couldn't confidently read that position. Such characters are allowed, but a codon containing one can't be translated — a question mark appears instead of an amino acid."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do stop codons show up in the middle of the protein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because all reading frames are shown, not just the real one. Stop codons turn up often in the wrong frame — that's actually a sign you're looking at the wrong one. The real coding frame usually starts with methionine and runs to a stop without interruption."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an open reading frame?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's the stretch from a start codon (AUG) to the nearest stop codon in the same frame. A long open reading frame is a sign that a region actually codes for a protein, rather than being a random sequence. The tool shows the longest one found."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, everything is calculated right in your browser — the sequence never leaves your device."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>DNA & Genetic Code</span>
+    </nav>
+    <h1 class="tool-title">DNA & Genetic Code</h1>
+    <p class="tool-desc">Paste a sequence — get the complementary strand, the mRNA, and the protein across all six reading frames, plus nucleotide composition and GC share. A full genetic code table sits right alongside. What textbooks have you work out by hand, square by square, gets computed instantly.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="dn-form">
+      <textarea id="dn-input" class="dn-input" spellcheck="false" placeholder="Paste a DNA or RNA sequence, e.g. ATGGCCATTGTAATGGGCCGC…"></textarea>
+      <div class="dn-form-bar">
+        <div class="dn-examples" id="dn-examples">
+          <button class="dn-ex" data-s="ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG" type="button">sample gene</button>
+          <button class="dn-ex" data-s="AUGGCCAUUGUAAUGGGCCGCUGA" type="button">RNA</button>
+          <button class="dn-ex" data-s="ATGAAACGCATTAGCACCACCATTACCACCACCATCACCATTACCACAGGTAACGGTGCGGGCTGA" type="button">long strand</button>
+        </div>
+        <button class="dn-clear" id="dn-clear" type="button">Clear</button>
+      </div>
+    </div>
+
+    <div class="dn-error" id="dn-error"></div>
+
+    <div class="dn-stats" id="dn-stats"></div>
+
+    <h2 class="dn-h2">Strands</h2>
+    <div class="dn-chains" id="dn-chains"></div>
+
+    <h2 class="dn-h2">Reading frames & protein</h2>
+    <p class="dn-lead">Methionine is highlighted green — synthesis starts there — and stop codons are shown as a square. Hover a letter to see the amino acid's name.</p>
+    <div class="dn-frames" id="dn-frames"></div>
+
+    <h2 class="dn-h2">Genetic code table</h2>
+    <p class="dn-lead">All 64 codons of the standard code. AUG is marked as the start codon, the three stop codons are shown in red.</p>
+    <div class="dn-table" id="dn-table"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What this tool calculates</h2>
+    <p>The complementary strand is built by Chargaff's rule: adenine pairs with thymine, guanine with cytosine. RNA uses uracil instead of thymine, so every T becomes a U during transcription. Translation splits the sequence into triplets — codons — and converts each one to an amino acid using the genetic code table.</p>
+    <p>There are six reading frames: three on the forward strand, shifted by zero, one, and two nucleotides, and three more on the reverse strand. Sticking to just the first one would be a mistake — in real sequences a gene is often encoded in a different frame or on the other strand entirely, and that's exactly the trap in many textbook problems.</p>
+
+    <h3>About GC content</h3>
+    <p>The share of guanine and cytosine is one of the first things anyone checks about a sequence. A G–C pair is held together by three hydrogen bonds versus two for A–T, so GC-rich regions melt at a higher temperature. That affects how you choose the temperature for a PCR run, and GC content also varies noticeably between organisms, making it useful for species identification.</p>
+
+    <h3>An important caveat about the code table</h3>
+    <p>This is the standard genetic code — the one used in human nuclear genes and the vast majority of organisms. But it isn't the only one: mitochondria use a slightly different code, where, for example, AGA and AGG are read as stop signals rather than arginine, and UGA codes for tryptophan instead of stopping translation. This table shouldn't be applied to mitochondrial DNA or a number of protists.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I paste a sequence in FASTA format?</div>
+        <div class="faq-a">Yes, a header line starting with a greater-than sign is dropped automatically. Spaces, line breaks, and position numbering are stripped too — you can paste straight from a database or a textbook.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How does the tool tell DNA from RNA?</div>
+        <div class="faq-a">By the presence of uracil: if the sequence contains U and no T, it's treated as RNA. Otherwise it's DNA. Both are handled, and conversions run in whichever direction is needed automatically.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What does the letter N in a sequence mean?</div>
+        <div class="faq-a">It's an undetermined nucleotide: during sequencing, the instrument couldn't confidently read that position. Such characters are allowed, but a codon containing one can't be translated — a question mark appears instead of an amino acid.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why do stop codons show up in the middle of the protein?</div>
+        <div class="faq-a">Because all reading frames are shown, not just the real one. Stop codons turn up often in the wrong frame — that's actually a sign you're looking at the wrong one. The real coding frame usually starts with methionine and runs to a stop without interruption.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is an open reading frame?</div>
+        <div class="faq-a">It's the stretch from a start codon (AUG) to the nearest stop codon in the same frame. A long open reading frame is a sign that a region actually codes for a protein, rather than being a random sequence. The tool shows the longest one found.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the data sent anywhere?</div>
+        <div class="faq-a">No, everything is calculated right in your browser — the sequence never leaves your device.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Balance a Reaction</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Molar Mass</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Physics: Formulas & Constants</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Periodic Table</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Equation Solver</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Color Palette Generator</span></a>
+    </div>
+    <p class="related-note">The "Science" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dna.js?v=20261208"></script>
+</body>
+</html>

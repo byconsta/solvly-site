@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>2048 играть онлайн — головоломка с плитками в браузере | Solvly</title>
+  <meta name="description" content="Классическая 2048: складывайте одинаковые плитки и доберитесь до заветной. Управление стрелками и свайпами, рекорд сохраняется в браузере. Без установки и регистрации.">
+  <meta name="keywords" content="2048 играть онлайн, игра 2048 бесплатно, головоломка с плитками, 2048 в браузере, играть в 2048 без регистрации">
+  <link rel="canonical" href="https://solvly.xyz/2048.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/2048.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/2048.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/2048.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/2048.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/2048.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/game2048.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="2048 играть онлайн — головоломка с плитками в браузере">
+  <meta property="og:description" content="Классическая 2048: складывайте одинаковые плитки и доберитесь до заветной. Управление стрелками и свайпами, рекорд сохраняется в браузере. Без установки и регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/2048.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2048 играть онлайн — головоломка с плитками в браузере">
+  <meta name="twitter:description" content="Классическая 2048: складывайте одинаковые плитки и доберитесь до заветной. Управление стрелками и свайпами, рекорд сохраняется в браузере. Без установки и регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/2048.html#app",
+      "name": "2048",
+      "url": "https://solvly.xyz/2048.html",
+      "description": "Классическая 2048: складывайте одинаковые плитки и доберитесь до заветной. Управление стрелками и свайпами, рекорд сохраняется в браузере. Без установки и регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Игры",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2048",
+          "item": "https://solvly.xyz/2048.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/2048.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему «2 2 4» превращается в «4 4», а не в «8»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это правило оригинальной игры: за один ход плитка складывается не больше раза. Двойки сливаются в четвёрку, но эта новая четвёрка уже не может сразу же слиться с соседней — она сделает это следующим ходом. Без такого ограничения игра стала бы заметно проще."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ход не сработал, ничего не двигается",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Значит, в этом направлении двигать нечего: все плитки уже прижаты к краю и складывать нечего. Такой ход не засчитывается, и новая плитка не появляется — это защита от случайной потери позиции."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как считаются очки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "За каждое слияние начисляется значение получившейся плитки: сложили две двойки — плюс четыре очка, две четвёрки — плюс восемь. Просто двигать плитки без слияний очков не даёт, поэтому счёт отражает, насколько далеко вы продвинулись."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Рекорд сохраняется?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, лучший счёт хранится в вашем браузере и не пропадает после закрытия страницы. В режиме инкогнито и на другом устройстве он будет свой — никакие данные никуда не отправляются."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Удобно ли играть с телефона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, проводите пальцем по полю в нужную сторону — прокрутка страницы при этом не срабатывает. Под полем есть и экранные кнопки, если свайпы кажутся неточными."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>2048</span>
+    </nav>
+    <h1 class="tool-title">2048</h1>
+    <p class="tool-desc">Двигайте плитки — одинаковые складываются в одну вдвое большую. Цель: собрать плитку 2048, но игра на этом не заканчивается. Управление стрелками, WASD или свайпами. Рекорд сохраняется в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="g-bar">
+      <div class="g-scores">
+        <div class="g-score">
+          <b id="g-score">0</b><span>счёт</span>
+          <div class="g-add" id="g-add"></div>
+        </div>
+        <div class="g-score"><b id="g-best">0</b><span>рекорд</span></div>
+      </div>
+      <div class="g-btns">
+        <button class="g-btn g-btn-main" id="g-new" type="button">Новая игра</button>
+      </div>
+    </div>
+
+    <div class="g-wrap">
+      <div class="g-board" id="g-board">
+        <div class="g-cells" id="g-cells"></div>
+        <div class="g-tiles" id="g-tiles"></div>
+        <div class="g-overlay" id="g-overlay"></div>
+      </div>
+
+      <div class="g-pad" id="g-pad">
+        <button class="g-dir g-up" data-d="up" type="button">↑</button>
+        <button class="g-dir g-left" data-d="left" type="button">←</button>
+        <button class="g-dir g-down" data-d="down" type="button">↓</button>
+        <button class="g-dir g-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Правила</h2>
+    <p>Каждый ход сдвигает все плитки в выбранную сторону до упора. Две соседние одинаковые плитки при этом складываются в одну — из двух двоек получается четвёрка, из двух четвёрок восьмёрка и так далее. После каждого хода на свободном месте появляется новая плитка: обычно двойка, изредка четвёрка. Ход, который ничего не меняет на поле, не засчитывается и новую плитку не добавляет.</p>
+    <p>Важная тонкость: за один ход каждая плитка участвует в сложении только раз. Если в ряду стоят «2 2 4», после хода получится «4 4», а не восьмёрка. Именно это правило делает игру сложной — иначе всё схлопывалось бы слишком легко.</p>
+
+    <h3>Как играть лучше</h3>
+    <p>Главный приём — держать самую большую плитку в углу и не выпускать её оттуда. Для этого выберите два основных направления, например влево и вниз, и старайтесь ходить только ими. Опасен ход, после которого крупная плитка уезжает из угла: восстановить порядок бывает уже невозможно.</p>
+    <p>Стройте плитки по убыванию вдоль одного края — тогда соседние значения всегда оказываются рядом и складываются цепочкой. И следите за свободным местом: когда остаётся одна-две пустые клетки, любой случайный ход может закончить игру.</p>
+
+    <h3>Что дальше после 2048</h3>
+    <p>Собрав заветную плитку, вы увидите поздравление и сможете продолжить. Дальше идут 4096, 8192 и теоретический предел в 131072 — для него нужно заполнить всё поле идеально выстроенной последовательностью, что удаётся единицам. Большинство игроков считает настоящей целью 4096.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему «2 2 4» превращается в «4 4», а не в «8»?</div>
+        <div class="faq-a">Это правило оригинальной игры: за один ход плитка складывается не больше раза. Двойки сливаются в четвёрку, но эта новая четвёрка уже не может сразу же слиться с соседней — она сделает это следующим ходом. Без такого ограничения игра стала бы заметно проще.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Ход не сработал, ничего не двигается</div>
+        <div class="faq-a">Значит, в этом направлении двигать нечего: все плитки уже прижаты к краю и складывать нечего. Такой ход не засчитывается, и новая плитка не появляется — это защита от случайной потери позиции.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как считаются очки?</div>
+        <div class="faq-a">За каждое слияние начисляется значение получившейся плитки: сложили две двойки — плюс четыре очка, две четвёрки — плюс восемь. Просто двигать плитки без слияний очков не даёт, поэтому счёт отражает, насколько далеко вы продвинулись.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Рекорд сохраняется?</div>
+        <div class="faq-a">Да, лучший счёт хранится в вашем браузере и не пропадает после закрытия страницы. В режиме инкогнито и на другом устройстве он будет свой — никакие данные никуда не отправляются.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Удобно ли играть с телефона?</div>
+        <div class="faq-a">Да, проводите пальцем по полю в нужную сторону — прокрутка страницы при этом не срабатывает. Под полем есть и экранные кнопки, если свайпы кажутся неточными.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="snake.html"><span class="rel-icon">🐍</span><span class="rel-name">Змейка</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Проверка контраста</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS градиентов</span></a>
+      <a class="rel-card" href="keyboard-test.html"><span class="rel-icon">⌨️</span><span class="rel-name">Проверка клавиатуры</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Информация о системе</span></a>
+      <a class="rel-card" href="typing-test.html"><span class="rel-icon">⏱️</span><span class="rel-name">Тест скорости печати</span></a>
+    </div>
+    <p class="related-note">Раздел «Игры» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/game2048.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+/* ===== DATE DIFF ===== */
+.dd-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dd-panel { display: none; flex-direction: column; gap: 16px; }
+.dd-panel.active { display: flex; }
+
+/* Поля */
+.dd-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.dd-add-units {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.dd-field { display: flex; flex-direction: column; gap: 6px; }
+
+.dd-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.dd-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.dd-input:focus { border-color: var(--accent); }
+
+.dd-check { align-self: flex-start; }
+
+/* Результат */
+.dd-result {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.dd-hero { text-align: center; }
+
+.dd-hero-num {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: var(--accent);
+}
+
+.dd-hero-num.dd-hero-date {
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+
+.dd-hero-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 6px;
+  text-transform: lowercase;
+}
+
+.dd-note {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  padding: 10px 16px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+/* Карточки */
+.dd-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.dd-card {
+  text-align: center;
+  padding: 14px 8px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+}
+
+.dd-card.accent {
+  background: var(--accent-light);
+  border-color: #BFDBFE;
+}
+
+.dd-card-num {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+
+.dd-card.accent .dd-card-num { color: var(--accent); }
+
+.dd-card-label {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+.dd-range {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.dd-error {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .dd-fields { grid-template-columns: 1fr; }
+  .dd-cards { grid-template-columns: repeat(2, 1fr); }
+  .dd-hero-num { font-size: 42px; }
+  .dd-hero-num.dd-hero-date { font-size: 22px; }
+}

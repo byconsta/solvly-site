@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Bases Numéricas Online — Binario, HEX, Decimal | Solvly</title>
+  <meta name="description" content="Convierte números entre los sistemas binario, octal, decimal y hexadecimal online. Conversión instantánea, cualquier base de 2 a 36.">
+  <meta name="keywords" content="conversor de bases numéricas, convertir a binario, hex a decimal, bin dec hex oct online, convertir número a binario">
+  <link rel="canonical" href="https://solvly.xyz/es/base-convert.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/base-convert.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/base-convert.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/base-convert.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/base-convert.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/base-convert.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/base-convert.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Conversor de Bases Numéricas Online — Binario, HEX, Decimal">
+  <meta property="og:description" content="Convierte números entre los sistemas binario, octal, decimal y hexadecimal online. Conversión instantánea, cualquier base de 2 a 36.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/base-convert.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Conversor de Bases Numéricas Online — Binario, HEX, Decimal">
+  <meta name="twitter:description" content="Convierte números entre los sistemas binario, octal, decimal y hexadecimal online. Conversión instantánea, cualquier base de 2 a 36.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/base-convert.html#app",
+      "name": "Conversor de Bases Numéricas",
+      "url": "https://solvly.xyz/es/base-convert.html",
+      "description": "Convierte números entre los sistemas binario, octal, decimal y hexadecimal online. Conversión instantánea, cualquier base de 2 a 36.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para Desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Conversor de Bases Numéricas",
+          "item": "https://solvly.xyz/es/base-convert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/base-convert.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué significan las letras en el sistema hexadecimal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En HEX, tras el dígito 9 vienen letras: A=10, B=11, C=12, D=13, E=14, F=15. Por ejemplo, FF en HEX equivale a 255 en decimal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Para qué sirve el sistema binario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los ordenadores funcionan con señales eléctricas que tienen dos estados — hay corriente (1) o no la hay (0). Por eso toda la información dentro de un ordenador se representa en binario."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la base máxima admitida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La herramienta admite sistemas numéricos de base 2 a base 36. La base 36 usa todos los dígitos 0-9 y todas las letras latinas A-Z."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Bases numéricas</span>
+    </nav>
+    <h1 class="tool-title">Conversor de Bases Numéricas</h1>
+    <p class="tool-desc">Introduce un número en cualquier campo — se convertirá al instante a todos los demás sistemas numéricos.</p>
+  </section>
+
+  <section class="converter">
+    <div class="bc-wrap">
+
+      <!-- Sistemas principales -->
+      <div class="bc-fields">
+        <div class="bc-field">
+          <label class="bc-label">
+            <span class="bc-label-name">Binario</span>
+            <span class="bc-label-base">BIN · base 2</span>
+          </label>
+          <div class="bc-input-wrap">
+            <input type="text" id="bc-bin" class="bc-input" data-base="2" placeholder="1010" autocomplete="off" spellcheck="false">
+            <button class="bc-copy" data-target="bc-bin">⎘</button>
+          </div>
+        </div>
+
+        <div class="bc-field">
+          <label class="bc-label">
+            <span class="bc-label-name">Octal</span>
+            <span class="bc-label-base">OCT · base 8</span>
+          </label>
+          <div class="bc-input-wrap">
+            <input type="text" id="bc-oct" class="bc-input" data-base="8" placeholder="12" autocomplete="off" spellcheck="false">
+            <button class="bc-copy" data-target="bc-oct">⎘</button>
+          </div>
+        </div>
+
+        <div class="bc-field">
+          <label class="bc-label">
+            <span class="bc-label-name">Decimal</span>
+            <span class="bc-label-base">DEC · base 10</span>
+          </label>
+          <div class="bc-input-wrap">
+            <input type="text" id="bc-dec" class="bc-input" data-base="10" placeholder="10" autocomplete="off" spellcheck="false">
+            <button class="bc-copy" data-target="bc-dec">⎘</button>
+          </div>
+        </div>
+
+        <div class="bc-field">
+          <label class="bc-label">
+            <span class="bc-label-name">Hexadecimal</span>
+            <span class="bc-label-base">HEX · base 16</span>
+          </label>
+          <div class="bc-input-wrap">
+            <input type="text" id="bc-hex" class="bc-input" data-base="16" placeholder="A" autocomplete="off" spellcheck="false">
+            <button class="bc-copy" data-target="bc-hex">⎘</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Base personalizada -->
+      <div class="bc-custom">
+        <div class="bc-custom-head">
+          <span class="bc-custom-title">Base personalizada</span>
+          <div class="bc-custom-base-wrap">
+            <span>Base:</span>
+            <input type="number" id="bc-custom-base" class="bc-custom-base" min="2" max="36" value="36">
+          </div>
+        </div>
+        <div class="bc-input-wrap">
+          <input type="text" id="bc-custom" class="bc-input" placeholder="resultado" autocomplete="off" spellcheck="false">
+          <button class="bc-copy" data-target="bc-custom">⎘</button>
+        </div>
+      </div>
+
+      <div class="bc-error" id="bc-error" style="display:none;"></div>
+
+      <button class="btn-action-outline" id="bc-clear">✕ Borrar</button>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Sistemas numéricos</h2>
+    <p>Un sistema numérico determina cuántos dígitos se usan para escribir números. En la vida cotidiana usamos el decimal (0-9), mientras que en programación son habituales el binario, el octal y el hexadecimal.</p>
+
+    <h3>Sistemas principales</h3>
+    <ul>
+      <li><strong>Binario (2)</strong> — solo 0 y 1, la base del funcionamiento de los ordenadores</li>
+      <li><strong>Octal (8)</strong> — dígitos 0-7, se usa en los permisos de archivos de Unix</li>
+      <li><strong>Decimal (10)</strong> — los dígitos habituales 0-9</li>
+      <li><strong>Hexadecimal (16)</strong> — 0-9 y A-F, se usa para colores, direcciones de memoria</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significan las letras en el sistema hexadecimal?</div>
+        <div class="faq-a">En HEX, tras el dígito 9 vienen letras: A=10, B=11, C=12, D=13, E=14, F=15. Por ejemplo, FF en HEX equivale a 255 en decimal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Para qué sirve el sistema binario?</div>
+        <div class="faq-a">Los ordenadores funcionan con señales eléctricas que tienen dos estados — hay corriente (1) o no la hay (0). Por eso toda la información dentro de un ordenador se representa en binario.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuál es la base máxima admitida?</div>
+        <div class="faq-a">La herramienta admite sistemas numéricos de base 2 a base 36. La base 36 usa todos los dígitos 0-9 y todas las letras latinas A-Z.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">Decodificador JWT</span></a>
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Probador de Expresiones Regulares</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Visualización de Datos</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">Minificador de CSS y JS</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">Herramientas JSON</span></a>
+    </div>
+    <p class="related-note">La sección "Herramientas para Desarrolladores" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/base-convert.js?v=20261208"></script>
+</body>
+</html>

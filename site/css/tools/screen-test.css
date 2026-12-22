@@ -1,0 +1,179 @@
+/* ===== ТЕСТ ЭКРАНА ===== */
+
+.st-panel {
+  max-width: 620px;
+}
+
+.st-controls-hint {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 14px 0 18px;
+}
+.st-controls-hint strong { color: var(--text); }
+
+.st-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text);
+  cursor: pointer;
+}
+.st-check input { margin-top: 2px; flex-shrink: 0; }
+
+.st-warn {
+  margin-top: 10px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #92400E;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+}
+
+.st-info {
+  margin-top: 22px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.st-info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 14px;
+  font-size: 13.5px;
+  color: var(--muted);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.st-info-row:last-child { border-bottom: none; }
+.st-info-row strong { color: var(--text); }
+
+/* ---- Заливка ----
+   По умолчанию скрыта. При запуске раскрывается на весь экран: fixed нужен
+   и на случай, если браузер откажет в полноэкранном режиме — тогда заливка
+   всё равно займёт вкладку целиком. */
+.st-stage {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  cursor: pointer;
+  /* Курсор и подписи не должны выделяться при частых щелчках. */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body.st-running .st-stage { display: block; }
+
+/* Пока тест идёт, страница под заливкой не должна прокручиваться. */
+body.st-running { overflow: hidden; }
+
+.st-stage-info {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  padding: 0 24px;
+  max-width: 640px;
+  pointer-events: none;
+  /* Подписи мешают разглядывать пиксели, поэтому они бледные и гаснут,
+     когда указатель к ним не тянется. Цвет задаёт скрипт — он зависит
+     от того, светлый фон или тёмный. */
+  opacity: 0.85;
+  transition: opacity 0.4s ease;
+}
+
+.st-stage:hover .st-stage-info { opacity: 1; }
+
+.st-color-name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.st-color-counter {
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.st-stage-hint {
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin-top: 10px;
+}
+
+.st-exit {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 1;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+  cursor: pointer;
+  opacity: 0.35;
+  transition: opacity 0.2s;
+}
+.st-exit:hover { opacity: 1; }
+
+/* Полоска образцов внизу: позволяет прыгнуть к нужному цвету, не листая. */
+.st-swatches {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  background: rgba(128, 128, 128, 0.25);
+  border-radius: 12px;
+  opacity: 0.4;
+  transition: opacity 0.2s;
+}
+.st-swatches:hover { opacity: 1; }
+
+.st-swatch {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1.5px solid rgba(128, 128, 128, 0.6);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.12s;
+}
+.st-swatch:hover { transform: scale(1.15); }
+.st-swatch.active {
+  border-color: #888;
+  border-width: 3px;
+  transform: scale(1.15);
+}
+
+@media (max-width: 600px) {
+  .st-color-name  { font-size: 17px; }
+  .st-stage-hint  { font-size: 12.5px; }
+  .st-swatch      { width: 22px; height: 22px; }
+  .st-swatches    { gap: 4px; opacity: 0.6; }
+}
+
+/* Мигание — это уже анимация по существу. Кому она противопоказана,
+   тот и галочку не поставит, но подписи дёргаться не должны. */
+@media (prefers-reduced-motion: reduce) {
+  .st-stage-info,
+  .st-swatches,
+  .st-exit,
+  .st-swatch { transition: none; }
+}

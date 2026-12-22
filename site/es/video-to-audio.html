@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Extraer Audio de Video Online — Video a MP3 | Solvly</title>
+  <meta name="description" content="Extracción gratuita de la pista de audio de un video directamente en tu navegador. Guarda el sonido en MP3, WAV o M4A sin subir el archivo a un servidor.">
+  <meta name="keywords" content="extraer audio de video, video a mp3, sacar audio de video, pista de sonido de video, convertidor de video a mp3 online">
+  <link rel="canonical" href="https://solvly.xyz/es/video-to-audio.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-to-audio.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-to-audio.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-to-audio.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-to-audio.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-to-audio.html">
+  <meta property="og:title" content="Extraer Audio de Video Online — Solvly">
+  <meta property="og:description" content="Saca la pista de audio de un video en MP3, WAV o M4A directamente en tu navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/video-to-audio.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-to-audio.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Extraer Audio de Video Online — Video a MP3">
+  <meta name="twitter:description" content="Extracción gratuita de la pista de audio de un video directamente en tu navegador. Guarda el sonido en MP3, WAV o M4A sin subir el archivo a un servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/video-to-audio.html#app",
+      "name": "Extraer Audio de Video",
+      "url": "https://solvly.xyz/es/video-to-audio.html",
+      "description": "Extracción gratuita de la pista de audio de un video directamente en tu navegador. Guarda el sonido en MP3, WAV o M4A sin subir el archivo a un servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Extraer Audio de Video",
+          "item": "https://solvly.xyz/es/video-to-audio.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/video-to-audio.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se sube el video a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La extracción ocurre mediante FFmpeg.wasm directamente en tu navegador — el archivo permanece en tu dispositivo y nunca se transmite a ningún lugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la primera vez es lenta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el primer uso, tu navegador descarga el núcleo de FFmpeg — unos 30 megabytes, normalmente unas decenas de segundos. Después se sirve desde la caché y las siguientes veces son rápidas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se perderá calidad de audio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El audio se recodifica al formato elegido, así que es posible una pequeña pérdida por la compresión. Si la calidad es crítica, elige WAV — mantiene la pista sin comprimir — o pon el bitrate máximo para MP3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo extraer solo una parte del video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Activa la opción \"Extraer solo una parte del video\" y define el inicio y el final con los deslizadores o manualmente — solo el fragmento seleccionado irá al archivo de audio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si el video no tiene sonido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La herramienta te lo indicará: sin pista de audio no hay nada que extraer. Esto suele pasar con grabaciones de cámaras de seguridad, capturas de pantalla sin micrófono o videos a los que ya se les quitó el audio."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Extraer Audio de Video</span>
+    </nav>
+    <h1 class="tool-title">Extraer Audio de Video</h1>
+    <p class="tool-desc">Saca la pista de audio de un archivo de video y guárdala por separado — en MP3, WAV o M4A. Todo se procesa en tu navegador, el archivo nunca sale hacia un servidor.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🎵</div>
+      <div class="img-dropzone-title">Suelta tu video aquí</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI, MKV · procesado en tu dispositivo</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir Video</button>
+    </div>
+
+    <!-- CONFIGURACIÓN -->
+    <div class="va-settings" id="settings" style="display:none;">
+
+      <div class="va-file" id="file-meta"></div>
+
+      <!-- Vista previa -->
+      <div class="va-video-wrap">
+        <video id="preview" playsinline controls></video>
+      </div>
+
+      <!-- Formato -->
+      <div class="va-group">
+        <span class="textarea-label">Formato de audio</span>
+        <div class="img-format-tabs" id="format-tabs">
+          <button class="img-format-tab active" data-fmt="mp3">MP3</button>
+          <button class="img-format-tab" data-fmt="wav">WAV</button>
+          <button class="img-format-tab" data-fmt="m4a">M4A</button>
+        </div>
+        <div class="va-fmt-hint" id="fmt-hint">Formato universal comprimido — se abre en cualquier lugar.</div>
+      </div>
+
+      <!-- Calidad (para mp3/m4a) -->
+      <div class="va-group" id="quality-group">
+        <span class="textarea-label">Calidad: <strong id="quality-val">192 kbps</strong></span>
+        <input type="range" id="quality" class="img-range va-range" min="1" max="4" step="1" value="3">
+        <div class="va-fmt-hint">Cuanto mayor el bitrate, mejor el sonido y más grande el archivo.</div>
+      </div>
+
+      <!-- Recorte por tiempo -->
+      <div class="va-group">
+        <label class="pwd-check">
+          <input type="checkbox" id="use-range">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Extraer solo una parte del video</span>
+        </label>
+
+        <div class="va-range-box" id="range-box" style="display:none;">
+          <div class="va-slider-row">
+            <span class="va-slider-name">Inicio</span>
+            <input type="range" id="start-range" class="img-range va-range" min="0" max="100" step="0.1" value="0">
+            <input type="text" id="start-time" class="va-time-input" value="00:00.0">
+          </div>
+          <div class="va-slider-row">
+            <span class="va-slider-name">Final</span>
+            <input type="range" id="end-range" class="img-range va-range" min="0" max="100" step="0.1" value="100">
+            <input type="text" id="end-time" class="va-time-input" value="00:00.0">
+          </div>
+          <div class="va-clip-dur" id="clip-duration"></div>
+        </div>
+      </div>
+
+      <div class="va-actions">
+        <button class="btn-action" id="btn-extract">Extraer Audio</button>
+        <button class="btn-action-outline" id="btn-clear">Cargar Otro Video</button>
+      </div>
+
+    </div>
+
+    <!-- PROGRESO -->
+    <div class="va-progress" id="progress" style="display:none;">
+      <div class="va-progress-bar"><div class="va-progress-fill" id="progress-fill"></div></div>
+      <div class="va-progress-text" id="progress-text">Cargando FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Cancelar</button>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="va-result" id="result" style="display:none;">
+      <div class="va-result-info" id="result-info"></div>
+      <audio id="result-audio" controls class="va-audio"></audio>
+      <div class="va-actions">
+        <button class="btn-action" id="btn-download">Descargar Audio</button>
+        <button class="btn-action-outline" id="btn-again">Extraer de Nuevo</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo sacar el audio de un video</h2>
+    <p>Esta herramienta separa la pista de audio de un archivo de video usando FFmpeg compilado para WebAssembly. El video se procesa directamente en tu dispositivo: nada se sube a un servidor, nada entra en cola y no se añade marca de agua. Solo suelta el archivo, elige un formato — y descarga la pista de audio lista.</p>
+
+    <h3>Qué formato elegir</h3>
+    <ul>
+      <li><strong>MP3</strong> — la opción universal comprimida. Se abre en cualquier dispositivo, archivo compacto. Ideal para música, podcasts, clases.</li>
+      <li><strong>WAV</strong> — sin comprimir, calidad máxima, pero el archivo es mucho más pesado. Necesario si el audio va a procesarse o editarse más adelante.</li>
+      <li><strong>M4A</strong> — compresión AAC: suena un poco mejor que MP3 con el mismo tamaño. Cómodo para dispositivos Apple.</li>
+    </ul>
+
+    <h3>Para qué sirve</h3>
+    <ul>
+      <li><strong>Clases y webinars</strong> — quédate solo con el audio para escuchar en movimiento sin guardar un video pesado.</li>
+      <li><strong>Música de un clip</strong> — guarda la pista de audio de tu propia grabación.</li>
+      <li><strong>Edición</strong> — saca el audio para procesarlo aparte en un editor de audio.</li>
+      <li><strong>Transcripción</strong> — obtén el audio para convertirlo después a texto.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se sube el video a un servidor?</div>
+        <div class="faq-a">No. La extracción ocurre mediante FFmpeg.wasm directamente en tu navegador — el archivo permanece en tu dispositivo y nunca se transmite a ningún lugar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué la primera vez es lenta?</div>
+        <div class="faq-a">En el primer uso, tu navegador descarga el núcleo de FFmpeg — unos 30 megabytes, normalmente unas decenas de segundos. Después se sirve desde la caché y las siguientes veces son rápidas.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se perderá calidad de audio?</div>
+        <div class="faq-a">El audio se recodifica al formato elegido, así que es posible una pequeña pérdida por la compresión. Si la calidad es crítica, elige WAV — mantiene la pista sin comprimir — o pon el bitrate máximo para MP3.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo extraer solo una parte del video?</div>
+        <div class="faq-a">Sí. Activa la opción "Extraer solo una parte del video" y define el inicio y el final con los deslizadores o manualmente — solo el fragmento seleccionado irá al archivo de audio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué pasa si el video no tiene sonido?</div>
+        <div class="faq-a">La herramienta te lo indicará: sin pista de audio no hay nada que extraer. Esto suele pasar con grabaciones de cámaras de seguridad, capturas de pantalla sin micrófono o videos a los que ya se les quitó el audio.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Voz a Texto (Transcripción)</span></a>
+      <a class="rel-card" href="/es/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Quitar Audio de Video</span></a>
+      <a class="rel-card" href="/es/video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Video a GIF</span></a>
+      <a class="rel-card" href="/es/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Grabadora de Pantalla</span></a>
+      <a class="rel-card" href="/es/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Convertidor de Video</span></a>
+      <a class="rel-card" href="/es/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar Video</span></a>
+    </div>
+    <p class="related-note">La categoría "Video y Audio" y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-to-audio.js?v=20261208"></script>
+</body>
+</html>

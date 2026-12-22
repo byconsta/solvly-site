@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Difference & Age Calculator Online | Solvly</title>
+  <meta name="description" content="Calculate how many days between two dates, find your exact age, or add days to a date. Accounts for leap years. Free, in your browser.">
+  <meta name="keywords" content="date difference calculator, age calculator, days between dates, add days to date, date calculator">
+  <link rel="canonical" href="https://solvly.xyz/en/date-diff.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/date-diff.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/date-diff.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/date-diff.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/date-diff.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/date-diff.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/date-diff.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Date Difference & Age Calculator Online">
+  <meta property="og:description" content="Calculate how many days between two dates, find your exact age, or add days to a date. Accounts for leap years. Free, in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/date-diff.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Date Difference & Age Calculator Online">
+  <meta name="twitter:description" content="Calculate how many days between two dates, find your exact age, or add days to a date. Accounts for leap years. Free, in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/date-diff.html#app",
+      "name": "Date Difference & Age Calculator",
+      "url": "https://solvly.xyz/en/date-diff.html",
+      "description": "Calculate how many days between two dates, find your exact age, or add days to a date. Accounts for leap years. Free, in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Date Difference & Age Calculator",
+          "item": "https://solvly.xyz/en/date-diff.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/date-diff.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does \"include the last day\" mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unchecked, the difference between dates is counted: Jan 1 to Jan 3 is 2 days. Checked, the last day is also included: it comes out to 3 days. The second option is useful, for example, when counting vacation days or rental days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are leap years accounted for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The calculation follows the calendar, so February 29 in leap years is handled automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are public holidays taken into account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Workdays mode only excludes Saturdays and Sundays. Public holidays aren't included since they vary by country and change every year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I count the days until a specific date?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter today's date as the start date and the target date as the end date. If the last day should be counted too (for example, vacation days), turn on “Include the end date”."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Date Difference</span>
+    </nav>
+    <h1 class="tool-title">Date Difference & Age Calculator</h1>
+    <p class="tool-desc">Find out how much time has passed between dates, calculate your exact age, or add days to a date.</p>
+  </section>
+
+  <section class="converter">
+    <div class="dd-wrap">
+
+      <!-- Modes -->
+      <div class="vat-mode-tabs">
+        <button class="vat-mode-tab active" data-mode="diff">Date Difference</button>
+        <button class="vat-mode-tab" data-mode="age">Age</button>
+        <button class="vat-mode-tab" data-mode="add">Add / Subtract</button>
+      </div>
+
+      <!-- MODE: DIFFERENCE -->
+      <div class="dd-panel active" id="panel-diff">
+        <div class="dd-fields">
+          <div class="dd-field">
+            <label class="dd-label">Start date</label>
+            <input type="date" id="diff-from" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">End date</label>
+            <input type="date" id="diff-to" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+        </div>
+        <label class="pwd-check dd-check">
+          <input type="checkbox" id="diff-inclusive">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Include the last day</span>
+        </label>
+        <div class="dd-result" id="diff-result"></div>
+      </div>
+
+      <!-- MODE: AGE -->
+      <div class="dd-panel" id="panel-age">
+        <div class="dd-fields">
+          <div class="dd-field">
+            <label class="dd-label">Date of birth</label>
+            <input type="date" id="age-birth" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">As of date</label>
+            <input type="date" id="age-on" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+        </div>
+        <div class="dd-result" id="age-result"></div>
+      </div>
+
+      <!-- MODE: ADD -->
+      <div class="dd-panel" id="panel-add">
+        <div class="dd-fields">
+          <div class="dd-field">
+            <label class="dd-label">Starting date</label>
+            <input type="date" id="add-date" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Operation</label>
+            <select id="add-op" class="dd-input">
+              <option value="1">Add</option>
+              <option value="-1">Subtract</option>
+            </select>
+          </div>
+        </div>
+        <div class="dd-add-units">
+          <div class="dd-field">
+            <label class="dd-label">Years</label>
+            <input type="number" id="add-years" class="dd-input" value="0" min="0" max="200">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Months</label>
+            <input type="number" id="add-months" class="dd-input" value="0" min="0" max="2400">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Days</label>
+            <input type="number" id="add-days" class="dd-input" value="0" min="0" max="73000">
+          </div>
+        </div>
+        <label class="pwd-check dd-check">
+          <input type="checkbox" id="add-workdays">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Count workdays only (Mon–Fri)</span>
+        </label>
+        <div class="dd-result" id="add-result"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How the date difference is calculated</h2>
+    <p>The tool computes the exact number of days between two dates, accounting for leap years. It also shows the difference in weeks, months, and years, plus the number of workdays.</p>
+
+    <h3>What the calculator can do</h3>
+    <ul>
+      <li><strong>Date difference</strong> — how many days, weeks, months, and years between two dates</li>
+      <li><strong>Age</strong> — exact age in years, months, and days as of any date</li>
+      <li><strong>Add / subtract</strong> — calculate a date N days, months, or years away</li>
+      <li><strong>Workdays</strong> — a count excluding weekends</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Worked examples</h3>
+    <ul>
+      <li>From January 1 to March 1, 2026 is 59 days; in the leap year 2024 it is 60.</li>
+      <li>From January 1, 2024 to January 1, 2025 is 366 days (a leap year).</li>
+      <li>A week is always 7 days, so 100 days is 14 weeks and 2 days.</li>
+    </ul>
+
+    <h3>How age is calculated</h3>
+    <p>Age in years is the number of full years: if this year's birthday hasn't happened yet, subtract one from the difference in years. For people born on February 29, the birthday in non-leap years is usually treated as February 28 or March 1, depending on the rules of the organization or the country.</p>
+
+    <h3>Months and the end of the month</h3>
+    <p>When you add months to the 29th, 30th or 31st and the resulting month is shorter, the calculator uses the last day of that month: January 31 + 1 month = February 28 (February 29 in a leap year). Adding years to February 29 works the same way.</p>
+
+    <h3>What it is useful for</h3>
+    <ul>
+      <li>How many days are left until a vacation, deadline or New Year's Day.</li>
+      <li>The length of a lease, subscription or warranty (for example, the date 12 months after a purchase).</li>
+      <li>Length of service and age on a given date.</li>
+    </ul>
+    <p>For contract or legal deadlines, check how the document itself counts them: calendar or business days, and whether holidays and the last day are included.</p>
+
+    <h3>Date formats</h3>
+    <p>The US writes dates as month/day/year (03/04/2026 is March 4), while the UK and most of the world write day/month/year (03/04/2026 is April 3). For anything shared across countries, the unambiguous ISO format 2026-03-04 is safest.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What does "include the last day" mean?</div>
+        <div class="faq-a">Unchecked, the difference between dates is counted: Jan 1 to Jan 3 is 2 days. Checked, the last day is also included: it comes out to 3 days. The second option is useful, for example, when counting vacation days or rental days.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are leap years accounted for?</div>
+        <div class="faq-a">Yes. The calculation follows the calendar, so February 29 in leap years is handled automatically.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are public holidays taken into account?</div>
+        <div class="faq-a">No. Workdays mode only excludes Saturdays and Sundays. Public holidays aren't included since they vary by country and change every year.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I count the days until a specific date?</div>
+        <div class="faq-a">Enter today's date as the start date and the target date as the end date. If the last day should be counted too (for example, vacation days), turn on “Include the end date”.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendar & World Time</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Shoe Size Chart</span></a>
+      <a class="rel-card" href="clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Clothing Size Chart</span></a>
+      <a class="rel-card" href="bra-size.html"><span class="rel-icon">👙</span><span class="rel-name">Bra Size Calculator</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/date-diff.js?v=20261208"></script>
+</body>
+</html>

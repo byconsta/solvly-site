@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Photo Watermark Online — Add Text or a Logo | Solvly</title>
+  <meta name="description" content="Add a watermark to a photo: text or logo, drag with your mouse, batch processing. Files never uploaded to a server.">
+  <meta name="keywords" content="photo watermark, add text to image, watermark online, logo on photo, sign an image, protect photo">
+  <link rel="canonical" href="https://solvly.xyz/en/img-watermark.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-watermark.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-watermark.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-watermark.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-watermark.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-watermark.html">
+  <meta property="og:title" content="Photo Watermark — Solvly">
+  <meta property="og:description" content="Text or a logo on a photo, drag with your mouse, batch processing. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/img-watermark.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-watermark.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Photo Watermark Online — Add Text or a Logo">
+  <meta name="twitter:description" content="Add a watermark to a photo: text or logo, drag with your mouse, batch processing. Files never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-watermark.html#app",
+      "name": "Photo Watermark",
+      "url": "https://solvly.xyz/en/img-watermark.html",
+      "description": "Add a watermark to a photo: text or logo, drag with your mouse, batch processing. Files never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Photo Watermark",
+          "item": "https://solvly.xyz/en/img-watermark.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-watermark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are photos uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Processing runs through Canvas right in your browser — photos never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I process several photos at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Upload even a dozen — the settings apply to all of them, and the result downloads as a ZIP archive. The mark's position is set in percentages, so it lands the same way on photos of any size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a watermark protect a photo from theft?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing gives full protection: a mark in the corner gets cropped out, a semi-transparent one gets cleaned up with an editor. But it noticeably raises the effort required, and helps confirm authorship if there's ever a dispute. The bigger the mark and the closer to the center, the harder it is to remove — but the more it gets in the way of viewing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a watermark on a PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's a separate tool for documents — PDF Watermark. It works with vector pages and doesn't turn the document's text into an image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the logo show up as a rectangle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means the file has an opaque background — that happens with JPG, which doesn't support transparency at all. Use a logo in PNG format with a transparent background, or remove the background with the Background Remover tool."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Photo Watermark</span>
+    </nav>
+    <h1 class="tool-title">Photo Watermark</h1>
+    <p class="tool-desc">Add text or a logo onto images — drag the mark to the right spot with your mouse. You can process several photos at once.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🖼️</div>
+      <div class="img-dropzone-title">Drop photos here</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · multiple at once · or paste with Ctrl+V</div>
+      <button class="btn-action" style="pointer-events:none;">Choose files</button>
+    </div>
+
+    <!-- PANEL -->
+    <div class="iw-panel" id="panel" style="display:none;">
+
+      <div class="iw-layout">
+
+        <!-- Preview -->
+        <div class="iw-preview-col">
+          <div class="iw-preview-head">
+            <span class="iw-col-label">Preview — drag the mark with your mouse</span>
+            <span class="iw-file-name" id="file-name"></span>
+          </div>
+
+          <div class="iw-preview-box">
+            <div class="iw-stage" id="stage">
+              <canvas id="canvas"></canvas>
+              <div class="iw-mark" id="mark"></div>
+            </div>
+          </div>
+
+          <!-- File list -->
+          <div class="iw-files" id="files"></div>
+        </div>
+
+        <!-- Settings -->
+        <div class="iw-settings-col">
+
+          <!-- Mark type -->
+          <div class="iw-group">
+            <span class="iw-label">Mark type</span>
+            <div class="vat-mode-tabs" id="type-tabs">
+              <button class="vat-mode-tab active" data-type="text">Text</button>
+              <button class="vat-mode-tab" data-type="logo">Logo</button>
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="iw-group" id="grp-text">
+            <label class="iw-label" for="f-text">Text</label>
+            <input type="text" id="f-text" class="iw-input" value="© Your Name" maxlength="60" spellcheck="false">
+            <div class="iw-row iw-row--tight">
+              <div class="select-wrap iw-font-select">
+                <select id="f-font">
+                  <option value="Inter, sans-serif" selected>Inter</option>
+                  <option value="Arial, sans-serif">Arial</option>
+                  <option value="Georgia, serif">Georgia</option>
+                  <option value="'Times New Roman', serif">Times</option>
+                  <option value="'Courier New', monospace">Courier</option>
+                  <option value="Impact, sans-serif">Impact</option>
+                </select>
+              </div>
+              <label class="pwd-check iw-bold">
+                <input type="checkbox" id="f-bold" checked>
+                <span class="pwd-check-box"></span>
+                <span class="pwd-check-label">Bold</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Logo -->
+          <div class="iw-group" id="grp-logo" style="display:none;">
+            <span class="iw-label">Logo file</span>
+            <div class="iw-logo-drop" id="logo-drop">
+              <input type="file" id="logo-input" accept="image/png,image/svg+xml,image/webp,image/jpeg">
+              <span id="logo-label">Choose a PNG with a transparent background</span>
+            </div>
+          </div>
+
+          <div class="iw-group">
+            <label class="iw-label">Size: <strong id="size-val">6</strong>%</label>
+            <input type="range" id="f-size" class="img-range iw-range" min="2" max="30" step="1" value="6">
+            <div class="iw-hint">As a percentage of photo width — the mark scales to any size</div>
+          </div>
+
+          <div class="iw-group">
+            <label class="iw-label">Opacity: <strong id="opacity-val">70</strong>%</label>
+            <input type="range" id="f-opacity" class="img-range iw-range" min="5" max="100" step="5" value="70">
+          </div>
+
+          <div class="iw-group">
+            <label class="iw-label">Tilt: <strong id="angle-val">0</strong>°</label>
+            <input type="range" id="f-angle" class="img-range iw-range" min="-90" max="90" step="5" value="0">
+          </div>
+
+          <!-- Color (for text) -->
+          <div class="iw-group" id="grp-color">
+            <span class="iw-label">Color and outline</span>
+            <div class="iw-color-row">
+              <input type="color" id="f-color" class="iw-color" value="#FFFFFF">
+              <button class="format-copy" data-color="#FFFFFF">White</button>
+              <button class="format-copy" data-color="#000000">Black</button>
+              <button class="format-copy" data-color="#FF0000">Red</button>
+            </div>
+            <label class="pwd-check iw-shadow-check">
+              <input type="checkbox" id="f-shadow" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Shadow (readable on any background)</span>
+            </label>
+          </div>
+
+          <!-- Quick positions -->
+          <div class="iw-group">
+            <span class="iw-label">Quick position</span>
+            <div class="iw-pos-grid">
+              <button class="iw-pos" data-pos="tl"></button>
+              <button class="iw-pos" data-pos="tc"></button>
+              <button class="iw-pos" data-pos="tr"></button>
+              <button class="iw-pos" data-pos="ml"></button>
+              <button class="iw-pos" data-pos="mc"></button>
+              <button class="iw-pos" data-pos="mr"></button>
+              <button class="iw-pos" data-pos="bl"></button>
+              <button class="iw-pos" data-pos="bc"></button>
+              <button class="iw-pos active" data-pos="br"></button>
+            </div>
+            <div class="iw-hint">Or just drag the mark with your mouse on the preview</div>
+          </div>
+
+          <!-- Format -->
+          <div class="iw-group">
+            <span class="iw-label">Output format</span>
+            <div class="img-format-tabs" id="fmt-tabs">
+              <button class="img-format-tab active" data-fmt="original">Same as source</button>
+              <button class="img-format-tab" data-fmt="jpeg">JPG</button>
+              <button class="img-format-tab" data-fmt="png">PNG</button>
+              <button class="img-format-tab" data-fmt="webp">WebP</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="iw-actions">
+        <button class="btn-action" id="btn-save">Download current</button>
+        <button class="btn-action" id="btn-save-all" style="display:none;">Download all (ZIP)</button>
+        <button class="btn-action-outline" id="btn-clear">Clear</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why add a watermark to a photo</h2>
+    <p>A watermark is a mark over an image. Photographers add one so their work doesn't get passed off as someone else's, shops mark product photos, and designers send clients a preview labeled as such before payment. The tool applies the mark right in your browser through Canvas: photos never get uploaded to a server and stay on your device.</p>
+
+    <h3>Text or logo</h3>
+    <ul>
+      <li><strong>Text</strong> — a name, website, or copyright notice. Quick, nothing to prepare beforehand.</li>
+      <li><strong>Logo</strong> — an image over the photo. It's best to use a PNG with a transparent background, or the logo will sit as a white rectangle.</li>
+    </ul>
+
+    <h3>How to make the mark noticeable but not intrusive</h3>
+    <p>The main issue with a watermark is readability against different backgrounds: white text disappears on a light photo, black on a dark one. That's why a shadow is on by default — it adds an outline, keeping the text visible on any image. 60–80% opacity is usually the sweet spot: the mark is noticeable but doesn't overwhelm the photo. If you want the mark as actual protection rather than just a signature, make it bigger and place it closer to the center — a corner is easy to crop out.</p>
+
+    <h3>Size in percent, not pixels</h3>
+    <p>Size is set as a fraction of the photo's width — that's deliberate. If the mark were measured in pixels, it would shrink to a barely visible dot on a 6000-pixel photo and cover half the frame on an 800-pixel preview. In percent, the same mark looks the same on any size, which matters especially when batch-processing photos of different dimensions.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are photos uploaded to a server?</div>
+        <div class="faq-a">No. Processing runs through Canvas right in your browser — photos never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I process several photos at once?</div>
+        <div class="faq-a">Yes. Upload even a dozen — the settings apply to all of them, and the result downloads as a ZIP archive. The mark's position is set in percentages, so it lands the same way on photos of any size.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will a watermark protect a photo from theft?</div>
+        <div class="faq-a">Nothing gives full protection: a mark in the corner gets cropped out, a semi-transparent one gets cleaned up with an editor. But it noticeably raises the effort required, and helps confirm authorship if there's ever a dispute. The bigger the mark and the closer to the center, the harder it is to remove — but the more it gets in the way of viewing.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Do I need a watermark on a PDF?</div>
+        <div class="faq-a">There's a separate tool for documents — <a href="https://solvly.xyz/en/pdf-watermark.html">PDF Watermark</a>. It works with vector pages and doesn't turn the document's text into an image.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does the logo show up as a rectangle?</div>
+        <div class="faq-a">It means the file has an opaque background — that happens with JPG, which doesn't support transparency at all. Use a logo in PNG format with a transparent background, or remove the background with the <a href="https://solvly.xyz/en/bg-remove.html">Background Remover</a> tool.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Resize Photo</span></a>
+      <a class="rel-card" href="/en/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Crop Image</span></a>
+      <a class="rel-card" href="/en/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Annotate Photo</span></a>
+      <a class="rel-card" href="/en/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate Photo</span></a>
+      <a class="rel-card" href="/en/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Image to Text (OCR)</span></a>
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+    </div>
+    <p class="related-note">The "Images" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-watermark.js?v=20261208"></script>
+</body>
+</html>

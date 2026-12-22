@@ -1,0 +1,116 @@
+/* ===== SCSS → CSS КОМПИЛЯТОР ===== */
+
+.scss-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+@media (max-width: 720px) { .scss-cols { grid-template-columns: 1fr; } }
+
+.scss-col-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scss-input {
+  width: 100%;
+  min-height: 340px;
+  padding: 14px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  resize: vertical;
+  tab-size: 2;
+}
+.scss-input:focus { border-color: var(--accent); }
+
+.scss-output {
+  min-height: 340px;
+  max-height: 520px;
+  margin: 0;
+  padding: 14px 16px;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  border-radius: var(--radius);
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow: auto;
+  white-space: pre;
+}
+.scss-output.error { color: #f38ba8; }
+
+/* подсветка css */
+.scss-output .sel { color: #89b4fa; }
+.scss-output .prop { color: #a6e3a1; }
+.scss-output .val { color: #fab387; }
+.scss-output .com { color: #6c7086; }
+
+.scss-toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.scss-toolbar-spacer { flex: 1; }
+
+.scss-opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.scss-opt select {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  outline: none;
+}
+
+.scss-status {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.scss-status.ok { color: #16A34A; }
+.scss-status.err { color: #DC2626; }
+
+.scss-loading {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  padding: 10px 0;
+}
+.scss-loading.show { display: flex; }
+.scss-spin {
+  width: 16px; height: 16px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: scss-spin 0.7s linear infinite;
+}
+@keyframes scss-spin { to { transform: rotate(360deg); } }

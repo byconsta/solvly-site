@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor Markdown online — vista previa en vivo | Solvly</title>
+  <meta name="description" content="Escribe Markdown y ve el resultado al instante: títulos, listas, tablas, código, enlaces. Copia o descarga el HTML. Funciona en tu navegador, sin subir nada.">
+  <meta name="keywords" content="editor markdown online, vista previa markdown, markdown a html, md a html">
+  <link rel="canonical" href="https://solvly.xyz/es/markdown.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/markdown.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/markdown.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/markdown.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/markdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/markdown.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/markdown.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Editor Markdown online — vista previa en vivo">
+  <meta property="og:description" content="Escribe Markdown y ve el resultado al instante: títulos, listas, tablas, código, enlaces. Copia o descarga el HTML. Funciona en tu navegador, sin subir nada.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/markdown.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Editor Markdown online — vista previa en vivo">
+  <meta name="twitter:description" content="Escribe Markdown y ve el resultado al instante: títulos, listas, tablas, código, enlaces. Copia o descarga el HTML. Funciona en tu navegador, sin subir nada.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/markdown.html#app",
+      "name": "Editor Markdown con vista previa",
+      "url": "https://solvly.xyz/es/markdown.html",
+      "description": "Escribe Markdown y ve el resultado al instante: títulos, listas, tablas, código, enlaces. Copia o descarga el HTML. Funciona en tu navegador, sin subir nada.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Texto",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Editor Markdown con vista previa",
+          "item": "https://solvly.xyz/es/markdown.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/markdown.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se envía mi texto a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, la conversión se hace en tu navegador, en tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo obtener el HTML final?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, «Copiar HTML» copia el código y «Descargar .html» guarda un archivo listo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se admiten tablas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, tablas al estilo de GitHub con una fila de guiones y barras verticales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se ejecuta el HTML dentro del Markdown?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, se muestra como texto para que la vista previa sea segura."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Editor Markdown con vista previa</span>
+    </nav>
+    <h1 class="tool-title">Editor Markdown con vista previa</h1>
+    <p class="tool-desc">Escribe Markdown a la izquierda y mira el resultado a la derecha. Copia o descarga el HTML.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="md-wrap">
+      <div class="md-bar">
+        <button class="md-btn" id="md-copy" type="button">Copiar HTML</button>
+        <button class="md-btn" id="md-dl" type="button">Descargar .html</button>
+        <button class="md-btn md-ghost" id="md-clr" type="button">Borrar</button>
+        <span class="md-stat" id="md-stat"></span>
+      </div>
+      <div class="md-grid">
+        <div class="md-pane"><div class="md-cap">Markdown</div><textarea id="md-in" class="md-in" spellcheck="false" placeholder="Escribe Markdown…"># Título
+
+Esto es **negrita**, esto es *cursiva* y esto es `código`.
+
+## Lista
+
+- Primer elemento
+- Segundo elemento
+  - Anidado
+
+1. Uno
+2. Dos
+
+&gt; Una cita
+
+```js
+console.log(&#x27;Hola&#x27;);
+```
+
+[Enlace a Solvly](https://solvly.xyz)
+
+| Nombre | Valor |
+|--------|-------|
+| a      | 1     |
+| b      | 2     |
+</textarea></div>
+        <div class="md-pane"><div class="md-cap">Vista previa</div><div id="md-out" class="md-out"></div></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es Markdown</h2>
+    <p>Markdown es un lenguaje de marcado ligero: texto con símbolos simples (#, *, -, `) que se convierte en títulos, énfasis, listas y enlaces. Se usa en los README de GitHub, documentación, notas y blogs.</p>
+
+    <h3>Qué admite el editor</h3>
+    <ul>
+      <li>Títulos de # a ######, negrita, cursiva y tachado.</li>
+      <li>Listas con viñetas, numeradas y anidadas, citas y líneas horizontales.</li>
+      <li>Código en línea y bloques de código con triple acento grave.</li>
+      <li>Enlaces, imágenes y tablas.</li>
+    </ul>
+
+    <h3>Privacidad</h3>
+    <p>El texto se procesa en el navegador y no se envía a ningún sitio. Cualquier HTML del texto original se escapa, así que la vista previa es segura.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía mi texto a un servidor?</div>
+        <div class="faq-a">No, la conversión se hace en tu navegador, en tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo obtener el HTML final?</div>
+        <div class="faq-a">Sí, «Copiar HTML» copia el código y «Descargar .html» guarda un archivo listo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se admiten tablas?</div>
+        <div class="faq-a">Sí, tablas al estilo de GitHub con una fila de guiones y barras verticales.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se ejecuta el HTML dentro del Markdown?</div>
+        <div class="faq-a">No, se muestra como texto para que la vista previa sea segura.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Contador de caracteres y palabras</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Generador de Lorem Ipsum</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">Herramientas JSON</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">Codificar / decodificar URL</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Temporizador y cronómetro</span></a>
+    </div>
+    <p class="related-note">La sección «Texto» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/markdown.js?v=20261208"></script>
+</body>
+</html>

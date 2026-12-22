@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PDF Watermark Online — Add a Stamp to a Document | Solvly</title>
+  <meta name="description" content="Add a watermark to PDF pages: text, angle, opacity, color. The file is never uploaded to a server.">
+  <meta name="keywords" content="pdf watermark, add stamp to pdf, watermark pdf online, mark document as copy, protect pdf with a stamp">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-watermark.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-watermark.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-watermark.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-watermark.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-watermark.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-watermark.html">
+  <meta property="og:title" content="PDF Watermark — Solvly">
+  <meta property="og:description" content="Add a stamp to PDF pages: angle, opacity, color. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-watermark.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-watermark.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDF Watermark Online — Add a Stamp to a Document">
+  <meta name="twitter:description" content="Add a watermark to PDF pages: text, angle, opacity, color. The file is never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-watermark.html#app",
+      "name": "PDF Watermark",
+      "url": "https://solvly.xyz/en/pdf-watermark.html",
+      "description": "Add a watermark to PDF pages: text, angle, opacity, color. The file is never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF Watermark",
+          "item": "https://solvly.xyz/en/pdf-watermark.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-watermark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The stamp is applied right in your browser using pdf-lib — the document's content never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cyrillic work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Standard PDF fonts don't include Russian letters, so the tool embeds a font with full Cyrillic support into the document when needed. That adds roughly 150–200 kilobytes to the file — the price of being able to write «Копия» instead of “Copy.”"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the mark be removed afterwards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The stamp becomes part of the page's content, as if it had been printed together with the document. Keep the original if you might need it later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the mark protect the document from forgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It's a visual mark, not protection: technically nothing stops someone from placing their own mark on top or editing the pages graphically. A watermark solves the “it's obviously a copy” problem, but it doesn't replace a signature or legal mechanisms."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>PDF Watermark</span>
+    </nav>
+    <h1 class="tool-title">PDF Watermark</h1>
+    <p class="tool-desc">Add a stamp to the document's pages: text, tilt, opacity and color. The preview shows the result before you save.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">💧</div>
+      <div class="img-dropzone-title">Drop a PDF here</div>
+      <div class="img-dropzone-sub">The stamp will sit on top of the pages, the content stays unchanged</div>
+      <button class="btn-action" style="pointer-events:none;">Choose PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="wm-notice" id="notice" style="display:none;"></div>
+
+    <!-- ЗАГРУЗКА -->
+    <div class="wm-loading" id="loading" style="display:none;">
+      <div class="wm-loading-text" id="loading-text">Reading the document…</div>
+    </div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="wm-panel" id="panel" style="display:none;">
+
+      <div class="wm-file" id="file-meta"></div>
+
+      <div class="wm-layout">
+
+        <!-- Превью -->
+        <div class="wm-preview-col">
+          <span class="wm-col-label">Preview</span>
+          <div class="wm-preview-box">
+            <div class="wm-preview" id="preview">
+              <div class="wm-mark" id="mark">COPY</div>
+            </div>
+          </div>
+          <div class="wm-preview-nav">
+            <button class="format-copy" id="btn-prev">← Back</button>
+            <span class="wm-preview-page" id="preview-page">Page 1</span>
+            <button class="format-copy" id="btn-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Настройки -->
+        <div class="wm-settings-col">
+
+          <div class="wm-group">
+            <label class="wm-label" for="f-text">Stamp text</label>
+            <input type="text" id="f-text" class="wm-input" value="COPY" maxlength="40" spellcheck="false">
+            <div class="wm-presets">
+              <button class="format-copy" data-text="COPY">COPY</button>
+              <button class="format-copy" data-text="SAMPLE">SAMPLE</button>
+              <button class="format-copy" data-text="DRAFT">DRAFT</button>
+              <button class="format-copy" data-text="CONFIDENTIAL">CONFIDENTIAL</button>
+            </div>
+          </div>
+
+          <div class="wm-group">
+            <span class="wm-label">Placement</span>
+            <div class="vat-mode-tabs" id="mode-tabs">
+              <button class="vat-mode-tab active" data-mode="center">Centered</button>
+              <button class="vat-mode-tab" data-mode="tile">Tiled</button>
+            </div>
+            <div class="wm-hint" id="mode-hint">One large mark across the center of the page.</div>
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label">Tilt: <strong id="angle-val">45</strong>°</label>
+            <input type="range" id="f-angle" class="img-range wm-range" min="0" max="90" step="5" value="45">
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label">Size: <strong id="size-val">60</strong> pt</label>
+            <input type="range" id="f-size" class="img-range wm-range" min="16" max="120" step="2" value="60">
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label">Opacity: <strong id="opacity-val">20</strong>%</label>
+            <input type="range" id="f-opacity" class="img-range wm-range" min="5" max="100" step="5" value="20">
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label" for="f-color">Color</label>
+            <div class="wm-color-row">
+              <input type="color" id="f-color" class="wm-color" value="#FF0000">
+              <button class="format-copy" data-color="#FF0000">Red</button>
+              <button class="format-copy" data-color="#888888">Gray</button>
+              <button class="format-copy" data-color="#2563EB">Blue</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="wm-actions">
+        <button class="btn-action" id="btn-save">Apply the stamp and download</button>
+        <button class="btn-action-outline" id="btn-clear">Upload another PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why you'd want a watermark</h2>
+    <p>A watermark is a semi-transparent stamp on top of a document's pages. It doesn't technically protect the file, but it does solve a practical problem: it's immediately obvious that what you're looking at is a copy, a draft or a sample, not the original. A contract marked "Copy" won't be passed off as the original, and a sample marked as such won't get signed by mistake. The tool applies the mark right in your browser — the document isn't uploaded to a server.</p>
+
+    <h3>Two ways to place it</h3>
+    <ul>
+      <li><strong>Centered</strong> — one large mark diagonally across the whole page. Noticeable, but doesn't get in the way of reading the text underneath.</li>
+      <li><strong>Tiled</strong> — the text repeats across the whole page in a grid. Harder to crop or paint over, but the text is less readable.</li>
+    </ul>
+
+    <h3>How to pick the opacity</h3>
+    <p>There's no universal value, but here's a guideline: 15–25% for documents that still need to be read, and 30–40% when the mark itself matters more. Too high an opacity and the mark fades away, especially over dense text or dark scans. Too low and the document becomes unreadable. Check the preview — it shows exactly what will end up in the file.</p>
+
+    <h3>What a watermark doesn't do</h3>
+    <p>It doesn't protect against copying and doesn't prevent text extraction: underneath the mark is an ordinary document, and its content can be copied out freely. The mark becomes part of the page and can't be removed by ordinary means, but it isn't a serious obstacle either — it's a mark, not protection. If you need to hide data, it has to be removed, not just covered up.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file uploaded to a server?</div>
+        <div class="faq-a">No. The stamp is applied right in your browser using pdf-lib — the document's content never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does Cyrillic work?</div>
+        <div class="faq-a">Yes. Standard PDF fonts don't include Russian letters, so the tool embeds a font with full Cyrillic support into the document when needed. That adds roughly 150–200 kilobytes to the file — the price of being able to write «Копия» instead of "Copy."</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can the mark be removed afterwards?</div>
+        <div class="faq-a">No. The stamp becomes part of the page's content, as if it had been printed together with the document. Keep the original if you might need it later.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will the mark protect the document from forgery?</div>
+        <div class="faq-a">No. It's a visual mark, not protection: technically nothing stops someone from placing their own mark on top or editing the pages graphically. A watermark solves the "it's obviously a copy" problem, but it doesn't replace a signature or legal mechanisms.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF to Text</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Open File (viewer)</span></a>
+      <a class="rel-card" href="compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress PDF</span></a>
+      <a class="rel-card" href="pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Merge PDF</span></a>
+      <a class="rel-card" href="img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Images to PDF</span></a>
+      <a class="rel-card" href="/en/pdf-split.html"><span class="rel-icon">✂️</span><span class="rel-name">Split PDF</span></a>
+    </div>
+    <p class="related-note">The "PDF" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-watermark.js?v=20261208" type="module"></script>
+</body>
+</html>

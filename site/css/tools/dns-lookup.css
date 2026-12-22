@@ -1,0 +1,180 @@
+/* ===== DNS LOOKUP ===== */
+.dns-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dns-input-row { display: flex; gap: 10px; }
+
+.dns-input {
+  flex: 1;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.dns-input:focus { border-color: var(--accent); }
+
+/* TYPE BUTTONS */
+.dns-types {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dns-type-btn {
+  padding: 7px 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.dns-type-btn:hover { border-color: var(--accent); color: var(--accent); }
+.dns-type-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* LOADING / ERROR */
+.dns-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  padding: 32px;
+  color: var(--muted);
+}
+
+.dns-error {
+  padding: 14px 18px;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: var(--radius);
+  color: #DC2626;
+  font-size: 14px;
+}
+
+/* RESULTS */
+.dns-domain-header {
+  font-size: 15px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.dns-domain-header strong { color: var(--text); }
+
+.dns-section {
+  margin-bottom: 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.dns-section-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border-bottom: 1.5px solid var(--border);
+}
+
+.dns-section-icon { font-size: 18px; }
+
+.dns-section-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  flex: 1;
+}
+
+.dns-section-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+
+.dns-records {
+  display: flex;
+  flex-direction: column;
+}
+
+.dns-record {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dns-record:last-child { border-bottom: none; }
+
+.dns-value {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.dns-value-copy { cursor: pointer; transition: color 0.15s; }
+.dns-value-copy:hover { color: var(--accent); }
+
+.dns-txt {
+  font-size: 13px;
+  font-weight: 400;
+  background: var(--surface);
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.dns-soa { font-size: 13px; }
+
+.dns-mx-priority {
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent);
+  padding: 3px 10px;
+  border-radius: 6px;
+  min-width: 36px;
+  text-align: center;
+}
+
+.dns-ttl {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface);
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.dns-empty {
+  padding: 32px;
+  text-align: center;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+@media (max-width: 600px) {
+  .dns-input-row { flex-direction: column; }
+}

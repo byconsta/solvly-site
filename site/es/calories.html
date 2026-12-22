@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de calorías online — necesidades diarias y TMB | Solvly</title>
+  <meta name="description" content="Calcula tus necesidades calóricas diarias con la ecuación de Mifflin–St Jeor: TMB, mantenimiento, pérdida y aumento moderados.">
+  <meta name="keywords" content="calculadora de calorías, calorías diarias, tmb, gasto calórico, calorías de mantenimiento">
+  <link rel="canonical" href="https://solvly.xyz/es/calories.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/calories.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/calories.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/calories.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/calories.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/calories.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/calories.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Calculadora de calorías online — necesidades diarias y TMB">
+  <meta property="og:description" content="Calcula tus necesidades calóricas diarias con la ecuación de Mifflin–St Jeor: TMB, mantenimiento, pérdida y aumento moderados.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/calories.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de calorías online — necesidades diarias y TMB">
+  <meta name="twitter:description" content="Calcula tus necesidades calóricas diarias con la ecuación de Mifflin–St Jeor: TMB, mantenimiento, pérdida y aumento moderados.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/calories.html#app",
+      "name": "Calculadora de calorías",
+      "url": "https://solvly.xyz/es/calories.html",
+      "description": "Calcula tus necesidades calóricas diarias con la ecuación de Mifflin–St Jeor: TMB, mantenimiento, pérdida y aumento moderados.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de calorías",
+          "item": "https://solvly.xyz/es/calories.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/calories.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué fórmula se usa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mifflin–St Jeor: hombres 10×peso + 6,25×altura − 5×edad + 5; mujeres igual pero −161."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué precisión tiene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una estimación; el error puede llegar al 10–15 %."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es un consejo médico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Con problemas de salud consulta a un médico o dietista."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calculadora de calorías</span>
+    </nav>
+    <h1 class="tool-title">Calculadora de calorías</h1>
+    <p class="tool-desc">Introduce sexo, edad, altura, peso y actividad para obtener tu TMB y tus calorías diarias.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="ca-wrap">
+      <div class="ca-form">
+        <label class="ca-field"><span>Sexo</span><select id="ca-sex"><option value="m">Hombre</option><option value="f">Mujer</option></select></label>
+        <label class="ca-field"><span>Edad, años</span><input type="number" id="ca-age" min="10" max="100" value="30" inputmode="numeric"></label>
+        <label class="ca-field"><span>Altura, cm</span><input type="number" id="ca-h" min="100" max="250" value="175" inputmode="numeric"></label>
+        <label class="ca-field"><span>Peso, kg</span><input type="number" id="ca-w" min="30" max="300" step="0.1" value="70" inputmode="decimal"></label>
+        <label class="ca-field ca-wide"><span>Actividad</span><select id="ca-act"><option value="1.2">Sedentaria</option><option value="1.375" selected>Ligera (1–3 entrenamientos a la semana)</option><option value="1.55">Moderada (3–5 entrenamientos)</option><option value="1.725">Alta (6–7 entrenamientos)</option><option value="1.9">Muy alta (trabajo físico)</option></select></label>
+      </div>
+      <div class="ca-cards">
+        <div class="ca-card"><span>Metabolismo basal (TMB)</span><b><i id="ca-bmr">—</i> kcal/día</b></div>
+        <div class="ca-card ca-main"><span>Mantener el peso</span><b><i id="ca-tdee">—</i> kcal/día</b></div>
+        <div class="ca-card"><span>Pérdida moderada (−15%)</span><b><i id="ca-lose">—</i> kcal/día</b></div>
+        <div class="ca-card"><span>Aumento moderado (+15%)</span><b><i id="ca-gain">—</i> kcal/día</b></div>
+      </div>
+      <p class="ca-note">Estimación según la ecuación de Mifflin–St Jeor. Es una referencia, no un consejo médico.</p>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo se calcula</h2>
+    <p>El metabolismo basal (TMB) es la energía que el cuerpo gasta en reposo. Se calcula con la ecuación de Mifflin–St Jeor y se multiplica por un factor de actividad de 1,2 a 1,9 para obtener el gasto energético total diario.</p>
+
+    <h3>Cómo usar el resultado</h3>
+    <p>Para mantener el peso, guíate por el valor de mantenimiento. Un déficit o superávit moderado de un 15 % suele considerarse suave. Es una estimación; las necesidades reales dependen de la salud, la composición corporal y los hábitos, y con enfermedades consulta a un médico.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué fórmula se usa?</div>
+        <div class="faq-a">Mifflin–St Jeor: hombres 10×peso + 6,25×altura − 5×edad + 5; mujeres igual pero −161.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué precisión tiene?</div>
+        <div class="faq-a">Es una estimación; el error puede llegar al 10–15 %.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es un consejo médico?</div>
+        <div class="faq-a">No. Con problemas de salud consulta a un médico o dietista.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">Calculadora de IMC</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Convertidor de alcohol</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Convertidor de unidades</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Calculadora de porcentajes</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculadora</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Temporizador y cronómetro</span></a>
+    </div>
+    <p class="related-note">La sección «Números» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/calories.js?v=20261208"></script>
+</body>
+</html>

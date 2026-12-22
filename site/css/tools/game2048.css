@@ -1,0 +1,218 @@
+/* ===== 2048 ===== */
+/* Общее из tool-base.css: .btn-action, .toast */
+
+.g-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.g-scores { display: flex; gap: 12px; }
+.g-score {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 92px;
+  padding: 9px 16px;
+  background: var(--surface);
+  border-radius: 12px;
+}
+.g-score b {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.g-score span {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* прибавка очков всплывает над счётом */
+.g-add {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 18px;
+  font-weight: 800;
+  color: #16A34A;
+  opacity: 0;
+  pointer-events: none;
+}
+.g-add.show { animation: g-float 0.7s ease-out; }
+@keyframes g-float {
+  0%   { opacity: 1; transform: translate(-50%, 0); }
+  100% { opacity: 0; transform: translate(-50%, -26px); }
+}
+
+.g-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.g-btn {
+  padding: 10px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.g-btn:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
+.g-btn-main { color: #fff; background: var(--accent); border-color: var(--accent); }
+.g-btn-main:hover { background: #1D4ED8; color: #fff; }
+
+/* --- поле --- */
+.g-wrap { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+
+.g-board {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1 / 1;
+  padding: 10px;
+  background: #BBC4D0;
+  border-radius: var(--radius);
+  touch-action: none;    /* иначе свайп по полю прокручивает страницу */
+  user-select: none;
+}
+
+/* Клетки фона и плитки позиционируются ОДНОЙ формулой из JS,
+   поэтому совпадают точно. Раньше фон был grid с одним зазором,
+   а плитки — процентами с другим, и сетки расходились. */
+.g-cells, .g-tiles { position: absolute; inset: 8px; }
+.g-cell {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.32);
+  border-radius: 8px;
+}
+
+.g-tile {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(18px, 5.4vw, 32px);
+  font-weight: 800;
+  color: #6B5B4E;
+  background: #EEE4DA;
+  border-radius: 8px;
+  /* переезд плитки: анимируется положение, узел при этом не пересоздаётся */
+  transition: left 0.1s ease-in-out, top 0.1s ease-in-out;
+  will-change: left, top;
+}
+.g-tile.g-long { font-size: clamp(13px, 4vw, 24px); }
+
+/* появление новой плитки */
+.g-tile.g-new { animation: g-appear 0.14s ease-out; }
+@keyframes g-appear {
+  from { transform: scale(0.5); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+/* короткий «толчок» при слиянии — видно, что плитки сложились */
+.g-tile.g-merged { animation: g-bump 0.14s ease-out; }
+@keyframes g-bump {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.14); }
+  100% { transform: scale(1); }
+}
+
+/* цвета как в оригинале */
+.g-v2    { background: #EEE4DA; }
+.g-v4    { background: #EDE0C8; }
+.g-v8    { background: #F2B179; color: #fff; }
+.g-v16   { background: #F59563; color: #fff; }
+.g-v32   { background: #F67C5F; color: #fff; }
+.g-v64   { background: #F65E3B; color: #fff; }
+.g-v128  { background: #EDCF72; color: #fff; }
+.g-v256  { background: #EDCC61; color: #fff; }
+.g-v512  { background: #EDC850; color: #fff; }
+.g-v1024 { background: #EDC53F; color: #fff; }
+.g-v2048 { background: #EDC22E; color: #fff; box-shadow: 0 0 22px rgba(237, 194, 46, 0.6); }
+.g-vbig  { background: #3C3A32; color: #fff; }
+
+/* --- оверлей --- */
+.g-overlay {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(238, 228, 218, 0.88);
+  border-radius: var(--radius);
+}
+.g-overlay.show { display: flex; }
+.g-overlay.is-win { background: rgba(237, 194, 46, 0.9); }
+.g-ov-box { text-align: center; max-width: 300px; }
+.g-ov-t {
+  font-size: 27px;
+  font-weight: 800;
+  color: #6B5B4E;
+  margin-bottom: 8px;
+}
+.g-overlay.is-win .g-ov-t { color: #fff; }
+.g-ov-x {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #776E65;
+  margin-bottom: 16px;
+}
+.g-overlay.is-win .g-ov-x { color: #fff; }
+.g-ov-b { padding: 11px 26px; }
+
+/* --- экранные кнопки --- */
+.g-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 56px);
+  grid-template-rows: repeat(2, 56px);
+  gap: 8px;
+  justify-content: center;
+}
+.g-dir {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.1s, border-color 0.1s, transform 0.1s;
+}
+.g-dir:active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transform: translateY(1px);
+}
+.g-up    { grid-column: 2; grid-row: 1; }
+.g-left  { grid-column: 1; grid-row: 2; }
+.g-down  { grid-column: 2; grid-row: 2; }
+.g-right { grid-column: 3; grid-row: 2; }
+
+/* --- мобильные --- */
+@media (max-width: 600px) {
+  .g-bar { flex-direction: column; align-items: stretch; }
+  .g-scores { justify-content: space-between; }
+  .g-btns { justify-content: space-between; }
+  .g-btn { flex: 1; }
+  .g-pad { grid-template-columns: repeat(3, 62px); grid-template-rows: repeat(2, 62px); }
+}
+@media (min-width: 901px) and (hover: hover) {
+  .g-pad { display: none; }
+}

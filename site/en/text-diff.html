@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Text Compare Online — Find Differences Between Texts | Solvly</title>
+  <meta name="description" content="Free online tool to compare two texts. Shows added, removed and changed lines with highlighting. No sign-up.">
+  <meta name="keywords" content="text compare online, text diff, find differences in text, compare text online, before after text">
+  <link rel="canonical" href="https://solvly.xyz/en/text-diff.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/text-diff.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/text-diff.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/text-diff.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/text-diff.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/text-diff.html">
+  <meta property="og:title" content="Text Compare — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/text-diff.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online tool to compare two texts. Shows added, removed and changed lines with highlighting. No sign-up.">
+  <meta property="og:url" content="https://solvly.xyz/en/text-diff.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Text Compare Online — Find Differences Between Texts">
+  <meta name="twitter:description" content="Free online tool to compare two texts. Shows added, removed and changed lines with highlighting. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/text-diff.html#app",
+      "name": "Text Compare",
+      "url": "https://solvly.xyz/en/text-diff.html",
+      "description": "Free online tool to compare two texts. Shows added, removed and changed lines with highlighting. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Text Compare",
+          "item": "https://solvly.xyz/en/text-diff.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/text-diff.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Comparison happens entirely in your browser. Your texts never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compare code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the tool works great for comparing code. \"By line\" mode works like a standard git diff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are two lines that look identical marked as different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most likely they differ in invisible characters. Text from Windows and Linux can differ in line endings, and text from Word may contain non-breaking spaces. Curly and straight quotes are also different characters. Turn on \"Ignore whitespace\" and compare by words so extra spaces and line breaks aren't counted as differences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compare very large texts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Character mode on texts of tens of thousands of characters can be slow. For large documents, choose \"By lines\" or \"By words\"."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Text Compare</span>
+    </nav>
+    <h1 class="tool-title">Text Compare</h1>
+    <p class="tool-desc">Paste two texts — the tool shows every difference: added lines, removed and changed fragments.</p>
+  </section>
+
+  <section class="converter">
+    <div class="diff-wrap">
+
+      <!-- Mode -->
+      <div class="diff-mode-row">
+        <div class="vat-mode-tabs">
+          <button class="vat-mode-tab active" data-mode="lines">By line</button>
+          <button class="vat-mode-tab" data-mode="words">By word</button>
+          <button class="vat-mode-tab" data-mode="chars">By character</button>
+        </div>
+        <label class="pwd-check" style="margin-left:auto;">
+          <input type="checkbox" id="ignore-case">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label" style="font-size:13px;">Ignore case</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" id="ignore-spaces">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label" style="font-size:13px;">Ignore whitespace</span>
+        </label>
+      </div>
+
+      <!-- Two input fields -->
+      <div class="diff-inputs">
+        <div class="textarea-wrap">
+          <label class="textarea-label">Original</label>
+          <textarea id="diff-left" class="diff-textarea" placeholder="Paste the original text..." spellcheck="false"></textarea>
+          <div class="textarea-footer">
+            <span class="char-count" id="left-hint">0 lines</span>
+          </div>
+        </div>
+        <div class="textarea-wrap">
+          <label class="textarea-label">Changed</label>
+          <textarea id="diff-right" class="diff-textarea" placeholder="Paste the changed text..." spellcheck="false"></textarea>
+          <div class="textarea-footer">
+            <span class="char-count" id="right-hint">0 lines</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Button -->
+      <div style="display:flex;gap:10px;align-items:center;">
+        <button class="btn-action" id="btn-diff">🔍 Compare</button>
+        <button class="btn-action-outline" id="btn-swap">⇄ Swap</button>
+        <button class="btn-copy" id="btn-clear-all">✕ Clear</button>
+      </div>
+
+      <!-- Result -->
+      <div id="diff-result" style="display:none;">
+        <div class="diff-stats" id="diff-stats"></div>
+        <div class="diff-legend">
+          <span class="diff-legend-item added">+ Added</span>
+          <span class="diff-legend-item removed">− Removed</span>
+          <span class="diff-legend-item unchanged">Unchanged</span>
+        </div>
+        <div class="diff-output" id="diff-output"></div>
+        <div style="margin-top:12px;display:flex;gap:8px;">
+          <button class="format-copy" id="btn-copy-diff">Copy result</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Why compare texts</h2>
+    <p>Comparing texts (diff) is indispensable for editing, checking revisions, and comparing versions of documents and code. The tool instantly shows what changed between two versions of a text.</p>
+
+    <h3>Comparison modes</h3>
+    <ul>
+      <li><strong>By line</strong> — the standard mode. Compares texts line by line, like git diff.</li>
+      <li><strong>By word</strong> — shows changes at the word level. Handy for editing.</li>
+      <li><strong>By character</strong> — maximum detail. Shows every added or removed character.</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Which mode should you pick?</h3>
+    <ul>
+      <li><strong>By lines</strong> — for code, config files, SQL queries, lists and any data where line structure matters.</li>
+      <li><strong>By words</strong> — for editing articles, contracts and emails: you see which words were added, removed or replaced.</li>
+      <li><strong>By characters</strong> — to find a typo in a single word, or a difference in a number, link or key.</li>
+    </ul>
+
+    <h3>What text comparison is used for</h3>
+    <ul>
+      <li>Comparing two versions of a contract or set of instructions before signing.</li>
+      <li>Seeing exactly what an editor changed in your text.</li>
+      <li>Finding differences between two config files, JSON documents or SQL queries.</li>
+      <li>Checking whether two long keys or links are identical.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data sent to a server?</div>
+        <div class="faq-a">No. Comparison happens entirely in your browser. Your texts never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I compare code?</div>
+        <div class="faq-a">Yes, the tool works great for comparing code. "By line" mode works like a standard git diff.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why are two lines that look identical marked as different?</div>
+        <div class="faq-a">Most likely they differ in invisible characters. Text from Windows and Linux can differ in line endings, and text from Word may contain non-breaking spaces. Curly and straight quotes are also different characters. Turn on "Ignore whitespace" and compare by words so extra spaces and line breaks aren't counted as differences.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I compare very large texts?</div>
+        <div class="faq-a">Character mode on texts of tens of thousands of characters can be slow. For large documents, choose "By lines" or "By words".</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Text Translator</span></a>
+      <a class="rel-card" href="/en/sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Sort Lines</span></a>
+      <a class="rel-card" href="/en/perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Fix Keyboard Layout</span></a>
+      <a class="rel-card" href="/en/translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Transliteration</span></a>
+      <a class="rel-card" href="/en/stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Text Stemming</span></a>
+      <a class="rel-card" href="/en/text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Text Case Converter</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/text-diff.js?v=20261208"></script>
+</body>
+</html>

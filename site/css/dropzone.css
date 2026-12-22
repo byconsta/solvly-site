@@ -1,0 +1,174 @@
+/* ===== ПРИЁМ ФАЙЛА НА ГЛАВНОЙ ===== */
+
+/* подсказка под поиском — иначе о возможности никто не узнает */
+.dz-tip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  /* ширина ровно как у поля поиска (.search-wrap: 460px) — иначе блоки
+     смотрятся разъехавшимися */
+  margin: 10px auto 0;
+  max-width: 460px;
+  padding: 9px 14px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1.5px dashed var(--border);
+  border-radius: 10px;
+  text-align: center;
+}
+.dz-tip span { font-size: 15px; flex-shrink: 0; }
+
+/* --- подсказка во время перетаскивания --- */
+.dz-hint {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(37, 99, 235, 0.12);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;      /* иначе перехватывает событие drop */
+  transition: opacity 0.15s;
+}
+.dz-hint.show { opacity: 1; }
+
+.dz-hint-box {
+  padding: 32px 44px;
+  text-align: center;
+  background: #fff;
+  border: 2.5px dashed var(--accent);
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(15, 23, 42, 0.16);
+}
+.dz-hint-i { font-size: 42px; line-height: 1; }
+.dz-hint-t {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+}
+.dz-hint-x { margin-top: 4px; font-size: 13.5px; color: var(--muted); }
+
+/* --- панель выбора инструмента --- */
+.dz-panel {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 9600;
+  width: calc(100% - 32px);
+  max-width: 620px;
+  padding: 18px 20px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 10px 44px rgba(15, 23, 42, 0.2);
+  transform: translate(-50%, 130%);
+  transition: transform 0.26s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+.dz-panel.show { transform: translate(-50%, 0); }
+
+.dz-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.dz-file { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
+.dz-file-i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  font-size: 22px;
+  background: var(--surface);
+  border-radius: 12px;
+}
+.dz-file-t { min-width: 0; }
+.dz-file-t b {
+  display: block;
+  font-size: 14.5px;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dz-file-t span { font-size: 12.5px; color: var(--muted); }
+
+.dz-close {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+  color: var(--muted);
+  background: transparent;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.dz-close:hover { color: #DC2626; border-color: #FECACA; background: #FEF2F2; }
+
+.dz-sub {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 9px;
+}
+
+.dz-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 8px;
+}
+.dz-tool {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 13px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 11px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.12s;
+}
+.dz-tool:hover {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  transform: translateY(-1px);
+}
+.dz-tool.is-busy { opacity: 0.55; pointer-events: none; }
+.dz-tool-i { font-size: 17px; flex-shrink: 0; }
+.dz-tool-n { min-width: 0; line-height: 1.3; }
+
+.dz-none {
+  padding: 14px 16px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 12px;
+}
+.dz-none b { color: var(--text); }
+
+/* --- мобильные --- */
+@media (max-width: 600px) {
+  .dz-panel { bottom: 12px; padding: 15px 16px; border-radius: 16px; }
+  .dz-list { grid-template-columns: 1fr; max-height: 46vh; overflow-y: auto; }
+  .dz-hint-box { padding: 24px 28px; }
+  .dz-hint-t { font-size: 17px; }
+  .dz-tip { font-size: 12px; }
+}

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тест камеры и микрофона онлайн — проверка перед созвоном | Solvly</title>
+<meta name="description" content="Бесплатная проверка веб-камеры и микрофона прямо в браузере. Live-превью с камеры, индикатор уровня звука микрофона, выбор устройства. Ничего не загружается на сервер.">
+<meta name="keywords" content="тест камеры, проверка микрофона, проверить веб-камеру онлайн, тест микрофона онлайн, работает ли камера, проверка звука перед созвоном">
+<link rel="canonical" href="https://solvly.xyz/device-test.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/device-test.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/device-test.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/device-test.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/device-test.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/device-test.html">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.min.css?v=20261208">
+<link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<link rel="stylesheet" href="/css/tools/device-test.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Тест камеры и микрофона онлайн — проверка перед созвоном">
+  <meta property="og:description" content="Бесплатная проверка веб-камеры и микрофона прямо в браузере. Live-превью с камеры, индикатор уровня звука микрофона, выбор устройства. Ничего не загружается на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/device-test.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Тест камеры и микрофона онлайн — проверка перед созвоном">
+  <meta name="twitter:description" content="Бесплатная проверка веб-камеры и микрофона прямо в браузере. Live-превью с камеры, индикатор уровня звука микрофона, выбор устройства. Ничего не загружается на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/device-test.html#app",
+      "name": "Тест камеры и микрофона",
+      "url": "https://solvly.xyz/device-test.html",
+      "description": "Бесплатная проверка веб-камеры и микрофона прямо в браузере. Live-превью с камеры, индикатор уровня звука микрофона, выбор устройства. Ничего не загружается на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Устройства",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Тест камеры и микрофона",
+          "item": "https://solvly.xyz/device-test.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/device-test.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Записывается ли видео или звук?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Изображение и звук обрабатываются прямо в браузере на вашем устройстве и не отправляются ни на какой сервер. Снимок с камеры создаётся локально, и вы сами решаете, скачивать его или нет."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему браузер просит разрешение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Доступ к камере и микрофону всегда требует явного разрешения — это защита приватности. Разрешение действует только для этого сайта и только пока открыта вкладка."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Индикатор микрофона не двигается, хотя доступ дан",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Скорее всего выбран не тот микрофон или в системе выключен/приглушён вход. Выберите другое устройство в списке, проверьте уровень записи в настройках звука ОС и убедитесь, что микрофон не занят другой программой."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что за галочка «Слышать себя»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Она выводит звук с вашего микрофона обратно в динамики — удобно проверить чистоту звука в наушниках. Без наушников возникнет эхо и свист (микрофон ловит собственный звук из колонок), поэтому включайте только в наушниках."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работает ли на телефоне?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. На смартфоне можно проверить обе камеры (фронтальную и основную) — переключите устройство в списке. Микрофон проверяется так же, как на компьютере."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="tool-hero">
+  <nav class="breadcrumb">
+    <a href="/">Главная</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>Тест камеры и микрофона</span>
+  </nav>
+  <h1 class="tool-title">Тест камеры и микрофона</h1>
+  <p class="tool-desc">Проверьте веб-камеру и микрофон перед видеозвонком, стримом или собеседованием. Всё работает прямо в браузере — изображение и звук никуда не передаются.</p>
+</section>
+
+<div class="converter">
+
+  <!-- Баннер приватности -->
+  <div class="dt-privacy">
+    <span class="dt-privacy-icon">🔒</span>
+    <span>Доступ к камере и микрофону используется только для показа на этой странице. Ничего не записывается и не отправляется на сервер.</span>
+  </div>
+
+  <!-- Предупреждение о не-HTTPS / неподдерживаемом браузере (показывается из JS при необходимости) -->
+  <div class="dt-alert" id="dt-unsupported" hidden></div>
+
+  <div class="dt-grid">
+
+    <!-- ===== КАМЕРА ===== -->
+    <div class="dt-panel" id="cam-panel">
+      <div class="dt-panel-head">
+        <div class="dt-panel-title"><span class="dt-panel-ico">📷</span> Камера</div>
+        <span class="dt-status" id="cam-status" data-state="idle">Не запущена</span>
+      </div>
+
+      <div class="dt-video-wrap" id="cam-video-wrap">
+        <video id="cam-video" playsinline autoplay muted></video>
+        <div class="dt-video-placeholder" id="cam-placeholder">
+          <span class="dt-video-ph-ico">📷</span>
+          <span>Нажмите «Включить камеру»</span>
+        </div>
+      </div>
+
+      <canvas id="cam-canvas" hidden></canvas>
+
+      <div class="dt-controls">
+        <button class="btn-action" id="cam-start">Включить камеру</button>
+        <button class="btn-action-outline" id="cam-shot" hidden>Снимок</button>
+        <button class="btn-action-outline" id="cam-stop" hidden>Выключить</button>
+      </div>
+
+      <div class="dt-device-row" id="cam-device-row" hidden>
+        <label class="dt-device-label" for="cam-select">Устройство</label>
+        <div class="select-wrap">
+          <select id="cam-select"></select>
+        </div>
+      </div>
+
+      <div class="dt-meta" id="cam-meta" hidden></div>
+
+      <div class="dt-shot-row" id="cam-shot-row" hidden>
+        <img id="cam-shot-img" alt="">
+        <a class="btn-copy" id="cam-shot-dl" download="snapshot.png">Скачать снимок</a>
+      </div>
+    </div>
+
+    <!-- ===== МИКРОФОН ===== -->
+    <div class="dt-panel" id="mic-panel">
+      <div class="dt-panel-head">
+        <div class="dt-panel-title"><span class="dt-panel-ico">🎤</span> Микрофон</div>
+        <span class="dt-status" id="mic-status" data-state="idle">Не запущен</span>
+      </div>
+
+      <div class="dt-meter-wrap">
+        <div class="dt-meter" id="mic-meter">
+          <div class="dt-meter-fill" id="mic-meter-fill"></div>
+          <div class="dt-meter-peak" id="mic-meter-peak"></div>
+        </div>
+        <div class="dt-meter-scale">
+          <span>тихо</span>
+          <span>норма</span>
+          <span>громко</span>
+        </div>
+        <div class="dt-meter-hint" id="mic-hint">Скажите что-нибудь — полоса должна двигаться.</div>
+      </div>
+
+      <div class="dt-controls">
+        <button class="btn-action" id="mic-start">Включить микрофон</button>
+        <button class="btn-action-outline" id="mic-stop" hidden>Выключить</button>
+      </div>
+
+      <label class="pwd-check dt-echo-check" id="mic-echo-wrap" hidden>
+        <input type="checkbox" id="mic-echo">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Слышать себя (для проверки в наушниках)</span>
+      </label>
+      <div class="dt-echo-warn" id="mic-echo-warn" hidden>⚠️ Без наушников будет свист/эхо. Включайте только в наушниках.</div>
+
+      <div class="dt-device-row" id="mic-device-row" hidden>
+        <label class="dt-device-label" for="mic-select">Устройство</label>
+        <div class="select-wrap">
+          <select id="mic-select"></select>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SEO -->
+<section class="seo-section">
+  <h2>Как проверить камеру и микрофон онлайн</h2>
+  <p>Этот инструмент позволяет за пару секунд убедиться, что веб-камера и микрофон исправны и правильно выбраны в системе — перед важным видеозвонком, собеседованием, вебинаром или стримом. Проверка идёт полностью в браузере: изображение с камеры и звук с микрофона обрабатываются на вашем устройстве и никуда не передаются.</p>
+
+  <h3>Проверка камеры</h3>
+  <p>Нажмите «Включить камеру» и разрешите доступ. Появится живое изображение — если оно есть, камера работает. Если у вас несколько камер (например, встроенная и внешняя), выберите нужную в списке устройств. Кнопка «Снимок» делает фотографию текущего кадра, чтобы наглядно оценить качество и освещение.</p>
+
+  <h3>Проверка микрофона</h3>
+  <p>Нажмите «Включить микрофон» и разрешите доступ. Скажите что-нибудь — полоса индикатора уровня должна реагировать на ваш голос. Если полоса не двигается, микрофон не улавливает звук: проверьте выбранное устройство, громкость записи в системе и не занят ли микрофон другой программой.</p>
+
+  <h3>Ничего не работает — что делать</h3>
+  <ul>
+    <li><b>Браузер не спросил разрешение</b> — вы могли ранее заблокировать доступ. Нажмите на значок камеры или замка в адресной строке и разрешите доступ для сайта.</li>
+    <li><b>Устройство занято</b> — камеру или микрофон использует другое приложение (Zoom, Skype, OBS). Закройте его и повторите.</li>
+    <li><b>Список устройств пуст</b> — проверьте подключение и драйверы устройства.</li>
+    <li><b>Доступ работает только по HTTPS</b> — браузеры разрешают камеру и микрофон только на защищённых страницах.</li>
+  </ul>
+
+  <div class="faq">
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Записывается ли видео или звук?</div>
+      <div class="faq-a">Нет. Изображение и звук обрабатываются прямо в браузере на вашем устройстве и не отправляются ни на какой сервер. Снимок с камеры создаётся локально, и вы сами решаете, скачивать его или нет.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему браузер просит разрешение?</div>
+      <div class="faq-a">Доступ к камере и микрофону всегда требует явного разрешения — это защита приватности. Разрешение действует только для этого сайта и только пока открыта вкладка.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Индикатор микрофона не двигается, хотя доступ дан</div>
+      <div class="faq-a">Скорее всего выбран не тот микрофон или в системе выключен/приглушён вход. Выберите другое устройство в списке, проверьте уровень записи в настройках звука ОС и убедитесь, что микрофон не занят другой программой.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что за галочка «Слышать себя»?</div>
+      <div class="faq-a">Она выводит звук с вашего микрофона обратно в динамики — удобно проверить чистоту звука в наушниках. Без наушников возникнет эхо и свист (микрофон ловит собственный звук из колонок), поэтому включайте только в наушниках.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Работает ли на телефоне?</div>
+      <div class="faq-a">Да. На смартфоне можно проверить обе камеры (фронтальную и основную) — переключите устройство в списке. Микрофон проверяется так же, как на компьютере.</div>
+    </div>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+
+<!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Информация о системе</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Проверка контраста</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS градиентов</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Конвертор цветов HEX RGB</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Генератор цветовых палитр</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Таблица Менделеева</span></a>
+    </div>
+    <p class="related-note">Раздел «Устройства» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+<script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+<script src="/js/device-test.js?v=20261208"></script>
+</body>
+</html>

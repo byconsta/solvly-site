@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solvly — онлайн-инструменты для работы с текстом и данными</title>
+  <meta name="description" content="Коллекция бесплатных онлайн-инструментов: транслит, генераторы, конверторы, SEO-инструменты. Без регистрации.">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/dropzone.css?v=20261208">
+  <link rel="canonical" href="https://solvly.xyz/">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Solvly — онлайн-инструменты для работы с текстом и данными">
+  <meta property="og:description" content="Коллекция бесплатных онлайн-инструментов: транслит, генераторы, конверторы, SEO-инструменты. Без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Solvly — онлайн-инструменты для работы с текстом и данными">
+  <meta name="twitter:description" content="Коллекция бесплатных онлайн-инструментов: транслит, генераторы, конверторы, SEO-инструменты. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://solvly.xyz/#org",
+      "name": "Solvly",
+      "url": "https://solvly.xyz/",
+      "logo": "https://solvly.xyz/img/logo-512.png",
+      "sameAs": [
+        "https://t.me/solvly_news"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://solvly.xyz/#website",
+      "url": "https://solvly.xyz/",
+      "name": "Solvly",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://solvly.xyz/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://solvly.xyz/#tools",
+      "name": "Онлайн-инструменты Solvly",
+      "numberOfItems": 120,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Обрезка изображения (crop)",
+          "url": "https://solvly.xyz/img-crop.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Пометки на фото",
+          "url": "https://solvly.xyz/img-annotate.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Повернуть фото",
+          "url": "https://solvly.xyz/img-rotate.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Картинка в текст (OCR)",
+          "url": "https://solvly.xyz/img-to-text.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Конвертор видео",
+          "url": "https://solvly.xyz/video-convert.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Обрезать видео",
+          "url": "https://solvly.xyz/video-trim.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Извлечь звук из видео",
+          "url": "https://solvly.xyz/video-to-audio.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Речь в текст (расшифровка)",
+          "url": "https://solvly.xyz/transcribe.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Убрать звук из видео",
+          "url": "https://solvly.xyz/video-mute.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Видео в GIF",
+          "url": "https://solvly.xyz/video-to-gif.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Запись экрана",
+          "url": "https://solvly.xyz/screen-record.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Апскейл изображения",
+          "url": "https://solvly.xyz/img-upscale.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Изображение в вектор SVG",
+          "url": "https://solvly.xyz/img-to-svg.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Удаление фона с фото",
+          "url": "https://solvly.xyz/bg-remove.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Конвертор изображений",
+          "url": "https://solvly.xyz/img-convert.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "HEIC → JPG",
+          "url": "https://solvly.xyz/heic-to-jpg.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "EXIF: просмотр и удаление",
+          "url": "https://solvly.xyz/exif.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Фото на документы",
+          "url": "https://solvly.xyz/photo-id.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Base64 ↔ картинка",
+          "url": "https://solvly.xyz/base64-image.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Генератор favicon",
+          "url": "https://solvly.xyz/favicon-generator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Сжатие изображений",
+          "url": "https://solvly.xyz/img-compress.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Сжать фото до размера",
+          "url": "https://solvly.xyz/compress-to-size.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Водяной знак на фото",
+          "url": "https://solvly.xyz/img-watermark.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "Изменение размера фото",
+          "url": "https://solvly.xyz/img-resize.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "Сравнение текстов (diff)",
+          "url": "https://solvly.xyz/text-diff.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "Переводчик текста",
+          "url": "https://solvly.xyz/translate.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "Сортировка строк",
+          "url": "https://solvly.xyz/sort-lines.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "Перевод раскладки",
+          "url": "https://solvly.xyz/perevod-raskladki.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "name": "Переводчик на транслит",
+          "url": "https://solvly.xyz/translit.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "Стемминг текста",
+          "url": "https://solvly.xyz/stemming.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "Перевод регистра текста",
+          "url": "https://solvly.xyz/text-case.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "Очистка текста",
+          "url": "https://solvly.xyz/text-cleaner.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "Типограф",
+          "url": "https://solvly.xyz/typograf.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "name": "Редактор текста",
+          "url": "https://solvly.xyz/editor.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "name": "Проверка правописания",
+          "url": "https://solvly.xyz/spellcheck.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "name": "Подсчёт знаков и слов",
+          "url": "https://solvly.xyz/counter.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "name": "Калькулятор ИМТ",
+          "url": "https://solvly.xyz/bmi.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "name": "Кредитный калькулятор",
+          "url": "https://solvly.xyz/loan.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "name": "Разница дат и возраст",
+          "url": "https://solvly.xyz/date-diff.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "name": "Календарь и мировое время",
+          "url": "https://solvly.xyz/calendar.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "name": "Конвертор единиц измерения",
+          "url": "https://solvly.xyz/units.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "name": "Алко-конвертер",
+          "url": "https://solvly.xyz/alcohol.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "name": "Размеры обуви",
+          "url": "https://solvly.xyz/shoe-size.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 44,
+          "name": "Размеры одежды",
+          "url": "https://solvly.xyz/clothing-size.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 45,
+          "name": "Размер бюстгальтера",
+          "url": "https://solvly.xyz/bra-size.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 46,
+          "name": "Калькулятор пропорций",
+          "url": "https://solvly.xyz/aspect-ratio.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "name": "Калькулятор НДС",
+          "url": "https://solvly.xyz/vat.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "name": "Число прописью",
+          "url": "https://solvly.xyz/number-to-words.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "name": "Калькулятор",
+          "url": "https://solvly.xyz/calculator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "name": "Проверка Open Graph",
+          "url": "https://solvly.xyz/og-preview.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "name": "Сайт на разных экранах",
+          "url": "https://solvly.xyz/viewport.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "name": "Генератор мета-тегов",
+          "url": "https://solvly.xyz/meta-generator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "name": "DNS Lookup",
+          "url": "https://solvly.xyz/dns-lookup.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "name": "Проверка SSL-сертификата",
+          "url": "https://solvly.xyz/ssl-check.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "name": "Проверка кода и ссылок",
+          "url": "https://solvly.xyz/security-check.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "name": "HTTP-заголовки и редиректы",
+          "url": "https://solvly.xyz/http-headers.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "name": "Определить CMS сайта",
+          "url": "https://solvly.xyz/cms-detect.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "name": "Парсер сайтов",
+          "url": "https://solvly.xyz/parser.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "name": "Доступность сайта",
+          "url": "https://solvly.xyz/uptime.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "name": "Проверка порта",
+          "url": "https://solvly.xyz/port-check.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "name": "Whois домена",
+          "url": "https://solvly.xyz/whois.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 62,
+          "name": "Мой IP и геолокация",
+          "url": "https://solvly.xyz/ip-info.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 63,
+          "name": "Калькулятор подсетей",
+          "url": "https://solvly.xyz/subnet-calculator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 64,
+          "name": "Конвертор Unix Timestamp",
+          "url": "https://solvly.xyz/timestamp.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 65,
+          "name": "Системы счисления",
+          "url": "https://solvly.xyz/base-convert.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 66,
+          "name": "JWT декодер",
+          "url": "https://solvly.xyz/jwt-decoder.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 67,
+          "name": "Тестер регулярных выражений",
+          "url": "https://solvly.xyz/regex-tester.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 68,
+          "name": "Генератор CSS градиентов",
+          "url": "https://solvly.xyz/css-gradient.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 69,
+          "name": "Визуализация данных",
+          "url": "https://solvly.xyz/data-viz.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 70,
+          "name": "Генератор URL-слагов",
+          "url": "https://solvly.xyz/slug.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 71,
+          "name": "Конвертор цветов HEX RGB",
+          "url": "https://solvly.xyz/color-converter.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 72,
+          "name": "Генератор цветовых палитр",
+          "url": "https://solvly.xyz/color-palette.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 73,
+          "name": "Проверка контраста",
+          "url": "https://solvly.xyz/contrast-checker.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 74,
+          "name": "Генератор UTM-меток",
+          "url": "https://solvly.xyz/utm.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 75,
+          "name": "Генератор robots.txt",
+          "url": "https://solvly.xyz/robots-generator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 76,
+          "name": "Генератор sitemap.xml",
+          "url": "https://solvly.xyz/sitemap-generator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 77,
+          "name": "CSS и JS минификатор",
+          "url": "https://solvly.xyz/code-tools.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 78,
+          "name": "JSON Explorer",
+          "url": "https://solvly.xyz/json-explorer.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 79,
+          "name": "JSON инструменты",
+          "url": "https://solvly.xyz/json-tools.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 80,
+          "name": "CSV ↔ JSON конвертор",
+          "url": "https://solvly.xyz/csv-json.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 81,
+          "name": "URL encode / decode",
+          "url": "https://solvly.xyz/url-encode.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 82,
+          "name": "camelCase / snake_case",
+          "url": "https://solvly.xyz/case-convert.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 83,
+          "name": "Cron-выражения",
+          "url": "https://solvly.xyz/cron.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 84,
+          "name": "MD5, SHA-1, SHA-256, Base64",
+          "url": "https://solvly.xyz/hash.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 85,
+          "name": "Архиватор ZIP и 7z",
+          "url": "https://solvly.xyz/archiver.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 86,
+          "name": "TTF в WOFF (шрифты)",
+          "url": "https://solvly.xyz/ttf-to-woff.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 87,
+          "name": "SCSS в CSS",
+          "url": "https://solvly.xyz/scss-to-css.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 88,
+          "name": "Punycode конвертор",
+          "url": "https://solvly.xyz/punycode.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 89,
+          "name": "Скачать с Яндекс Диска",
+          "url": "https://solvly.xyz/yadisk.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 90,
+          "name": "Бросить кубик",
+          "url": "https://solvly.xyz/dice.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 91,
+          "name": "Lorem Ipsum (рыба)",
+          "url": "https://solvly.xyz/lorem.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 92,
+          "name": "Генератор UUID/GUID",
+          "url": "https://solvly.xyz/uuid.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 93,
+          "name": "Генератор QR-кодов",
+          "url": "https://solvly.xyz/qr.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 94,
+          "name": "Сканер QR-кода",
+          "url": "https://solvly.xyz/qr-scan.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 95,
+          "name": "Генератор паролей",
+          "url": "https://solvly.xyz/password.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 96,
+          "name": "Проверка пароля",
+          "url": "https://solvly.xyz/password-strength.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 97,
+          "name": "Решение уравнений",
+          "url": "https://solvly.xyz/equations.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 98,
+          "name": "ДНК и генетический код",
+          "url": "https://solvly.xyz/dna.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 99,
+          "name": "Уравнять реакцию",
+          "url": "https://solvly.xyz/balance.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 100,
+          "name": "Молярная масса",
+          "url": "https://solvly.xyz/molar-mass.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 101,
+          "name": "Физика: формулы и константы",
+          "url": "https://solvly.xyz/physics.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 102,
+          "name": "Таблица Менделеева",
+          "url": "https://solvly.xyz/periodic-table.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 103,
+          "name": "2048",
+          "url": "https://solvly.xyz/2048.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 104,
+          "name": "Змейка",
+          "url": "https://solvly.xyz/snake.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 105,
+          "name": "Тест камеры и микрофона",
+          "url": "https://solvly.xyz/device-test.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 106,
+          "name": "Тест скорости печати",
+          "url": "https://solvly.xyz/typing-test.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 107,
+          "name": "Проверка клавиатуры",
+          "url": "https://solvly.xyz/keyboard-test.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 108,
+          "name": "Информация о системе",
+          "url": "https://solvly.xyz/sysinfo.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 109,
+          "name": "PDF в текст",
+          "url": "https://solvly.xyz/pdf-to-text.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 110,
+          "name": "Открыть файл (просмотр)",
+          "url": "https://solvly.xyz/viewer.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 111,
+          "name": "Сжать PDF",
+          "url": "https://solvly.xyz/compress-pdf.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 112,
+          "name": "Объединить PDF",
+          "url": "https://solvly.xyz/pdf-merge.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 113,
+          "name": "Картинки в PDF",
+          "url": "https://solvly.xyz/img-to-pdf.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 114,
+          "name": "Разделить PDF",
+          "url": "https://solvly.xyz/pdf-split.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 115,
+          "name": "Снять пароль с PDF",
+          "url": "https://solvly.xyz/pdf-unlock.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 116,
+          "name": "Затереть данные в PDF",
+          "url": "https://solvly.xyz/pdf-redact.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 117,
+          "name": "Подписать PDF",
+          "url": "https://solvly.xyz/sign-pdf.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 118,
+          "name": "Повернуть PDF",
+          "url": "https://solvly.xyz/pdf-rotate.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 119,
+          "name": "Нумерация страниц PDF",
+          "url": "https://solvly.xyz/pdf-page-numbers.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 120,
+          "name": "Водяной знак на PDF",
+          "url": "https://solvly.xyz/pdf-watermark.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 121,
+          "name": "Калькулятор процентов",
+          "url": "https://solvly.xyz/percent.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 122,
+          "name": "Таймер и секундомер",
+          "url": "https://solvly.xyz/timer.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 123,
+          "name": "Случайный выбор",
+          "url": "https://solvly.xyz/random.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 124,
+          "name": "Калькулятор сложных процентов",
+          "url": "https://solvly.xyz/compound.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 125,
+          "name": "Markdown-редактор с предпросмотром",
+          "url": "https://solvly.xyz/markdown.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 126,
+          "name": "Римские цифры — конвертер",
+          "url": "https://solvly.xyz/roman.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 127,
+          "name": "Азбука Морзе — переводчик",
+          "url": "https://solvly.xyz/morse.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 128,
+          "name": "Озвучка текста (синтез речи)",
+          "url": "https://solvly.xyz/tts.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 129,
+          "name": "Калькулятор возраста",
+          "url": "https://solvly.xyz/age.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 130,
+          "name": "Калькулятор калорий",
+          "url": "https://solvly.xyz/calories.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 131,
+          "name": "НОД и НОК — калькулятор",
+          "url": "https://solvly.xyz/gcd.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 132,
+          "name": "Калькулятор чаевых и разделения счёта",
+          "url": "https://solvly.xyz/tip.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="hero">
+    <span class="hero-eyebrow">solvly.xyz</span>
+    <h1>Решай задачи <em>быстрее</em></h1>
+    <p class="hero-sub">Коллекция онлайн-инструментов для работы с текстом, числами и данными. Без регистрации и лишних шагов.</p>
+    <div class="search-wrap">
+      <img class="search-icon" src="/img/search.svg" alt="">
+      <input type="text" id="search" placeholder="Найти инструмент..." autocomplete="off">
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-num" id="total-count">129</div>
+      <div class="stat-label">инструментов</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">0₽</div>
+      <div class="stat-label">стоимость</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">без лимитов</div>
+    </div>
+  </div>
+
+  <section class="tg-banner">
+    <div class="tg-banner-inner">
+      <div class="tg-banner-icon">✈️</div>
+      <div class="tg-banner-text">
+        <div class="tg-banner-title">Следите за новыми инструментами</div>
+        <div class="tg-banner-desc">Подписывайтесь на канал — сообщаем о каждом новом инструменте. Нашли баг или есть идея? Напишите нам в бот.</div>
+      </div>
+      <div class="tg-banner-actions">
+        <a href="https://t.me/solvly_news" target="_blank" rel="noopener" class="tg-btn tg-btn-primary">📢 Канал</a>
+        <a href="https://t.me/solvly_bot" target="_blank" rel="noopener" class="tg-btn tg-btn-outline">💬 Написать нам</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools-section" id="popular-section" style="display:none;">
+    <div class="section-header">
+      <span class="section-title">🔥 Популярное</span>
+      <div class="section-line"></div>
+    </div>
+    <div class="grid" id="popular-grid"></div>
+  </section>
+
+  <section class="tools-section" id="recent-section" style="display:none;">
+    <div class="section-header">
+      <span class="section-title">🕘 Вы недавно смотрели</span>
+      <div class="section-line"></div>
+    </div>
+    <div class="grid" id="recent-grid"></div>
+  </section>
+
+  <section class="tools-section">
+    <div class="section-header">
+      <span class="section-title">Наши инструменты</span>
+      <div class="section-line"></div>
+      <span id="count">23 инструмента</span>
+    </div>
+
+    <div class="cat-filters-wrap">
+      <div id="cat-filters" class="cat-filters"></div>
+    </div>
+
+    <div class="grid" id="grid">
+    <!-- CATALOG:start -->
+      <a class="card" href="/img-crop.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✂️</div><div class="card-body"><div class="card-name">Обрезка изображения (crop)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-annotate.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✏️</div><div class="card-body"><div class="card-name">Пометки на фото</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-rotate.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔄</div><div class="card-body"><div class="card-name">Повернуть фото</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-to-text.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔍</div><div class="card-body"><div class="card-name">Картинка в текст (OCR)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/ytdlp.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⬇️</div><div class="card-body"><div class="card-name">Генератор команд yt-dlp</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/video-convert.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎬</div><div class="card-body"><div class="card-name">Конвертор видео</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/audio-trim.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✂️</div><div class="card-body"><div class="card-name">Обрезать аудио и MP3</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/video-trim.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✂️</div><div class="card-body"><div class="card-name">Обрезать видео</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/video-to-audio.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎵</div><div class="card-body"><div class="card-name">Извлечь звук из видео</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/transcribe.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎙️</div><div class="card-body"><div class="card-name">Речь в текст (расшифровка)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/video-mute.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔇</div><div class="card-body"><div class="card-name">Убрать звук из видео</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/video-to-gif.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎞️</div><div class="card-body"><div class="card-name">Видео в GIF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/screen-record.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⏺️</div><div class="card-body"><div class="card-name">Запись экрана</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-upscale.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔍</div><div class="card-body"><div class="card-name">Апскейл изображения</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-to-svg.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✏️</div><div class="card-body"><div class="card-name">Изображение в вектор SVG</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/bg-remove.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖼️</div><div class="card-body"><div class="card-name">Удаление фона с фото</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-merge.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧩</div><div class="card-body"><div class="card-name">Объединить картинки</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-convert.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔄</div><div class="card-body"><div class="card-name">Конвертор изображений</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/heic-to-jpg.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📷</div><div class="card-body"><div class="card-name">HEIC → JPG</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/exif.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🕵️</div><div class="card-body"><div class="card-name">EXIF: просмотр и удаление</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/barcode.html"><span class="card-badge">Бесплатно</span><div class="card-icon">▮</div><div class="card-body"><div class="card-name">Генератор штрихкодов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/resume.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📄</div><div class="card-body"><div class="card-name">Конструктор резюме</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/photo-id.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🪪</div><div class="card-body"><div class="card-name">Фото на документы</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/base64-image.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔀</div><div class="card-body"><div class="card-name">Base64 ↔ картинка</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/favicon-generator.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⭐</div><div class="card-body"><div class="card-name">Генератор favicon</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-compress.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🗜️</div><div class="card-body"><div class="card-name">Сжатие изображений</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/compress-to-size.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🗜️</div><div class="card-body"><div class="card-name">Сжать фото до размера</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-watermark.html"><span class="card-badge">Бесплатно</span><div class="card-icon">💦</div><div class="card-body"><div class="card-name">Водяной знак на фото</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-resize.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📐</div><div class="card-body"><div class="card-name">Изменение размера фото</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/text-diff.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔀</div><div class="card-body"><div class="card-name">Сравнение текстов (diff)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/translate.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🌐</div><div class="card-body"><div class="card-name">Переводчик текста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/sort-lines.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔤</div><div class="card-body"><div class="card-name">Сортировка строк</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/perevod-raskladki.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⌨️</div><div class="card-body"><div class="card-name">Перевод раскладки</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/translit.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔤</div><div class="card-body"><div class="card-name">Переводчик на транслит</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/stemming.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📝</div><div class="card-body"><div class="card-name">Стемминг текста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/text-case.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔡</div><div class="card-body"><div class="card-name">Перевод регистра текста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/text-cleaner.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧹</div><div class="card-body"><div class="card-name">Очистка текста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/typograf.html"><span class="card-badge">Бесплатно</span><div class="card-icon">«»</div><div class="card-body"><div class="card-name">Типограф</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/editor.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✏️</div><div class="card-body"><div class="card-name">Редактор текста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/spellcheck.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✍️</div><div class="card-body"><div class="card-name">Проверка правописания</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/counter.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔢</div><div class="card-body"><div class="card-name">Подсчёт знаков и слов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/bmi.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⚖️</div><div class="card-body"><div class="card-name">Калькулятор ИМТ</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/loan.html"><span class="card-badge">Бесплатно</span><div class="card-icon">💳</div><div class="card-body"><div class="card-name">Кредитный калькулятор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/date-diff.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📅</div><div class="card-body"><div class="card-name">Разница дат и возраст</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/calendar.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📅</div><div class="card-body"><div class="card-name">Календарь и мировое время</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/units.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📏</div><div class="card-body"><div class="card-name">Конвертор единиц измерения</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/alcohol.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🥃</div><div class="card-body"><div class="card-name">Алко-конвертер</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/shoe-size.html"><span class="card-badge">Бесплатно</span><div class="card-icon">👟</div><div class="card-body"><div class="card-name">Размеры обуви</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/clothing-size.html"><span class="card-badge">Бесплатно</span><div class="card-icon">👕</div><div class="card-body"><div class="card-name">Размеры одежды</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/bra-size.html"><span class="card-badge">Бесплатно</span><div class="card-icon">👙</div><div class="card-body"><div class="card-name">Размер бюстгальтера</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/aspect-ratio.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📐</div><div class="card-body"><div class="card-name">Калькулятор пропорций</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/vat.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧾</div><div class="card-body"><div class="card-name">Калькулятор НДС</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/number-to-words.html"><span class="card-badge">Бесплатно</span><div class="card-icon">💬</div><div class="card-body"><div class="card-name">Число прописью</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/calculator.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧮</div><div class="card-body"><div class="card-name">Калькулятор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/tip.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧾</div><div class="card-body"><div class="card-name">Калькулятор чаевых и разделения счёта</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/gcd.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧮</div><div class="card-body"><div class="card-name">НОД и НОК — калькулятор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/calories.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🥗</div><div class="card-body"><div class="card-name">Калькулятор калорий</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/age.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎂</div><div class="card-body"><div class="card-name">Калькулятор возраста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/tts.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔊</div><div class="card-body"><div class="card-name">Озвучка текста (синтез речи)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/morse.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📡</div><div class="card-body"><div class="card-name">Азбука Морзе — переводчик</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/roman.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🏛️</div><div class="card-body"><div class="card-name">Римские цифры — конвертер</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/markdown.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📝</div><div class="card-body"><div class="card-name">Markdown-редактор с предпросмотром</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/compound.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📈</div><div class="card-body"><div class="card-name">Калькулятор сложных процентов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/random.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎰</div><div class="card-body"><div class="card-name">Случайный выбор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/timer.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⏱️</div><div class="card-body"><div class="card-name">Таймер и секундомер</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/percent.html"><span class="card-badge">Бесплатно</span><div class="card-icon">％</div><div class="card-body"><div class="card-name">Калькулятор процентов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/og-preview.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔗</div><div class="card-body"><div class="card-name">Проверка Open Graph</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/viewport.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📱</div><div class="card-body"><div class="card-name">Сайт на разных экранах</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/meta-generator.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🏷️</div><div class="card-body"><div class="card-name">Генератор мета-тегов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/dns-lookup.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔍</div><div class="card-body"><div class="card-name">DNS Lookup</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/blacklist-check.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🚫</div><div class="card-body"><div class="card-name">Проверка в чёрных списках</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/mail-check.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📧</div><div class="card-body"><div class="card-name">Проверка почты: SPF, DKIM, DMARC</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/ssl-check.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔒</div><div class="card-body"><div class="card-name">Проверка SSL-сертификата</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/security-check.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🛡️</div><div class="card-body"><div class="card-name">Проверка кода и ссылок</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/http-headers.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📡</div><div class="card-body"><div class="card-name">HTTP-заголовки и редиректы</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/cms-detect.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔎</div><div class="card-body"><div class="card-name">Определить CMS сайта</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/parser.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🕸️</div><div class="card-body"><div class="card-name">Парсер сайтов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/uptime.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🩺</div><div class="card-body"><div class="card-name">Доступность сайта</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/port-check.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔌</div><div class="card-body"><div class="card-name">Проверка порта</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/whois.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📋</div><div class="card-body"><div class="card-name">Whois домена</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/ip-info.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🌐</div><div class="card-body"><div class="card-name">Мой IP и геолокация</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/subnet-calculator.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖧</div><div class="card-body"><div class="card-name">Калькулятор подсетей</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/timestamp.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⏱️</div><div class="card-body"><div class="card-name">Конвертор Unix Timestamp</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/base-convert.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔢</div><div class="card-body"><div class="card-name">Системы счисления</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/jwt-decoder.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔓</div><div class="card-body"><div class="card-name">JWT декодер</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/regex-tester.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔎</div><div class="card-body"><div class="card-name">Тестер регулярных выражений</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/css-gradient.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🌈</div><div class="card-body"><div class="card-name">Генератор CSS градиентов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/data-viz.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📊</div><div class="card-body"><div class="card-name">Визуализация данных</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/slug.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔗</div><div class="card-body"><div class="card-name">Генератор URL-слагов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/color-converter.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖌️</div><div class="card-body"><div class="card-name">Конвертор цветов HEX RGB</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/color-palette.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎨</div><div class="card-body"><div class="card-name">Генератор цветовых палитр</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/contrast-checker.html"><span class="card-badge">Бесплатно</span><div class="card-icon">◐</div><div class="card-body"><div class="card-name">Проверка контраста</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/utm.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📊</div><div class="card-body"><div class="card-name">Генератор UTM-меток</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/robots-generator.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🤖</div><div class="card-body"><div class="card-name">Генератор robots.txt</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/sitemap-generator.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🗺️</div><div class="card-body"><div class="card-name">Генератор sitemap.xml</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/code-tools.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⚡</div><div class="card-body"><div class="card-name">CSS и JS минификатор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/json-explorer.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🌳</div><div class="card-body"><div class="card-name">JSON Explorer</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/json-tools.html"><span class="card-badge">Бесплатно</span><div class="card-icon">{ }</div><div class="card-body"><div class="card-name">JSON инструменты</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/csv-json.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔄</div><div class="card-body"><div class="card-name">CSV ↔ JSON конвертор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/url-encode.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔗</div><div class="card-body"><div class="card-name">URL encode / decode</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/case-convert.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🐍</div><div class="card-body"><div class="card-name">camelCase / snake_case</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/cron.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⏰</div><div class="card-body"><div class="card-name">Cron-выражения</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/hash.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔐</div><div class="card-body"><div class="card-name">MD5, SHA-1, SHA-256, Base64</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/encrypt.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔐</div><div class="card-body"><div class="card-name">Зашифровать текст и файл</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/share.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📡</div><div class="card-body"><div class="card-name">Передать файл напрямую</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/archiver.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🗜️</div><div class="card-body"><div class="card-name">Архиватор ZIP и 7z</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/ttf-to-woff.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔤</div><div class="card-body"><div class="card-name">TTF в WOFF (шрифты)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/scss-to-css.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎨</div><div class="card-body"><div class="card-name">SCSS в CSS</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/punycode.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🌐</div><div class="card-body"><div class="card-name">Punycode конвертор</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/yadisk.html"><span class="card-badge">Бесплатно</span><div class="card-icon">☁️</div><div class="card-body"><div class="card-name">Скачать с Яндекс Диска</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/dice.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎲</div><div class="card-body"><div class="card-name">Бросить кубик</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/lorem.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📄</div><div class="card-body"><div class="card-name">Lorem Ipsum (рыба)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/uuid.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🆔</div><div class="card-body"><div class="card-name">Генератор UUID/GUID</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/qr.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📱</div><div class="card-body"><div class="card-name">Генератор QR-кодов</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/qr-scan.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔍</div><div class="card-body"><div class="card-name">Сканер QR-кода</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/password.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔑</div><div class="card-body"><div class="card-name">Генератор паролей</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/password-strength.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🛡️</div><div class="card-body"><div class="card-name">Проверка пароля</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/equations.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📐</div><div class="card-body"><div class="card-name">Решение уравнений</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/dna.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧬</div><div class="card-body"><div class="card-name">ДНК и генетический код</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/balance.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧬</div><div class="card-body"><div class="card-name">Уравнять реакцию</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/molar-mass.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⚗️</div><div class="card-body"><div class="card-name">Молярная масса</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/physics.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⚛️</div><div class="card-body"><div class="card-name">Физика: формулы и константы</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/periodic-table.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🧪</div><div class="card-body"><div class="card-name">Таблица Менделеева</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/2048.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔢</div><div class="card-body"><div class="card-name">2048</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/snake.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🐍</div><div class="card-body"><div class="card-name">Змейка</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/device-test.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🎧</div><div class="card-body"><div class="card-name">Тест камеры и микрофона</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/typing-test.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⏱️</div><div class="card-body"><div class="card-name">Тест скорости печати</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/screen-test.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖥️</div><div class="card-body"><div class="card-name">Тест экрана</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/keyboard-test.html"><span class="card-badge">Бесплатно</span><div class="card-icon">⌨️</div><div class="card-body"><div class="card-name">Проверка клавиатуры</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/sysinfo.html"><span class="card-badge">Бесплатно</span><div class="card-icon">💻</div><div class="card-body"><div class="card-name">Информация о системе</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-to-images.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖼️</div><div class="card-body"><div class="card-name">PDF в картинки</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-to-text.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📄</div><div class="card-body"><div class="card-name">PDF в текст</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/viewer.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📂</div><div class="card-body"><div class="card-name">Открыть файл (просмотр)</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/compress-pdf.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🗜️</div><div class="card-body"><div class="card-name">Сжать PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-merge.html"><span class="card-badge">Бесплатно</span><div class="card-icon">📎</div><div class="card-body"><div class="card-name">Объединить PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/img-to-pdf.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖼️</div><div class="card-body"><div class="card-name">Картинки в PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-split.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✂️</div><div class="card-body"><div class="card-name">Разделить PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-unlock.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔓</div><div class="card-body"><div class="card-name">Снять пароль с PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-redact.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🖍️</div><div class="card-body"><div class="card-name">Затереть данные в PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/sign-pdf.html"><span class="card-badge">Бесплатно</span><div class="card-icon">✍️</div><div class="card-body"><div class="card-name">Подписать PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-rotate.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔄</div><div class="card-body"><div class="card-name">Повернуть PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-page-numbers.html"><span class="card-badge">Бесплатно</span><div class="card-icon">🔢</div><div class="card-body"><div class="card-name">Нумерация страниц PDF</div></div><span class="card-arrow">→</span></a>
+      <a class="card" href="/pdf-watermark.html"><span class="card-badge">Бесплатно</span><div class="card-icon">💧</div><div class="card-body"><div class="card-name">Водяной знак на PDF</div></div><span class="card-arrow">→</span></a>
+    <!-- CATALOG:end -->
+    </div>
+    <div class="no-results" id="no-results">Ничего не найдено — попробуй другой запрос</div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/main.min.js?v=20261208"></script>
+  <script src="/js/dropzone.min.js?v=20261208"></script>
+</body>
+</html>

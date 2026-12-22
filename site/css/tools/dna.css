@@ -1,0 +1,201 @@
+/* ===== ДНК И ГЕНЕТИЧЕСКИЙ КОД ===== */
+/* Общее из tool-base.css: .toast */
+
+.dn-form { margin-bottom: 14px; }
+.dn-input {
+  width: 100%;
+  min-height: 110px;
+  padding: 14px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+.dn-input:focus { border-color: var(--accent); }
+
+.dn-form-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.dn-examples { display: flex; gap: 7px; flex-wrap: wrap; }
+.dn-ex,
+.dn-clear {
+  padding: 6px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.dn-ex:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+.dn-clear { color: var(--muted); }
+.dn-clear:hover { color: #DC2626; border-color: #FECACA; background: #FEF2F2; }
+
+.dn-error {
+  display: none;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: #92400E;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: 10px;
+}
+.dn-error.show { display: block; }
+
+/* --- статистика --- */
+.dn-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.dn-stat {
+  padding: 13px 15px;
+  background: var(--surface);
+  border-radius: 12px;
+}
+.dn-stat-k {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.dn-stat-v { margin-top: 4px; font-size: 19px; font-weight: 800; color: var(--text); }
+.dn-stat-n { margin-top: 2px; font-size: 11.5px; color: var(--muted); }
+
+.dn-h2 { font-size: 18px; font-weight: 800; color: var(--text); margin: 0 0 6px; }
+.dn-lead { margin: 0 0 12px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+
+/* --- цепи --- */
+.dn-chains { display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; }
+.dn-chain {
+  padding: 12px 15px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+}
+.dn-chain-t {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+.dn-copy {
+  padding: 3px 9px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  background: transparent;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.dn-copy:hover { color: var(--accent); border-color: var(--accent); }
+
+.dn-seq {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.7;
+  letter-spacing: 0.08em;
+  word-break: break-all;
+}
+/* цвета оснований — привычные по программам для биологов */
+.n-A { color: #16A34A; }
+.n-T, .n-U { color: #DC2626; }
+.n-G { color: #CA8A04; }
+.n-C { color: #2563EB; }
+.n-N { color: #94A3B8; }
+
+/* --- рамки считывания --- */
+.dn-frames { display: flex; flex-direction: column; gap: 9px; margin-bottom: 26px; }
+.dn-frame {
+  padding: 11px 15px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+}
+.dn-frame-t {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+.dn-frame-t span { font-weight: 500; }
+
+.dn-prot { font-family: 'Courier New', monospace; font-size: 15px; line-height: 1.7; word-break: break-all; }
+.dn-aa {
+  display: inline-block;
+  padding: 0 1px;
+  color: var(--text);
+  cursor: help;
+}
+.dn-aa.is-start { color: #15803D; font-weight: 800; background: #F0FDF4; border-radius: 3px; }
+.dn-aa.is-stop { color: #DC2626; font-weight: 800; }
+
+.dn-orf {
+  margin-top: 4px;
+  padding: 12px 15px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: 12px;
+}
+
+/* --- таблица кода --- */
+.dn-table {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+.dn-cod {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 3px;
+  background: var(--surface);
+  border-radius: 7px;
+  font-family: 'Courier New', monospace;
+}
+.dn-cod-c { font-size: 12.5px; font-weight: 700; color: var(--text); }
+.dn-cod-a { font-size: 10.5px; color: var(--muted); }
+.dn-cod.is-stop { background: #FEF2F2; }
+.dn-cod.is-stop .dn-cod-c,
+.dn-cod.is-stop .dn-cod-a { color: #B91C1C; }
+.dn-cod.is-start { background: #F0FDF4; }
+.dn-cod.is-start .dn-cod-c,
+.dn-cod.is-start .dn-cod-a { color: #15803D; font-weight: 700; }
+
+/* --- мобильные --- */
+@media (max-width: 700px) {
+  .dn-table { grid-template-columns: repeat(4, 1fr); }
+  .dn-seq { font-size: 13px; letter-spacing: 0.05em; }
+  .dn-form-bar { flex-direction: column; align-items: stretch; }
+  .dn-clear { width: 100%; }
+}

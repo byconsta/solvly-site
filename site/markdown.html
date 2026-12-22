@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown онлайн — редактор с живым предпросмотром | Solvly</title>
+  <meta name="description" content="Пишите Markdown и сразу видите результат: заголовки, списки, таблицы, код, ссылки. Копирование и скачивание готового HTML. Работает в браузере, без загрузки на сервер.">
+  <meta name="keywords" content="markdown онлайн, markdown редактор, предпросмотр markdown, markdown в html, md в html, markdown preview">
+  <link rel="canonical" href="https://solvly.xyz/markdown.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/markdown.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/markdown.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/markdown.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/markdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/markdown.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/markdown.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Markdown онлайн — редактор с живым предпросмотром">
+  <meta property="og:description" content="Пишите Markdown и сразу видите результат: заголовки, списки, таблицы, код, ссылки. Копирование и скачивание готового HTML. Работает в браузере, без загрузки на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/markdown.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Markdown онлайн — редактор с живым предпросмотром">
+  <meta name="twitter:description" content="Пишите Markdown и сразу видите результат: заголовки, списки, таблицы, код, ссылки. Копирование и скачивание готового HTML. Работает в браузере, без загрузки на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/markdown.html#app",
+      "name": "Markdown-редактор с предпросмотром",
+      "url": "https://solvly.xyz/markdown.html",
+      "description": "Пишите Markdown и сразу видите результат: заголовки, списки, таблицы, код, ссылки. Копирование и скачивание готового HTML. Работает в браузере, без загрузки на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Markdown-редактор с предпросмотром",
+          "item": "https://solvly.xyz/markdown.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/markdown.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Мой текст отправляется на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, преобразование выполняется в браузере на вашем устройстве."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно получить готовый HTML?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, кнопка «Копировать HTML» копирует разметку, а «Скачать .html» сохраняет готовый файл."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Поддерживаются ли таблицы?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, таблицы в стиле GitHub с разделителем из дефисов и вертикальных черт."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Выполняется ли HTML внутри Markdown?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, он показывается как обычный текст, чтобы предпросмотр оставался безопасным."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Markdown-редактор с предпросмотром</span>
+    </nav>
+    <h1 class="tool-title">Markdown-редактор с предпросмотром</h1>
+    <p class="tool-desc">Слева пишете Markdown, справа сразу видите готовую вёрстку. Можно скопировать или скачать HTML.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="md-wrap">
+      <div class="md-bar">
+        <button class="md-btn" id="md-copy" type="button">Копировать HTML</button>
+        <button class="md-btn" id="md-dl" type="button">Скачать .html</button>
+        <button class="md-btn md-ghost" id="md-clr" type="button">Очистить</button>
+        <span class="md-stat" id="md-stat"></span>
+      </div>
+      <div class="md-grid">
+        <div class="md-pane"><div class="md-cap">Markdown</div><textarea id="md-in" class="md-in" spellcheck="false" placeholder="Введите Markdown…"># Заголовок
+
+Это **жирный**, это *курсив*, а это `код`.
+
+## Список
+
+- Первый пункт
+- Второй пункт
+  - Вложенный
+
+1. Раз
+2. Два
+
+&gt; Цитата
+
+```js
+console.log(&#x27;Привет&#x27;);
+```
+
+[Ссылка на Solvly](https://solvly.xyz)
+
+| Имя | Значение |
+|-----|----------|
+| a   | 1        |
+| b   | 2        |
+</textarea></div>
+        <div class="md-pane"><div class="md-cap">Предпросмотр</div><div id="md-out" class="md-out"></div></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое Markdown</h2>
+    <p>Markdown — лёгкий язык разметки: текст с простыми символами (#, *, -, `) превращается в заголовки, выделение, списки и ссылки. Его используют в README на GitHub, документации, заметках и блогах.</p>
+
+    <h3>Что поддерживает редактор</h3>
+    <ul>
+      <li>Заголовки от # до ######, жирный и курсив, зачёркивание.</li>
+      <li>Маркированные, нумерованные и вложенные списки, цитаты, горизонтальная линия.</li>
+      <li>Встроенный код и блоки кода в тройных обратных кавычках.</li>
+      <li>Ссылки, изображения и таблицы.</li>
+    </ul>
+
+    <h3>Конфиденциальность</h3>
+    <p>Текст обрабатывается прямо в браузере и никуда не отправляется. Любой HTML-код в исходном тексте экранируется, поэтому предпросмотр безопасен.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Мой текст отправляется на сервер?</div>
+        <div class="faq-a">Нет, преобразование выполняется в браузере на вашем устройстве.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно получить готовый HTML?</div>
+        <div class="faq-a">Да, кнопка «Копировать HTML» копирует разметку, а «Скачать .html» сохраняет готовый файл.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Поддерживаются ли таблицы?</div>
+        <div class="faq-a">Да, таблицы в стиле GitHub с разделителем из дефисов и вертикальных черт.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Выполняется ли HTML внутри Markdown?</div>
+        <div class="faq-a">Нет, он показывается как обычный текст, чтобы предпросмотр оставался безопасным.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Подсчёт знаков и слов</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum (рыба)</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON инструменты</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Таймер и секундомер</span></a>
+    </div>
+    <p class="related-note">Раздел «Текст» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/markdown.js?v=20261208"></script>
+</body>
+</html>

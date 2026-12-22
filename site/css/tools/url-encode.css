@@ -1,0 +1,208 @@
+/* ===== URL ENCODE / DECODE ===== */
+.ue-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Направление */
+.ue-direction {
+  display: flex;
+  gap: 6px;
+}
+
+.ue-dir-btn {
+  padding: 10px 22px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.ue-dir-btn:hover { border-color: var(--accent); color: var(--accent); }
+.ue-dir-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Режим кодирования */
+.ue-mode {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.ue-mode-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.ue-mode-btns {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.ue-mode-btn {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+}
+
+.ue-mode-btn:hover { border-color: var(--accent); }
+.ue-mode-btn.active {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.ue-mode-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ue-mode-btn.active .ue-mode-name { color: var(--accent); }
+
+.ue-mode-desc {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* Панели */
+.ue-panes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.ue-pane {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.ue-pane-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-bottom: 1.5px solid var(--border);
+}
+
+.ue-pane-title {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ue-pane-actions { display: flex; gap: 6px; }
+
+.ue-textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 14px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  border: none;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  resize: vertical;
+  word-break: break-all;
+}
+
+.ue-out { background: var(--surface); }
+
+.ue-pane-foot {
+  padding: 8px 14px;
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.ue-error {
+  padding: 14px 18px;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: var(--radius);
+  color: #DC2626;
+  font-size: 14px;
+}
+
+/* Параметры */
+.ue-params {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.ue-param-row {
+  display: flex;
+  gap: 16px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ue-param-row:last-child { border-bottom: none; }
+.ue-param-row:nth-child(even) { background: var(--surface); }
+
+.ue-param-key {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 150px;
+  flex-shrink: 0;
+  word-break: break-all;
+}
+
+.ue-param-val {
+  font-size: 13px;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.ue-param-val em { color: var(--muted); font-style: normal; }
+
+@media (max-width: 800px) {
+  .ue-panes { grid-template-columns: 1fr; }
+  .ue-textarea { min-height: 150px; }
+  .ue-mode-btn { min-width: 100%; }
+  .ue-param-row { flex-direction: column; gap: 4px; }
+  .ue-param-key { min-width: auto; }
+}

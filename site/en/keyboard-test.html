@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Keyboard Tester Online — Test Every Key | Solvly</title>
+  <meta name="description" content="Check whether every key works: press them one by one, the diagram lights up as they respond. Shows the key code, stuck keys, and untested buttons. Free, nothing to install.">
+  <meta name="keywords" content="keyboard tester online, key test, check keyboard working, key not working, stuck key test, keyboard test">
+  <link rel="canonical" href="https://solvly.xyz/en/keyboard-test.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/keyboard-test.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/keyboard-test.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/keyboard-test.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/keyboard-test.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/keyboard-test.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/keyboard-test.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Keyboard Tester Online — Test Every Key">
+  <meta property="og:description" content="Check whether every key works: press them one by one, the diagram lights up as they respond. Shows the key code, stuck keys, and untested buttons. Free, nothing to install.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/keyboard-test.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keyboard Tester Online — Test Every Key">
+  <meta name="twitter:description" content="Check whether every key works: press them one by one, the diagram lights up as they respond. Shows the key code, stuck keys, and untested buttons. Free, nothing to install.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/keyboard-test.html#app",
+      "name": "Keyboard Tester",
+      "url": "https://solvly.xyz/en/keyboard-test.html",
+      "description": "Check whether every key works: press them one by one, the diagram lights up as they respond. Shows the key code, stuck keys, and untested buttons. Free, nothing to install.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Devices",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Keyboard Tester",
+          "item": "https://solvly.xyz/en/keyboard-test.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/keyboard-test.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "A key isn't lighting up — is it broken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most likely, but rule out the rest first: try the same key in a text editor, check a different input language, and if it's an external keyboard, plug it into a different port. Fn keys, as well as volume and brightness buttons, are never passed to the browser at all — their absence from the diagram doesn't mean they're broken."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A key stayed lit after I released it",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's a stuck key: the browser never got a release signal. The cause is usually mechanical — debris or a spilled liquid under the key. Check it a few more times: if it keeps happening on the same key, that key is the problem. The highlight also resets if you switch to another window while holding the key — that's expected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The wrong letters are typing compared to what's printed on the keys",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's not a fault — it's the input layout: the system thinks you have a keyboard from a different country. Check your input language and keyboard layout in your system settings. The tool shows the key code in the \"Last key pressed\" box, so you can confirm the physically correct key was pressed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I test several keys at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, press several keys at the same time — they'll all light up. This is how you check how many simultaneous presses a keyboard can register: on cheaper models, pressing three or four keys at once causes some to stop registering, a hardware limit that matters for gaming."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on a laptop and with an external keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with any of them: built-in, USB, wireless. If you're testing an external one on a laptop, make sure the presses are actually coming from it. The numpad only registers with Num Lock on — otherwise the same keys act as arrows and navigation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the keypress data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, everything stays in your browser. Nothing is recorded or sent anywhere — refreshing the page simply resets the results."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Keyboard Tester</span>
+    </nav>
+    <h1 class="tool-title">Keyboard Tester</h1>
+    <p class="tool-desc">Press keys one by one — the ones that work light up on the diagram and stay marked. In a minute you'll see which button doesn't respond, which one is intermittent, and which one sticks. Works with any input layout: keys are identified by physical position, not by character.</p>
+  </section>
+
+  <section class="converter kb-wide">
+
+    <div class="kb-top">
+      <div class="kb-stats" id="kb-stats"></div>
+      <div class="kb-actions">
+        <label class="pwd-check kb-check">
+          <input type="checkbox" id="kb-trap" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Capture system keys</span>
+        </label>
+        <button class="kb-btn" id="kb-reset" type="button">Reset</button>
+      </div>
+    </div>
+
+    <p class="kb-hint" id="kb-hint"></p>
+
+    <div class="kb-board">
+      <div class="kb-block kb-block-main" id="kb-main"></div>
+      <div class="kb-side">
+        <div class="kb-block" id="kb-nav"></div>
+        <div class="kb-block" id="kb-numpad"></div>
+      </div>
+    </div>
+
+    <div class="kb-bottom">
+      <div class="kb-last-box">
+        <div class="kb-box-t">Last key pressed</div>
+        <div id="kb-last"><div class="kb-last-empty">Press any key</div></div>
+      </div>
+      <div class="kb-untested" id="kb-untested"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to test a keyboard</h2>
+    <p>Press the keys one after another and watch the diagram: a working key lights up brightly the instant it's pressed and stays marked in green. After a minute or two, you'll see which keys never responded — they stay gray, and their list shows below so you don't have to hunt across the whole diagram.</p>
+    <p>If a key only works some of the time, or needs a hard press, you'll notice it from the counter: you'll have more presses than marked keys. A stuck key shows up differently — it stays lit after you've released it.</p>
+
+    <h3>Why it works with any keyboard layout</h3>
+    <p>Keys are identified by physical position, not by the character they print. The key printed with the letter "A" is always the same physical key to the browser, no matter which input language is active. So there's no need to switch your input language before testing, and the highlighting won't break if the language changes mid-test — the diagram follows a standard QWERTY layout, but the check itself works on any keyboard, including ones with a different national layout.</p>
+
+    <h3>System keys</h3>
+    <p>Tab moves focus away, the F-row opens the browser menu, Esc exits fullscreen mode — because of this, these keys usually can't be tested on a regular page. Capture, on by default, blocks their normal action, so they get marked along with everything else. Combinations with Ctrl, Alt, and Cmd are intentionally not captured: otherwise you wouldn't be able to refresh the page or close the tab. The system handles the Windows key before the browser does, so it may open the Start menu — that's normal and has nothing to do with this tool.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">A key isn't lighting up — is it broken?</div>
+        <div class="faq-a">Most likely, but rule out the rest first: try the same key in a text editor, check a different input language, and if it's an external keyboard, plug it into a different port. Fn keys, as well as volume and brightness buttons, are never passed to the browser at all — their absence from the diagram doesn't mean they're broken.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">A key stayed lit after I released it</div>
+        <div class="faq-a">That's a stuck key: the browser never got a release signal. The cause is usually mechanical — debris or a spilled liquid under the key. Check it a few more times: if it keeps happening on the same key, that key is the problem. The highlight also resets if you switch to another window while holding the key — that's expected.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The wrong letters are typing compared to what's printed on the keys</div>
+        <div class="faq-a">That's not a fault — it's the input layout: the system thinks you have a keyboard from a different country. Check your input language and keyboard layout in your system settings. The tool shows the key code in the "Last key pressed" box, so you can confirm the physically correct key was pressed.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I test several keys at once?</div>
+        <div class="faq-a">Yes, press several keys at the same time — they'll all light up. This is how you check how many simultaneous presses a keyboard can register: on cheaper models, pressing three or four keys at once causes some to stop registering, a hardware limit that matters for gaming.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it work on a laptop and with an external keyboard?</div>
+        <div class="faq-a">Yes, with any of them: built-in, USB, wireless. If you're testing an external one on a laptop, make sure the presses are actually coming from it. The numpad only registers with Num Lock on — otherwise the same keys act as arrows and navigation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the keypress data sent anywhere?</div>
+        <div class="faq-a">No, everything stays in your browser. Nothing is recorded or sent anywhere — refreshing the page simply resets the results.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">System Info</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Camera & Mic Test</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Contrast Checker</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Equation Solver</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Molar Mass</span></a>
+    </div>
+    <p class="related-note">The "Devices" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/keyboard-test.js?v=20261208"></script>
+</body>
+</html>

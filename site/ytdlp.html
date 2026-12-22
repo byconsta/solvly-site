@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор команд yt-dlp — конструктор строки | Solvly</title>
+  <meta name="description" content="Соберите команду yt-dlp мышкой: качество, только звук, субтитры, отрезок, куки из браузера. Сайт ничего не скачивает — выдаёт готовую строку для терминала.">
+  <meta name="keywords" content="yt-dlp команда, генератор команд yt-dlp, yt-dlp примеры, как пользоваться yt-dlp, yt-dlp флаги, конструктор yt-dlp">
+  <link rel="canonical" href="https://solvly.xyz/ytdlp.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ytdlp.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ytdlp.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ytdlp.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ytdlp.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ytdlp.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ytdlp.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Генератор команд yt-dlp — конструктор строки">
+  <meta property="og:description" content="Соберите команду yt-dlp мышкой: качество, только звук, субтитры, отрезок, куки из браузера. Сайт ничего не скачивает — выдаёт готовую строку для терминала.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/ytdlp.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор команд yt-dlp — конструктор строки">
+  <meta name="twitter:description" content="Соберите команду yt-dlp мышкой: качество, только звук, субтитры, отрезок, куки из браузера. Сайт ничего не скачивает — выдаёт готовую строку для терминала.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/ytdlp.html#app",
+      "name": "Генератор команд yt-dlp",
+      "url": "https://solvly.xyz/ytdlp.html",
+      "description": "Соберите команду yt-dlp мышкой: качество, только звук, субтитры, отрезок, куки из браузера. Сайт ничего не скачивает — выдаёт готовую строку для терминала.",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Разработка",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор команд yt-dlp",
+          "item": "https://solvly.xyz/ytdlp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/ytdlp.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Этот инструмент сам что-то скачивает?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Страница составляет текстовую строку и больше ничего не делает: ссылка никуда не отправляется, на нашем сервере не сохраняется и не обрабатывается. Скачиванием занимается программа yt-dlp на вашем компьютере, когда вы выполните эту строку в терминале."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как установить yt-dlp и зачем нужен ffmpeg?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "На Windows проще всего через диспетчер пакетов: winget install yt-dlp.yt-dlp и winget install Gyan.FFmpeg. На macOS через Homebrew: brew install yt-dlp ffmpeg. На Linux — из репозитория дистрибутива или через pipx. FFmpeg нужен потому, что высокое качество хранится раздельно: отдельно видеодорожка, отдельно звуковая. yt-dlp скачивает обе и склеивает их именно через ffmpeg. Без него получится либо видео без звука, либо ограничение по качеству."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Зачем нужны куки из браузера?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Часть материалов отдаётся только тем, кто вошёл в учётную запись: закрытые ролики, возрастные ограничения, почти всё в Instagram. Ключ --cookies-from-browser берёт данные входа из вашего браузера на вашем же компьютере. Браузер при этом лучше закрыть, иначе файл с куками может быть занят. Учтите, что вы действуете от своего аккаунта, и площадка это видит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Команда перестала работать, что делать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Первым делом обновите саму программу: yt-dlp -U. Площадки регулярно меняют способ выдачи видео, и старые версии перестают справляться — это самая частая причина. Если не помогло, попробуйте добавить куки из браузера. Учтите также, что для решения некоторых проверок yt-dlp может потребовать дополнительные компоненты, о чём он сообщит в своём выводе."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Это законно?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Зависит от того, что и зачем вы скачиваете. Сохранение чужого материала обычно противоречит правилам самих площадок, а распространение защищённого авторским правом видео нарушает закон. Есть и бесспорные случаи: собственные загрузки, материалы под свободной лицензией, разрешение автора. Ответственность за выбор лежит на том, кто выполняет команду. Мы даём конструктор строки, а не доступ к чужому содержимому."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор команд yt-dlp</span>
+    </nav>
+    <h1 class="tool-title">Генератор команд yt-dlp</h1>
+    <p class="tool-desc">Скачивание видео с YouTube и Instagram делает бесплатная программа yt-dlp — её нужно один раз поставить на компьютер. Эта страница соберёт для неё готовую команду: вам останется скопировать и вставить. Три шага, дальше всё работает.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="yd-note">
+      <strong>Как это работает.</strong> Сайт ничего не качает и никуда не отправляет вашу ссылку.
+      Он только пишет текст команды. Качает программа
+      <a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">yt-dlp</a>
+      у вас на компьютере. Что именно скачивать — решаете вы, и отвечаете за это тоже вы.
+    </div>
+
+    <!-- ШАГ 1 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">1</span>
+        <h2 class="yd-step-title">Поставьте программу</h2></div>
+      <p class="yd-step-text">
+        Делается один раз и занимает минуту. Ставим сразу две вещи: <strong>yt-dlp</strong> — она качает,
+        и <strong>ffmpeg</strong> — она соединяет картинку со звуком.
+        Без ffmpeg видео скачается без звука, это не опция.
+      </p>
+
+      <div class="yd-os-tabs" id="os-tabs">
+        <button class="yd-os-tab active" type="button" data-os="win">Windows</button>
+        <button class="yd-os-tab" type="button" data-os="mac">macOS</button>
+        <button class="yd-os-tab" type="button" data-os="linux">Linux</button>
+      </div>
+
+      <div class="yd-os-body" data-os-body="win">
+        <p class="yd-step-text">Нажмите «Пуск», наберите <strong>PowerShell</strong>, откройте. Вставьте туда строку и нажмите Enter:</p>
+        <div class="yd-cmd-line"><code>winget install yt-dlp.yt-dlp</code><button class="yd-copy-line" type="button">Копировать</button></div>
+        <p class="yd-step-text">Потом вторую:</p>
+        <div class="yd-cmd-line"><code>winget install Gyan.FFmpeg</code><button class="yd-copy-line" type="button">Копировать</button></div>
+        <p class="yd-step-text yd-muted">После установки закройте окно PowerShell и откройте заново — иначе он не увидит новые программы.</p>
+      </div>
+
+      <div class="yd-os-body" data-os-body="mac" style="display:none;">
+        <p class="yd-step-text">Откройте «Терминал». Если у вас нет Homebrew, сначала поставьте его командой с <a href="https://brew.sh" target="_blank" rel="noopener">brew.sh</a>. Дальше одна строка:</p>
+        <div class="yd-cmd-line"><code>brew install yt-dlp ffmpeg</code><button class="yd-copy-line" type="button">Копировать</button></div>
+      </div>
+
+      <div class="yd-os-body" data-os-body="linux" style="display:none;">
+        <p class="yd-step-text">Ubuntu и Debian:</p>
+        <div class="yd-cmd-line"><code>sudo apt install yt-dlp ffmpeg</code><button class="yd-copy-line" type="button">Копировать</button></div>
+        <p class="yd-step-text">Если в вашем дистрибутиве версия старая, надёжнее так:</p>
+        <div class="yd-cmd-line"><code>pipx install yt-dlp</code><button class="yd-copy-line" type="button">Копировать</button></div>
+      </div>
+
+      <p class="yd-step-text">Проверить, что всё встало — наберите <code>yt-dlp --version</code>. Если вывелись цифры, значит готово.</p>
+    </div>
+
+    <!-- ШАГ 2 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">2</span>
+        <h2 class="yd-step-title">Выберите браузер, в котором вы вошли на сайт</h2></div>
+      <p class="yd-step-text">
+        Это <strong>обязательный шаг</strong>, а не тонкая настройка. YouTube и Instagram проверяют,
+        вошёл ли человек в аккаунт. Программа возьмёт данные входа из вашего браузера прямо на вашем
+        компьютере — никуда их не отправляя. Без этого Instagram не отдаст ничего,
+        а YouTube откажет на многих роликах.
+      </p>
+      <p class="yd-step-text yd-muted">
+        Выбирайте тот браузер, где вы обычно сидите в YouTube. Перед запуском команды его лучше закрыть.
+      </p>
+    </div>
+
+    <!-- ШАГ 3 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">3</span>
+        <h2 class="yd-step-title">Вставьте ссылку и выберите, что нужно</h2></div>
+
+      <label class="yd-label" for="yd-url">Ссылка на видео</label>
+      <input type="text" id="yd-url" class="yd-input" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off" spellcheck="false">
+
+      <label class="yd-label yd-label-mt" for="cookies">Браузер, в котором вы вошли на сайт</label>
+      <select id="cookies" class="yd-select">
+        <option value="">Не выбран — многое качаться не будет</option>
+        <option value="firefox">Firefox</option>
+        <option value="chrome">Chrome</option>
+        <option value="edge">Edge</option>
+        <option value="brave">Brave</option>
+        <option value="safari">Safari</option>
+      </select>
+
+      <div class="yd-presets">
+        <span class="yd-presets-label">Что скачать:</span>
+        <button class="yd-preset" type="button" data-preset="video">Видео 1080p</button>
+        <button class="yd-preset" type="button" data-preset="best">Максимальное качество</button>
+        <button class="yd-preset" type="button" data-preset="audio">Только звук в MP3</button>
+      </div>
+    </div>
+
+    <details class="yd-more">
+      <summary>Тонкая настройка — если нужно что-то особенное</summary>
+      <div class="yd-grid">
+
+      <div class="yd-field">
+        <label class="yd-label" for="mode">Что скачивать</label>
+        <select id="mode" class="yd-select">
+          <option value="video">Видео со звуком</option>
+          <option value="audio">Только звук</option>
+        </select>
+      </div>
+
+      <div id="video-opts" class="yd-sub">
+        <div class="yd-field">
+          <label class="yd-label" for="quality">Качество</label>
+          <select id="quality" class="yd-select">
+            <option value="best">Максимальное доступное</option>
+            <option value="2160">До 2160p (4K)</option>
+            <option value="1440">До 1440p</option>
+            <option value="1080" selected>До 1080p</option>
+            <option value="720">До 720p</option>
+            <option value="480">До 480p</option>
+          </select>
+        </div>
+        <div class="yd-field">
+          <label class="yd-label" for="container">Контейнер</label>
+          <select id="container" class="yd-select">
+            <option value="mp4">MP4 — откроется везде</option>
+            <option value="mkv">MKV — ничего не пережимает</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="audio-opts" class="yd-sub" style="display:none;">
+        <div class="yd-field">
+          <label class="yd-label" for="audio-format">Формат звука</label>
+          <select id="audio-format" class="yd-select">
+            <option value="mp3">MP3 — универсальный</option>
+            <option value="m4a">M4A — без лишнего пережатия</option>
+            <option value="opus">Opus — как на площадке</option>
+            <option value="wav">WAV — без сжатия</option>
+          </select>
+        </div>
+      </div>
+
+
+      <div class="yd-field">
+        <label class="yd-label" for="playlist">Если ссылка ведёт на плейлист</label>
+        <select id="playlist" class="yd-select">
+          <option value="auto">Решает yt-dlp</option>
+          <option value="no">Только это видео</option>
+          <option value="yes">Весь плейлист</option>
+        </select>
+      </div>
+
+      <div class="yd-checks">
+        <label class="yd-check">
+          <input type="checkbox" id="use-subs">
+          <span>Субтитры</span>
+        </label>
+        <div class="yd-row" id="subs-row" style="display:none;">
+          <input type="text" id="sub-langs" class="yd-input yd-input-sm" value="ru,en" spellcheck="false">
+          <label class="yd-check">
+            <input type="checkbox" id="embed-subs" checked>
+            <span>вшить в файл</span>
+          </label>
+        </div>
+
+        <label class="yd-check">
+          <input type="checkbox" id="use-section">
+          <span>Только отрезок видео</span>
+        </label>
+        <div class="yd-row" id="sec-row" style="display:none;">
+          <input type="text" id="sec-from" class="yd-input yd-input-sm" placeholder="с 1:30" spellcheck="false">
+          <input type="text" id="sec-to" class="yd-input yd-input-sm" placeholder="до 2:45" spellcheck="false">
+        </div>
+
+        <label class="yd-check">
+          <input type="checkbox" id="use-thumb">
+          <span>Вшить обложку и описание</span>
+        </label>
+
+        <label class="yd-check">
+          <input type="checkbox" id="use-sponsor">
+          <span>Вырезать спонсорские вставки (SponsorBlock, только YouTube)</span>
+        </label>
+      </div>
+
+      <div class="yd-field">
+        <label class="yd-label" for="out-name">Шаблон имени файла</label>
+        <input type="text" id="out-name" class="yd-input" placeholder="%(title)s [%(id)s].%(ext)s" spellcheck="false">
+        <span class="yd-hint">Пусто — имя по умолчанию. Полезные метки: <code>%(title)s</code>, <code>%(id)s</code>, <code>%(uploader)s</code>, <code>%(upload_date)s</code>, <code>%(ext)s</code>.</span>
+      </div>
+
+      <div class="yd-field">
+        <label class="yd-label" for="out-dir">Папка для сохранения</label>
+        <input type="text" id="out-dir" class="yd-input" placeholder="D:\Видео" spellcheck="false">
+      </div>
+
+      <div class="yd-field">
+        <label class="yd-label" for="limit-rate">Ограничить скорость</label>
+        <input type="text" id="limit-rate" class="yd-input yd-input-sm" placeholder="например, 5M" spellcheck="false">
+        <span class="yd-hint">Чтобы скачивание не забирало весь канал. Пусто — без ограничения.</span>
+      </div>
+
+    </div>
+
+    </details>
+
+    <!-- ШАГ 4 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">4</span>
+        <h2 class="yd-step-title">Скопируйте строку и вставьте в чёрное окно</h2></div>
+      <p class="yd-step-text">
+        Windows — PowerShell, macOS и Linux — Терминал. Вставьте, нажмите Enter и ждите.
+        Файл появится в той папке, где вы сейчас находитесь, если не указали другую.
+      </p>
+    </div>
+
+    <label class="yd-label" for="yd-command">Готовая команда</label>
+    <pre class="yd-command" id="yd-command"></pre>
+    <div class="yd-warn" id="yd-warn" style="display:none;"></div>
+    <div class="yd-actions">
+      <button class="btn-action" id="btn-copy">Копировать команду</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как этим пользоваться</h2>
+    <p>Установите yt-dlp и ffmpeg, соберите команду на этой странице, скопируйте и вставьте в терминал. Всё остальное сделает ваш компьютер — сайт в скачивании не участвует и ссылку у себя не сохраняет.</p>
+
+    <h3>Установка</h3>
+    <ul>
+      <li><strong>Windows</strong> — в PowerShell: <code>winget install yt-dlp.yt-dlp</code> и <code>winget install Gyan.FFmpeg</code></li>
+      <li><strong>macOS</strong> — через Homebrew: <code>brew install yt-dlp ffmpeg</code></li>
+      <li><strong>Linux</strong> — из репозитория дистрибутива либо <code>pipx install yt-dlp</code>, плюс ffmpeg</li>
+    </ul>
+    <p>FFmpeg обязателен не для галочки: высокое качество площадки хранят раздельно — отдельно картинка, отдельно звук. yt-dlp скачивает обе дорожки и склеивает их именно через ffmpeg. Без него вы получите либо видео без звука, либо заметно худшее качество.</p>
+
+    <h3>Что делают ключи</h3>
+    <ul>
+      <li><code>-f</code> — какие дорожки брать. Запись вида <code>bv*+ba/b</code> означает «лучшее видео плюс лучший звук, а если раздельных нет — лучший готовый файл»</li>
+      <li><code>--merge-output-format</code> — во что сложить склеенное</li>
+      <li><code>-x --audio-format</code> — вытащить только звук и перевести в нужный формат</li>
+      <li><code>--cookies-from-browser</code> — взять данные входа из вашего браузера</li>
+      <li><code>--download-sections</code> — скачать только отрезок; рядом идёт <code>--force-keyframes-at-cuts</code>, иначе рез уедет к ближайшему ключевому кадру</li>
+      <li><code>-o</code> и <code>-P</code> — шаблон имени и папка</li>
+    </ul>
+
+    <h3>Честно об ограничениях</h3>
+    <p>Эта страница не даёт доступа к чужому содержимому и ничего не обходит. Она экономит время на поиске флагов — не более того. Работоспособность самой команды зависит от версии yt-dlp: площадки меняют выдачу, и старые версии перестают справляться. Если что-то сломалось, первым делом выполните <code>yt-dlp -U</code>.</p>
+    <p>Отдельные проверки на стороне площадки могут потребовать дополнительных компонентов — yt-dlp сообщит об этом в своём выводе и подскажет, чего не хватает. И помните: правила площадок и авторские права действуют независимо от того, каким способом получен файл. Бесспорны собственные загрузки, материалы под свободной лицензией и прямое разрешение автора.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Этот инструмент сам что-то скачивает?</div>
+        <div class="faq-a">Нет. Страница составляет текстовую строку и больше ничего не делает: ссылка никуда не отправляется, на нашем сервере не сохраняется и не обрабатывается. Скачиванием занимается программа yt-dlp на вашем компьютере, когда вы выполните эту строку в терминале.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как установить yt-dlp и зачем нужен ffmpeg?</div>
+        <div class="faq-a">На Windows проще всего через диспетчер пакетов: winget install yt-dlp.yt-dlp и winget install Gyan.FFmpeg. На macOS через Homebrew: brew install yt-dlp ffmpeg. На Linux — из репозитория дистрибутива или через pipx. FFmpeg нужен потому, что высокое качество хранится раздельно: отдельно видеодорожка, отдельно звуковая. yt-dlp скачивает обе и склеивает их именно через ffmpeg. Без него получится либо видео без звука, либо ограничение по качеству.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Зачем нужны куки из браузера?</div>
+        <div class="faq-a">Часть материалов отдаётся только тем, кто вошёл в учётную запись: закрытые ролики, возрастные ограничения, почти всё в Instagram. Ключ --cookies-from-browser берёт данные входа из вашего браузера на вашем же компьютере. Браузер при этом лучше закрыть, иначе файл с куками может быть занят. Учтите, что вы действуете от своего аккаунта, и площадка это видит.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Команда перестала работать, что делать?</div>
+        <div class="faq-a">Первым делом обновите саму программу: yt-dlp -U. Площадки регулярно меняют способ выдачи видео, и старые версии перестают справляться — это самая частая причина. Если не помогло, попробуйте добавить куки из браузера. Учтите также, что для решения некоторых проверок yt-dlp может потребовать дополнительные компоненты, о чём он сообщит в своём выводе.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Это законно?</div>
+        <div class="faq-a">Зависит от того, что и зачем вы скачиваете. Сохранение чужого материала обычно противоречит правилам самих площадок, а распространение защищённого авторским правом видео нарушает закон. Есть и бесспорные случаи: собственные загрузки, материалы под свободной лицензией, разрешение автора. Ответственность за выбор лежит на том, кто выполняет команду. Мы даём конструктор строки, а не доступ к чужому содержимому.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Конвертор видео</span></a>
+      <a class="rel-card" href="audio-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезать аудио</span></a>
+      <a class="rel-card" href="video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезать видео</span></a>
+      <a class="rel-card" href="video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Извлечь звук из видео</span></a>
+      <a class="rel-card" href="screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запись экрана</span></a>
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Конструктор cron</span></a>
+    </div>
+    <p class="related-note">Раздел «Видео и аудио» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ytdlp.js?v=20261208"></script>
+</body>
+</html>

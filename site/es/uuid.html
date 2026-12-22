@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de UUID/GUID Online — v4, v1, NIL | Solvly</title>
+  <meta name="description" content="Generador de UUID y GUID online gratis. Versiones v4 (aleatorio), v1 (basado en tiempo), NIL UUID. Generación masiva. Sin registro.">
+  <meta name="keywords" content="generador de uuid online, generador de guid, uuid v4 generator, crear uuid gratis">
+  <link rel="canonical" href="https://solvly.xyz/es/uuid.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/uuid.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/uuid.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/uuid.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/uuid.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/uuid.html">
+  <meta property="og:title" content="Generador de UUID/GUID — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/uuid.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Generador de UUID y GUID online gratis. Versiones v4 (aleatorio), v1 (basado en tiempo), NIL UUID. Generación masiva. Sin registro.">
+  <meta property="og:url" content="https://solvly.xyz/es/uuid.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de UUID/GUID Online — v4, v1, NIL">
+  <meta name="twitter:description" content="Generador de UUID y GUID online gratis. Versiones v4 (aleatorio), v1 (basado en tiempo), NIL UUID. Generación masiva. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/uuid.html#app",
+      "name": "Generador de UUID / GUID",
+      "url": "https://solvly.xyz/es/uuid.html",
+      "description": "Generador de UUID y GUID online gratis. Versiones v4 (aleatorio), v1 (basado en tiempo), NIL UUID. Generación masiva. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generadores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Generador de UUID / GUID",
+          "item": "https://solvly.xyz/es/uuid.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/uuid.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencian UUID y GUID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son sinónimos. GUID (Globally Unique Identifier) es el término que usa Microsoft, UUID es el nombre estándar en la RFC 4122. El formato es idéntico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la probabilidad de que coincidan dos UUID v4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La probabilidad de colisión es tan pequeña que se puede considerar prácticamente nula — haría falta generar miles de millones de UUID por segundo durante cientos de años para tener un 50% de probabilidad de al menos una coincidencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es seguro usar UUID v4 para generar contraseñas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UUID v4 usa el generador de números aleatorios criptográficamente seguro del navegador (Web Crypto API), así que sirve para claves de API y tokens, pero para las contraseñas de usuario es mejor usar un generador de contraseñas específico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían los UUID generados a algún servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Los UUID se crean en tu navegador, en tu dispositivo, y no se transmiten a ningún sitio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Importan las mayúsculas y minúsculas en un UUID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según la RFC, los UUID se escriben en minúsculas y se comparan sin distinguir mayúsculas: f47a… y F47A… son el mismo identificador. Si comparas UUID como cadenas de texto, conviértelos antes al mismo formato."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Generador de UUID</span>
+    </nav>
+    <h1 class="tool-title">Generador de UUID / GUID</h1>
+    <p class="tool-desc">Genera identificadores únicos UUID v4, v1 y NIL. Un clic y tendrás un UUID listo en el portapapeles.</p>
+  </section>
+
+  <section class="converter">
+    <div class="uuid-wrap">
+
+      <!-- UUID PRINCIPAL -->
+      <div class="uuid-main">
+        <div class="uuid-display" id="uuid-display">
+          <span class="uuid-text" id="uuid-text"></span>
+          <div class="uuid-actions">
+            <button class="pwd-icon-btn" id="btn-copy" title="Copiar">⎘</button>
+            <button class="pwd-icon-btn" id="btn-refresh" title="Nuevo UUID">↻</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- VERSIÓN -->
+      <div class="img-setting-group">
+        <label class="img-setting-label">Versión</label>
+        <div class="img-format-tabs">
+          <button class="img-format-tab active" data-version="v4">v4 (aleatorio)</button>
+          <button class="img-format-tab" data-version="v1">v1 (basado en tiempo)</button>
+          <button class="img-format-tab" data-version="nil">NIL (nulo)</button>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-top:6px;" id="version-desc"></div>
+      </div>
+
+      <!-- FORMATO -->
+      <div class="img-setting-group">
+        <label class="img-setting-label">Formato de salida</label>
+        <div class="uuid-format-checks">
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-uppercase">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">MAYÚSCULAS</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-braces">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Entre llaves {}</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-no-dashes">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Sin guiones</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-quotes">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Entre comillas "..."</span>
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-generate" style="width:100%;">🔄 Generar nuevo</button>
+
+      <!-- GENERACIÓN MASIVA -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Varios UUID a la vez</span>
+        <div class="section-line"></div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <select id="bulk-count" class="select-wrap" style="padding:4px 10px;border:1.5px solid var(--border);border-radius:8px;font-family:Inter,sans-serif;font-size:13px;outline:none;">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+          <button class="btn-copy" id="btn-bulk-gen">Generar</button>
+          <button class="btn-copy" id="btn-bulk-copy">Copiar todos</button>
+        </div>
+      </div>
+      <div class="uuid-bulk-list" id="uuid-bulk-list"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es un UUID</h2>
+    <p>Un UUID (Universally Unique Identifier) es un identificador de 128 bits que se usa, con una probabilidad de coincidencia prácticamente nula, para marcar de forma única objetos en sistemas distribuidos: registros de bases de datos, sesiones, archivos, claves de API.</p>
+
+    <h3>Versiones de UUID</h3>
+    <ul>
+      <li><strong>UUID v4</strong> — se genera a partir de números aleatorios. La versión más común, la que se usa por defecto en la mayoría de los sistemas.</li>
+      <li><strong>UUID v1</strong> — se genera a partir de la hora actual y la dirección MAC del dispositivo (en el navegador se usa un valor aleatorio en lugar de la MAC).</li>
+      <li><strong>UUID NIL</strong> — un UUID especial formado enteramente por ceros (00000000-0000-0000-0000-000000000000), se usa como valor «vacío».</li>
+    </ul>
+
+    <!-- ENRICH-ES -->
+    <h3>Formato de un UUID</h3>
+    <p>Un UUID se escribe como 32 dígitos hexadecimales en cinco grupos de 8-4-4-4-12, 36 caracteres con los guiones, por ejemplo <code>f47ac10b-58cc-4372-a567-0e02b2c3d479</code>. En un UUID v4, el primer dígito del tercer grupo es siempre 4 (la versión) y el primero del cuarto grupo es 8, 9, a o b (la variante). Los 122 bits restantes son aleatorios.</p>
+
+    <h3>Dónde se usan los UUID</h3>
+    <ul>
+      <li><strong>Claves primarias en bases de datos</strong>, cuando se crean registros en varios servidores sin un contador común.</li>
+      <li><strong>Identificadores de petición en los registros (logs)</strong>, para seguir una cadena de llamadas entre servicios.</li>
+      <li><strong>Claves de idempotencia</strong> en APIs de pago y otras: repetir una petición con el mismo UUID no crea un duplicado.</li>
+      <li><strong>Nombres de archivos subidos</strong>, para que nunca colisionen y no revelen el nombre original.</li>
+      <li><strong>Enlaces y tokens de un solo uso</strong>: solo v4 de un generador criptográficamente seguro, y nunca como única capa de protección.</li>
+    </ul>
+
+    <h3>UUID como clave en una base de datos: qué vigilar</h3>
+    <p>Un v4 aleatorio cae en un punto arbitrario del índice, así que en tablas grandes el índice de la clave primaria se fragmenta y las inserciones se ralentizan. Por eso la RFC 9562 (2024, que sustituyó a la RFC 4122) añadió el UUID v7: sus primeros 48 bits son una marca de tiempo en milisegundos, de modo que los valores crecen con el tiempo. Guarda los UUID en el tipo nativo (<code>uuid</code> en PostgreSQL, <code>BINARY(16)</code> en MySQL) y no como texto de 36 caracteres: ocupa menos de la mitad.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencian UUID y GUID?</div>
+        <div class="faq-a">Son sinónimos. GUID (Globally Unique Identifier) es el término que usa Microsoft, UUID es el nombre estándar en la RFC 4122. El formato es idéntico.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuál es la probabilidad de que coincidan dos UUID v4?</div>
+        <div class="faq-a">La probabilidad de colisión es tan pequeña que se puede considerar prácticamente nula — haría falta generar miles de millones de UUID por segundo durante cientos de años para tener un 50% de probabilidad de al menos una coincidencia.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es seguro usar UUID v4 para generar contraseñas?</div>
+        <div class="faq-a">UUID v4 usa el generador de números aleatorios criptográficamente seguro del navegador (Web Crypto API), así que sirve para claves de API y tokens, pero para las contraseñas de usuario es mejor usar un generador de contraseñas específico.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían los UUID generados a algún servidor?</div>
+        <div class="faq-a">No. Los UUID se crean en tu navegador, en tu dispositivo, y no se transmiten a ningún sitio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Importan las mayúsculas y minúsculas en un UUID?</div>
+        <div class="faq-a">Según la RFC, los UUID se escriben en minúsculas y se comparan sin distinguir mayúsculas: f47a… y F47A… son el mismo identificador. Si comparas UUID como cadenas de texto, conviértelos antes al mismo formato.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">Generador de códigos QR</span></a>
+      <a class="rel-card" href="qr-scan.html"><span class="rel-icon">🔍</span><span class="rel-name">Escáner de códigos QR</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Generador de contraseñas</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Comprobar contraseña</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Tirar un dado</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum</span></a>
+    </div>
+    <p class="related-note">La sección «Generadores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/uuid.js?v=20261208"></script>
+</body>
+</html>

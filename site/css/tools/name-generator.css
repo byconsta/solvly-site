@@ -1,0 +1,30 @@
+/* ===== NAME GENERATOR ===== */
+.ng-wrap { display: flex; flex-direction: column; gap: 20px; }
+
+.ng-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.ng-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg, #fff);
+  color: var(--text, inherit);
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+.ng-select:focus { border-color: var(--accent); }
+
+.ng-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.ng-list { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.ng-name { font-size: 15px; }
+
+@media (max-width: 600px) {
+  .ng-row { grid-template-columns: 1fr; }
+}

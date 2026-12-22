@@ -1,0 +1,201 @@
+/* ===== РАЗМЕРЫ ОБУВИ ===== */
+/* Общее из tool-base.css (.converter, .vat-mode-tabs, .btn-action, .toast).
+   Здесь — специфика: ввод, результат-строка, таблица с подсветкой. */
+
+/* Ввод: система + значение */
+.shoe-input-box {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+.shoe-input-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.shoe-field { display: flex; flex-direction: column; gap: 8px; }
+
+.shoe-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.shoe-select {
+  appearance: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 34px 11px 14px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.shoe-select:focus { border-color: var(--accent); }
+
+.shoe-select-wrap { position: relative; }
+.shoe-select-wrap::after {
+  content: '▾';
+  position: absolute;
+  right: 12px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px; color: var(--muted);
+  pointer-events: none;
+}
+
+.shoe-val-input {
+  width: 130px;
+  padding: 11px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.shoe-val-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+/* Результат: крупная строка со всеми системами */
+.shoe-result {
+  display: none;
+  margin-bottom: 24px;
+}
+
+.shoe-result.show { display: block; }
+
+.shoe-result-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.shoe-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  text-align: center;
+  position: relative;
+}
+
+.shoe-card.accent {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.shoe-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.shoe-card-value {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--text);
+}
+
+.shoe-card.accent .shoe-card-value { color: var(--accent); }
+
+.shoe-card-unit { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 2px; }
+
+@media (max-width: 560px) {
+  .shoe-result-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Полная таблица */
+.shoe-table-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.shoe-table-scroll { overflow-x: auto; border-radius: var(--radius); border: 1.5px solid var(--border); }
+
+.shoe-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 380px;
+}
+
+.shoe-table th {
+  background: var(--surface);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 12px 14px;
+  text-align: center;
+  border-bottom: 1.5px solid var(--border);
+  position: sticky;
+  top: 0;
+}
+
+.shoe-table td {
+  padding: 11px 14px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.shoe-table tr:last-child td { border-bottom: none; }
+
+.shoe-table tbody tr:hover { background: var(--surface); }
+
+/* Подсвеченная строка — «ваш размер» */
+.shoe-table tr.is-match td {
+  background: var(--accent-light);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.shoe-table tr.is-match td:first-child::before {
+  content: '▸ ';
+  color: var(--accent);
+}
+
+/* Предупреждение о приблизительности */
+.shoe-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 18px;
+  margin: 20px 0 0;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: #92400E;
+  line-height: 1.55;
+}
+
+.shoe-note-icon { font-size: 16px; flex-shrink: 0; }

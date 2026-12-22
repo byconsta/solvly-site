@@ -1,0 +1,111 @@
+/* ===== ПОВОРОТ / ОТРАЖЕНИЕ ФОТО ===== */
+/* Общее из tool-base.css (.img-dropzone, .img-format-tab, .btn-action, .toast). */
+
+.rot-stage {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.rot-stage.show { display: flex; }
+
+/* Область предпросмотра */
+.rot-preview-wrap {
+  width: 100%;
+  min-height: 260px;
+  max-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  overflow: hidden;
+}
+
+.rot-canvas {
+  max-width: 100%;
+  max-height: 440px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease;
+}
+
+/* Панель управления */
+.rot-controls {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.rot-group { display: flex; flex-direction: column; gap: 10px; }
+
+.rot-group-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rot-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.rot-btn {
+  flex: 1 1 auto;
+  min-width: 90px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.rot-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-light); }
+.rot-btn:active { transform: scale(0.97); }
+
+/* Слайдер угла */
+.rot-angle-row { display: flex; align-items: center; gap: 14px; }
+
+.rot-slider {
+  flex: 1;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.rot-angle-val {
+  min-width: 62px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+/* Формат вывода */
+.rot-format-tabs { display: flex; gap: 6px; }
+
+/* Итоговые кнопки */
+.rot-actions { display: flex; gap: 8px; flex-wrap: wrap; width: 100%; }
+.rot-actions .btn-action { flex: 1 1 auto; }
+
+/* Инфо о размере */
+.rot-info {
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+.rot-info b { color: var(--text); }

@@ -1,0 +1,78 @@
+/* ===== IMG TO SVG ===== */
+.svg-settings-wrap {
+  max-width: 860px;
+  margin: 16px auto 0;
+  padding: 20px 24px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.svg-compare {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 16px;
+  align-items: center;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.svg-compare-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.svg-compare-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.svg-compare-box img,
+.svg-preview-box {
+  width: 100%;
+  max-height: 300px;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  background: repeating-conic-gradient(#e2e8f0 0% 25%, #fff 0% 50%) 0 0 / 16px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 8px;
+  object-fit: contain;
+}
+
+.svg-compare-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.svg-compare-arrow {
+  font-size: 28px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.svg-code-wrap {
+  max-width: 860px;
+  margin: 16px auto 0;
+  padding: 0 24px 48px;
+}
+
+.svg-code-header {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .svg-compare { grid-template-columns: 1fr; }
+  .svg-compare-arrow { transform: rotate(90deg); }
+}

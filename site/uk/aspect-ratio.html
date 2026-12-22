@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Калькулятор пропорцій онлайн — співвідношення сторін і розміри | Solvly</title>
+  <meta name="description" content="Розрахуйте співвідношення сторін і перерахуйте розміри зі збереженням пропорцій. Готові формати 16:9, 4:3, 1:1, 9:16 і розміри під соцмережі. Усе в браузері.">
+  <meta name="keywords" content="калькулятор пропорцій, співвідношення сторін, перерахувати розмір із пропорціями, aspect ratio калькулятор, 16 на 9 розрахунок, розміри зображення пропорції">
+  <link rel="canonical" href="https://solvly.xyz/uk/aspect-ratio.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/aspect-ratio.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/aspect-ratio.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/aspect-ratio.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/aspect-ratio.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/aspect-ratio.html">
+  <meta property="og:title" content="Калькулятор пропорцій — Solvly">
+  <meta property="og:description" content="Співвідношення сторін і перерахунок розмірів зі збереженням пропорцій. Пресети під відео й соцмережі.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/aspect-ratio.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/aspect-ratio.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор пропорцій онлайн — співвідношення сторін і розміри">
+  <meta name="twitter:description" content="Розрахуйте співвідношення сторін і перерахуйте розміри зі збереженням пропорцій. Готові формати 16:9, 4:3, 1:1, 9:16 і розміри під соцмережі. Усе в браузері.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/aspect-ratio.html#app",
+      "name": "Калькулятор пропорцій",
+      "url": "https://solvly.xyz/uk/aspect-ratio.html",
+      "description": "Розрахуйте співвідношення сторін і перерахуйте розміри зі збереженням пропорцій. Готові формати 16:9, 4:3, 1:1, 9:16 і розміри під соцмережі. Усе в браузері.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькулятор пропорцій",
+          "item": "https://solvly.xyz/uk/aspect-ratio.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/aspect-ratio.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Як дізнатися пропорцію свого зображення?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Перемкніться в режим «Дізнатися пропорцію» й введіть ширину та висоту. Інструмент скоротить їх до простого вигляду — наприклад, 1920×1080 перетвориться на 16:9 — і підкаже, якщо це відомий стандартний формат."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому виходить дивна пропорція на кшталт 683:384?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так буває, коли розміри не скорочуються до гарних чисел — зазвичай після округлення під час попереднього ресайзу. Поруч із результатом інструмент показує найближчий стандартний формат, якщо він близький."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що робити, якщо потрібен інший формат, а картинка не підходить?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Просте масштабування тут не допоможе — зміниться сама пропорція й з’являться спотворення. Потрібно або обрізати зайве, або додати поля. Для обрізання під потрібний формат скористайтеся інструментом Обрізання зображення."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Дані передаються на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Це чиста арифметика: усе рахується прямо в браузері, жодні дані нікуди не надсилаються."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Калькулятор пропорцій</span></nav>
+    <h1 class="tool-title">Калькулятор пропорцій</h1>
+    <p class="tool-desc">Дізнайтеся співвідношення сторін і перерахуйте розміри без спотворень: змінюєте одну сторону — друга рахується сама. Усе рахується в браузері.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- РЕЖИМ -->
+    <div class="vat-mode-tabs" id="mode-tabs">
+      <button class="vat-mode-tab active" data-mode="resize">Перерахувати розмір</button>
+      <button class="vat-mode-tab" data-mode="ratio">Дізнатися пропорцію</button>
+    </div>
+
+    <!-- ПРЕВЬЮ ПРОПОРЦИИ -->
+    <div class="ar-preview-wrap">
+      <div class="ar-preview" id="ar-preview">
+        <div class="ar-box" id="ar-box">
+          <span class="ar-box-label" id="ar-box-label">16:9</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ИСХОДНЫЙ РАЗМЕР -->
+    <div class="ar-group">
+      <span class="textarea-label" id="src-label">Вихідний розмір</span>
+      <div class="ar-size-row">
+        <div class="ar-field">
+          <label class="ar-label" for="w1">Ширина</label>
+          <input type="number" id="w1" class="ar-input" value="1920" min="0" step="any">
+        </div>
+        <span class="ar-x">×</span>
+        <div class="ar-field">
+          <label class="ar-label" for="h1">Висота</label>
+          <input type="number" id="h1" class="ar-input" value="1080" min="0" step="any">
+        </div>
+        <button class="ar-swap" id="btn-swap" title="Поміняти місцями">⇄</button>
+      </div>
+    </div>
+
+    <!-- НОВЫЙ РАЗМЕР (режим resize) -->
+    <div class="ar-group" id="target-group">
+      <span class="textarea-label">Новий розмір</span>
+      <div class="ar-hint-inline">Заповніть одне поле — друге порахується автоматично</div>
+      <div class="ar-size-row">
+        <div class="ar-field">
+          <label class="ar-label" for="w2">Ширина</label>
+          <input type="number" id="w2" class="ar-input ar-input--accent" placeholder="—" min="0" step="any">
+        </div>
+        <span class="ar-x">×</span>
+        <div class="ar-field">
+          <label class="ar-label" for="h2">Висота</label>
+          <input type="number" id="h2" class="ar-input ar-input--accent" placeholder="—" min="0" step="any">
+        </div>
+        <button class="ar-swap" id="btn-clear" title="Очистити">✕</button>
+      </div>
+      <label class="pwd-check ar-check"><input type="checkbox" id="round-int" checked> <span class="pwd-check-box"></span> <span class="pwd-check-label">Округлювати до цілих пікселів</span></label>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ ПРОПОРЦИИ -->
+    <div class="ar-result" id="ratio-result">
+      <div class="ar-res-cards">
+        <div class="ar-res-card accent">
+          <div class="ar-res-val" id="res-ratio">16:9</div>
+          <div class="ar-res-label">Співвідношення сторін</div>
+        </div>
+        <div class="ar-res-card">
+          <div class="ar-res-val" id="res-decimal">1.778</div>
+          <div class="ar-res-label">Числом (Ш ÷ В)</div>
+        </div>
+        <div class="ar-res-card">
+          <div class="ar-res-val" id="res-mp">2.07 Мп</div>
+          <div class="ar-res-label">Пікселів усього</div>
+        </div>
+      </div>
+      <div class="ar-known" id="ar-known"></div>
+    </div>
+
+    <!-- ПРЕСЕТЫ -->
+    <div class="ar-presets-wrap">
+      <div class="ar-presets-head"><span class="textarea-label">Готові формати</span></div>
+
+      <div class="ar-preset-group"><span class="ar-preset-title">Співвідношення</span> <div class="ar-presets" id="presets-ratio"> <button class="format-copy" data-ratio="16:9">16:9</button> <button class="format-copy" data-ratio="4:3">4:3</button> <button class="format-copy" data-ratio="1:1">1:1</button> <button class="format-copy" data-ratio="9:16">9:16</button> <button class="format-copy" data-ratio="3:2">3:2</button> <button class="format-copy" data-ratio="21:9">21:9</button> <button class="format-copy" data-ratio="4:5">4:5</button> <button class="format-copy" data-ratio="2:3">2:3</button> </div></div>
+
+      <div class="ar-preset-group"><span class="ar-preset-title">Відео та екрани</span> <div class="ar-presets"> <button class="format-copy" data-size="3840x2160">4K UHD · 3840×2160</button> <button class="format-copy" data-size="2560x1440">2K · 2560×1440</button> <button class="format-copy" data-size="1920x1080">Full HD · 1920×1080</button> <button class="format-copy" data-size="1280x720">HD · 1280×720</button> </div></div>
+
+      <div class="ar-preset-group">
+        <span class="ar-preset-title">Соцмережі</span>
+        <div class="ar-presets">
+          <button class="format-copy" data-size="1080x1080">Пост-квадрат · 1080×1080</button>
+          <button class="format-copy" data-size="1080x1350">Пост вертикальний · 1080×1350</button>
+          <button class="format-copy" data-size="1080x1920">Сторіс · 1080×1920</button>
+          <button class="format-copy" data-size="1200x630">Превʼю посилання · 1200×630</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке співвідношення сторін</h2>
+    <p>Співвідношення сторін показує, як ширина відноситься до висоти. Запис 16:9 означає, що на кожні 16 одиниць ширини припадає 9 одиниць висоти — і неважливо, йдеться про кадр 1920×1080 чи про мініатюру 320×180: пропорція в них одна. Якщо змінювати розмір з іншою пропорцією, картинка або розтягнеться, або обріжеться.</p>
+
+    <h3>Як перерахувати розмір без спотворень</h3>
+    <p>Правило просте: обидві сторони потрібно помножити на те саме число. Якщо вихідник 1920×1080 і потрібна ширина 1280, коефіцієнт дорівнює 1280 ÷ 1920 = 0.667 — отже висота стане 1080 × 0.667 = 720. Інструмент робить цей розрахунок сам: ви вводите одну сторону нового розміру, друга з’являється автоматично.</p>
+
+    <h3>Де які пропорції використовуються</h3>
+    <ul>
+      <li><strong>16:9</strong> — стандарт відео та більшості екранів. YouTube, телевізори, монітори.</li>
+      <li><strong>9:16</strong> — вертикальне відео: сторіс, шортси, ролики в стрічці телефона.</li>
+      <li><strong>1:1</strong> — квадрат: аватарки, пости, товарні картки.</li>
+      <li><strong>4:5</strong> — вертикальний пост: займає більше екрана в стрічці, ніж квадрат.</li>
+      <li><strong>4:3</strong> — старий формат екранів і багатьох фотокамер.</li>
+      <li><strong>3:2</strong> — класична фотографія, спадщина плівкового кадру 36×24 мм.</li>
+      <li><strong>21:9</strong> — широкий кінематографічний кадр і надширокі монітори.</li>
+    </ul>
+
+    <h3>Чому варто округлювати до цілих</h3>
+    <p>Піксель неподільний: розміру 1279.5 не існує. Під час перерахунку майже завжди виходять дробові значення, тому результат округлюється — через це підсумкова пропорція може відрізнятися від вихідної на соті частки. На око це непомітно, але якщо важлива точність до пікселя, добирайте розміри, що діляться націло: наприклад, для 16:9 зручні значення, кратні 16 за шириною.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як дізнатися пропорцію свого зображення?</div>
+        <div class="faq-a">Перемкніться в режим «Дізнатися пропорцію» й введіть ширину та висоту. Інструмент скоротить їх до простого вигляду — наприклад, 1920×1080 перетвориться на 16:9 — і підкаже, якщо це відомий стандартний формат.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому виходить дивна пропорція на кшталт 683:384?</div>
+        <div class="faq-a">Так буває, коли розміри не скорочуються до гарних чисел — зазвичай після округлення під час попереднього ресайзу. Поруч із результатом інструмент показує найближчий стандартний формат, якщо він близький.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що робити, якщо потрібен інший формат, а картинка не підходить?</div>
+        <div class="faq-a">Просте масштабування тут не допоможе — зміниться сама пропорція й з’являться спотворення. Потрібно або обрізати зайве, або додати поля. Для обрізання під потрібний формат скористайтеся інструментом <a href="/uk/img-crop.html">Обрізання зображення</a>.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Дані передаються на сервер?</div>
+        <div class="faq-a">Ні. Це чиста арифметика: усе рахується прямо в браузері, жодні дані нікуди не надсилаються.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/vat.html"><span class="rel-icon">🧾</span><span class="rel-name">Калькулятор ПДВ</span></a> <a class="rel-card" href="/uk/number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Число прописом</span></a> <a class="rel-card" href="/uk/calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Калькулятор</span></a> <a class="rel-card" href="/uk/bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">Калькулятор ІМТ</span></a> <a class="rel-card" href="/uk/loan.html"><span class="rel-icon">💳</span><span class="rel-name">Кредитний калькулятор</span></a> <a class="rel-card" href="/uk/date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Різниця дат і вік</span></a></div>
+    <p class="related-note">Розділ «Числа» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/aspect-ratio.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Різниця між датами та калькулятор віку онлайн | Solvly</title>
+  <meta name="description" content="Порахуйте, скільки днів між датами, дізнайтеся точний вік або додайте дні до дати. Враховує високосні роки. Безкоштовно, в браузері.">
+  <meta name="keywords" content="різниця між датами, калькулятор віку, скільки днів між датами, додати дні до дати, порахувати дні">
+  <link rel="canonical" href="https://solvly.xyz/uk/date-diff.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/date-diff.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/date-diff.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/date-diff.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/date-diff.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/date-diff.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/date-diff.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Різниця між датами та калькулятор віку онлайн">
+  <meta property="og:description" content="Порахуйте, скільки днів між датами, дізнайтеся точний вік або додайте дні до дати. Враховує високосні роки. Безкоштовно, в браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/date-diff.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Різниця між датами та калькулятор віку онлайн">
+  <meta name="twitter:description" content="Порахуйте, скільки днів між датами, дізнайтеся точний вік або додайте дні до дати. Враховує високосні роки. Безкоштовно, в браузері.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/date-diff.html#app",
+      "name": "Різниця дат і калькулятор віку",
+      "url": "https://solvly.xyz/uk/date-diff.html",
+      "description": "Порахуйте, скільки днів між датами, дізнайтеся точний вік або додайте дні до дати. Враховує високосні роки. Безкоштовно, в браузері.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Різниця дат і калькулятор віку",
+          "item": "https://solvly.xyz/uk/date-diff.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/date-diff.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Що означає «враховувати останній день»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Без галочки рахується різниця між датами: з 1 по 3 січня — 2 дні. З галочкою останній день теж враховується: вийде 3 дні. Другий варіант потрібен, наприклад, під час підрахунку днів відпустки чи оренди."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи враховуються високосні роки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Розрахунок ведеться за календарем, тому 29 лютого у високосні роки враховується автоматично."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи враховуються святкові дні?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Режим робочих днів виключає лише суботи й неділі. Державні свята не враховуються, оскільки вони відрізняються за країнами та змінюються щороку; в Україні до того ж можливі перенесення робочих днів і особливий порядок у воєнний стан."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Як порахувати, скільки днів до певної дати?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Вкажіть у початковій даті сьогоднішній день, у кінцевій — потрібну дату. Якщо важливо рахувати й сам останній день (наприклад, дні відпустки), увімкніть «Враховувати останній день»."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Різниця дат</span></nav>
+    <h1 class="tool-title">Різниця дат і калькулятор віку</h1>
+    <p class="tool-desc">Порахуйте, скільки часу минуло між датами, дізнайтеся точний вік або додайте дні до дати.</p>
+  </section>
+
+  <section class="converter">
+    <div class="dd-wrap">
+
+      <!-- Режимы -->
+      <div class="vat-mode-tabs">
+        <button class="vat-mode-tab active" data-mode="diff">Різниця дат</button>
+        <button class="vat-mode-tab" data-mode="age">Вік</button>
+        <button class="vat-mode-tab" data-mode="add">Додати / відняти</button>
+      </div>
+
+      <!-- РЕЖИМ: РАЗНИЦА -->
+      <div class="dd-panel active" id="panel-diff">
+        <div class="dd-fields">
+          <div class="dd-field">
+            <label class="dd-label">Початкова дата</label>
+            <input type="date" id="diff-from" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Кінцева дата</label>
+            <input type="date" id="diff-to" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+        </div>
+        <label class="pwd-check dd-check"><input type="checkbox" id="diff-inclusive"> <span class="pwd-check-box"></span> <span class="pwd-check-label">Враховувати останній день</span></label>
+        <div class="dd-result" id="diff-result"></div>
+      </div>
+
+      <!-- РЕЖИМ: ВОЗРАСТ -->
+      <div class="dd-panel" id="panel-age">
+        <div class="dd-fields">
+          <div class="dd-field">
+            <label class="dd-label">Дата народження</label>
+            <input type="date" id="age-birth" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">На дату</label>
+            <input type="date" id="age-on" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+        </div>
+        <div class="dd-result" id="age-result"></div>
+      </div>
+
+      <!-- РЕЖИМ: ПРИБАВИТЬ -->
+      <div class="dd-panel" id="panel-add">
+        <div class="dd-fields">
+          <div class="dd-field">
+            <label class="dd-label">Вихідна дата</label>
+            <input type="date" id="add-date" class="dd-input" min="1900-01-01" max="2200-12-31">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Операція</label>
+            <select id="add-op" class="dd-input">
+              <option value="1">Додати</option>
+              <option value="-1">Відняти</option>
+            </select>
+          </div>
+        </div>
+        <div class="dd-add-units">
+          <div class="dd-field">
+            <label class="dd-label">Років</label>
+            <input type="number" id="add-years" class="dd-input" value="0" min="0" max="200">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Місяців</label>
+            <input type="number" id="add-months" class="dd-input" value="0" min="0" max="2400">
+          </div>
+          <div class="dd-field">
+            <label class="dd-label">Днів</label>
+            <input type="number" id="add-days" class="dd-input" value="0" min="0" max="73000">
+          </div>
+        </div>
+        <label class="pwd-check dd-check"><input type="checkbox" id="add-workdays"> <span class="pwd-check-box"></span> <span class="pwd-check-label">Рахувати лише робочі дні (пн–пт)</span></label>
+        <div class="dd-result" id="add-result"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Як рахується різниця дат</h2>
+    <p>Інструмент обчислює точну кількість днів між двома датами з урахуванням високосних років. Додатково показує різницю в тижнях, місяцях і роках, а також кількість робочих днів.</p>
+
+    <h3>Що вміє калькулятор</h3>
+    <ul>
+      <li><strong>Різниця дат</strong> — скільки днів, тижнів, місяців і років між двома датами</li>
+      <li><strong>Вік</strong> — точний вік у роках, місяцях і днях на будь-яку дату</li>
+      <li><strong>Додати / відняти</strong> — обчислити дату через N днів, місяців чи років</li>
+      <li><strong>Робочі дні</strong> — підрахунок без урахування вихідних</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Приклади розрахунку</h3>
+    <ul>
+      <li>З 1 січня по 1 березня 2026 року — 59 днів, а у високосному 2024-му — 60.</li>
+      <li>З 1 січня 2024 по 1 січня 2025 — 366 днів (високосний рік).</li>
+      <li>Календарний тиждень — завжди 7 днів, тому 100 днів — це 14 тижнів і 2 дні.</li>
+    </ul>
+
+    <h3>Як рахується вік</h3>
+    <p>Вік у роках дорівнює кількості повних років: якщо день народження цього року ще не настав, від різниці років віднімають одиницю. Тим, хто народився 29 лютого, у невисокосні роки день народження зазвичай відзначають 28 лютого або 1 березня — яка з дат прийнята, залежить від правил конкретної організації.</p>
+
+    <h3>Місяці й кінець місяця</h3>
+    <p>Якщо до 29, 30 або 31 числа додати місяці, а в підсумковому місяці такого числа немає, калькулятор бере останній день цього місяця: 31 січня + 1 місяць = 28 лютого (у високосний рік — 29 лютого). Так само працює додавання років до 29 лютого.</p>
+
+    <h3>Для яких завдань стане в пригоді</h3>
+    <ul>
+      <li>Скільки днів лишилося до відпустки, дедлайну чи Нового року.</li>
+      <li>Строк оренди, підписки, гарантії (наприклад, дата через 12 місяців після купівлі).</li>
+      <li>Стаж роботи та вік на потрібну дату.</li>
+    </ul>
+    <p>Для строків за договором чи законом дивіться, як їх рахує сам документ: календарними чи робочими днями, чи включаючи свята й останній день.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що означає «враховувати останній день»?</div>
+        <div class="faq-a">Без галочки рахується різниця між датами: з 1 по 3 січня — 2 дні. З галочкою останній день теж враховується: вийде 3 дні. Другий варіант потрібен, наприклад, під час підрахунку днів відпустки чи оренди.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи враховуються високосні роки?</div>
+        <div class="faq-a">Так. Розрахунок ведеться за календарем, тому 29 лютого у високосні роки враховується автоматично.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи враховуються святкові дні?</div>
+        <div class="faq-a">Ні. Режим робочих днів виключає лише суботи й неділі. Державні свята не враховуються, оскільки вони відрізняються за країнами та змінюються щороку; в Україні до того ж можливі перенесення робочих днів і особливий порядок у воєнний стан.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як порахувати, скільки днів до певної дати?</div>
+        <div class="faq-a">Вкажіть у початковій даті сьогоднішній день, у кінцевій — потрібну дату. Якщо важливо рахувати й сам останній день (наприклад, дні відпустки), увімкніть «Враховувати останній день».</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Календар і світовий час</span></a> <a class="rel-card" href="/uk/units.html"><span class="rel-icon">📏</span><span class="rel-name">Конвертер одиниць виміру</span></a> <a class="rel-card" href="/uk/alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Алко-конвертер</span></a> <a class="rel-card" href="/uk/shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Розміри взуття</span></a> <a class="rel-card" href="/uk/clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Розміри одягу</span></a> <a class="rel-card" href="/uk/bra-size.html"><span class="rel-icon">👙</span><span class="rel-name">Розмір бюстгальтера</span></a></div>
+    <p class="related-note">Розділ «Числа» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/date-diff.js?v=20261208"></script>
+</body>
+</html>

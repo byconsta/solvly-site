@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Стиснення зображень онлайн — зменшити розмір фото | Solvly</title>
+  <meta name="description" content="Безкоштовне онлайн-стиснення зображень. Зменште розмір JPG, PNG, WebP без втрати якості прямо в браузері. Без реєстрації, файли не завантажуються на сервер.">
+  <meta name="keywords" content="стиснення зображень онлайн, зменшити розмір фото, стиснути jpg онлайн, оптимізація зображень, compress image online">
+  <link rel="canonical" href="https://solvly.xyz/uk/img-compress.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-compress.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-compress.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-compress.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-compress.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-compress.html">
+  <meta property="og:title" content="Стиснення зображень онлайн — Solvly">
+  <meta property="og:description" content="Стисніть JPG, PNG, WebP прямо в браузері. Порівняння до/після, налаштування якості, пакетна обробка.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/img-compress.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-compress.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Стиснення зображень онлайн — зменшити розмір фото">
+  <meta name="twitter:description" content="Безкоштовне онлайн-стиснення зображень. Зменште розмір JPG, PNG, WebP без втрати якості прямо в браузері. Без реєстрації, файли не завантажуються на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/img-compress.html#app",
+      "name": "Стиснення зображень",
+      "url": "https://solvly.xyz/uk/img-compress.html",
+      "description": "Безкоштовне онлайн-стиснення зображень. Зменште розмір JPG, PNG, WebP без втрати якості прямо в браузері. Без реєстрації, файли не завантажуються на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Зображення",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Стиснення зображень",
+          "item": "https://solvly.xyz/uk/img-compress.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/img-compress.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи завантажуються файли на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Усе стиснення відбувається через Canvas API прямо в браузері. Ваші фотографії не залишають пристрій."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому PNG стискається гірше за JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG використовує стиснення без втрат — кожен піксель зберігається точно, тому алгоритм не може агресивно зменшувати файл. JPG жертвує незначними деталями заради набагато меншого розміру."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна стиснути вже стиснутий JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Технічно так, але кожне наступне стиснення з втратами погіршує якість. Якщо файл уже стиснуто з якістю 80%, повторне стиснення до 80% дасть артефакти. Краще працювати з оригіналом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Яку якість обрати для сайту?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для фотографій зазвичай вистачає 75–85%: різницю на око майже не видно, а вага помітно менша, ніж за якості 95–100%. Перевірте результат у вікні порівняння до і після."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Стиснення зображень</span></nav>
+    <h1 class="tool-title">Стиснення зображень</h1>
+    <p class="tool-desc">Завантажте фотографії — вони стиснуться прямо в браузері. Порівняйте результат до і після, налаштуйте якість під себе.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🗜️</div>
+      <div class="img-dropzone-title">Перетягніть зображення сюди</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · до 20 МБ кожне</div>
+      <button class="btn-action" style="pointer-events:none;">Вибрати файли</button>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Якість: <strong id="quality-val">82</strong>%</label>
+          <input type="range" id="quality-range" min="10" max="100" value="82" step="1" class="img-range">
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label">Пресети</label>
+          <div style="display:flex;gap:6px;">
+            <button class="img-format-tab" data-q="60">Максимум</button>
+            <button class="img-format-tab active" data-q="82">Баланс</button>
+            <button class="img-format-tab" data-q="95">Якість</button>
+          </div>
+        </div>
+      </div>
+      <button class="btn-action" id="btn-compress-all">⚡ Стиснути всі</button>
+    </div>
+
+    <!-- FILES -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title">Файли</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Очистити все</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Навіщо стискати зображення</h2>
+    <p>Важкі зображення — одна з головних причин повільного завантаження сайтів. Пошукові системи враховують швидкість завантаження під час ранжування, а користувачі йдуть, якщо сторінка не відкривається за 3 секунди. Правильно стиснуті зображення зменшують вагу на 40–80 % за практично непомітної втрати якості.</p>
+
+    <h3>Яку якість обрати</h3>
+    <ul>
+      <li><strong>Максимум (~60%)</strong> — агресивне стиснення. Файл зменшується на 70–80%. Підходить для прев’ю та мініатюр.</li>
+      <li><strong>Баланс (~82%)</strong> — оптимально для більшості завдань. Економія 50–65%, якість практично невідрізнювана від оригіналу.</li>
+      <li><strong>Якість (~95%)</strong> — мінімальна втрата. Підходить для портфоліо й друкованих матеріалів.</li>
+    </ul>
+
+    <h3>Поради з оптимізації</h3>
+    <ul>
+      <li>Для сайтів використовуйте WebP — він на 25–35% легший за JPG за тієї ж якості</li>
+      <li>Стискайте до завантаження на хостинг — це швидше, ніж обробка на сервері</li>
+      <li>PNG із прозорістю стиснути складніше — розгляньте переведення у WebP</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Спершу розмір у пікселях, потім якість</h3>
+    <p>Вага файлу найбільше залежить від кількості пікселів. Фото з телефона 4000×3000 для сайту майже завжди надмірне: спершу зменште його до потрібної ширини в інструменті «<a href="/uk/img-resize.html">Зміна розміру фото</a>», а потім стисніть. Так файл стане в рази меншим, ніж за самого лише зниження якості.</p>
+
+    <h3>Який формат обрати</h3>
+    <ul>
+      <li><strong>JPG</strong> — фотографії.</li>
+      <li><strong>WebP</strong> — для сайтів: важить менше за JPG і підтримується всіма сучасними браузерами.</li>
+      <li><strong>PNG</strong> — скриншоти, логотипи й малюнки з чіткими краями та прозорістю. Фотографії в PNG зазвичай виходять у рази важчими, ніж у JPG.</li>
+    </ul>
+
+    <h3>Орієнтири за вагою для сайту</h3>
+    <p>Універсального ліміту немає, але як відправна точка підійдуть такі значення: велике фонове зображення — до 200–300 КБ, картинки в тексті статті — до 100–150 КБ, прев’ю й мініатюри — до 30–50 КБ. Потрібен точний розмір файлу, наприклад «не більше 200 КБ» для форми на сайті? Скористайтеся «<a href="/uk/compress-to-size.html">Стиснути фото до розміру</a>».</p>
+
+    <h3>Метадані під час пересохранення</h3>
+    <p>Під час пересохранення через Canvas метадані EXIF (геолокація, модель камери) зазвичай не зберігаються. Якщо потрібно переглянути або видалити їх, не змінюючи картинку, є «<a href="/uk/exif.html">EXIF: перегляд і видалення</a>».</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажуються файли на сервер?</div>
+        <div class="faq-a">Ні. Усе стиснення відбувається через Canvas API прямо в браузері. Ваші фотографії не залишають пристрій.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому PNG стискається гірше за JPG?</div>
+        <div class="faq-a">PNG використовує стиснення без втрат — кожен піксель зберігається точно, тому алгоритм не може агресивно зменшувати файл. JPG жертвує незначними деталями заради набагато меншого розміру.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна стиснути вже стиснутий JPG?</div>
+        <div class="faq-a">Технічно так, але кожне наступне стиснення з втратами погіршує якість. Якщо файл уже стиснуто з якістю 80%, повторне стиснення до 80% дасть артефакти. Краще працювати з оригіналом.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Яку якість обрати для сайту?</div>
+        <div class="faq-a">Для фотографій зазвичай вистачає 75–85%: різницю на око майже не видно, а вага помітно менша, ніж за якості 95–100%. Перевірте результат у вікні порівняння до і після.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Стиснути фото до розміру</span></a> <a class="rel-card" href="/uk/img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Водяний знак на фото</span></a> <a class="rel-card" href="/uk/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Зміна розміру фото</span></a> <a class="rel-card" href="/uk/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрізання зображення (crop)</span></a> <a class="rel-card" href="/uk/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Позначки на фото</span></a> <a class="rel-card" href="/uk/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Повернути фото</span></a></div>
+    <p class="related-note">Розділ «Зображення» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/browser-image-compression@2.0.2/dist/browser-image-compression.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-compress.js?v=20261208"></script>
+</body>
+</html>

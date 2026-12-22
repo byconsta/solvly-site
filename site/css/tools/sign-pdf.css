@@ -1,0 +1,236 @@
+/* ===== ПОДПИСАТЬ PDF ===== */
+/* Общее из tool-base.css: .img-dropzone, .btn-action, .btn-action-outline, .pwd-check, .toast */
+
+.sg-stage { display: none; }
+.sg-stage.show { display: block; }
+
+.sg-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  align-items: start;
+}
+
+/* --- страница документа --- */
+.sg-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.sg-navbtn {
+  padding: 8px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.sg-navbtn:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
+.sg-navbtn:disabled { opacity: 0.4; cursor: default; }
+.sg-pageinfo { font-size: 13px; font-weight: 600; color: var(--muted); }
+
+.sg-page {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: auto;
+}
+#sg-canvas {
+  display: block;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(15, 23, 42, 0.14);
+  border-radius: 4px;
+}
+/* слой с объектами лежит ровно поверх холста страницы */
+.sg-layer {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.sg-item {
+  position: absolute;
+  pointer-events: auto;
+  cursor: move;
+  border: 1.5px dashed transparent;
+  border-radius: 4px;
+  touch-action: none;      /* иначе перетаскивание пальцем скроллит страницу */
+}
+.sg-item:hover,
+.sg-item.is-active { border-color: var(--accent); background: rgba(37, 99, 235, 0.06); }
+.sg-item img { width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; }
+.sg-item--text span {
+  display: block;
+  white-space: nowrap;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  color: #0F172A;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.sg-del {
+  position: absolute;
+  top: -11px;
+  right: -11px;
+  width: 22px;
+  height: 22px;
+  font-size: 11px;
+  line-height: 1;
+  color: #fff;
+  background: #DC2626;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.sg-item:hover .sg-del,
+.sg-item.is-active .sg-del { opacity: 1; }
+
+.sg-resize {
+  position: absolute;
+  right: -7px;
+  bottom: -7px;
+  width: 14px;
+  height: 14px;
+  background: var(--accent);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  cursor: nwse-resize;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.sg-item:hover .sg-resize,
+.sg-item.is-active .sg-resize { opacity: 1; }
+
+.sg-hint {
+  display: none;
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.sg-hint.show { display: block; }
+
+/* --- правая колонка --- */
+.sg-block {
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+.sg-block-t {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.sg-pad {
+  width: 100%;
+  height: 130px;
+  background: #fff;
+  border: 1.5px dashed var(--border);
+  border-radius: 10px;
+  cursor: crosshair;
+  touch-action: none;
+  display: block;
+}
+
+.sg-row { display: flex; gap: 7px; margin-top: 9px; }
+.sg-btn {
+  flex: 1;
+  padding: 9px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.sg-btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+.sg-btn-main { color: #fff; background: var(--accent); border-color: var(--accent); }
+.sg-btn-main:hover { background: #1D4ED8; color: #fff; }
+
+.sg-upload {
+  display: block;
+  padding: 11px;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1.5px dashed #BFDBFE;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.sg-upload input { display: none; }
+.sg-check { margin-top: 10px; }
+
+.sg-textinput {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.sg-textinput:focus { border-color: var(--accent); }
+
+/* сохранённые подписи */
+.sg-siglist:not(:empty) { margin-bottom: 12px; display: flex; flex-direction: column; gap: 7px; }
+.sg-sig {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+}
+.sg-sig img { height: 32px; max-width: 130px; object-fit: contain; }
+.sg-sig button {
+  margin-left: auto;
+  padding: 6px 11px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  background: transparent;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.sg-sig button:hover { border-color: var(--accent); background: var(--accent-light); }
+
+.sg-save { width: 100%; }
+.sg-newbtn { width: 100%; margin-top: 8px; padding: 10px; font-size: 13px; }
+
+/* --- мобильные --- */
+@media (max-width: 860px) {
+  .sg-grid { grid-template-columns: 1fr; }
+  .sg-right { order: -1; }
+  .sg-pad { height: 110px; }
+}

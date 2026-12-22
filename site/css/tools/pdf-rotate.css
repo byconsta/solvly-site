@@ -1,0 +1,179 @@
+/* ===== PDF ROTATE ===== */
+
+/* Уведомление */
+.pr-notice {
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #B45309;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+  padding: 12px 16px;
+}
+
+/* Загрузка миниатюр */
+.pr-loading {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.pr-loading-bar {
+  height: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.pr-loading-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 20px;
+  transition: width 0.2s ease;
+}
+.pr-loading-text {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Панель */
+.pr-panel {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.pr-file {
+  font-size: 13px;
+  color: var(--muted);
+  word-break: break-all;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.pr-file strong { color: var(--text); }
+
+/* Массовые действия */
+.pr-bulk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.pr-bulk-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+/* Сетка страниц */
+.pr-pages {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -7px 32px;
+}
+
+.pr-page {
+  flex: 0 0 auto;
+  width: 168px;
+  margin: 7px;
+  box-sizing: border-box;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: border-color 0.15s, background 0.15s;
+}
+.pr-page--changed {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+/* Контейнер миниатюры — фиксированная рамка, поворот происходит ВНУТРИ неё */
+.pr-thumb-box {
+  width: 140px;
+  height: 180px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.pr-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease;
+}
+
+.pr-thumb canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.pr-page-num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+.pr-page--changed .pr-page-num { color: var(--accent); }
+
+.pr-page-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.pr-rot-btn {
+  width: 44px;
+  height: 34px;
+  font-size: 16px;
+  color: var(--muted);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.pr-rot-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-light);
+}
+
+/* Действия */
+.pr-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.pr-actions .btn-action,
+.pr-actions .btn-action-outline {
+  justify-content: center;
+  line-height: 1;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+
+@media (max-width: 600px) {
+  .pr-page { width: 148px; }
+  .pr-thumb-box { width: 120px; height: 155px; }
+  .pr-rot-btn { width: 40px; height: 32px; }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Архіватор онлайн — створити та розпакувати ZIP і 7z у браузері | Solvly</title>
+  <meta name="description" content="Безкоштовний онлайн-архіватор. Створюйте та розпаковуйте ZIP і 7z прямо в браузері, з паролем і шифруванням AES-256, без встановлення WinRAR чи 7-Zip. Файли не йдуть на сервер.">
+  <meta name="keywords" content="архіватор онлайн, створити zip, створити 7z, розпакувати 7z, 7z з паролем онлайн, розпакувати zip, архів онлайн, стиснути файли в браузері, winrar онлайн">
+  <link rel="canonical" href="https://solvly.xyz/uk/archiver.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/archiver.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/archiver.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/archiver.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/archiver.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/archiver.html">
+  <meta property="og:title" content="Архіватор онлайн — ZIP у браузері — Solvly">
+  <meta property="og:description" content="Створюйте та розпаковуйте ZIP-архіви прямо в браузері. Безкоштовно, без встановлення програм.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/archiver.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-convert.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/archiver.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Архіватор онлайн — створити та розпакувати ZIP і 7z у браузері">
+  <meta name="twitter:description" content="Безкоштовний онлайн-архіватор. Створюйте та розпаковуйте ZIP і 7z прямо в браузері, з паролем і шифруванням AES-256, без встановлення WinRAR чи 7-Zip. Файли не йдуть на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/archiver.html#app",
+      "name": "Архіватор",
+      "url": "https://solvly.xyz/uk/archiver.html",
+      "description": "Безкоштовний онлайн-архіватор. Створюйте та розпаковуйте ZIP і 7z прямо в браузері, з паролем і шифруванням AES-256, без встановлення WinRAR чи 7-Zip. Файли не йдуть на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Розробникам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Архіватор",
+          "item": "https://solvly.xyz/uk/archiver.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/archiver.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи завантажуються файли на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Архівація та розпакування повністю відбуваються в браузері. Ваші файли не залишають пристрій і нікуди не передаються."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна створити RAR-архів?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Формат RAR закритий — створювати .rar уміє лише платна програма WinRAR, сторонні інструменти (зокрема браузерні) не мають на це права. Для універсального стиснення використовуйте ZIP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи є обмеження за розміром?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Жорсткого ліміту немає, але все залежить від оперативної пам’яті пристрою — архів цілком збирається в пам’яті браузера. Для великих наборів файлів використовуйте комп’ютер, а не телефон."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи зберігаються теки всередині архіву?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Під час створення ZIP файли складаються в корінь архіву. Під час розпакування структура тек з архіву зберігається в іменах файлів, і ви бачите повний шлях кожного елемента."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна встановити пароль?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так — виберіть формат 7z і задайте пароль під час створення архіву. Використовується надійне шифрування AES-256, а опція приховування імен файлів ховає і вміст, і список файлів. ZIP-архіви створюються без пароля: браузерне шифрування ZIP ненадійне, тому ми його не пропонуємо."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Архіватор</span></nav>
+    <h1 class="tool-title">Архіватор</h1>
+    <p class="tool-desc">Створюйте ZIP-архіви з файлів і розпаковуйте їх прямо в браузері — без встановлення WinRAR, 7-Zip чи інших програм. Усе обчислюється локально, файли не надсилаються на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="arc-privacy"><span class="arc-privacy-icon">🔒</span> <span>Архівація та розпакування відбуваються прямо у вашому браузері. Файли не завантажуються на сервер і нікуди не передаються.</span></div>
+
+    <!-- РЕЖИМ -->
+    <div class="vat-mode-tabs" style="margin-bottom:16px;">
+      <button class="vat-mode-tab active" data-mode="pack">📦 Створити архів</button>
+      <button class="vat-mode-tab" data-mode="unpack">📂 Розпакувати</button>
+    </div>
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" multiple>
+      <div class="img-dropzone-icon">🗜️</div>
+      <div class="img-dropzone-title" id="dz-title">Перетягніть файли для архівації</div>
+      <div class="img-dropzone-sub" id="dz-sub">або натисніть для вибору · будь-які файли, можна кілька</div>
+      <button class="btn-action" style="pointer-events:none;">Вибрати файли</button>
+    </div>
+
+    <!-- LIB LOADING (для будущего 7z) -->
+    <div class="arc-lib-loading" id="lib-loading"><span class="arc-spin"></span> <span>Завантажуємо рушій 7z…</span></div>
+
+    <!-- SETTINGS -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Формат</label>
+          <div class="img-format-tabs" id="format-tabs">
+            <button class="img-format-tab active" data-fmt="zip">ZIP</button>
+            <button class="img-format-tab" data-fmt="7z">7z</button>
+          </div>
+        </div>
+
+        <div class="img-setting-group" id="name-row">
+          <label class="img-setting-label">Назва архіву</label>
+          <input type="text" id="arc-name" class="arc-name-input" placeholder="archive" spellcheck="false">
+        </div>
+
+        <div class="img-setting-group arc-pass-wrap" id="pass-row" style="display:none;">
+          <label class="img-setting-label">Пароль (для 7z)</label>
+          <input type="password" id="arc-pass" class="arc-pass-input" placeholder="необов’язково" spellcheck="false">
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-go">⚡ Створити архів</button>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div class="arc-result" id="arc-result">
+        <div class="arc-result-title" id="result-title"></div>
+        <div class="arc-result-meta" id="result-meta"></div>
+        <div id="result-actions"></div>
+      </div>
+
+    </div>
+
+    <!-- FILES LIST -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title" id="files-title">Файли</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Очистити все</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як працює онлайн-архіватор</h2>
+    <p>Інструмент збирає вибрані файли в один ZIP-архів або розпаковує готовий архів — усе засобами браузера через бібліотеку JSZip. Жоден файл не завантажується на сервер: обробка відбувається локально на вашому пристрої, тому підходить навіть для особистих документів.</p>
+    <p>Щоб створити архів, виберіть режим «Створити архів», додайте файли перетягуванням або через кнопку, задайте назву й натисніть «Створити архів». Для розпакування перемкніться в режим «Розпакувати», виберіть ZIP-файл — і завантажте вміст по одному файлу або все одразу.</p>
+
+    <h3>Навіщо архіватор у браузері</h3>
+    <ul>
+      <li>Не потрібно встановлювати WinRAR, 7-Zip чи інші програми — зручно на чужому або робочому комп’ютері.</li>
+      <li>Працює в будь-якій системі: Windows, macOS, Linux, а також на телефоні.</li>
+      <li>Файли не залишають пристрій — важливо для конфіденційних даних.</li>
+      <li>Швидко зібрати кілька файлів в один архів для надсилання поштою чи в месенджері.</li>
+    </ul>
+
+    <h3>Які формати підтримуються</h3>
+    <ul>
+      <li><strong>ZIP</strong> — створення та розпакування. Найуніверсальніший формат, відкривається в будь-якій системі без додаткових програм.</li>
+      <li><strong>7z</strong> — створення та розпакування з сильнішим стисненням і захистом паролем (шифрування AES-256, зокрема приховування імен файлів).</li>
+      <li><strong>RAR</strong> — створювати не можна: формат закритий, його вміє пакувати лише платний WinRAR. У браузері можливе тільки розпакування.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажуються файли на сервер?</div>
+        <div class="faq-a">Ні. Архівація та розпакування повністю відбуваються в браузері. Ваші файли не залишають пристрій і нікуди не передаються.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна створити RAR-архів?</div>
+        <div class="faq-a">Ні. Формат RAR закритий — створювати .rar уміє лише платна програма WinRAR, сторонні інструменти (зокрема браузерні) не мають на це права. Для універсального стиснення використовуйте ZIP.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи є обмеження за розміром?</div>
+        <div class="faq-a">Жорсткого ліміту немає, але все залежить від оперативної пам’яті пристрою — архів цілком збирається в пам’яті браузера. Для великих наборів файлів використовуйте комп’ютер, а не телефон.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи зберігаються теки всередині архіву?</div>
+        <div class="faq-a">Під час створення ZIP файли складаються в корінь архіву. Під час розпакування структура тек з архіву зберігається в іменах файлів, і ви бачите повний шлях кожного елемента.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна встановити пароль?</div>
+        <div class="faq-a">Так — виберіть формат 7z і задайте пароль під час створення архіву. Використовується надійне шифрування AES-256, а опція приховування імен файлів ховає і вміст, і список файлів. ZIP-архіви створюються без пароля: браузерне шифрування ZIP ненадійне, тому ми його не пропонуємо.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF у WOFF (шрифти)</span></a> <a class="rel-card" href="/uk/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS у CSS</span></a> <a class="rel-card" href="/uk/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Конвертер Unix Timestamp</span></a> <a class="rel-card" href="/uk/base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Системи числення</span></a> <a class="rel-card" href="/uk/jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT декодер</span></a> <a class="rel-card" href="/uk/regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Тестер регулярних виразів</span></a></div>
+    <p class="related-note">Розділ «Розробникам» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/archiver.js?v=20261208"></script>
+</body>
+</html>

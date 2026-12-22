@@ -1,0 +1,179 @@
+/* ===== ТЕСТ СКОРОСТИ ПЕЧАТИ ===== */
+/* Общее из tool-base.css: .btn-action, .toast */
+
+.tt-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.tt-field { display: flex; flex-direction: column; gap: 5px; }
+.tt-field span {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.tt-field select {
+  padding: 10px 13px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.tt-field select:focus { border-color: var(--accent); }
+
+.tt-btn {
+  padding: 10px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.tt-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+/* --- показатели --- */
+.tt-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.tt-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  background: var(--surface);
+  border-radius: 12px;
+}
+.tt-stat b { font-size: 22px; font-weight: 800; color: var(--text); line-height: 1.15; }
+.tt-stat span { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+.tt-stat i { font-size: 11px; font-style: normal; color: var(--muted); opacity: 0.8; }
+
+/* --- текст для набора --- */
+.tt-text {
+  max-height: 190px;
+  overflow-y: auto;
+  padding: 20px 22px;
+  margin-bottom: 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 19px;
+  line-height: 1.85;
+  color: #94A3B8;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  cursor: text;
+  word-break: break-word;
+}
+/* верно набранное гаснет, неверное — красным, текущая позиция подсвечена */
+.tt-text .ok { color: #15803D; }
+.tt-text .bad {
+  color: #fff;
+  background: #DC2626;
+  border-radius: 2px;
+}
+.tt-text .cur {
+  background: var(--accent-light);
+  border-bottom: 2.5px solid var(--accent);
+  border-radius: 2px;
+}
+
+.tt-input {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+.tt-input:focus { border-color: var(--accent); }
+.tt-input:disabled { background: var(--surface); color: var(--muted); }
+
+.tt-hint {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* --- результат --- */
+.tt-result { display: none; margin-top: 22px; }
+.tt-result.show { display: block; }
+
+.tt-res-main {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px;
+  margin-bottom: 12px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+}
+.tt-res-num {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+}
+.tt-res-lbl { font-size: 14px; line-height: 1.5; color: var(--text); }
+.tt-res-lbl span { font-weight: 700; color: var(--accent); }
+
+.tt-res-rows {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0 24px;
+  padding: 4px 20px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+.tt-res-row {
+  display: flex;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13.5px;
+}
+.tt-res-row:last-child { border-bottom: none; }
+.tt-res-row span { flex: 0 0 52%; color: var(--muted); }
+.tt-res-row b { flex: 1; min-width: 0; color: var(--text); }
+.tt-dim { font-weight: 400; color: var(--muted); font-size: 12px; }
+
+.tt-res-note {
+  padding: 13px 16px;
+  margin-top: 12px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 12px;
+}
+.tt-again { width: 100%; margin-top: 12px; }
+
+/* --- мобильные --- */
+@media (max-width: 700px) {
+  .tt-stats { grid-template-columns: 1fr 1fr; }
+  .tt-text { font-size: 16px; padding: 15px; line-height: 1.75; }
+  .tt-input { font-size: 15px; }
+  .tt-res-num { font-size: 40px; }
+  .tt-bar .tt-btn { width: 100%; }
+}

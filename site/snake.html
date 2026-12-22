@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Змейка играть онлайн — классическая игра в браузере | Solvly</title>
+  <meta name="description" content="Классическая Змейка прямо в браузере: три уровня скорости, режим со сквозными стенами, управление стрелками и свайпами. Без установки и регистрации, рекорд сохраняется.">
+  <meta name="keywords" content="змейка играть онлайн, игра змейка бесплатно, snake game браузер, классическая змейка, поиграть в змейку без регистрации">
+  <link rel="canonical" href="https://solvly.xyz/snake.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/snake.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/snake.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/snake.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/snake.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/snake.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/snake.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Змейка играть онлайн — классическая игра в браузере">
+  <meta property="og:description" content="Классическая Змейка прямо в браузере: три уровня скорости, режим со сквозными стенами, управление стрелками и свайпами. Без установки и регистрации, рекорд сохраняется.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/snake.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Змейка играть онлайн — классическая игра в браузере">
+  <meta name="twitter:description" content="Классическая Змейка прямо в браузере: три уровня скорости, режим со сквозными стенами, управление стрелками и свайпами. Без установки и регистрации, рекорд сохраняется.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/snake.html#app",
+      "name": "Змейка",
+      "url": "https://solvly.xyz/snake.html",
+      "description": "Классическая Змейка прямо в браузере: три уровня скорости, режим со сквозными стенами, управление стрелками и свайпами. Без установки и регистрации, рекорд сохраняется.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Игры",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Змейка",
+          "item": "https://solvly.xyz/snake.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/snake.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Сохраняется ли рекорд?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, лучший счёт хранится в вашем браузере и остаётся после закрытия страницы. На другом устройстве или в режиме инкогнито он будет свой — данные никуда не отправляются."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему змейка иногда не поворачивает?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Развернуться на 180 градусов нельзя — такой поворот игра пропускает. Если нажали две стрелки очень быстро, они выполнятся по очереди: сначала первая, на следующем ходу вторая. Это сделано специально, иначе при быстрой связке «вверх, вправо» первый поворот терялся бы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Игра идёт с одинаковой скоростью на всех компьютерах?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Ходы отсчитываются по времени, а не по кадрам, поэтому на мониторе со 144 герцами змейка движется так же, как на обычном 60-герцовом. Иначе на быстром экране игра шла бы вдвое быстрее."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что будет, если заполнить всё поле?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это победа — в поле 400 клеток, и занять их все крайне сложно. Игра распознает такой исход и покажет отдельное сообщение вместо обычного окончания."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли играть с телефона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, двумя способами: проводите пальцем по полю в нужную сторону или нажимайте экранные кнопки под ним. Прокрутка страницы при этом не срабатывает, так что играть удобно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Игра работает без интернета?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "После того как страница один раз загрузилась — да, всё считается в браузере. Ничего скачивать и устанавливать не нужно."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Змейка</span>
+    </nav>
+    <h1 class="tool-title">Змейка</h1>
+    <p class="tool-desc">Та самая игра с кнопочных телефонов. Собирайте еду, растите в длину и не врезайтесь — ни в стену, ни в себя. Три скорости, режим со сквозными стенами, управление стрелками, WASD или свайпами на телефоне. Рекорд сохраняется в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sn-bar">
+      <div class="sn-score-box">
+        <div class="sn-score"><b id="sn-score">0</b><span>счёт</span></div>
+        <div class="sn-score"><b id="sn-best">0</b><span>рекорд</span></div>
+      </div>
+      <div class="sn-opts">
+        <label class="sn-field">
+          <span>Скорость</span>
+          <select id="sn-speed">
+            <option value="easy">Спокойная</option>
+            <option value="normal" selected>Обычная</option>
+            <option value="hard">Быстрая</option>
+          </select>
+        </label>
+        <label class="pwd-check sn-check">
+          <input type="checkbox" id="sn-walls">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Сквозь стены</span>
+        </label>
+        <button class="sn-btn" id="sn-restart" type="button">↻ Заново</button>
+      </div>
+    </div>
+
+    <div class="sn-wrap">
+      <div class="sn-board">
+        <canvas id="sn-canvas"></canvas>
+        <div class="sn-overlay" id="sn-overlay"></div>
+      </div>
+
+      <div class="sn-pad" id="sn-pad">
+        <button class="sn-dir sn-up" data-d="up" type="button">↑</button>
+        <button class="sn-dir sn-left" data-d="left" type="button">←</button>
+        <button class="sn-dir sn-down" data-d="down" type="button">↓</button>
+        <button class="sn-dir sn-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как играть</h2>
+    <p>Управление стрелками или клавишами WASD, пробел ставит на паузу. На телефоне проводите пальцем по полю в нужную сторону или пользуйтесь кнопками под полем. Каждая съеденная еда удлиняет змейку на одну клетку и добавляет очко, а каждые пять — немного ускоряют игру.</p>
+    <p>Развернуться на месте нельзя: змейка не может пойти в сторону, противоположную движению, иначе она мгновенно врезалась бы в собственную шею. Зато можно спокойно идти в клетку, где сейчас находится кончик хвоста — к моменту прибытия он уже уйдёт вперёд. Этот приём и позволяет выживать, когда поле почти заполнено.</p>
+
+    <h3>Режим со сквозными стенами</h3>
+    <p>Если включить эту настройку, змейка перестаёт разбиваться о края: уйдя за правый край, она появится слева, а сверху выедет снизу. Играть становится легче в начале, но сложнее в конце — на длинной змейке стены больше не помогают ориентироваться, и запутаться в собственном теле проще.</p>
+
+    <h3>Пара приёмов для большого счёта</h3>
+    <p>Держитесь у краёв и ходите вдоль стен, оставляя середину поля свободной — так у вас всегда остаётся путь к отступлению. Не гонитесь за едой по прямой, если она появилась в углу за вашим телом: обойдите по кругу. И самое важное — думайте не о том, куда повернуть сейчас, а о том, куда пойдёте после следующей еды. Проигрывают обычно не от того, что не заметили стену, а от того, что загнали себя в тупик тремя ходами раньше.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сохраняется ли рекорд?</div>
+        <div class="faq-a">Да, лучший счёт хранится в вашем браузере и остаётся после закрытия страницы. На другом устройстве или в режиме инкогнито он будет свой — данные никуда не отправляются.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему змейка иногда не поворачивает?</div>
+        <div class="faq-a">Развернуться на 180 градусов нельзя — такой поворот игра пропускает. Если нажали две стрелки очень быстро, они выполнятся по очереди: сначала первая, на следующем ходу вторая. Это сделано специально, иначе при быстрой связке «вверх, вправо» первый поворот терялся бы.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Игра идёт с одинаковой скоростью на всех компьютерах?</div>
+        <div class="faq-a">Да. Ходы отсчитываются по времени, а не по кадрам, поэтому на мониторе со 144 герцами змейка движется так же, как на обычном 60-герцовом. Иначе на быстром экране игра шла бы вдвое быстрее.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что будет, если заполнить всё поле?</div>
+        <div class="faq-a">Это победа — в поле 400 клеток, и занять их все крайне сложно. Игра распознает такой исход и покажет отдельное сообщение вместо обычного окончания.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли играть с телефона?</div>
+        <div class="faq-a">Да, двумя способами: проводите пальцем по полю в нужную сторону или нажимайте экранные кнопки под ним. Прокрутка страницы при этом не срабатывает, так что играть удобно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Игра работает без интернета?</div>
+        <div class="faq-a">После того как страница один раз загрузилась — да, всё считается в браузере. Ничего скачивать и устанавливать не нужно.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Проверка контраста</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS градиентов</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Уравнять реакцию</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Конвертор цветов HEX RGB</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Генератор цветовых палитр</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Тест камеры и микрофона</span></a>
+    </div>
+    <p class="related-note">Раздел «Игры» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/snake.js?v=20261208"></script>
+</body>
+</html>

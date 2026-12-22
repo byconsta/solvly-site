@@ -1,0 +1,171 @@
+/* ===== ROBOTS.TXT GENERATOR ===== */
+
+/* Группа настроек */
+.rb-group {
+  margin-bottom: 28px;
+}
+.rb-group .textarea-label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.rb-preset-hint {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Предупреждение о закрытии сайта */
+.rb-warn {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #B45309;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+  padding: 12px 16px;
+}
+
+/* Подписи и поля */
+.rb-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.rb-label--inline {
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+
+.rb-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.rb-input:focus { border-color: var(--accent); }
+.rb-input--num {
+  max-width: 110px;
+  text-align: center;
+}
+.rb-input--num::-webkit-outer-spin-button,
+.rb-input--num::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+.rb-textarea {
+  width: 100%;
+  height: 140px;
+  padding: 14px 16px;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+.rb-textarea:focus { border-color: var(--accent); }
+.rb-textarea--sm { height: 90px; }
+
+.rb-hint {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Строка «подпись + поле» */
+.rb-extra-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rb-extra-row .rb-input { flex: 1; min-width: 180px; }
+.rb-extra-row .rb-input--num { flex: 0 0 auto; }
+
+.rb-unit {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Чекбоксы ботов */
+.rb-bots {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Результат */
+.rb-result {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.rb-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.rb-result-head .textarea-label { margin-bottom: 0; }
+
+.rb-result-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rb-output {
+  margin: 0;
+  padding: 20px 22px;
+  min-height: 160px;
+  background: #1e1e2e;
+  border-radius: var(--radius);
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #cdd6f4;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+}
+
+.rb-note {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.rb-note span {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 12px;
+  color: var(--accent);
+  background: var(--accent-light);
+  padding: 2px 8px;
+  border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+  .rb-extra-row { align-items: flex-start; }
+  .rb-output { padding: 16px; font-size: 12px; }
+}

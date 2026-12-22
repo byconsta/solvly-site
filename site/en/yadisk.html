@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Download Files from Yandex Disk — via Public Link | Solvly</title>
+  <meta name="description" content="Free tool to browse and download files from public Yandex Disk links. Paste a link — see all the files.">
+  <meta name="keywords" content="download yandex disk, yandex disk downloader, download yandex disk files online">
+  <link rel="canonical" href="https://solvly.xyz/en/yadisk.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/yadisk.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/yadisk.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/yadisk.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/yadisk.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/yadisk.html">
+  <meta property="og:title" content="Download Files from Yandex Disk — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/yadisk.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free tool to browse and download files from public Yandex Disk links. Paste a link — see all the files.">
+  <meta property="og:url" content="https://solvly.xyz/en/yadisk.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Download Files from Yandex Disk — via Public Link">
+  <meta name="twitter:description" content="Free tool to browse and download files from public Yandex Disk links. Paste a link — see all the files.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/yadisk.html#app",
+      "name": "Yandex Disk Downloader",
+      "url": "https://solvly.xyz/en/yadisk.html",
+      "description": "Free tool to browse and download files from public Yandex Disk links. Paste a link — see all the files.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Yandex Disk Downloader",
+          "item": "https://solvly.xyz/en/yadisk.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/yadisk.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I download private files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The tool only works with public links. Files without open access can't be downloaded — that would violate the owner's privacy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why isn't the download working?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make sure the link is public and active. Yandex Disk may temporarily restrict access to files with a high number of downloads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a file size limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no limit imposed by our service. Any limits come from Yandex Disk itself."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Yandex Disk</span>
+    </nav>
+    <h1 class="tool-title">Download from Yandex Disk</h1>
+    <p class="tool-desc">Paste a public link to a folder or file — see its contents and download whatever you need.</p>
+  </section>
+
+  <section class="converter">
+    <div class="yadisk-wrap">
+
+      <!-- INPUT -->
+      <div class="yadisk-input-row">
+        <input type="url" id="yadisk-url" class="slug-input" placeholder="https://disk.yandex.ru/d/xxxxx or https://yadi.sk/d/xxxxx">
+        <button class="btn-action" id="btn-load">🔍 Open</button>
+      </div>
+      <div class="yadisk-examples">
+        Supported link formats:
+        <code>disk.yandex.ru/d/...</code>
+        <code>disk.yandex.ru/i/...</code>
+        <code>yadi.sk/d/...</code>
+      </div>
+
+      <!-- LOADING -->
+      <div class="yadisk-loading" id="yadisk-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Loading the file list...</span>
+      </div>
+
+      <!-- ERROR -->
+      <div class="yadisk-error" id="yadisk-error" style="display:none;"></div>
+
+      <!-- RESULT -->
+      <div id="yadisk-result" style="display:none;">
+
+        <!-- Folder header -->
+        <div class="yadisk-folder-header">
+          <div class="yadisk-breadcrumb" id="yadisk-breadcrumb"></div>
+          <div class="yadisk-actions-row">
+            <span class="yadisk-count" id="yadisk-count"></span>
+            <button class="btn-action-outline" id="btn-dl-all" style="display:none;">⬇ Download all as archive</button>
+          </div>
+        </div>
+
+        <!-- File list -->
+        <div class="yadisk-files" id="yadisk-files"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How to download files from Yandex Disk</h2>
+    <p>The tool only works with public links — the ones shared by the owner of the folder or file. Private folders and files without a public link can't be downloaded.</p>
+
+    <h3>Supported link formats</h3>
+    <ul>
+      <li><code style="background:var(--surface);padding:2px 6px;border-radius:4px;">https://disk.yandex.ru/d/XXXXXXX</code> — public folder</li>
+      <li><code style="background:var(--surface);padding:2px 6px;border-radius:4px;">https://disk.yandex.ru/i/XXXXXXX</code> — public file</li>
+      <li><code style="background:var(--surface);padding:2px 6px;border-radius:4px;">https://yadi.sk/d/XXXXXXX</code> — short link</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I download private files?</div>
+        <div class="faq-a">No. The tool only works with public links. Files without open access can't be downloaded — that would violate the owner's privacy.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why isn't the download working?</div>
+        <div class="faq-a">Make sure the link is public and active. Yandex Disk may temporarily restrict access to files with a high number of downloads.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a file size limit?</div>
+        <div class="faq-a">There's no limit imposed by our service. Any limits come from Yandex Disk itself.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Open Graph Preview Check</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Meta Tag Generator</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">SSL Certificate Check</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Code & Link Malware Check</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP Headers & Redirects</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/yadisk.js?v=20261208"></script>
+</body>
+</html>

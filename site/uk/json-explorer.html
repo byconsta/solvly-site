@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>JSON Explorer — перегляд JSON у вигляді дерева | Solvly</title>
+  <meta name="description" content="Безкоштовний онлайн JSON Explorer. Вставте JSON і досліджуйте його структуру у вигляді інтерактивного дерева. Розгортайте й згортайте об’єкти та масиви.">
+  <meta name="keywords" content="json explorer онлайн, json дерево, json viewer, перегляд json структури, json tree viewer">
+  <link rel="canonical" href="https://solvly.xyz/uk/json-explorer.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/json-explorer.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/json-explorer.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/json-explorer.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/json-explorer.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/json-explorer.html">
+  <meta property="og:title" content="JSON Explorer — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+
+  <style>
+    .explorer-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .explorer-input-col { display: flex; flex-direction: column; gap: 12px; }
+    .explorer-output-col { position: sticky; top: 80px; min-width: 0; overflow: hidden; }
+
+    .explorer-textarea {
+      width: 100%;
+      height: 400px;
+      padding: 14px 16px;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.6;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--text);
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .explorer-textarea:focus {
+      border-color: var(--accent);
+      background: #fff;
+    }
+
+    /* TREE */
+    .json-tree-wrap {
+      background: #1e1e2e;
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-height: 200px;
+      min-width: 0;
+    }
+
+    .json-tree-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: #2a2a3e;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .json-tree-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #cdd6f4;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .json-tree-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .tree-action-btn {
+      padding: 4px 10px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #cdd6f4;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      transition: background 0.15s;
+    }
+
+    .tree-action-btn:hover { background: rgba(255,255,255,0.15); }
+
+    .json-tree {
+      padding: 16px;
+      overflow-x: hidden;
+      overflow-y: auto;
+      max-height: 600px;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.8;
+      word-break: break-all;
+      overflow-wrap: anywhere;
+    }
+
+    .json-tree-empty {
+      padding: 40px 16px;
+      text-align: center;
+      color: rgba(255,255,255,0.3);
+      font-size: 14px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Вузли дерева */
+    .jn { display: block; }
+
+    .jn-toggle {
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      gap: 4px;
+    }
+
+    .jn-arrow {
+      display: inline-block;
+      width: 14px;
+      color: rgba(255,255,255,0.4);
+      font-style: normal;
+      font-size: 10px;
+      transition: transform 0.15s;
+      flex-shrink: 0;
+    }
+
+    .jn.collapsed .jn-arrow { transform: rotate(-90deg); }
+
+    .jn-key { color: #89b4fa; }
+    .jn-colon { color: rgba(255,255,255,0.3); margin: 0 4px; }
+    .jn-str { color: #a6e3a1; }
+    .jn-num { color: #fab387; }
+    .jn-bool { color: #cba6f7; }
+    .jn-null { color: #f38ba8; }
+    .jn-bracket { color: rgba(255,255,255,0.5); }
+    .jn-count { color: rgba(255,255,255,0.3); font-size: 11px; margin-left: 6px; }
+    .jn-preview { color: rgba(255,255,255,0.25); font-size: 11px; margin-left: 6px; }
+
+    .jn-children {
+      padding-left: 20px;
+      border-left: 1px solid rgba(255,255,255,0.06);
+      margin-left: 6px;
+    }
+
+    .jn.collapsed .jn-children { display: none; }
+    .jn.collapsed .jn-inline { display: inline; }
+    .jn-inline { display: none; }
+
+    /* Поиск по дереву */
+    .explorer-search {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .explorer-search input {
+      flex: 1;
+      padding: 8px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      outline: none;
+    }
+
+    .explorer-search input:focus { border-color: var(--accent); }
+
+    .jn-highlight { background: rgba(250, 179, 135, 0.3); border-radius: 2px; }
+
+    /* Статистика */
+    .json-stats {
+      display: flex;
+      gap: 16px;
+      padding: 10px 16px;
+      background: rgba(255,255,255,0.04);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+    }
+
+    .json-stat {
+      font-size: 11px;
+      color: rgba(255,255,255,0.4);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .json-stat strong { color: rgba(255,255,255,0.7); }
+
+    /* Error */
+    .json-error {
+      padding: 20px 16px;
+      color: #f38ba8;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .explorer-wrap { grid-template-columns: 1fr; }
+      .explorer-output-col { position: static; }
+    }
+  </style>
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Безкоштовний онлайн JSON Explorer. Вставте JSON і досліджуйте його структуру у вигляді інтерактивного дерева. Розгортайте й згортайте об’єкти та масиви.">
+  <meta property="og:url" content="https://solvly.xyz/uk/json-explorer.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JSON Explorer — перегляд JSON у вигляді дерева">
+  <meta name="twitter:description" content="Безкоштовний онлайн JSON Explorer. Вставте JSON і досліджуйте його структуру у вигляді інтерактивного дерева. Розгортайте й згортайте об’єкти та масиви.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/json-explorer.html#app",
+      "name": "JSON Explorer",
+      "url": "https://solvly.xyz/uk/json-explorer.html",
+      "description": "Безкоштовний онлайн JSON Explorer. Вставте JSON і досліджуйте його структуру у вигляді інтерактивного дерева. Розгортайте й згортайте об’єкти та масиви.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Розробникам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "JSON Explorer",
+          "item": "https://solvly.xyz/uk/json-explorer.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/json-explorer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи надсилаються дані на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Увесь парсинг і відображення відбуваються в браузері. Ваші дані не залишають пристрій."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Який максимальний розмір JSON?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Технічних обмежень немає, але дуже великі файли (>1 МБ) можуть уповільнити браузер під час відмальовування дерева."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>JSON Explorer</span></nav>
+    <h1 class="tool-title">JSON Explorer</h1>
+    <p class="tool-desc">Вставте JSON ліворуч — праворуч побачите його структуру у вигляді інтерактивного дерева. Розгортайте й згортайте об’єкти та масиви, шукайте за ключами та значеннями.</p>
+  </section>
+
+  <div class="explorer-wrap">
+
+    <!-- LEFT: INPUT -->
+    <div class="explorer-input-col">
+      <div class="textarea-wrap">
+        <label class="textarea-label">JSON</label>
+        <textarea id="json-input" class="explorer-textarea" placeholder='Вставьте JSON сюда...
+
+Например:
+{
+  "name": "Иван",
+  "age": 30,
+  "skills": ["JS", "PHP"],
+  "address": {
+    "city": "Москва",
+    "zip": "101000"
+  }
+}' spellcheck="false"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="json-hint">0 символів</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Очистити</button>
+            <button class="btn-copy" id="btn-sample">Приклад</button>
+            <button class="btn-action" id="btn-parse">Розібрати →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: TREE -->
+    <div class="explorer-output-col">
+
+      <div class="explorer-search" id="search-wrap" style="display:none;">
+        <input type="text" id="tree-search" placeholder="🔍 Пошук за ключами та значеннями...">
+        <span class="char-count" id="search-count"></span>
+      </div>
+
+      <div class="json-tree-wrap">
+        <div class="json-tree-header">
+          <span class="json-tree-title">Дерево</span>
+          <div class="json-tree-actions">
+            <button class="tree-action-btn" id="btn-expand-all">Розгорнути все</button>
+            <button class="tree-action-btn" id="btn-collapse-all">Згорнути все</button>
+          </div>
+        </div>
+        <div class="json-tree" id="json-tree">
+          <div class="json-tree-empty">Вставте JSON і натисніть «Розібрати»</div>
+        </div>
+        <div class="json-stats" id="json-stats" style="display:none;"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>JSON Explorer — інтерактивний перегляд структури JSON</h2>
+    <p>Інструмент перетворює JSON на зручне дерево з вузлами, що розгортаються. Ідеально підходить для аналізу складних відповідей API, конфігураційних файлів і структур даних.</p>
+
+    <h3>Можливості</h3>
+    <ul>
+      <li>Інтерактивне дерево з розгортанням/згортанням вузлів</li>
+      <li>Підсвічування синтаксису — рядки, числа, булеві значення, null різними кольорами</li>
+      <li>Пошук за ключами та значеннями з підсвічуванням збігів</li>
+      <li>Статистика — кількість ключів, глибина вкладеності, розмір</li>
+      <li>Кнопки «Розгорнути все» і «Згорнути все»</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи надсилаються дані на сервер?</div>
+        <div class="faq-a">Ні. Увесь парсинг і відображення відбуваються в браузері. Ваші дані не залишають пристрій.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Який максимальний розмір JSON?</div>
+        <div class="faq-a">Технічних обмежень немає, але дуже великі файли (>1 МБ) можуть уповільнити браузер під час відмальовування дерева.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON-інструменти</span></a> <a class="rel-card" href="/uk/csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON конвертер</span></a> <a class="rel-card" href="/uk/url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a> <a class="rel-card" href="/uk/case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a> <a class="rel-card" href="/uk/cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron-вирази</span></a> <a class="rel-card" href="/uk/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a></div>
+    <p class="related-note">Розділ «Розробникам» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/json-explorer.js?v=20261208"></script>
+</body>
+</html>

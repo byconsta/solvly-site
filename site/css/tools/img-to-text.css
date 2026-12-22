@@ -1,0 +1,128 @@
+/* ===== OCR ===== */
+.ocr-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ocr-upload-area {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ocr-settings {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  border: 1.5px solid var(--border);
+}
+
+/* Языки */
+.ocr-lang-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ocr-lang-check {
+  cursor: pointer;
+}
+
+.ocr-lang-check input { display: none; }
+
+.ocr-lang-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: center;
+  user-select: none;
+}
+
+.ocr-lang-check input:checked + .ocr-lang-box {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  color: var(--accent);
+}
+
+.ocr-lang-box:hover { border-color: var(--accent); }
+
+/* РЕЗУЛЬТАТ */
+.ocr-result-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.ocr-image-preview {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.ocr-image-preview img {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.ocr-text-result {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ocr-result-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ocr-output-textarea {
+  width: 100%;
+  height: 300px;
+  padding: 14px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.ocr-output-textarea:focus { border-color: var(--accent); background: #fff; }
+
+.ocr-confidence { }
+
+.ocr-stats {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .ocr-result-layout { grid-template-columns: 1fr; }
+  .ocr-lang-grid { grid-template-columns: repeat(2, 1fr); }
+}

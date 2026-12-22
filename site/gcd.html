@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НОД и НОК онлайн — калькулятор с разложением на простые множители | Solvly</title>
+  <meta name="description" content="Найдите наибольший общий делитель и наименьшее общее кратное нескольких чисел, а также разложение на простые множители.">
+  <meta name="keywords" content="нод и нок, калькулятор нод, калькулятор нок, наибольший общий делитель, наименьшее общее кратное, разложение на простые множители">
+  <link rel="canonical" href="https://solvly.xyz/gcd.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/gcd.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/gcd.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/gcd.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/gcd.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/gcd.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/gcd.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="НОД и НОК онлайн — калькулятор с разложением на простые множители">
+  <meta property="og:description" content="Найдите наибольший общий делитель и наименьшее общее кратное нескольких чисел, а также разложение на простые множители.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/gcd.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="НОД и НОК онлайн — калькулятор с разложением на простые множители">
+  <meta name="twitter:description" content="Найдите наибольший общий делитель и наименьшее общее кратное нескольких чисел, а также разложение на простые множители.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/gcd.html#app",
+      "name": "НОД и НОК — калькулятор",
+      "url": "https://solvly.xyz/gcd.html",
+      "description": "Найдите наибольший общий делитель и наименьшее общее кратное нескольких чисел, а также разложение на простые множители.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "НОД и НОК — калькулятор",
+          "item": "https://solvly.xyz/gcd.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/gcd.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чему равен НОД взаимно простых чисел?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Единице. Например, НОД(8, 15) = 1, а НОК = 120."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько чисел можно ввести?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "От 2 до 20 натуральных чисел."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Для чего нужен НОК?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Например, для приведения дробей к общему знаменателю."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>НОД и НОК — калькулятор</span>
+    </nav>
+    <h1 class="tool-title">НОД и НОК — калькулятор</h1>
+    <p class="tool-desc">Введите два и более числа — получите НОД, НОК и разложение каждого на простые множители.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="gc-wrap">
+      <label class="gc-field"><span>Числа через пробел или запятую</span><input type="text" id="gc-in" value="12 18 30" inputmode="numeric" autocomplete="off"></label>
+      <div class="gc-err" id="gc-err" role="alert"></div>
+      <div class="gc-cards">
+        <div class="gc-card gc-main"><span>НОД</span><b id="gc-gcd">—</b></div>
+        <div class="gc-card"><span>НОК</span><b id="gc-lcm">—</b></div>
+      </div>
+      <h2 class="gc-h">Разложение на простые множители</h2>
+      <ul class="gc-fac" id="gc-fac"></ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое НОД и НОК</h2>
+    <p>НОД — наибольшее число, на которое делятся все заданные числа без остатка. НОК — наименьшее число, которое делится на каждое из них. Для двух чисел верно: НОД × НОК = a × b.</p>
+
+    <h3>Как считает калькулятор</h3>
+    <p>НОД находится алгоритмом Евклида, НОК — через НОД. Разложение на простые множители делается перебором делителей. Поддерживаются целые положительные числа до 15 знаков, количество чисел — до 20.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чему равен НОД взаимно простых чисел?</div>
+        <div class="faq-a">Единице. Например, НОД(8, 15) = 1, а НОК = 120.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сколько чисел можно ввести?</div>
+        <div class="faq-a">От 2 до 20 натуральных чисел.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Для чего нужен НОК?</div>
+        <div class="faq-a">Например, для приведения дробей к общему знаменателю.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Калькулятор</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Калькулятор процентов</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Системы счисления</span></a>
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Число прописью</span></a>
+      <a class="rel-card" href="roman.html"><span class="rel-icon">🏛️</span><span class="rel-name">Римские цифры — конвертер</span></a>
+      <a class="rel-card" href="compound.html"><span class="rel-icon">📈</span><span class="rel-name">Калькулятор сложных процентов</span></a>
+    </div>
+    <p class="related-note">Раздел «Числа» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/gcd.js?v=20261208"></script>
+</body>
+</html>

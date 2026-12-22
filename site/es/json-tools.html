@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Herramientas JSON online — formateador, validador, convertidor a DTO | Solvly</title>
+  <meta name="description" content="Herramientas JSON gratuitas: formateador, minificador, validador, convertidor a TypeScript, PHP, Python, C#. Todo online, sin registro.">
+  <meta name="keywords" content="formateador json online, validador json, json beautify, json minify, json a typescript, json a clase php">
+  <link rel="canonical" href="https://solvly.xyz/es/json-tools.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/json-tools.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/json-tools.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/json-tools.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/json-tools.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/json-tools.html">
+  <meta property="og:title" content="Herramientas JSON online — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/json-tools.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/json-tools.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Herramientas JSON gratuitas: formateador, minificador, validador, convertidor a TypeScript, PHP, Python, C#. Todo online, sin registro.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Herramientas JSON online — formateador, validador, convertidor a DTO">
+  <meta name="twitter:description" content="Herramientas JSON gratuitas: formateador, minificador, validador, convertidor a TypeScript, PHP, Python, C#. Todo online, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/json-tools.html#app",
+      "name": "Herramientas JSON",
+      "url": "https://solvly.xyz/es/json-tools.html",
+      "description": "Herramientas JSON gratuitas: formateador, minificador, validador, convertidor a TypeScript, PHP, Python, C#. Todo online, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Herramientas JSON",
+          "item": "https://solvly.xyz/es/json-tools.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/json-tools.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es un DTO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un DTO (Data Transfer Object) es un objeto para transferir datos entre las capas de una aplicación. El convertidor genera automáticamente clases con los tipos de datos correctos según la estructura del JSON."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían los datos a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todas las operaciones con JSON se ejecutan en el navegador mediante JavaScript. Tus datos nunca salen de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se admiten objetos anidados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El convertidor recorre recursivamente los objetos y arrays anidados, generando clases anidadas para cada nivel de la estructura."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Herramientas JSON</span>
+    </nav>
+    <h1 class="tool-title">Herramientas JSON</h1>
+    <p class="tool-desc">Formatea, minifica, valida y convierte JSON a clases de TypeScript, PHP, Python, C# y Go.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- PESTAÑAS -->
+    <div class="json-tabs">
+      <button class="json-tab active" data-tab="format">✨ Formateador</button>
+      <button class="json-tab" data-tab="minify">🗜 Minificador</button>
+      <button class="json-tab" data-tab="validate">✅ Validador</button>
+      <button class="json-tab" data-tab="dto">⚙️ Convertidor a DTO</button>
+    </div>
+
+    <!-- INPUT -->
+    <div class="json-editor-wrap">
+      <div class="textarea-wrap">
+        <label class="textarea-label">JSON</label>
+        <textarea id="json-input" class="json-textarea" placeholder='{"name": "Juan", "age": 30, "active": true}' spellcheck="false"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="json-hint">0 caracteres</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Borrar</button>
+            <button class="btn-copy" id="btn-paste">📋 Pegar</button>
+            <button class="btn-action" id="btn-run">Ejecutar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Opciones DTO -->
+      <div class="json-dto-opts" id="dto-opts" style="display:none;">
+        <label class="img-setting-label">Lenguaje</label>
+        <div class="json-lang-tabs">
+          <button class="img-format-tab active" data-lang="ts">TypeScript</button>
+          <button class="img-format-tab" data-lang="php">PHP</button>
+          <button class="img-format-tab" data-lang="python">Python</button>
+          <button class="img-format-tab" data-lang="csharp">C#</button>
+          <button class="img-format-tab" data-lang="go">Go</button>
+          <button class="img-format-tab" data-lang="java">Java</button>
+        </div>
+        <label class="img-setting-label" style="margin-top:12px;">Nombre de la clase</label>
+        <input type="text" id="dto-classname" value="MyClass" class="slug-input" style="max-width:200px;">
+      </div>
+
+      <!-- OUTPUT -->
+      <div class="json-output-wrap" id="json-output-wrap" style="display:none;">
+        <div class="textarea-wrap">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+            <label class="textarea-label" id="output-label">Resultado</label>
+            <button class="format-copy" id="btn-copy-output">Copiar</button>
+          </div>
+          <pre class="json-output" id="json-output"></pre>
+        </div>
+      </div>
+
+      <!-- VALIDATE RESULT -->
+      <div id="validate-result" style="display:none;"></div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Herramientas JSON para desarrolladores</h2>
+    <p>Un conjunto de herramientas para trabajar con JSON directamente en el navegador. Los datos nunca se envían a un servidor — todo se procesa localmente.</p>
+
+    <h3>Funciones</h3>
+    <ul>
+      <li><strong>Formateador (Beautify)</strong> — convierte JSON minificado en un formato legible con sangría</li>
+      <li><strong>Minificador</strong> — elimina todos los espacios y saltos de línea, reduciendo el tamaño del JSON</li>
+      <li><strong>Validador</strong> — comprueba que el JSON sea correcto y señala los errores</li>
+      <li><strong>Convertidor a DTO</strong> — genera clases/interfaces para TypeScript, PHP, Python, C#, Go, Java</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es un DTO?</div>
+        <div class="faq-a">Un DTO (Data Transfer Object) es un objeto para transferir datos entre las capas de una aplicación. El convertidor genera automáticamente clases con los tipos de datos correctos según la estructura del JSON.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían los datos a un servidor?</div>
+        <div class="faq-a">No. Todas las operaciones con JSON se ejecutan en el navegador mediante JavaScript. Tus datos nunca salen de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se admiten objetos anidados?</div>
+        <div class="faq-a">Sí. El convertidor recorre recursivamente los objetos y arrays anidados, generando clases anidadas para cada nivel de la estructura.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">Convertidor CSV ↔ JSON</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">Codificar / decodificar URL</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Expresiones Cron</span></a>
+      <a class="rel-card" href="hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compresor ZIP y 7z</span></a>
+    </div>
+    <p class="related-note">La sección «Herramientas para desarrolladores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/json-tools.js?v=20261208"></script>
+</body>
+</html>

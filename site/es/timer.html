@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temporizador y cronómetro online — cuenta atrás y pomodoro | Solvly</title>
+  <meta name="description" content="Temporizador de cuenta atrás, cronómetro con vueltas y temporizador pomodoro en una sola página. Aviso sonoro, tiempo en el título de la pestaña, sin registro.">
+  <meta name="keywords" content="temporizador online, cronómetro online, cuenta atrás, temporizador pomodoro, temporizador 5 minutos, temporizador 10 minutos, cronómetro con vueltas">
+  <link rel="canonical" href="https://solvly.xyz/es/timer.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/timer.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/timer.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/timer.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/timer.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/timer.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/timer.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Temporizador y cronómetro online — cuenta atrás y pomodoro">
+  <meta property="og:description" content="Temporizador de cuenta atrás, cronómetro con vueltas y temporizador pomodoro en una sola página. Aviso sonoro, tiempo en el título de la pestaña, sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/timer.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Temporizador y cronómetro online — cuenta atrás y pomodoro">
+  <meta name="twitter:description" content="Temporizador de cuenta atrás, cronómetro con vueltas y temporizador pomodoro en una sola página. Aviso sonoro, tiempo en el título de la pestaña, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/timer.html#app",
+      "name": "Temporizador y cronómetro",
+      "url": "https://solvly.xyz/es/timer.html",
+      "description": "Temporizador de cuenta atrás, cronómetro con vueltas y temporizador pomodoro en una sola página. Aviso sonoro, tiempo en el título de la pestaña, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Temporizador y cronómetro",
+          "item": "https://solvly.xyz/es/timer.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/timer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Funciona el temporizador con la pestaña en segundo plano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El tiempo restante se calcula con el reloj del sistema, así que no se desajusta. Al terminar suena un aviso y el título de la pestaña indica que ha acabado. Si cierras la pestaña, la cuenta atrás se detiene."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo desactivo el sonido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desmarca «Sonido» debajo del temporizador. El aviso no sonará, pero el mensaje de finalización seguirá apareciendo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo poner un temporizador de más de una hora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, introduce horas, minutos y segundos: el máximo es 99 horas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se guardan las vueltas del cronómetro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las vueltas se conservan mientras la página esté abierta y puedes registrar tantas como quieras. La lista se borra al recargar la página."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Temporizador y cronómetro</span>
+    </nav>
+    <h1 class="tool-title">Temporizador y cronómetro</h1>
+    <p class="tool-desc">Un temporizador de cuenta atrás, un cronómetro con vueltas y un pomodoro en una sola página. Al terminar suena un aviso y el tiempo restante se ve en el título de la pestaña.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="tm-wrap" data-lang="es">
+      <div class="tm-tabs" role="tablist">
+        <button class="tm-tab active" data-tab="timer">Temporizador</button>
+        <button class="tm-tab" data-tab="stopwatch">Cronómetro</button>
+        <button class="tm-tab" data-tab="pomodoro">Pomodoro</button>
+      </div>
+
+      <div class="tm-panel active" id="tab-timer">
+        <div class="tm-display" id="tm-display">00:05:00</div>
+        <div class="tm-inputs" id="tm-inputs">
+          <label class="tm-field"><input type="number" id="tm-h" min="0" max="99" value="0" inputmode="numeric"><span>h</span></label>
+          <label class="tm-field"><input type="number" id="tm-m" min="0" max="999" value="5" inputmode="numeric"><span>min</span></label>
+          <label class="tm-field"><input type="number" id="tm-s" min="0" max="59" value="0" inputmode="numeric"><span>s</span></label>
+        </div>
+        <div class="tm-presets" id="tm-presets" aria-label="Valores rápidos"><button class="tm-preset" data-sec="60">1 min</button><button class="tm-preset" data-sec="300">5 min</button><button class="tm-preset" data-sec="600">10 min</button><button class="tm-preset" data-sec="900">15 min</button><button class="tm-preset" data-sec="1800">30 min</button><button class="tm-preset" data-sec="3600">60 min</button></div>
+        <div class="tm-actions">
+          <button class="btn-action tm-main" id="tm-start">Iniciar</button>
+          <button class="tm-secondary" id="tm-reset">Reiniciar</button>
+        </div>
+        <div class="tm-msg" id="tm-msg" aria-live="assertive"></div>
+      </div>
+
+      <div class="tm-panel" id="tab-stopwatch">
+        <div class="tm-display" id="sw-display">00:00:00.00</div>
+        <div class="tm-actions">
+          <button class="btn-action tm-main" id="sw-start">Iniciar</button>
+          <button class="tm-secondary" id="sw-lap" disabled>Vuelta</button>
+          <button class="tm-secondary" id="sw-reset">Reiniciar</button>
+        </div>
+        <ol class="tm-laps" id="sw-laps" aria-label="Vueltas"></ol>
+      </div>
+
+      <div class="tm-panel" id="tab-pomodoro">
+        <div class="tm-phase" id="pm-phase">Concentración</div>
+        <div class="tm-display" id="pm-display">25:00</div>
+        <div class="tm-actions">
+          <button class="btn-action tm-main" id="pm-start">Iniciar</button>
+          <button class="tm-secondary" id="pm-skip">Saltar</button>
+          <button class="tm-secondary" id="pm-reset">Reiniciar</button>
+        </div>
+        <div class="tm-count">Pomodoros completados: <b id="pm-count">0</b></div>
+        <div class="tm-settings">
+          <div class="tm-set-title">Ajustes</div>
+          <label class="tm-set"><span>Concentración</span><input type="number" id="pm-w" min="1" max="120" value="25"> min</label>
+          <label class="tm-set"><span>Descanso corto</span><input type="number" id="pm-s" min="1" max="60" value="5"> min</label>
+          <label class="tm-set"><span>Descanso largo</span><input type="number" id="pm-l" min="1" max="90" value="15"> min</label>
+          <label class="tm-set"><span>Descanso largo cada</span><input type="number" id="pm-n" min="2" max="10" value="4"> rondas</label>
+        </div>
+      </div>
+
+      <label class="tm-sound"><input type="checkbox" id="tm-sound" checked> <span>Sonido</span></label>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Temporizador, cronómetro y pomodoro online</h2>
+    <p>Tres herramientas de tiempo que no requieren instalación: elige una pestaña, fija el tiempo y pulsa «Iniciar». El reloj sigue corriendo aunque cambies a otra pestaña del navegador: el tiempo restante aparece en el título de la pestaña y al final suena un aviso.</p>
+
+    <h3>La técnica pomodoro</h3>
+    <p>Trabajar en tramos cortos con descansos ayuda a no agotarse. El esquema clásico son 25 minutos de trabajo concentrado, 5 minutos de descanso y, tras cuatro rondas, un descanso largo de 15 a 30 minutos. Puedes cambiar las duraciones en la pestaña Pomodoro y el contador muestra cuántas rondas has completado.</p>
+
+    <h3>Cómo se mide el tiempo</h3>
+    <p>El temporizador y el cronómetro se basan en el reloj del sistema y no en los ciclos de un intervalo, por lo que no se atrasan cuando la pestaña está en segundo plano y el navegador ralentiza sus scripts. El cronómetro muestra centésimas de segundo y las vueltas se registran con el tiempo de cada una y el total.</p>
+
+    <h3>Útil para</h3>
+    <ul>
+      <li>Cocinar: un temporizador de 5, 10 o 15 minutos con un clic.</li>
+      <li>Entrenar: un cronómetro con vueltas para series e intervalos.</li>
+      <li>Estudiar y trabajar: rondas pomodoro sin otra aplicación.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Funciona el temporizador con la pestaña en segundo plano?</div>
+        <div class="faq-a">Sí. El tiempo restante se calcula con el reloj del sistema, así que no se desajusta. Al terminar suena un aviso y el título de la pestaña indica que ha acabado. Si cierras la pestaña, la cuenta atrás se detiene.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo desactivo el sonido?</div>
+        <div class="faq-a">Desmarca «Sonido» debajo del temporizador. El aviso no sonará, pero el mensaje de finalización seguirá apareciendo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo poner un temporizador de más de una hora?</div>
+        <div class="faq-a">Sí, introduce horas, minutos y segundos: el máximo es 99 horas.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se guardan las vueltas del cronómetro?</div>
+        <div class="faq-a">Las vueltas se conservan mientras la página esté abierta y puedes registrar tantas como quieras. La lista se borra al recargar la página.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Calculadora de porcentajes</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculadora</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Diferencia de fechas y edad</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendario y hora mundial</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Convertidor de unidades</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Lanzar un dado</span></a>
+    </div>
+    <p class="related-note">La sección «Números» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/timer.js?v=20261208"></script>
+</body>
+</html>

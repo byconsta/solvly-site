@@ -1,0 +1,122 @@
+/* ===== JWT DECODER ===== */
+.jwt-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.jwt-error {
+  padding: 14px 18px;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: var(--radius);
+  color: #DC2626;
+  font-size: 13px;
+}
+
+/* COLORED TOKEN */
+.jwt-colored-token {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  background: #1e1e2e;
+  border-radius: var(--radius);
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  word-break: break-all;
+  line-height: 1.6;
+}
+
+.jwt-dot { color: #fff; font-weight: 700; }
+.header-color    { color: #f38ba8; }
+.payload-color   { color: #cba6f7; }
+.signature-color { color: #89dceb; }
+
+/* DECODED GRID */
+.jwt-decoded-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.jwt-section {
+  background: #1e1e2e;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.jwt-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  background: rgba(255,255,255,0.05);
+}
+
+.jwt-section-header.header-color    { color: #f38ba8; }
+.jwt-section-header.payload-color   { color: #cba6f7; }
+.jwt-section-header.signature-color { color: #89dceb; }
+
+.jwt-section .json-output {
+  margin: 0;
+  max-height: 280px;
+}
+
+.jwt-signature-note {
+  padding: 14px 16px;
+  font-size: 12px;
+  color: #cdd6f4;
+  background: rgba(255,255,255,0.03);
+  line-height: 1.6;
+}
+
+/* CLAIMS INFO */
+.jwt-claims-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.jwt-claim-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--surface);
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.jwt-claim-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  min-width: 150px;
+}
+
+.jwt-claim-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  font-family: monospace;
+}
+
+.jwt-claim-status {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+
+.jwt-claim-status.valid   { background: #DCFCE7; color: #16A34A; }
+.jwt-claim-status.expired { background: #FEE2E2; color: #DC2626; }
+
+@media (max-width: 700px) {
+  .jwt-decoded-grid { grid-template-columns: 1fr; }
+  .jwt-claim-status { margin-left: 0; }
+}

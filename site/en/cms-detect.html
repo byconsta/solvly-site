@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Detect a Site's CMS Online — Find the Engine & Tech Stack | Solvly</title>
+  <meta name="description" content="Find out what CMS a site runs on: WordPress, Bitrix, Tilda, Joomla, and more. Plus libraries, analytics trackers, server, and protection. Free, no registration.">
+  <meta name="keywords" content="detect site cms, find site engine, what is this site built with, detect wordpress bitrix tilda, what technologies does a site use, analyze site online">
+  <link rel="canonical" href="https://solvly.xyz/en/cms-detect.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/cms-detect.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/cms-detect.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/cms-detect.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/cms-detect.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/cms-detect.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/cms-detect.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Detect a Site's CMS Online — Find the Engine & Tech Stack">
+  <meta property="og:description" content="Find out what CMS a site runs on: WordPress, Bitrix, Tilda, Joomla, and more. Plus libraries, analytics trackers, server, and protection. Free, no registration.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/cms-detect.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Detect a Site's CMS Online — Find the Engine & Tech Stack">
+  <meta name="twitter:description" content="Find out what CMS a site runs on: WordPress, Bitrix, Tilda, Joomla, and more. Plus libraries, analytics trackers, server, and protection. Free, no registration.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/cms-detect.html#app",
+      "name": "Detect Site CMS",
+      "url": "https://solvly.xyz/en/cms-detect.html",
+      "description": "Find out what CMS a site runs on: WordPress, Bitrix, Tilda, Joomla, and more. Plus libraries, analytics trackers, server, and protection. Free, no registration.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Detect Site CMS",
+          "item": "https://solvly.xyz/en/cms-detect.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/cms-detect.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which engines does it recognize?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WordPress, 1C-Bitrix, Tilda, Joomla, Drupal, OpenCart, MODX, Shopify, Wix, InSales, UMI.CMS, NetCat, PrestaShop, Ghost, and others. Frameworks — React, Vue, Angular, Next.js, Nuxt — and popular libraries are detected separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "It says \"not determined\" — what does that mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No known traces were found on the page. There are usually three reasons: the site is custom-built or static, the engine's indicators are deliberately hidden, or a bot-protection placeholder was served instead of the page. None of these mean something is wrong with the site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why were two engines found at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually this is a trace of a migration: the site was moved to a new system, but paths from the old one remained in the markup or older pages. Less often, the site genuinely uses several systems — for example, the main section on one engine, and the shop or blog on another."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the engine's version be found?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes the version is visible in the generator meta tag, and then it's shown. But most sites hide it, and rightly so: the version number is used to look up known vulnerabilities. We don't specifically try to find it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the check visible to the site owner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The site receives an ordinary request for its home page — the same as from any visitor. It'll show up as one view in their stats. They won't see anything unusual or suspicious; no scanning is performed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from other site tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This one looks at the page's content and detects technologies. For domain and server data, check out Whois, DNS Lookup, the SSL certificate check, and HTTP header analysis — together they give a full picture of someone else's site."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Detect CMS</span>
+    </nav>
+    <h1 class="tool-title">Detect a Site's CMS</h1>
+    <p class="tool-desc">Find out which engine a site runs on — WordPress, 1C-Bitrix, Tilda, Joomla, Drupal, and a dozen more systems. You'll also see libraries and frameworks, analytics trackers, chat widgets, the server, and attack protection. The tool shows not just its conclusion but the indicators it's based on — so you can judge for yourself.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="cd-form">
+      <input type="text" id="cd-input" class="cd-input" placeholder="example.com or https://example.com" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="cd-go" type="button">Check</button>
+    </div>
+
+    <div class="cd-examples" id="cd-examples">
+      <span class="cd-ex-label">Examples:</span>
+      <button class="cd-ex" data-url="wordpress.org" type="button">wordpress.org</button>
+      <button class="cd-ex" data-url="tilda.cc" type="button">tilda.cc</button>
+      <button class="cd-ex" data-url="joomla.org" type="button">joomla.org</button>
+    </div>
+
+    <div class="cd-error" id="cd-error"></div>
+
+    <div class="cd-loading" id="cd-loading">
+      <span></span> Loading the page and looking for indicators…
+    </div>
+
+    <div class="cd-result" id="cd-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How the engine is detected</h2>
+    <p>The tool loads the site's home page and looks for characteristic traces. Each content management system leaves its own: WordPress leaves paths to the wp-content and wp-includes folders, 1C-Bitrix leaves a bitrix directory and service cookies, Tilda loads files from its own storage, Joomla and Drupal often name themselves directly in the generator meta tag. Server response headers are checked separately — sometimes the engine or hosting name is left there too.</p>
+    <p>No single indicator is treated as decisive on its own. Each one is weighted, and the conclusion is based on the total: the more independent traces line up, the higher the confidence. That's why the report always shows the list of evidence — you can see exactly what the conclusion is based on rather than trust it blindly.</p>
+
+    <h3>Why the result might be inaccurate</h3>
+    <p>Detection by traces is always an inference, not proof. A site owner can deliberately hide the engine's indicators: remove the generator meta tag, rename service folders, put a caching server in front of the site. This is often done for security, to make it harder to look up known vulnerabilities. The opposite happens too: the site moved to a different system long ago, but old paths remained in the markup — then the tool finds traces of both engines and honestly shows both.</p>
+    <p>Another common cause of mismatches is bot protection. Cloudflare, DDoS-Guard, and similar services can serve a verification placeholder instead of the page, in which case there's nothing to search. This shows up in the report's "Server" section.</p>
+
+    <h3>What it's for</h3>
+    <p>Most often, this is for evaluating someone else's site: before buying a ready-made project, when preparing a commercial proposal to understand what a rework would cost, or simply out of curiosity when you like a competitor's solution. For developers, it's useful to see the tech stack: which libraries are used, what analytics is in place, whether the site is behind a CDN. For your own site, it helps check whether it's giving away more than it should.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which engines does it recognize?</div>
+        <div class="faq-a">WordPress, 1C-Bitrix, Tilda, Joomla, Drupal, OpenCart, MODX, Shopify, Wix, InSales, UMI.CMS, NetCat, PrestaShop, Ghost, and others. Frameworks — React, Vue, Angular, Next.js, Nuxt — and popular libraries are detected separately.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">It says "not determined" — what does that mean?</div>
+        <div class="faq-a">No known traces were found on the page. There are usually three reasons: the site is custom-built or static, the engine's indicators are deliberately hidden, or a bot-protection placeholder was served instead of the page. None of these mean something is wrong with the site.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why were two engines found at once?</div>
+        <div class="faq-a">Usually this is a trace of a migration: the site was moved to a new system, but paths from the old one remained in the markup or older pages. Less often, the site genuinely uses several systems — for example, the main section on one engine, and the shop or blog on another.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can the engine's version be found?</div>
+        <div class="faq-a">Sometimes the version is visible in the generator meta tag, and then it's shown. But most sites hide it, and rightly so: the version number is used to look up known vulnerabilities. We don't specifically try to find it.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the check visible to the site owner?</div>
+        <div class="faq-a">The site receives an ordinary request for its home page — the same as from any visitor. It'll show up as one view in their stats. They won't see anything unusual or suspicious; no scanning is performed.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How is this different from other site tools?</div>
+        <div class="faq-a">This one looks at the page's content and detects technologies. For domain and server data, check out Whois, DNS Lookup, the SSL certificate check, and HTTP header analysis — together they give a full picture of someone else's site.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Site Uptime</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Port Check</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">My IP & Geolocation</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Subnet Calculator</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Slug Generator</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/cms-detect.js?v=20261208"></script>
+</body>
+</html>

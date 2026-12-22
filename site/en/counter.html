@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Character & Word Counter Online — Text Length Counter | Solvly</title>
+  <meta name="description" content="Free online character and word counter. Counts words, characters with and without spaces, sentences, and paragraphs. No sign-up.">
+  <meta name="keywords" content="character counter online, word counter, text length counter, characters without spaces online">
+  <link rel="canonical" href="https://solvly.xyz/en/counter.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/counter.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/counter.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/counter.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/counter.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/counter.html">
+
+  <meta property="og:title" content="Character & Word Counter Online — Solvly">
+  <meta property="og:description" content="Paste your text and instantly see the number of words, characters with and without spaces, sentences, and paragraphs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/counter.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/counter.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Character & Word Counter Online — Text Length Counter">
+  <meta name="twitter:description" content="Free online character and word counter. Counts words, characters with and without spaces, sentences, and paragraphs. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/counter.html#app",
+      "name": "Character & Word Counter",
+      "url": "https://solvly.xyz/en/counter.html",
+      "description": "Free online character and word counter. Counts words, characters with and without spaces, sentences, and paragraphs. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Character & Word Counter",
+          "item": "https://solvly.xyz/en/counter.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/counter.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which figure do clients specify in copywriting briefs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually characters without spaces — that's the industry standard. Less often, characters with spaces or word count are used. Check with the client which format they mean."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All counting happens right in your browser. The text never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is reading time calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Based on 200 words per minute — the average adult reading speed. Rounded to a minimum of 1 minute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many characters fit on a page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on font, spacing and margins. A standard manuscript page is about 250–300 words, and a single-spaced page in a 12 pt font usually holds roughly 500 words, which is around 3,000 characters including spaces."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Character & Word Counter</span>
+    </nav>
+    <h1 class="tool-title">Character & Word Counter</h1>
+    <p class="tool-desc">Paste or type your text — the counter updates instantly.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- STATS CARDS -->
+    <div class="counter-cards">
+      <div class="counter-card">
+        <div class="counter-num" id="cnt-words">0</div>
+        <div class="counter-label">Words</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num" id="cnt-with">0</div>
+        <div class="counter-label">Characters with spaces</div>
+      </div>
+      <div class="counter-card accent">
+        <div class="counter-num" id="cnt-without">0</div>
+        <div class="counter-label">Characters without spaces</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num" id="cnt-sentences">0</div>
+        <div class="counter-label">Sentences</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num" id="cnt-paragraphs">0</div>
+        <div class="counter-label">Paragraphs</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num" id="cnt-read">0</div>
+        <div class="counter-label">Min. read</div>
+      </div>
+    </div>
+
+    <!-- TEXTAREA -->
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="counter-input">Your text</label>
+      <textarea
+        id="counter-input"
+        placeholder="Paste or type text here..."
+        spellcheck="true"
+        style="height: 280px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span class="char-count" id="counter-hint">Start typing text</span>
+        <button class="btn-copy" id="btn-clear">✕ Clear</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why count characters and words</h2>
+    <p>A character counter is essential for copywriters, editors, and SEO specialists. Content briefs usually specify volume in characters without spaces — that's the standard measure in copywriting.</p>
+
+    <h3>What the tool counts</h3>
+    <ul>
+      <li><strong>Words</strong> — the number of words separated by spaces.</li>
+      <li><strong>Characters with spaces</strong> — the full length of the text including all spaces.</li>
+      <li><strong>Characters without spaces</strong> — the standard for copywriting briefs.</li>
+      <li><strong>Sentences</strong> — by terminal punctuation (. ! ? …).</li>
+      <li><strong>Paragraphs</strong> — by blank lines between blocks of text.</li>
+      <li><strong>Minutes to read</strong> — based on 200 words per minute.</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Length in familiar units</h3>
+    <ul>
+      <li><strong>Manuscript page</strong> — about 250–300 words (double-spaced).</li>
+      <li><strong>Single-spaced page</strong> — roughly 500 words.</li>
+      <li><strong>Copywriting</strong> — length is usually counted in characters without spaces.</li>
+    </ul>
+
+    <h3>Length limits you often need</h3>
+    <ul>
+      <li><strong>SMS</strong> — 160 characters in the standard GSM alphabet and 70 if the message contains emoji or non-Latin characters. Longer messages are split into parts (153 and 67 characters each).</li>
+      <li><strong>Telegram message</strong> — up to 4,096 characters.</li>
+      <li><strong>Instagram caption</strong> — up to 2,200 characters.</li>
+      <li><strong>SEO</strong> — aim for 50–60 characters in a page title and 120–160 in a meta description. There is no hard limit: search engines truncate snippets by pixel width, not character count.</li>
+    </ul>
+
+    <h3>Before you send text to a client</h3>
+    <p>Check whether headings, lists and spaces count toward the length, and count the whole article including subheadings. Different editors count characters differently, so it is best to confirm the final figure in the same tool the client uses.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which figure do clients specify in copywriting briefs?</div>
+        <div class="faq-a">Usually characters without spaces — that's the industry standard. Less often, characters with spaces or word count are used. Check with the client which format they mean.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the data sent anywhere?</div>
+        <div class="faq-a">No. All counting happens right in your browser. The text never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How is reading time calculated?</div>
+        <div class="faq-a">Based on 200 words per minute — the average adult reading speed. Rounded to a minimum of 1 minute.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many characters fit on a page?</div>
+        <div class="faq-a">It depends on font, spacing and margins. A standard manuscript page is about 250–300 words, and a single-spaced page in a 12 pt font usually holds roughly 500 words, which is around 3,000 characters including spaces.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Text Compare (Diff)</span></a>
+      <a class="rel-card" href="/en/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Text Translator</span></a>
+      <a class="rel-card" href="/en/sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Sort Lines</span></a>
+      <a class="rel-card" href="/en/perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Fix Keyboard Layout</span></a>
+      <a class="rel-card" href="/en/translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Transliteration</span></a>
+      <a class="rel-card" href="/en/stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Text Stemming</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script>
+    const input       = document.getElementById('counter-input');
+    const cntWords    = document.getElementById('cnt-words');
+    const cntWith     = document.getElementById('cnt-with');
+    const cntWithout  = document.getElementById('cnt-without');
+    const cntSent     = document.getElementById('cnt-sentences');
+    const cntPara     = document.getElementById('cnt-paragraphs');
+    const cntRead     = document.getElementById('cnt-read');
+    const hint        = document.getElementById('counter-hint');
+    const btnClear    = document.getElementById('btn-clear');
+
+    function count() {
+      const text = input.value;
+
+      const withSpaces    = text.length;
+      const withoutSpaces = text.replace(/\s/g, '').length;
+      const words         = text.trim() === '' ? 0 : text.trim().split(/\s+/).filter(Boolean).length;
+      const sentences     = text.trim() === '' ? 0 : (text.match(/[.!?…]+/g) || []).length || (text.trim() ? 1 : 0);
+      const paragraphs    = text.trim() === '' ? 0 : text.trim().split(/\n\s*\n/).filter(Boolean).length || (text.trim() ? 1 : 0);
+      const readMin       = words === 0 ? 0 : Math.max(1, Math.round(words / 200));
+
+      cntWords.textContent    = withSpaces === 0 ? '0' : words.toLocaleString('en');
+      cntWith.textContent     = withSpaces.toLocaleString('en');
+      cntWithout.textContent  = withoutSpaces.toLocaleString('en');
+      cntSent.textContent     = sentences.toLocaleString('en');
+      cntPara.textContent     = paragraphs.toLocaleString('en');
+      cntRead.textContent     = readMin === 0 ? '0' : '~' + readMin;
+
+      hint.textContent = withSpaces === 0
+        ? 'Start typing text'
+        : `${withoutSpaces.toLocaleString('en')} chars w/o spaces · ${words.toLocaleString('en')} words`;
+    }
+
+    input.addEventListener('input', count);
+
+    btnClear.addEventListener('click', () => {
+      input.value = '';
+      count();
+      input.focus();
+    });
+
+    count();
+  </script>
+</body>
+</html>

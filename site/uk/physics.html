@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Фізика: формули та сталі — калькулятор онлайн | Solvly</title>
+  <meta name="description" content="Довідник фізичних сталих і розв’язувач формул: механіка, електрика, теплота, коливання. Залиште порожнім те, що треба знайти — решта обчислиться. Безкоштовно, без реєстрації.">
+  <meta name="keywords" content="фізичні сталі, формули з фізики, закон ома калькулятор, кінетична енергія розрахунок, фізика довідник онлайн, стала планка значення, прискорення вільного падіння">
+  <link rel="canonical" href="https://solvly.xyz/uk/physics.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/physics.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/physics.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/physics.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/physics.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/physics.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/physics.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Фізика: формули та сталі — калькулятор онлайн">
+  <meta property="og:description" content="Довідник фізичних сталих і розв’язувач формул: механіка, електрика, теплота, коливання. Залиште порожнім те, що треба знайти — решта обчислиться. Безкоштовно, без реєстрації.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/physics.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Фізика: формули та сталі — калькулятор онлайн">
+  <meta name="twitter:description" content="Довідник фізичних сталих і розв’язувач формул: механіка, електрика, теплота, коливання. Залиште порожнім те, що треба знайти — решта обчислиться. Безкоштовно, без реєстрації.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/physics.html#app",
+      "name": "Фізика: формули та сталі",
+      "url": "https://solvly.xyz/uk/physics.html",
+      "description": "Довідник фізичних сталих і розв’язувач формул: механіка, електрика, теплота, коливання. Залиште порожнім те, що треба знайти — решта обчислиться. Безкоштовно, без реєстрації.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Науки",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Фізика: формули та сталі",
+          "item": "https://solvly.xyz/uk/physics.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/physics.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "В яких одиницях вводити величини?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Лише в системі СІ: метри, кілограми, секунди, ньютони, паскалі, джоулі. Одиницю підписано в кожного поля. Якщо дані в інших одиницях — наприклад, об’єм у літрах або маса в грамах, — переведіть їх заздалегідь: 1 літр це 0,001 м³, а 1 грам — 0,001 кг."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому деякі величини не обчислюються?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В окремих формулах величина входить так, що виразити її елементарно не можна — наприклад, довжину нитки маятника через прискорення вільного падіння. У таких випадках інструмент чесно повідомляє, що цю величину формула не виражає, замість того, щоб видати хибний результат."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Наскільки точні значення сталих?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Наведено значення з останнього узгодженого набору CODATA, прийнятого міжнародною спільнотою. Точні за визначенням сталі подано повністю, виміряні — з тією кількістю знаків, яку обґрунтовано експериментом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна користуватися на контрольній?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Це залежить від правил вашого навчального закладу — зазвичай телефоном на контрольних користуватися не можна. Інструмент задуманий для підготовки та самоперевірки: порахували задачу вручну, звірилися тут і знайшли, де помилилися."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому результат у вигляді 2,998·10⁸?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так записують дуже великі й дуже малі числа, щоб не рахувати нулі. Запис 2,998·10⁸ означає 299 800 000, а 5,29·10⁻¹¹ — це 0,0000000000529. У відповідях інструмент переходить на такий запис автоматично, коли число виходить за розумні межі."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи будуть додані інші розділи?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, розділ «Науки» тільки розпочато: вже є таблиця Менделєєва з хімії, далі заплановано молярну масу, зрівнювання реакцій і математичні інструменти. Напишіть нам, яких формул бракує саме вам."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Фізика</span></nav>
+    <h1 class="tool-title">Фізика: формули та сталі</h1>
+    <p class="tool-desc">Фундаментальні сталі з точними значеннями та два десятки шкільних формул, які одразу рахують. Працює не як звичайний калькулятор: заповніть відомі величини, а ту, яку треба знайти, залиште порожньою — формула розгорнеться сама, в який би бік це не знадобилося.</p>
+  </section>
+
+  <section class="converter">
+
+    <input type="text" id="ph-search" class="ph-search" placeholder="Пошук: Ом, енергія, Планк, тиск…" autocomplete="off">
+
+    <h2 class="ph-h2">Фундаментальні сталі</h2>
+    <p class="ph-lead">Натисніть на картку, щоб скопіювати значення. Позначка «точно» означає, що величину задано визначенням системи СІ, а не виміряно.</p>
+    <div class="ph-constants" id="ph-constants"></div>
+
+    <h2 class="ph-h2">Формули</h2>
+    <p class="ph-lead">Усі величини в системі СІ. Прискорення вільного падіння підставлено як 9,81 — за потреби замініть.</p>
+    <div class="ph-formulas" id="ph-formulas"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як користуватися розв’язувачем</h2>
+    <p>Візьмімо закон Ома. Якщо відомі напруга й опір, впишіть їх і залиште порожнім поле сили струму — вона обчислиться. Якщо навпаки, відомі струм і напруга, а потрібен опір, залиште порожнім його. Одна картка замінює три окремі калькулятори, бо програма сама підставляє потрібне перетворення формули.</p>
+    <p>Порожнім треба залишити рівно одне поле: якщо порожніх більше, задача не визначена, і інструмент про це скаже замість того, щоб видати випадкове число. Дробову частину можна писати і через крапку, і через кому.</p>
+
+    <h3>Чому в одних сталих написано «точно», а в інших ні</h3>
+    <p>З 2019 року систему СІ перебудовано: швидкість світла, сталі Планка, Больцмана й Авогадро, а також елементарний заряд отримали фіксовані значення за визначенням, і через них тепер виражено метр, кілограм, кельвін, моль та ампер. Ці числа не мають похибки — вони не вимірюються, а задаються. Решту сталих, як і раніше, визначають експериментом, і в них є невизначеність. Найгірше виміряно гравітаційну сталу: попри два століття дослідів, вона відома лише до п’ятого знака.</p>
+
+    <h3>Про прискорення вільного падіння</h3>
+    <p>Значення 9,80665 м/с² — це стандартне, прийняте для розрахунків за домовленістю. Справжнє прискорення залежить від місця: на екваторі близько 9,78, на полюсах приблизно 9,83, і помітно спадає з висотою. У шкільних задачах зазвичай беруть 9,8 або округлюють до 10, тому у формулах поле для g відкрите — підставте те значення, яке потрібне у вашій задачі.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">В яких одиницях вводити величини?</div>
+        <div class="faq-a">Лише в системі СІ: метри, кілограми, секунди, ньютони, паскалі, джоулі. Одиницю підписано в кожного поля. Якщо дані в інших одиницях — наприклад, об’єм у літрах або маса в грамах, — переведіть їх заздалегідь: 1 літр це 0,001 м³, а 1 грам — 0,001 кг.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому деякі величини не обчислюються?</div>
+        <div class="faq-a">В окремих формулах величина входить так, що виразити її елементарно не можна — наприклад, довжину нитки маятника через прискорення вільного падіння. У таких випадках інструмент чесно повідомляє, що цю величину формула не виражає, замість того, щоб видати хибний результат.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Наскільки точні значення сталих?</div>
+        <div class="faq-a">Наведено значення з останнього узгодженого набору CODATA, прийнятого міжнародною спільнотою. Точні за визначенням сталі подано повністю, виміряні — з тією кількістю знаків, яку обґрунтовано експериментом.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна користуватися на контрольній?</div>
+        <div class="faq-a">Це залежить від правил вашого навчального закладу — зазвичай телефоном на контрольних користуватися не можна. Інструмент задуманий для підготовки та самоперевірки: порахували задачу вручну, звірилися тут і знайшли, де помилилися.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому результат у вигляді 2,998·10⁸?</div>
+        <div class="faq-a">Так записують дуже великі й дуже малі числа, щоб не рахувати нулі. Запис 2,998·10⁸ означає 299 800 000, а 5,29·10⁻¹¹ — це 0,0000000000529. У відповідях інструмент переходить на такий запис автоматично, коли число виходить за розумні межі.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи будуть додані інші розділи?</div>
+        <div class="faq-a">Так, розділ «Науки» тільки розпочато: вже є таблиця Менделєєва з хімії, далі заплановано молярну масу, зрівнювання реакцій і математичні інструменти. Напишіть нам, яких формул бракує саме вам.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Таблиця Менделєєва</span></a> <a class="rel-card" href="/uk/equations.html"><span class="rel-icon">📐</span><span class="rel-name">Розв’язання рівнянь</span></a> <a class="rel-card" href="/uk/dna.html"><span class="rel-icon">🧬</span><span class="rel-name">ДНК і генетичний код</span></a> <a class="rel-card" href="/uk/balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Зрівняти реакцію</span></a> <a class="rel-card" href="/uk/molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Молярна маса</span></a> <a class="rel-card" href="/uk/color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Конвертер кольорів HEX RGB</span></a></div>
+    <p class="related-note">Розділ «Науки» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/physics.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Передать файл напрямую между браузерами — без облака | Solvly</title>
+  <meta name="description" content="Отправьте файл другому человеку напрямую: браузер к браузеру, минуя облако. Файл не загружается на сервер и нигде не хранится. Без регистрации и ограничений по размеру.">
+  <meta name="keywords" content="передать файл напрямую, отправить файл без загрузки на сервер, p2p передача файлов, обмен файлами онлайн, webrtc передача файла">
+  <link rel="canonical" href="https://solvly.xyz/share.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/share.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/share.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/share.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/share.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/share.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <!-- SEO-OG:start -->
+  <meta property="og:title" content="Передать файл напрямую между браузерами — без облака | Solvly">
+  <meta property="og:description" content="Отправьте файл другому человеку напрямую: браузер к браузеру, минуя облако. Файл не загружается на сервер и нигде не хранится. Без регистрации и ограничений по размеру.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/share.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Передать файл напрямую между браузерами — без облака | Solvly">
+  <meta name="twitter:description" content="Отправьте файл другому человеку напрямую: браузер к браузеру, минуя облако. Файл не загружается на сервер и нигде не хранится. Без регистрации и ограничений по размеру.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+  <!-- SEO-OG:end -->
+  <!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Передать файл напрямую",
+      "url": "https://solvly.xyz/share.html",
+      "description": "Отправьте файл другому человеку напрямую: браузер к браузеру, минуя облако. Файл не загружается на сервер и нигде не хранится. Без регистрации и ограничений по размеру.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Передача файла",
+          "item": "https://solvly.xyz/share.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Есть ли ограничение по размеру файла?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Формально нет — файл не загружается на сервер, поэтому наши лимиты не применяются. На практике ограничение задаёт скорость соединения и терпение: файл на несколько гигабайт передастся, но небыстро, и всё это время обе вкладки должны быть открыты."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что произойдёт, если пропадёт интернет?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Передача приостановится, и вы увидите сообщение о попытке восстановить связь. Когда интернет вернётся, соединение установится заново и передача продолжится с места обрыва — получатель подтверждает каждый переданный кусок, поэтому заново отправляется только недостающее. Главное — не закрывать вкладки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Файл где-то сохраняется на вашей стороне?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Через сервер проходят только служебные данные для установления соединения — несколько килобайт, которые удаляются через десять минут. Сам файл идёт напрямую между браузерами и физически не попадает к нам."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли передать файл на телефон?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, в обе стороны. Удобнее всего показать QR-код: наводите камеру телефона, и он сразу откроет страницу с подставленным кодом. Учтите, что мобильные операторы иногда блокируют прямые соединения — если не соединяется, подключитесь к Wi-Fi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько действует код?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Десять минут с момента создания. Этого достаточно, чтобы передать его собеседнику и начать передачу — сама передача может идти дольше, ограничение касается только подключения. Если код устарел, выберите файл заново и получите новый."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли отправить сразу нескольким людям?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, соединение всегда между двумя браузерами: один код — один получатель. Чтобы отправить второму человеку, создайте новую передачу. Если нужно раздать файл многим, обычное облако подойдёт лучше."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- SEO-LD:end -->
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/share.css?v=20261208">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Передача файла</span>
+    </nav>
+    <h1 class="tool-title">Передать файл напрямую</h1>
+    <p class="tool-desc">Отправьте файл другому человеку от браузера к браузеру, минуя облако. Файл не загружается на сервер и нигде не сохраняется — он идёт прямо на компьютер получателя. Ограничений по размеру нет, регистрация не нужна.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sh-warn">
+      <span class="sh-warn-i">⚠️</span>
+      <div>
+        <b>Обе вкладки должны оставаться открытыми до конца передачи.</b>
+        Файл нигде не хранится — он идёт напрямую, поэтому существует только пока открыты
+        обе страницы. Если связь прервётся, передача продолжится с места обрыва сама.
+        Но если закрыть вкладку, отправлять придётся заново.
+      </div>
+    </div>
+
+    <div id="sh-start">
+      <div class="sh-modes">
+        <button class="sh-mode is-on" id="sh-mode-send" type="button">📤 Отправить файл</button>
+        <button class="sh-mode" id="sh-mode-recv" type="button">📥 Получить файл</button>
+      </div>
+
+      <!-- ОТПРАВКА -->
+      <div class="sh-pane show" id="sh-send">
+        <div class="img-dropzone" id="dropzone">
+          <input type="file" id="file-input">
+          <div class="img-dropzone-icon">📤</div>
+          <div class="img-dropzone-title">Перетащите файл сюда</div>
+          <div class="img-dropzone-sub">Любой файл, любого размера — он никуда не загружается</div>
+          <button class="btn-action" style="pointer-events:none;">Выбрать файл</button>
+        </div>
+
+        <div class="sh-filebox" id="sh-filebox">
+          <div class="sh-file">
+            <span class="sh-file-i">📄</span>
+            <div class="sh-file-t">
+              <b id="sh-filename"></b>
+              <span id="sh-filemeta"></span>
+            </div>
+            <button class="sh-newbtn" id="sh-newfile" type="button">Другой файл</button>
+          </div>
+
+          <div class="sh-codebox" id="sh-codebox">
+            <div class="sh-code-left">
+              <div class="sh-code-label">Код для получателя</div>
+              <div class="sh-code" id="sh-code">— — —</div>
+              <button class="sh-btn" id="sh-copycode" type="button">Копировать код</button>
+
+              <div class="sh-code-label sh-mt">Или отправьте ссылку</div>
+              <input type="text" id="sh-link" class="sh-link" readonly>
+              <button class="sh-btn" id="sh-copylink" type="button">Копировать ссылку</button>
+            </div>
+            <div class="sh-code-right">
+              <div class="sh-qr" id="sh-qr"></div>
+              <div class="sh-qr-l">Наведите камеру телефона</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ПОЛУЧЕНИЕ -->
+      <div class="sh-pane" id="sh-recv">
+        <div class="sh-join">
+          <div class="sh-join-t">Введите код, который вам передал отправитель</div>
+          <div class="sh-join-row">
+            <input type="text" id="sh-input-code" class="sh-input" inputmode="numeric"
+                   maxlength="7" placeholder="000000" autocomplete="off">
+            <button class="btn-action" id="sh-join" type="button">Подключиться</button>
+          </div>
+        </div>
+      </div>
+
+      <a class="sh-back" id="sh-back" href="share.html">Нужно наоборот — отправить файл?</a>
+
+      <div class="sh-msg" id="sh-status"></div>
+
+      <div class="sh-progress" id="sh-progress">
+        <div class="sh-bar-wrap"><div class="sh-bar" id="sh-bar"></div></div>
+        <div class="sh-progtext" id="sh-progtext"></div>
+      </div>
+
+      <label class="sh-again" id="sh-again">
+        <input type="file" id="sh-again-input">
+        <span>📤 Отправить ещё файл — соединение уже установлено</span>
+      </label>
+
+      <div class="sh-reshead" id="sh-reshead"></div>
+      <div class="sh-result" id="sh-result"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как это работает</h2>
+    <p>Отправитель выбирает файл и получает шестизначный код. Получатель открывает эту же страницу, переключается на «Получить файл» и вводит код — или просто переходит по ссылке, которую можно отправить в мессенджере либо показать QR-кодом. После этого браузеры соединяются напрямую, и файл идёт от одного компьютера к другому.</p>
+    <p>Через наш сервер проходит только знакомство: браузеры обмениваются несколькими килобайтами служебных данных, чтобы найти друг друга. Сам файл там не появляется даже на мгновение — он не загружается, не сохраняется и не может быть прочитан посторонними. Именно поэтому нет ограничения по размеру: мы ничего не храним.</p>
+
+    <h3>Почему нельзя закрывать вкладки</h3>
+    <p>Обычные файлообменники сначала принимают файл к себе, а потом отдают получателю — поэтому отправитель может уйти. Здесь по-другому: файл нигде не лежит, он читается с диска отправителя и сразу уходит получателю. Пока обе страницы открыты, соединение живёт. Если интернет пропадёт и вернётся, передача продолжится с того места, где остановилась. Но закрытая вкладка означает, что данные брать неоткуда — придётся начинать заново.</p>
+
+    <h3>Когда прямое соединение не устанавливается</h3>
+    <p>Примерно в одном случае из пяти браузеры не могут связаться напрямую — обычно этому мешают корпоративные сети со строгими правилами и некоторые мобильные операторы. Инструмент честно сообщит об этом вместо бесконечного ожидания. Помогает переключиться на другую сеть: например, обоим зайти с домашнего Wi-Fi или, наоборот, с мобильного интернета.</p>
+
+    <h3>Насколько это безопасно</h3>
+    <p>Соединение между браузерами шифруется — это встроено в саму технологию и отключить нельзя. Файл не проходит через промежуточные серверы, поэтому его негде перехватить или сохранить. Код действует десять минут и одноразовый: после передачи комната закрывается. При этом помните, что защищена сама передача, а не то, что происходит дальше — за сохранность файла на своём компьютере отвечает получатель.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли передать несколько файлов подряд?</div>
+        <div class="faq-a">Да. После первого файла соединение остаётся открытым — у отправителя появится кнопка «Отправить ещё файл», и новый код не понадобится. Получателю ничего делать не нужно, файлы будут приходить один за другим и накапливаться списком. Главное, чтобы обе вкладки оставались открытыми.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Есть ли ограничение по размеру файла?</div>
+        <div class="faq-a">Формально нет — файл не загружается на сервер, поэтому наши лимиты не применяются. На практике ограничение задаёт скорость соединения и терпение: файл на несколько гигабайт передастся, но небыстро, и всё это время обе вкладки должны быть открыты.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что произойдёт, если пропадёт интернет?</div>
+        <div class="faq-a">Передача приостановится, и вы увидите сообщение о попытке восстановить связь. Когда интернет вернётся, соединение установится заново и передача продолжится с места обрыва — получатель подтверждает каждый переданный кусок, поэтому заново отправляется только недостающее. Главное — не закрывать вкладки.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файл где-то сохраняется на вашей стороне?</div>
+        <div class="faq-a">Нет. Через сервер проходят только служебные данные для установления соединения — несколько килобайт, которые удаляются через десять минут. Сам файл идёт напрямую между браузерами и физически не попадает к нам.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли передать файл на телефон?</div>
+        <div class="faq-a">Да, в обе стороны. Удобнее всего показать QR-код: наводите камеру телефона, и он сразу откроет страницу с подставленным кодом. Учтите, что мобильные операторы иногда блокируют прямые соединения — если не соединяется, подключитесь к Wi-Fi.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сколько действует код?</div>
+        <div class="faq-a">Десять минут с момента создания. Этого достаточно, чтобы передать его собеседнику и начать передачу — сама передача может идти дольше, ограничение касается только подключения. Если код устарел, выберите файл заново и получите новый.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли отправить сразу нескольким людям?</div>
+        <div class="faq-a">Нет, соединение всегда между двумя браузерами: один код — один получатель. Чтобы отправить второму человеку, создайте новую передачу. Если нужно раздать файл многим, обычное облако подойдёт лучше.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/share.js?v=20261208"></script>
+</body>
+</html>

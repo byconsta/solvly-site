@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decodificador JWT Online — Descifrar un Token | Solvly</title>
+  <meta name="description" content="Decodificador JWT online gratuito. Descifra el payload y el header de un JSON Web Token sin verificar la firma. Sin registro.">
+  <meta name="keywords" content="decodificador jwt online, descifrar token jwt, jwt parser, jwt decode online">
+  <link rel="canonical" href="https://solvly.xyz/es/jwt-decoder.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/jwt-decoder.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/jwt-decoder.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/jwt-decoder.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/jwt-decoder.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/jwt-decoder.html">
+  <meta property="og:title" content="Decodificador JWT — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/jwt-decoder.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Decodificador JWT online gratuito. Descifra el payload y el header de un JSON Web Token sin verificar la firma. Sin registro.">
+  <meta property="og:url" content="https://solvly.xyz/es/jwt-decoder.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Decodificador JWT Online — Descifrar un Token">
+  <meta name="twitter:description" content="Decodificador JWT online gratuito. Descifra el payload y el header de un JSON Web Token sin verificar la firma. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/jwt-decoder.html#app",
+      "name": "Decodificador JWT",
+      "url": "https://solvly.xyz/es/jwt-decoder.html",
+      "description": "Decodificador JWT online gratuito. Descifra el payload y el header de un JSON Web Token sin verificar la firma. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para Desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Decodificador JWT",
+          "item": "https://solvly.xyz/es/jwt-decoder.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/jwt-decoder.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es seguro pegar un token JWT aquí?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La decodificación se realiza por completo en el navegador — el token nunca se envía a un servidor. Pero recuerda: cualquiera puede decodificar un JWT y ver el payload, ya que es solo codificación Base64, no cifrado. No guardes datos secretos en el payload."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no se verifica la firma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para verificar la firma se necesita una clave secreta (para HS256) o una clave pública (para RS256), que normalmente solo tiene el servidor. Esta herramienta muestra el contenido del token, pero no confirma su autenticidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significa el campo exp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "exp (expiration) es la hora de caducidad del token en formato Unix timestamp. La herramienta lo convierte automáticamente en una fecha legible y muestra si el token ha caducado."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Decodificador JWT</span>
+    </nav>
+    <h1 class="tool-title">Decodificador JWT</h1>
+    <p class="tool-desc">Pega un token JWT — verás al instante el header y el payload descifrados. La decodificación ocurre en el navegador, el token nunca sale de tu dispositivo.</p>
+  </section>
+
+  <section class="converter">
+    <div class="jwt-wrap">
+
+      <!-- ENTRADA -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">Token JWT</label>
+        <textarea id="jwt-input" class="json-textarea" style="height:140px;" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c" spellcheck="false"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="jwt-hint">Pega un token</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Borrar</button>
+            <button class="btn-copy" id="btn-sample">Ejemplo</button>
+            <button class="btn-copy" id="btn-paste">📋 Pegar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ERROR -->
+      <div class="jwt-error" id="jwt-error" style="display:none;"></div>
+
+      <!-- RESULTADO -->
+      <div id="jwt-result" style="display:none;">
+
+        <!-- Partes del token en color -->
+        <div class="jwt-colored-token" id="jwt-colored-token"></div>
+
+        <div class="jwt-decoded-grid">
+
+          <!-- HEADER -->
+          <div class="jwt-section">
+            <div class="jwt-section-header header-color">
+              <span>HEADER</span>
+              <button class="format-copy" data-copy="header">Copiar</button>
+            </div>
+            <pre class="json-output" id="jwt-header-output"></pre>
+          </div>
+
+          <!-- PAYLOAD -->
+          <div class="jwt-section">
+            <div class="jwt-section-header payload-color">
+              <span>PAYLOAD</span>
+              <button class="format-copy" data-copy="payload">Copiar</button>
+            </div>
+            <pre class="json-output" id="jwt-payload-output"></pre>
+          </div>
+
+        </div>
+
+        <!-- Claims -->
+        <div class="jwt-claims-info" id="jwt-claims-info"></div>
+
+        <!-- Signature -->
+        <div class="jwt-section" style="margin-top:16px;">
+          <div class="jwt-section-header signature-color">
+            <span>SIGNATURE</span>
+          </div>
+          <div class="jwt-signature-note">
+            ⚠️ La firma no se verifica — esta herramienta solo decodifica el payload y el header. Para verificar la firma se necesita una clave secreta o la clave pública del servidor.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es un JWT</h2>
+    <p>JWT (JSON Web Token) es un formato compacto para transferir datos entre partes como un objeto JSON con firma digital. Consta de tres partes separadas por puntos: header.payload.signature.</p>
+
+    <h3>Estructura de un JWT</h3>
+    <ul>
+      <li><strong>Header</strong> — contiene el tipo de token y el algoritmo de firma (por ejemplo HS256, RS256)</li>
+      <li><strong>Payload</strong> — los datos (claims): identificador de usuario, hora de caducidad, permisos</li>
+      <li><strong>Signature</strong> — la firma que confirma que el token no ha sido modificado</li>
+    </ul>
+
+    <h3>Claims estándar en el payload</h3>
+    <ul>
+      <li><code>iss</code> — quién emitió el token</li>
+      <li><code>sub</code> — sujeto (normalmente el ID del usuario)</li>
+      <li><code>exp</code> — hora de caducidad (Unix timestamp)</li>
+      <li><code>iat</code> — cuándo se emitió el token</li>
+      <li><code>aud</code> — para quién está destinado el token</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es seguro pegar un token JWT aquí?</div>
+        <div class="faq-a">La decodificación se realiza por completo en el navegador — el token nunca se envía a un servidor. Pero recuerda: cualquiera puede decodificar un JWT y ver el payload, ya que es solo codificación Base64, no cifrado. No guardes datos secretos en el payload.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué no se verifica la firma?</div>
+        <div class="faq-a">Para verificar la firma se necesita una clave secreta (para HS256) o una clave pública (para RS256), que normalmente solo tiene el servidor. Esta herramienta muestra el contenido del token, pero no confirma su autenticidad.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significa el campo exp?</div>
+        <div class="faq-a">exp (expiration) es la hora de caducidad del token en formato Unix timestamp. La herramienta lo convierte automáticamente en una fecha legible y muestra si el token ha caducado.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Probador de Expresiones Regulares</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Visualización de Datos</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">Minificador de CSS y JS</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">Herramientas JSON</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">Conversor CSV ↔ JSON</span></a>
+    </div>
+    <p class="related-note">La sección "Herramientas para Desarrolladores" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/jwt-decoder.js?v=20261208"></script>
+</body>
+</html>

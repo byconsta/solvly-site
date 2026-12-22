@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combinar Imágenes en Una Online | Solvly</title>
+  <meta name="description" content="Combina varias imágenes en una sola: en columna, en fila o en cuadrícula. Reordena arrastrando, ajusta espaciado y color de fondo. Los archivos no salen de tu navegador.">
+  <meta name="keywords" content="combinar imágenes online, unir fotos en una, juntar imágenes online, unir capturas de pantalla, collage de fotos, combinar archivos jpg">
+  <link rel="canonical" href="https://solvly.xyz/es/img-merge.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-merge.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-merge.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-merge.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-merge.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-merge.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-merge.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Combinar Imágenes en Una Online">
+  <meta property="og:description" content="Combina varias imágenes en una sola: en columna, en fila o en cuadrícula. Reordena arrastrando, ajusta espaciado y color de fondo. Los archivos no salen de tu navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/img-merge.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Combinar Imágenes en Una Online">
+  <meta name="twitter:description" content="Combina varias imágenes en una sola: en columna, en fila o en cuadrícula. Reordena arrastrando, ajusta espaciado y color de fondo. Los archivos no salen de tu navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/img-merge.html#app",
+      "name": "Combinar Imágenes",
+      "url": "https://solvly.xyz/es/img-merge.html",
+      "description": "Combina varias imágenes en una sola: en columna, en fila o en cuadrícula. Reordena arrastrando, ajusta espaciado y color de fondo. Los archivos no salen de tu navegador.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Imágenes",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Combinar Imágenes",
+          "item": "https://solvly.xyz/es/img-merge.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/img-merge.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se suben los archivos a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La combinación ocurre directamente en tu navegador, en tu dispositivo — las imágenes nunca se envían a ningún lado y no las guardamos. Por eso la herramienta también es segura para fotos personales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hace el ajuste de tamaño?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las imágenes rara vez tienen el mismo ancho, y sin ajuste la combinación queda escalonada. Al combinar en columna, todas se ajustan a un mismo ancho; al combinar en fila, a una misma altura. La opción \"a la más grande\" amplía las pequeñas — quedarán un poco más suaves. La opción \"a la más pequeña\" reduce las grandes — la calidad no se ve afectada, pero el resultado es más pequeño. La opción \"tal cual\" no cambia nada, y la diferencia de tamaños sigue siendo visible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo cambio el orden de las imágenes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arrastra una fila en la lista o usa las flechas de subir y bajar junto a cada una. La vista previa se actualiza al instante, así que ves el resultado antes de guardar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué apareció una advertencia de tamaño?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los navegadores tienen un límite de tamaño de lienzo que pueden dibujar, y al superarlo se genera un archivo vacío — sin ningún error. Calculamos el tamaño final por adelantado y avisamos antes de que hagas clic en guardar. Ayuda reducir el número de imágenes a la vez o elegir el ajuste \"a la más pequeña\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Para qué sirve el color de fondo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se ve en los espacios entre imágenes y en los huecos cuando las imágenes tienen tamaños distintos. Además, el formato JPG no admite transparencia: sin relleno, las zonas transparentes se volverían negras. Si necesitas transparencia real, elige PNG o WebP."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Combinar Imágenes</span>
+    </nav>
+    <h1 class="tool-title">Combinar Imágenes en Una</h1>
+    <p class="tool-desc">Combina varias imágenes en columna, fila o cuadrícula. Cambia el orden arrastrando, ve el resultado al instante. Los archivos se procesan en tu navegador y nunca se envían a ningún lado.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*,.avif" multiple>
+      <div class="img-dropzone-icon">🧩</div>
+      <div class="img-dropzone-title">Suelta tus imágenes aquí</div>
+      <div class="img-dropzone-sub">varias a la vez · JPG, PNG, WebP, GIF, BMP · procesado en tu dispositivo</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir Archivos</button>
+    </div>
+
+    <div class="im-loading" id="loading" style="display:none;">
+      <div class="tool-spinner"></div>
+      <div class="im-loading-text">
+        <div id="load-title">Leyendo archivos…</div>
+        <div class="im-loading-sub" id="load-sub"></div>
+      </div>
+    </div>
+
+    <div class="im-workspace" id="workspace" style="display:none;">
+
+      <div class="im-cols">
+
+        <div class="im-side">
+          <h2 class="im-h">Orden</h2>
+          <p class="im-hint">Arrastra una fila o usa las flechas.</p>
+          <div class="im-list" id="file-list"></div>
+        </div>
+
+        <div class="im-side">
+          <h2 class="im-h">Cómo combinar</h2>
+
+          <div class="im-tabs" id="dir-tabs">
+            <button class="im-tab active" type="button" data-dir="col">Columna</button>
+            <button class="im-tab" type="button" data-dir="row">Fila</button>
+            <button class="im-tab" type="button" data-dir="grid">Cuadrícula</button>
+          </div>
+
+          <div class="im-field" id="cols-row" style="display:none;">
+            <label class="im-label" for="cols">Columnas de la cuadrícula</label>
+            <input type="number" id="cols" class="im-input im-input-sm" value="2" min="1" max="20">
+          </div>
+
+          <div class="im-field">
+            <label class="im-label" for="fit-mode">Ajuste de tamaño</label>
+            <select id="fit-mode" class="im-select">
+              <option value="max">A la más grande — las pequeñas se amplían</option>
+              <option value="min" selected>A la más pequeña — las grandes se reducen</option>
+              <option value="none">Tal cual — no cambiar tamaños</option>
+            </select>
+          </div>
+
+          <div class="im-field">
+            <label class="im-label" for="gap">Espacio entre imágenes</label>
+            <input type="number" id="gap" class="im-input im-input-sm" value="0" min="0" max="200">
+          </div>
+
+          <div class="im-field">
+            <label class="im-label" for="bg-color">Color de fondo</label>
+            <div class="im-color-row">
+              <input type="color" id="bg-color" class="im-color" value="#FFFFFF">
+              <input type="text" id="bg-hex" class="im-input im-input-sm" value="#FFFFFF" spellcheck="false">
+            </div>
+          </div>
+
+          <div class="im-field">
+            <label class="im-label" for="out-format">Formato</label>
+            <select id="out-format" class="im-select">
+              <option value="image/png">PNG — sin pérdida, con transparencia</option>
+              <option value="image/jpeg">JPG — más ligero, sin transparencia</option>
+              <option value="image/webp">WebP — más ligero que JPG</option>
+            </select>
+          </div>
+
+          <div class="im-field" id="quality-row" style="display:none;">
+            <label class="im-label" for="out-quality">Calidad</label>
+            <select id="out-quality" class="im-select">
+              <option value="0.95">Alta</option>
+              <option value="0.85" selected>Normal</option>
+              <option value="0.7">Económica</option>
+            </select>
+          </div>
+
+          <div class="im-actions">
+            <button class="btn-action" id="btn-save">Descargar Imagen Combinada</button>
+            <button class="btn-action-outline" id="btn-clear">Limpiar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="im-preview-block">
+        <h2 class="im-h">Vista previa</h2>
+        <div class="im-hint" id="size-note"></div>
+        <div class="im-preview-wrap" id="preview-wrap">
+          <canvas id="preview" class="im-preview"></canvas>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué combinar imágenes</h2>
+    <p>Lo más habitual — para enviar un solo archivo en lugar de una decena. Una conversación larga o una página web capturada por partes se une en una sola captura en columna. Varias fotos se organizan en cuadrícula formando un collage simple. Una comparación "antes y después" queda bien en fila.</p>
+
+    <h3>Cómo elegir el ajuste</h3>
+    <ul>
+      <li><strong>A la más pequeña</strong> — las imágenes grandes se reducen hasta el tamaño de la más pequeña. No hay pérdida de calidad y el archivo final es más compacto. Es la opción predeterminada</li>
+      <li><strong>A la más grande</strong> — las pequeñas se estiran hasta la más grande. El resultado es más detallado, pero las estiradas quedan un poco más suaves</li>
+      <li><strong>Tal cual</strong> — los tamaños no cambian. La diferencia de ancho sigue siendo visible y los huecos se rellenan con el color de fondo</li>
+    </ul>
+    <p>Al combinar en columna, la alineación es por ancho; al combinar en fila, por altura: es la única forma de que la unión quede recta.</p>
+
+    <h3>Lo que esta herramienta no hace</h3>
+    <p>La herramienta une imágenes borde con borde, no las edita: no rota, no recorta ni ajusta colores. Para eso están cerca <a href="img-crop.html">recortar</a> y <a href="img-rotate.html">rotar</a> — prepara las imágenes ahí y luego combínalas aquí.</p>
+    <p>Los navegadores tienen un límite de tamaño de lienzo: unos 16.000 píxeles por lado, y aún menos por área. Al superarlo se genera un archivo vacío, sin ningún error. Por eso el tamaño se calcula por adelantado y la advertencia aparece antes de guardar, no después.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se suben los archivos a un servidor?</div>
+        <div class="faq-a">No. La combinación ocurre directamente en tu navegador, en tu dispositivo — las imágenes nunca se envían a ningún lado y no las guardamos. Por eso la herramienta también es segura para fotos personales.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué hace el ajuste de tamaño?</div>
+        <div class="faq-a">Las imágenes rara vez tienen el mismo ancho, y sin ajuste la combinación queda escalonada. Al combinar en columna, todas se ajustan a un mismo ancho; al combinar en fila, a una misma altura. La opción "a la más grande" amplía las pequeñas — quedarán un poco más suaves. La opción "a la más pequeña" reduce las grandes — la calidad no se ve afectada, pero el resultado es más pequeño. La opción "tal cual" no cambia nada, y la diferencia de tamaños sigue siendo visible.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo cambio el orden de las imágenes?</div>
+        <div class="faq-a">Arrastra una fila en la lista o usa las flechas de subir y bajar junto a cada una. La vista previa se actualiza al instante, así que ves el resultado antes de guardar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué apareció una advertencia de tamaño?</div>
+        <div class="faq-a">Los navegadores tienen un límite de tamaño de lienzo que pueden dibujar, y al superarlo se genera un archivo vacío — sin ningún error. Calculamos el tamaño final por adelantado y avisamos antes de que hagas clic en guardar. Ayuda reducir el número de imágenes a la vez o elegir el ajuste "a la más pequeña".</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Para qué sirve el color de fondo?</div>
+        <div class="faq-a">Se ve en los espacios entre imágenes y en los huecos cuando las imágenes tienen tamaños distintos. Además, el formato JPG no admite transparencia: sin relleno, las zonas transparentes se volverían negras. Si necesitas transparencia real, elige PNG o WebP.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar Imagen</span></a>
+      <a class="rel-card" href="img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Cambiar Tamaño</span></a>
+      <a class="rel-card" href="img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Convertidor de Imágenes</span></a>
+      <a class="rel-card" href="img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Comprimir Imagen</span></a>
+      <a class="rel-card" href="img-to-pdf.html"><span class="rel-icon">📄</span><span class="rel-name">Imágenes a PDF</span></a>
+      <a class="rel-card" href="/es/img-rotate.html"><span class="rel-icon">🔃</span><span class="rel-name">Rotar Imagen</span></a>
+    </div>
+    <p class="related-note">La categoría "Imágenes" y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-merge.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Name Generator — first, middle and last names | Solvly</title>
+  <meta name="description" content="Free random name generator: realistic first, middle and last names. Up to 100 at once, export to TXT, CSV and JSON. No sign-up, runs in your browser.">
+  <meta name="keywords" content="random name generator, name generator, fake name generator, random full name, first and last name generator, test data names, character name generator">
+  <link rel="canonical" href="https://solvly.xyz/en/name-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/name-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/name-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/name-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/name-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/name-generator.html">
+  <meta property="og:title" content="Random Name Generator — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/name-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free random name generator: realistic first, middle and last names. Up to 100 at once, export to TXT, CSV and JSON. No sign-up, runs in your browser.">
+  <meta property="og:url" content="https://solvly.xyz/en/name-generator.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Random Name Generator — first, middle and last names">
+  <meta name="twitter:description" content="Free random name generator: realistic first, middle and last names. Up to 100 at once, export to TXT, CSV and JSON. No sign-up, runs in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/name-generator.html#app",
+      "name": "Random Name Generator",
+      "url": "https://solvly.xyz/en/name-generator.html",
+      "description": "Free random name generator: realistic first, middle and last names. Up to 100 at once, export to TXT, CSV and JSON. No sign-up, runs in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generators",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Random Name Generator",
+          "item": "https://solvly.xyz/en/name-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/name-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are these names of real people?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. First names and surnames come from lists of common options and are combined at random. A combination can happen to match a real person, but that is coincidence: the generator doesn’t contain a database of real people."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which names does the generator use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common English-language given names and surnames, similar to those most frequent in the US and the UK. The lists are not meant to represent every region or culture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the names for software testing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that is what it is for. Copy the list or download CSV or JSON: the files have separate first, middle and last name fields and a gender field, so they are easy to load into a database or a spreadsheet. The generator does not create documents, ID numbers or contact details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the same name appear twice in a list?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not within one list. Between runs a repeat is possible, but there are tens of thousands of first-and-last combinations, and many more with a middle name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is anything sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Names are generated in your browser using its built-in cryptographic random number generator."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Name Generator</span>
+    </nav>
+    <h1 class="tool-title">Random Name Generator</h1>
+    <p class="tool-desc">Generate random full names for testing, mockups, characters and examples. Pick a gender, a format and how many names you need.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ng-wrap">
+
+      <div class="img-setting-group">
+        <label class="img-setting-label">Gender</label>
+        <div class="img-format-tabs">
+          <button class="img-format-tab active" data-gender="any">Any</button>
+          <button class="img-format-tab" data-gender="male">Male</button>
+          <button class="img-format-tab" data-gender="female">Female</button>
+        </div>
+      </div>
+
+      <div class="ng-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label" for="ng-format">Name format</label>
+          <select id="ng-format" class="ng-select">
+            <option value="first_last">First Last</option>
+            <option value="first_middle_last">First Middle Last</option>
+            <option value="first_mi_last">First M. Last</option>
+            <option value="last_first">Last, First</option>
+            <option value="initial_last">F. Last</option>
+          </select>
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label" for="ng-count">How many</label>
+          <select id="ng-count" class="ng-select">
+            <option value="1">1</option>
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="25">25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="pwd-check">
+        <input type="checkbox" id="ng-oneline">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Copy as one comma-separated line</span>
+      </label>
+
+      <button class="btn-action" id="ng-generate" style="width:100%;">🔄 Generate</button>
+
+      <div class="section-header" style="margin-top:12px;">
+        <span class="section-title">Result</span>
+        <div class="section-line"></div>
+        <div class="ng-tools">
+          <button class="btn-copy" id="ng-copy">Copy all</button>
+          <button class="btn-copy" id="ng-txt">TXT</button>
+          <button class="btn-copy" id="ng-csv">CSV</button>
+          <button class="btn-copy" id="ng-json">JSON</button>
+        </div>
+      </div>
+      <div class="ng-list" id="ng-list"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What the random name generator does</h2>
+
+    <p>The generator builds full names from lists of common English-language first names and surnames. Every name is picked with a secure random number generator, so the combinations are unpredictable: “Philip Jordan”, “Susan Denise Ward”, “Gomez, Ruth”. Choose male, female or any gender, pick the format you need, and the list updates instantly. Everything runs in your browser, and nothing is sent to a server.</p>
+
+    <h3>What random names are used for</h3>
+
+    <ul>
+      <li><strong>Testing</strong> sign-up forms, databases, CRMs and imports with realistic data instead of “asdf” and “Test User”.</li>
+      <li><strong>Mockups and prototypes</strong>: customer lists, team pages and profile cards that look real.</li>
+      <li><strong>Characters</strong> for novels, scripts, games and tabletop campaigns.</li>
+      <li><strong>Examples</strong> in documentation, tutorials and contract templates where real data must not appear.</li>
+      <li><strong>Demo data</strong> for presentations and screenshots.</li>
+    </ul>
+
+    <h3>Name formats</h3>
+
+    <p>“First Last” for most interfaces, “First Middle Last” for formal documents, “First M. Last” with a middle initial, “Last, First” for sorted lists and directories, and “F. Last” for compact displays. The middle name is a random given name of the same gender.</p>
+
+    <h3>Exporting for developers and testers</h3>
+
+    <p>Copy the whole list (one name per line or comma-separated), or download it. TXT has one name per line. CSV has the columns <code>first_name, middle_name, last_name, gender, full_name</code> in UTF-8 with a BOM, so Excel opens it correctly. JSON is an array of objects with the same fields. Each run creates up to 100 names, and you can generate as many lists as you like.</p>
+
+    <h3>Please note</h3>
+
+    <p>All combinations are fictional. A random name may coincide with a real person’s name; any such overlap is accidental. Use the generator for test data, examples and creative work, not to give false details to banks, government agencies or online services, to register under someone else’s identity or to get around verification.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are these names of real people?</div>
+        <div class="faq-a">No. First names and surnames come from lists of common options and are combined at random. A combination can happen to match a real person, but that is coincidence: the generator doesn’t contain a database of real people.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which names does the generator use?</div>
+        <div class="faq-a">Common English-language given names and surnames, similar to those most frequent in the US and the UK. The lists are not meant to represent every region or culture.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I use the names for software testing?</div>
+        <div class="faq-a">Yes, that is what it is for. Copy the list or download CSV or JSON: the files have separate first, middle and last name fields and a gender field, so they are easy to load into a database or a spreadsheet. The generator does not create documents, ID numbers or contact details.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will the same name appear twice in a list?</div>
+        <div class="faq-a">Not within one list. Between runs a repeat is possible, but there are tens of thousands of first-and-last combinations, and many more with a middle name.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is anything sent to a server?</div>
+        <div class="faq-a">No. Names are generated in your browser using its built-in cryptographic random number generator.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">UUID/GUID Generator</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Password Generator</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum Generator</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Roll a Dice</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">QR Code Generator</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Character &amp; Word Counter</span></a>
+    </div>
+    <p class="related-note">The “Generators” section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/name-generator.js?v=20261208"></script>
+</body>
+</html>

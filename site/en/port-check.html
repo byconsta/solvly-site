@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Port Check Online — Is a Port Open on the Server? | Solvly</title>
+  <meta name="description" content="Check whether a port is open on your server. Single-port check from our server, plus a port reference: what 22, 443, 3306 and others are for.">
+  <meta name="keywords" content="port check online, is a port open, check server port, port 443 check, port reference, which ports are used">
+  <link rel="canonical" href="https://solvly.xyz/en/port-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/port-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/port-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/port-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/port-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/port-check.html">
+  <meta property="og:title" content="Port Check Online — Solvly">
+  <meta property="og:description" content="Check whether a port on your server is reachable, and find out what each port is used for.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/port-check.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/port-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Port Check Online — Is a Port Open on the Server?">
+  <meta name="twitter:description" content="Check whether a port is open on your server. Single-port check from our server, plus a port reference: what 22, 443, 3306 and others are for.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/port-check.html#app",
+      "name": "Port Check",
+      "url": "https://solvly.xyz/en/port-check.html",
+      "description": "Check whether a port is open on your server. Single-port check from our server, plus a port reference: what 22, 443, 3306 and others are for.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Port Check",
+          "item": "https://solvly.xyz/en/port-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/port-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "The port is open, but the service isn't working — why?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An open port only means the connection is being accepted. Beyond that, the problem may be at the service level: wrong configuration, an authorization error, an expired certificate. A port check only answers the question \"did we manage to connect at all.\""
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my port \"not respond\" even though the service is running?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually a firewall is to blame — it silently drops packets, so instead of a refusal you get a timeout. Check the rules on the server and in your hosting or cloud panel. The second common cause is that the service is only listening on localhost, not the external address."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check my home computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you have an external IP and port forwarding set up on your router. That's exactly how you check whether a home server or game host is visible from the internet. Local addresses like 192.168.x.x can't be checked — they don't exist outside your own network."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ports can be checked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any port 1024 and above — these are ports for user applications: dev servers, databases, control panels, game servers. Of the system ports (1–1023), only well-known ones such as 22, 25, 80 and 443 are available. This limit is intentional: the tool helps you diagnose your own services, and shouldn't turn into a way to probe someone else's infrastructure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is that string shown next to the result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some services identify themselves as soon as you connect — they send a so-called banner with a name and version. If one is present, the tool shows it: this helps confirm that the port really is running the service you expect."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Port Check</span>
+    </nav>
+    <h1 class="tool-title">Port Check</h1>
+    <p class="tool-desc">Find out whether a port is open on your server — the check runs from the outside, from our server. Below is a reference of what each port is used for.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- Data-transfer notice -->
+    <div class="pc-notice-server">
+      <span class="pc-notice-icon">ℹ️</span>
+      <span>The check runs from our server — the address you enter is sent to it. Only check servers that belong to you or that you have permission to check.</span>
+    </div>
+
+    <!-- FORM -->
+    <div class="pc-form">
+      <div class="pc-field pc-field--host">
+        <label class="pc-label" for="host-input">Host or IP</label>
+        <input type="text" id="host-input" class="pc-input" placeholder="example.com or 93.184.216.34" autocomplete="off">
+      </div>
+      <div class="pc-field pc-field--port">
+        <label class="pc-label" for="port-input">Port</label>
+        <input type="text" id="port-input" class="pc-input pc-input--port" placeholder="443" inputmode="numeric" autocomplete="off">
+      </div>
+      <button class="btn-action" id="btn-check">Check</button>
+    </div>
+
+    <div class="pc-port-note">Any port 1024 and above is available, and among system ports, well-known ones (22, 25, 80, 443, etc.).</div>
+
+    <!-- Quick picks -->
+    <div class="pc-quick">
+      <span class="pc-quick-label">Common ports:</span>
+      <button class="format-copy pc-quick-btn" data-port="80">80 HTTP</button>
+      <button class="format-copy pc-quick-btn" data-port="443">443 HTTPS</button>
+      <button class="format-copy pc-quick-btn" data-port="22">22 SSH</button>
+      <button class="format-copy pc-quick-btn" data-port="21">21 FTP</button>
+      <button class="format-copy pc-quick-btn" data-port="3306">3306 MySQL</button>
+      <button class="format-copy pc-quick-btn" data-port="25">25 SMTP</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="pc-result" id="result" style="display:none;"></div>
+
+    <!-- REFERENCE -->
+    <div class="pc-ref">
+      <div class="pc-ref-head">
+        <span class="textarea-label">Port reference</span>
+        <input type="text" id="ref-search" class="pc-input pc-ref-search" placeholder="Search: port, service…" autocomplete="off">
+      </div>
+
+      <div class="pc-ref-tabs" id="ref-tabs">
+        <button class="vat-mode-tab active" data-group="all">All</button>
+        <button class="vat-mode-tab" data-group="web">Web</button>
+        <button class="vat-mode-tab" data-group="mail">Mail</button>
+        <button class="vat-mode-tab" data-group="db">Databases</button>
+        <button class="vat-mode-tab" data-group="remote">Remote access</button>
+        <button class="vat-mode-tab" data-group="other">Other</button>
+      </div>
+
+      <div class="pc-table-wrap">
+        <table class="pc-table">
+          <thead>
+            <tr>
+              <th class="pc-th-port">Port</th>
+              <th class="pc-th-name">Service</th>
+              <th class="pc-th-desc">What it's for</th>
+              <th class="pc-th-act"></th>
+            </tr>
+          </thead>
+          <tbody id="ref-body"></tbody>
+        </table>
+      </div>
+      <div class="pc-ref-empty" id="ref-empty" style="display:none;">Nothing found</div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What a port is and why check it</h2>
+    <p>A port is a number the server uses to know which program an incoming request is addressed to. The same server can serve a website on port 443, accept mail on 25, and allow SSH connections on 22 at the same time — the address is shared, but the ports differ. The check shows whether the server accepts connections on a specific port from the outside: that's the first thing to find out when a service "seems to be running but isn't working."</p>
+
+    <h3>What the result means</h3>
+    <ul>
+      <li><strong>Port open</strong> — the connection was established, the service is listening and reachable from the internet.</li>
+      <li><strong>Connection refused</strong> — the server responded, but nothing is listening on that port. Usually means the service isn't running, or it's listening only on a local address.</li>
+      <li><strong>Timeout</strong> — no response at all. Most often a firewall is silently dropping the packets, or the server is unreachable.</li>
+    </ul>
+
+    <h3>Why the check runs from our server, not from your browser</h3>
+    <p>A browser can't open arbitrary TCP connections — that's a deliberate security restriction, otherwise any website could probe your home network. That's why the check runs from our server: it tries to connect to the address you gave and reports the result. This also means the check shows port availability from the internet, not from your local network.</p>
+
+    <h3>Tool limitations</h3>
+    <ul>
+      <li>Checks <strong>one port at a time</strong> — this isn't a scanner, bulk scanning isn't supported.</li>
+      <li><strong>Any port 1024 and above</strong> is available — that's where applications, dev servers and databases run.</li>
+      <li>Of the <strong>system ports</strong> (1–1023), only well-known ones are open: 22, 25, 80, 443 and similar, from the reference table.</li>
+      <li>Checking someone else's servers without the owner's permission is not allowed and is illegal in many countries.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The port is open, but the service isn't working — why?</div>
+        <div class="faq-a">An open port only means the connection is being accepted. Beyond that, the problem may be at the service level: wrong configuration, an authorization error, an expired certificate. A port check only answers the question "did we manage to connect at all."</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does my port "not respond" even though the service is running?</div>
+        <div class="faq-a">Usually a firewall is to blame — it silently drops packets, so instead of a refusal you get a timeout. Check the rules on the server and in your hosting or cloud panel. The second common cause is that the service is only listening on localhost, not the external address.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I check my home computer?</div>
+        <div class="faq-a">Yes, if you have an external IP and port forwarding set up on your router. That's exactly how you check whether a home server or game host is visible from the internet. Local addresses like 192.168.x.x can't be checked — they don't exist outside your own network.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which ports can be checked?</div>
+        <div class="faq-a">Any port 1024 and above — these are ports for user applications: dev servers, databases, control panels, game servers. Of the system ports (1–1023), only well-known ones such as 22, 25, 80 and 443 are available. This limit is intentional: the tool helps you diagnose your own services, and shouldn't turn into a way to probe someone else's infrastructure.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is that string shown next to the result?</div>
+        <div class="faq-a">Some services identify themselves as soon as you connect — they send a so-called banner with a name and version. If one is present, the tool shows it: this helps confirm that the port really is running the service you expect.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">My IP & Geolocation</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Subnet Calculator</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Slug Generator</span></a>
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">UTM Tag Generator</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">robots.txt Generator</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/port-check.js?v=20261208"></script>
+</body>
+</html>

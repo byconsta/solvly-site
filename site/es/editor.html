@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Editor de Texto Online — WYSIWYG con Copia de HTML | Solvly</title>
+  <meta name="description" content="Editor de texto WYSIWYG online gratuito. Da formato al texto como en Word — negrita, cursiva, listas, alineación. Copia el HTML listo para pegarlo en tu sitio.">
+  <meta name="keywords" content="editor de texto online, editor wysiwyg, editor de texto en línea, editor html, dar formato a texto online">
+  <link rel="canonical" href="https://solvly.xyz/es/editor.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/editor.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/editor.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/editor.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/editor.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/editor.html">
+  <meta property="og:title" content="Editor de Texto Online — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/editor.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/editor.css?v=20261208">
+
+  <!-- Quill -->
+  <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Editor de texto WYSIWYG online gratuito. Da formato al texto como en Word — negrita, cursiva, listas, alineación. Copia el HTML listo para pegarlo en tu sitio.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Editor de Texto Online — WYSIWYG con Copia de HTML">
+  <meta name="twitter:description" content="Editor de texto WYSIWYG online gratuito. Da formato al texto como en Word — negrita, cursiva, listas, alineación. Copia el HTML listo para pegarlo en tu sitio.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/editor.html#app",
+      "name": "Editor de texto online",
+      "url": "https://solvly.xyz/es/editor.html",
+      "description": "Editor de texto WYSIWYG online gratuito. Da formato al texto como en Word — negrita, cursiva, listas, alineación. Copia el HTML listo para pegarlo en tu sitio.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Texto",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Editor de texto online",
+          "item": "https://solvly.xyz/es/editor.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/editor.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo pego texto con formato en mi sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pulsa «Copiar HTML» — el portapapeles tendrá el código HTML con formato. Pégalo en el editor HTML de tu CMS (el modo «Texto» en WordPress, un bloque HTML en Tilda)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo pegar texto desde Word?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Copia el texto desde Word y pégalo en el editor — el formato básico (negrita, cursiva, listas) se conserva automáticamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se guarda el texto al cerrar la página?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El texto se guarda automáticamente en tu navegador (localStorage) y se restaura la próxima vez que abras la página."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:20px;">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Editor de texto</span>
+    </nav>
+    <h1 class="tool-title">Editor de texto online</h1>
+    <p class="tool-desc">Da formato al texto como en Word — negrita, cursiva, listas, alineación, títulos. Copia el HTML listo para pegarlo en cualquier sitio.</p>
+  </section>
+
+  <div class="editor-wrap">
+
+    <!-- Botones de acción -->
+    <div class="editor-actions">
+      <button class="btn-action" id="btn-copy-html">⎘ Copiar HTML</button>
+      <button class="btn-action-outline" id="btn-copy-text">Copiar texto</button>
+      <button class="btn-action-outline" id="btn-strip">✕ Restablecer formato</button>
+      <button class="btn-action-outline" id="btn-clear">🗑 Borrar todo</button>
+      <div class="editor-stats" id="editor-stats">0 palabras · 0 caracteres</div>
+    </div>
+
+    <!-- Editor -->
+    <div id="quill-editor"></div>
+
+    <!-- Salida HTML -->
+    <div class="editor-html-wrap" id="html-wrap" style="display:none;">
+      <div class="editor-html-header">
+        <span class="textarea-label">Código HTML</span>
+        <button class="format-copy" id="btn-copy-html2">Copiar</button>
+      </div>
+      <pre class="json-output" id="html-output" style="max-height:300px;font-size:12px;"></pre>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>Editor de texto online con formato</h2>
+    <p>Un editor WYSIWYG (What You See Is What You Get) te permite dar formato al texto visualmente, sin necesidad de conocer HTML. El resultado se puede copiar como código HTML listo para pegar en cualquier CMS — WordPress, Tilda, Bitrix o tu propio sitio.</p>
+
+    <h3>Qué puede hacer el editor</h3>
+    <ul>
+      <li>Texto en negrita, cursiva, subrayado, tachado</li>
+      <li>Títulos H1, H2, H3</li>
+      <li>Listas con viñetas y numeradas</li>
+      <li>Alineación de texto — izquierda, centro, derecha, justificado</li>
+      <li>Insertar enlaces y bloques de código</li>
+      <li>Color de texto y de fondo</li>
+      <li>Sangrías y citas</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo pego texto con formato en mi sitio?</div>
+        <div class="faq-a">Pulsa «Copiar HTML» — el portapapeles tendrá el código HTML con formato. Pégalo en el editor HTML de tu CMS (el modo «Texto» en WordPress, un bloque HTML en Tilda).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo pegar texto desde Word?</div>
+        <div class="faq-a">Sí. Copia el texto desde Word y pégalo en el editor — el formato básico (negrita, cursiva, listas) se conserva automáticamente.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se guarda el texto al cerrar la página?</div>
+        <div class="faq-a">El texto se guarda automáticamente en tu navegador (localStorage) y se restaura la próxima vez que abras la página.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Corrector ortográfico</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Contador de caracteres y palabras</span></a>
+      <a class="rel-card" href="/es/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Comparar textos (diff)</span></a>
+      <a class="rel-card" href="/es/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Traductor de texto</span></a>
+      <a class="rel-card" href="/es/sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Ordenar líneas</span></a>
+      <a class="rel-card" href="/es/perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Corregir distribución de teclado</span></a>
+    </div>
+    <p class="related-note">La sección «Texto» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/editor.js?v=20261208"></script>
+</body>
+</html>

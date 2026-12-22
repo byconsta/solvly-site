@@ -1,0 +1,28 @@
+/* ===== RANDOM PICKER ===== */
+.rp-wrap { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: 640px; margin: 0 auto; }
+.rp-tabs { display: flex; background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 4px; max-width: 100%; }
+.rp-tab { padding: 10px 20px; background: none; border: none; border-radius: 10px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.rp-tab.active { background: #fff; color: var(--accent); box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.rp-panel { display: none; width: 100%; flex-direction: column; align-items: center; gap: 16px; }
+.rp-panel.active { display: flex; }
+.rp-row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; width: 100%; }
+.rp-field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 130px; max-width: 200px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.rp-field input, .rp-textarea { width: 100%; box-sizing: border-box; padding: 11px 12px; font-family: 'Inter', sans-serif; font-size: 16px; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 10px; outline: none; }
+.rp-field input:focus, .rp-textarea:focus { border-color: var(--accent); }
+.rp-textarea { resize: vertical; min-height: 140px; }
+.rp-check { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); cursor: pointer; }
+.rp-main { min-width: 170px; justify-content: center; text-align: center; }
+.rp-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.rp-secondary, .rp-copy { padding: 11px 20px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; color: var(--text); background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius); cursor: pointer; }
+.rp-result { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; min-height: 40px; }
+.rp-chip { padding: 8px 16px; font-size: 20px; font-weight: 800; color: var(--accent); background: var(--accent-light, #eff4ff); border-radius: 12px; font-variant-numeric: tabular-nums; }
+.rp-result.rp-single .rp-chip { font-size: 56px; padding: 14px 32px; }
+.rp-err { font-size: 14px; font-weight: 600; color: #dc2626; }
+.rp-picked { list-style: none; margin: 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 6px; counter-reset: rp; }
+.rp-picked li { counter-increment: rp; padding: 10px 14px; font-size: 17px; font-weight: 600; color: var(--text); background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; word-break: break-word; }
+.rp-picked li::before { content: counter(rp) '. '; color: var(--muted); font-weight: 500; }
+.rp-coin { width: 150px; height: 150px; border-radius: 50%; border: 6px solid #d4a017; background: radial-gradient(circle at 35% 30%, #fde68a, #f59e0b); color: #78350f; font-family: 'Inter', sans-serif; font-size: 22px; font-weight: 800; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.15); transition: transform .6s; display: flex; align-items: center; justify-content: center; padding: 8px; text-align: center; }
+.rp-coin.flip { animation: rp-flip .7s ease-in-out; }
+@keyframes rp-flip { 0% { transform: rotateY(0) scale(1); } 50% { transform: rotateY(900deg) scale(1.15); } 100% { transform: rotateY(1800deg) scale(1); } }
+.rp-stats { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; font-size: 14px; color: var(--muted); }
+.rp-stats b { color: var(--text); }

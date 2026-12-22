@@ -1,0 +1,133 @@
+/* ===== TEXT CLEANER ===== */
+
+/* Пресеты */
+.tc-presets {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.tc-presets-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Правила */
+.tc-rules {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.tc-rule-group {
+  flex: 1 1 240px;
+  min-width: 0;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+
+.tc-group-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.tc-rule {
+  display: flex;
+  margin-bottom: 12px;
+}
+.tc-rule:last-child { margin-bottom: 0; }
+.tc-rule .pwd-check-label { line-height: 1.4; }
+
+/* Поля */
+.tc-panes {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tc-pane {
+  flex: 1 1 320px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tc-pane-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.tc-pane-head .textarea-label { margin-bottom: 0; }
+
+.tc-pane-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tc-textarea {
+  width: 100%;
+  height: 300px;
+  padding: 16px 18px;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+.tc-textarea:focus { border-color: var(--accent); }
+.tc-textarea--out { background: var(--surface); }
+
+.tc-stat {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Итог */
+.tc-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+
+.tc-sum-num {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.5px;
+}
+
+.tc-sum-text {
+  font-size: 13px;
+  color: var(--text);
+}
+
+@media (max-width: 700px) {
+  .tc-textarea { height: 220px; }
+}

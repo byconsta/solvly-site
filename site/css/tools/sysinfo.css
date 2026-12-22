@@ -1,0 +1,101 @@
+/* ===== ИНФОРМАЦИЯ О СИСТЕМЕ ===== */
+/* Общее из tool-base.css: .btn-action, .btn-action-outline, .toast */
+
+.si-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.si-actions .btn-action { flex: 2; min-width: 230px; }
+.si-actions .btn-action-outline { flex: 1; min-width: 165px; }
+
+/* --- карточки --- */
+.si-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.si-card {
+  padding: 18px 20px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s;
+}
+.si-card:hover { border-color: var(--accent); }
+
+.si-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--text);
+}
+.si-icon { font-size: 18px; }
+
+.si-rows { display: flex; flex-direction: column; }
+
+.si-tr {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.si-tr:last-child { border-bottom: none; }
+
+.si-k { flex: 0 0 44%; color: var(--muted); }
+.si-v {
+  flex: 1;
+  min-width: 0;
+  color: var(--text);
+  font-weight: 600;
+  word-break: break-word;
+}
+
+/* «браузер не сообщает» — не ошибка, а осознанное отсутствие данных */
+.si-na {
+  font-weight: 500;
+  font-style: italic;
+  color: #94A3B8;
+}
+.si-hint {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.si-raw {
+  font-family: 'Courier New', monospace;
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+.si-note {
+  margin-top: 12px;
+  padding: 10px 13px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 9px;
+}
+
+/* --- мобильные --- */
+@media (max-width: 700px) {
+  .si-grid { grid-template-columns: 1fr; }
+  .si-actions { flex-direction: column; }
+  .si-actions .btn-action,
+  .si-actions .btn-action-outline { width: 100%; min-width: 0; }
+  .si-k { flex: 0 0 46%; }
+  .si-tr { font-size: 13px; }
+}

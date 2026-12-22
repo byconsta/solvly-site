@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de Cabeceras HTTP y Redirecciones Online | Solvly</title>
+  <meta name="description" content="Consulta las cabeceras de respuesta del servidor, el código de estado y la cadena de redirecciones para cualquier URL. Verifica caché, compresión y seguridad.">
+  <meta name="keywords" content="cabeceras http online, verificar redirecciones, código de respuesta del servidor, response headers checker, cadena de redirecciones">
+  <link rel="canonical" href="https://solvly.xyz/es/http-headers.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/http-headers.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/http-headers.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/http-headers.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/http-headers.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/http-headers.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/http-headers.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Verificación de Cabeceras HTTP y Redirecciones Online">
+  <meta property="og:description" content="Consulta las cabeceras de respuesta del servidor, el código de estado y la cadena de redirecciones para cualquier URL. Verifica caché, compresión y seguridad.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/http-headers.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificación de Cabeceras HTTP y Redirecciones Online">
+  <meta name="twitter:description" content="Consulta las cabeceras de respuesta del servidor, el código de estado y la cadena de redirecciones para cualquier URL. Verifica caché, compresión y seguridad.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/http-headers.html#app",
+      "name": "Verificación de Cabeceras HTTP",
+      "url": "https://solvly.xyz/es/http-headers.html",
+      "description": "Consulta las cabeceras de respuesta del servidor, el código de estado y la cadena de redirecciones para cualquier URL. Verifica caché, compresión y seguridad.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificación de Cabeceras HTTP",
+          "item": "https://solvly.xyz/es/http-headers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/http-headers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia HEAD de GET?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HEAD solicita solo las cabeceras, sin el cuerpo de la página — es más rápido y no sobrecarga el servidor. GET carga la página completa, por lo que a veces devuelve cabeceras adicionales. Algunos sitios bloquean las solicitudes HEAD; en ese caso, prueba con GET."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas redirecciones son aceptables?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Idealmente cero o una. Cada redirección añade una solicitud de red completa. Una cadena innecesaria típica es http → https → www → página: se puede reducir a un solo salto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envía la dirección a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El navegador no puede obtener las cabeceras de un sitio externo debido a la política CORS, así que la solicitud pasa por nuestro servidor. No guardamos ni registramos las direcciones verificadas."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Cabeceras HTTP</span>
+    </nav>
+    <h1 class="tool-title">Verificación de Cabeceras HTTP</h1>
+    <p class="tool-desc">Introduce una dirección — verás el código de respuesta, todas las cabeceras del servidor y la cadena completa de redirecciones.</p>
+  </section>
+
+  <section class="converter">
+    <div class="hh-wrap">
+
+      <!-- Aviso -->
+      <div class="hh-notice">
+        <span class="hh-notice-icon">ℹ️</span>
+        <div class="hh-notice-text">
+          <strong>Cómo funciona:</strong> el navegador no puede leer las cabeceras de un sitio externo debido a la política CORS, así que la solicitud se ejecuta en nuestro servidor — la dirección que introduces se envía al servidor de Solvly. No guardamos las URL verificadas.
+        </div>
+      </div>
+
+      <!-- Entrada -->
+      <div class="hh-input-row">
+        <input type="text" id="hh-url" class="hh-input" placeholder="example.com o https://example.com/pagina" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Comprobar</button>
+      </div>
+
+      <div class="hh-method">
+        <span class="hh-method-label">Método:</span>
+        <div class="vat-mode-tabs">
+          <button class="vat-mode-tab active" data-method="HEAD">HEAD</button>
+          <button class="vat-mode-tab" data-method="GET">GET</button>
+        </div>
+        <span class="hh-method-hint">HEAD es más rápido, GET muestra más cabeceras</span>
+      </div>
+
+      <!-- Carga -->
+      <div id="hh-loading" class="hh-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Consultando el servidor...</span>
+      </div>
+
+      <!-- Error -->
+      <div id="hh-error" class="hh-error" style="display:none;"></div>
+
+      <!-- Resultado -->
+      <div id="hh-result" style="display:none;">
+
+        <!-- Resumen -->
+        <div class="hh-summary" id="hh-summary"></div>
+
+        <!-- Cadena de redirecciones -->
+        <div id="hh-chain-block" style="display:none;">
+          <div class="section-header" style="margin-top:24px;">
+            <span class="section-title">Cadena de redirecciones</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="hh-chain" id="hh-chain"></div>
+        </div>
+
+        <!-- Cabeceras -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Cabeceras de respuesta</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="hh-headers" id="hh-headers"></div>
+
+        <!-- Análisis -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Qué es importante</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="hh-analysis" id="hh-analysis"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué consultar las cabeceras HTTP</h2>
+    <p>Cada respuesta del servidor contiene cabeceras de servicio: controlan el caché, la compresión, la seguridad y determinan a dónde redirige el navegador al usuario. La verificación ayuda a encontrar redirecciones innecesarias, compresión ausente o brechas de seguridad sin cerrar.</p>
+
+    <h3>Qué revisar</h3>
+    <ul>
+      <li><strong>Código de respuesta</strong> — 200 está bien, 301/302 es una redirección, 404 no encontrado, 5xx error del servidor</li>
+      <li><strong>Content-Encoding</strong> — si la compresión gzip o brotli está activada</li>
+      <li><strong>Cache-Control</strong> — cuánto tiempo almacena en caché la página el navegador</li>
+      <li><strong>Strict-Transport-Security</strong> — HTTPS forzado</li>
+      <li><strong>Cadena de redirecciones</strong> — cada salto adicional ralentiza la carga</li>
+    </ul>
+
+    <h3>Guía de cabeceras HTTP</h3>
+    <p>Un desglose completo de las cabeceras más habituales en las respuestas del servidor, con una explicación de para qué sirve cada una.</p>
+
+    <h4>Caché</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Cache-Control</code></td><td>La cabecera principal de caché: cuánto tiempo y dónde almacenar la respuesta (max-age, no-cache, private, public).</td></tr>
+      <tr><td><code>ETag</code></td><td>Huella de la versión del archivo. El navegador la usa para comprobar si el recurso cambió, ahorrando tráfico.</td></tr>
+      <tr><td><code>Last-Modified</code></td><td>Fecha de la última modificación. Se usa en solicitudes condicionales.</td></tr>
+      <tr><td><code>Expires</code></td><td>Fecha hasta la cual la respuesta es vigente. Método obsoleto, sustituido por Cache-Control.</td></tr>
+      <tr><td><code>Vary</code></td><td>De qué cabeceras de la solicitud depende la respuesta. Crítico para un caché correcto en el CDN.</td></tr>
+      <tr><td><code>Age</code></td><td>Cuántos segundos lleva la respuesta almacenada en un proxy o CDN.</td></tr>
+    </table>
+
+    <h4>Compresión y contenido</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Content-Encoding</code></td><td>Método de compresión: gzip, br (brotli), deflate. Reduce el tamaño y acelera la carga.</td></tr>
+      <tr><td><code>Content-Type</code></td><td>Tipo de contenido y codificación, por ejemplo text/html; charset=utf-8.</td></tr>
+      <tr><td><code>Content-Length</code></td><td>Tamaño del cuerpo de la respuesta en bytes.</td></tr>
+      <tr><td><code>Transfer-Encoding</code></td><td>Método de transferencia: chunked significa envío por partes, sin tamaño conocido de antemano.</td></tr>
+      <tr><td><code>Content-Disposition</code></td><td>Mostrar el contenido en el navegador (inline) o descargarlo como archivo (attachment).</td></tr>
+    </table>
+
+    <h4>Seguridad</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Strict-Transport-Security</code></td><td>HSTS — obliga al navegador a usar siempre HTTPS. Protección contra la manipulación de la conexión.</td></tr>
+      <tr><td><code>Content-Security-Policy</code></td><td>CSP — lista blanca de orígenes de scripts y estilos. Principal defensa contra ataques XSS.</td></tr>
+      <tr><td><code>X-Content-Type-Options</code></td><td>El valor nosniff impide que el navegador adivine el tipo de archivo — protección contra MIME-sniffing.</td></tr>
+      <tr><td><code>X-Frame-Options</code></td><td>Permite o prohíbe incrustar el sitio en un iframe. Protección contra clickjacking.</td></tr>
+      <tr><td><code>Referrer-Policy</code></td><td>Qué información sobre el origen de la visita se envía a otros sitios.</td></tr>
+      <tr><td><code>Permissions-Policy</code></td><td>Acceso de la página a la cámara, el micrófono, la geolocalización y otras funciones.</td></tr>
+    </table>
+
+    <h4>CORS (solicitudes entre orígenes)</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Access-Control-Allow-Origin</code></td><td>Desde qué dominios se permiten solicitudes a este recurso a través del navegador.</td></tr>
+      <tr><td><code>Access-Control-Allow-Methods</code></td><td>Qué métodos HTTP están permitidos en solicitudes entre orígenes.</td></tr>
+      <tr><td><code>Access-Control-Allow-Credentials</code></td><td>Si se permite el envío de cookies en solicitudes entre orígenes.</td></tr>
+    </table>
+
+    <h4>Servidor e infraestructura</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Server</code></td><td>Software del servidor: nginx, Apache, etc. A veces se oculta por seguridad.</td></tr>
+      <tr><td><code>X-Powered-By</code></td><td>Tecnología del backend: PHP, Express. Suele desactivarse para no revelar la pila tecnológica.</td></tr>
+      <tr><td><code>X-Cache</code></td><td>Estado de la caché del CDN: HIT — servido desde caché, MISS — solicitado al servidor.</td></tr>
+      <tr><td><code>CF-Cache-Status</code></td><td>Estado de caché de Cloudflare. La presencia de CF-Ray indica que el sitio está detrás de Cloudflare.</td></tr>
+      <tr><td><code>Set-Cookie</code></td><td>Establece una cookie en el navegador. Puede aparecer varias veces.</td></tr>
+      <tr><td><code>Location</code></td><td>Dirección de redirección (códigos 3xx).</td></tr>
+    </table>
+
+    <h3>Guía de códigos de respuesta HTTP</h3>
+    <p>El código de estado es un número de tres dígitos con el que el servidor responde a cada solicitud. El primer dígito determina el grupo: 2xx — éxito, 3xx — redirección, 4xx — error del cliente, 5xx — error del servidor.</p>
+
+    <h4>2xx — éxito</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>200</code></td><td>OK</td><td>La solicitud se completó con éxito, el servidor devolvió contenido.</td></tr>
+      <tr><td><code>201</code></td><td>Created</td><td>La solicitud se completó, se creó un nuevo recurso. Suele ser respuesta a un POST.</td></tr>
+      <tr><td><code>202</code></td><td>Accepted</td><td>La solicitud fue aceptada para su procesamiento, pero aún no se ha completado.</td></tr>
+      <tr><td><code>204</code></td><td>No Content</td><td>La solicitud se completó, pero no hay cuerpo de respuesta.</td></tr>
+      <tr><td><code>206</code></td><td>Partial Content</td><td>Se devuelve parte de un archivo. Se usa en descargas reanudadas y streaming.</td></tr>
+    </table>
+
+    <h4>3xx — redirecciones</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>301</code></td><td>Moved Permanently</td><td>El recurso se movió permanentemente. Los buscadores transfieren el peso a la nueva dirección.</td></tr>
+      <tr><td><code>302</code></td><td>Found</td><td>Redirección temporal. La dirección original sigue siendo la principal.</td></tr>
+      <tr><td><code>303</code></td><td>See Other</td><td>Consulta otro recurso, normalmente mediante una solicitud GET.</td></tr>
+      <tr><td><code>304</code></td><td>Not Modified</td><td>El recurso no ha cambiado desde la última solicitud — el navegador usa la versión en caché.</td></tr>
+      <tr><td><code>307</code></td><td>Temporary Redirect</td><td>Redirección temporal que conserva el método de la solicitud.</td></tr>
+      <tr><td><code>308</code></td><td>Permanent Redirect</td><td>Redirección permanente que conserva el método de la solicitud.</td></tr>
+    </table>
+
+    <h4>4xx — errores del cliente</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>400</code></td><td>Bad Request</td><td>El servidor no entendió la solicitud debido a una sintaxis incorrecta.</td></tr>
+      <tr><td><code>401</code></td><td>Unauthorized</td><td>Se requiere autorización. El usuario no ha iniciado sesión.</td></tr>
+      <tr><td><code>403</code></td><td>Forbidden</td><td>Acceso denegado, incluso con autorización.</td></tr>
+      <tr><td><code>404</code></td><td>Not Found</td><td>No se encontró la página o el recurso.</td></tr>
+      <tr><td><code>405</code></td><td>Method Not Allowed</td><td>El método HTTP no es compatible con esta dirección.</td></tr>
+      <tr><td><code>408</code></td><td>Request Timeout</td><td>El servidor no recibió la solicitud del cliente a tiempo.</td></tr>
+      <tr><td><code>410</code></td><td>Gone</td><td>El recurso se eliminó permanentemente, sin una nueva dirección.</td></tr>
+      <tr><td><code>418</code></td><td>I'm a teapot</td><td>Código de broma de una especificación del 1 de abril: «Soy una tetera».</td></tr>
+      <tr><td><code>429</code></td><td>Too Many Requests</td><td>Demasiadas solicitudes en poco tiempo. Se activó un límite de frecuencia.</td></tr>
+    </table>
+
+    <h4>5xx — errores del servidor</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>500</code></td><td>Internal Server Error</td><td>Error interno genérico del servidor.</td></tr>
+      <tr><td><code>501</code></td><td>Not Implemented</td><td>El servidor no admite la funcionalidad necesaria para completar la solicitud.</td></tr>
+      <tr><td><code>502</code></td><td>Bad Gateway</td><td>Un servidor intermedio recibió una respuesta no válida de un servidor de origen.</td></tr>
+      <tr><td><code>503</code></td><td>Service Unavailable</td><td>El servidor no está disponible temporalmente: sobrecarga o mantenimiento.</td></tr>
+      <tr><td><code>504</code></td><td>Gateway Timeout</td><td>Un servidor intermedio no recibió respuesta de un servidor de origen a tiempo.</td></tr>
+    </table>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencia HEAD de GET?</div>
+        <div class="faq-a">HEAD solicita solo las cabeceras, sin el cuerpo de la página — es más rápido y no sobrecarga el servidor. GET carga la página completa, por lo que a veces devuelve cabeceras adicionales. Algunos sitios bloquean las solicitudes HEAD; en ese caso, prueba con GET.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuántas redirecciones son aceptables?</div>
+        <div class="faq-a">Idealmente cero o una. Cada redirección añade una solicitud de red completa. Una cadena innecesaria típica es http → https → www → página: se puede reducir a un solo salto.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía la dirección a un servidor?</div>
+        <div class="faq-a">Sí. El navegador no puede obtener las cabeceras de un sitio externo debido a la política CORS, así que la solicitud pasa por nuestro servidor. No guardamos ni registramos las direcciones verificadas.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detectar CMS del Sitio</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Mi IP y Geolocalización</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Calculadora de Subredes</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/http-headers.js?v=20261208"></script>
+</body>
+</html>

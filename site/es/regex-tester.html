@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probador de Expresiones Regulares Online — Regex Tester | Solvly</title>
+  <meta name="description" content="Probador de expresiones regulares online gratuito. Prueba regex en tiempo real con resaltado de coincidencias y grupos de captura.">
+  <meta name="keywords" content="probador de expresiones regulares, regex tester online, probar regex, alternativa a regex101">
+  <link rel="canonical" href="https://solvly.xyz/es/regex-tester.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/regex-tester.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/regex-tester.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/regex-tester.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/regex-tester.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/regex-tester.html">
+  <meta property="og:title" content="Probador de Expresiones Regulares — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/regex-tester.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Probador de expresiones regulares online gratuito. Prueba regex en tiempo real con resaltado de coincidencias y grupos de captura.">
+  <meta property="og:url" content="https://solvly.xyz/es/regex-tester.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Probador de Expresiones Regulares Online — Regex Tester">
+  <meta name="twitter:description" content="Probador de expresiones regulares online gratuito. Prueba regex en tiempo real con resaltado de coincidencias y grupos de captura.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/regex-tester.html#app",
+      "name": "Probador de Expresiones Regulares",
+      "url": "https://solvly.xyz/es/regex-tester.html",
+      "description": "Probador de expresiones regulares online gratuito. Prueba regex en tiempo real con resaltado de coincidencias y grupos de captura.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para Desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Probador de Expresiones Regulares",
+          "item": "https://solvly.xyz/es/regex-tester.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/regex-tester.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la diferencia entre las banderas g, i, m?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "g (global) encuentra todas las coincidencias, no solo la primera. i (ignore case) no distingue mayúsculas de minúsculas. m (multiline) hace que ^ y $ funcionen por línea en vez de para todo el texto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué son los grupos de captura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partes del patrón entre paréntesis (...) que se «recuerdan» por separado. Por ejemplo, en /(\\d{3})-(\\d{4})/ el primer grupo captura el código, el segundo el número."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué \\w no reconoce las letras con tilde ni la ñ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En JavaScript, \\w solo significa letras latinas A–Z sin acento, dígitos y guion bajo. Para letras como é o ñ, usa \\p{L} con la bandera u activada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Son iguales las expresiones regulares en JavaScript, PHP y Python?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las construcciones básicas coinciden, pero hay diferencias: la sintaxis de los grupos con nombre, la compatibilidad con lookbehind, las banderas y el manejo de Unicode. Este probador usa el motor de JavaScript, así que revisa el resultado en tu propio lenguaje."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Probador regex</span>
+    </nav>
+    <h1 class="tool-title">Probador de Expresiones Regulares</h1>
+    <p class="tool-desc">Introduce un regex y un texto de prueba — las coincidencias se resaltarán al instante. Admite grupos de captura y todas las banderas de JavaScript.</p>
+  </section>
+
+  <section class="converter">
+    <div class="regex-wrap">
+
+      <!-- PATRÓN -->
+      <div class="regex-pattern-row">
+        <div class="regex-pattern-wrap">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-pattern" class="regex-pattern-input" placeholder="introduce un patrón..." spellcheck="false">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-flags" class="regex-flags-input" placeholder="gi" maxlength="6" spellcheck="false">
+        </div>
+        <div class="regex-error" id="regex-error"></div>
+      </div>
+
+      <!-- BANDERAS -->
+      <div class="regex-flags-checks">
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="g" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">g — global</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="i" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">i — sin mayúsculas/minúsculas</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="m">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">m — multilínea</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="s">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">s — el punto coincide con cualquier carácter</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="u">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">u — unicode</span>
+        </label>
+      </div>
+
+      <!-- TEXTO -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">Texto de prueba</label>
+        <div class="regex-highlight-wrap">
+          <div id="regex-highlight" class="regex-highlight"></div>
+          <textarea id="regex-test-text" class="regex-textarea" spellcheck="false" placeholder="Pega el texto para probar el regex..."></textarea>
+        </div>
+      </div>
+
+      <!-- RESULTADO -->
+      <div class="regex-result-info" id="regex-result-info"></div>
+
+      <!-- GRUPOS -->
+      <div id="regex-groups-wrap" style="display:none;">
+        <div class="section-header" style="margin-top:20px;">
+          <span class="section-title">Coincidencias y grupos</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="regex-matches-list" id="regex-matches-list"></div>
+      </div>
+
+      <!-- CHULETA -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Chuleta de regex</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="regex-cheatsheet">
+        <div class="regex-cheat-item"><code>.</code><span>cualquier carácter</span></div>
+        <div class="regex-cheat-item"><code>\d</code><span>dígito [0-9]</span></div>
+        <div class="regex-cheat-item"><code>\w</code><span>letra, dígito, _</span></div>
+        <div class="regex-cheat-item"><code>\s</code><span>carácter de espacio</span></div>
+        <div class="regex-cheat-item"><code>^</code><span>inicio de línea</span></div>
+        <div class="regex-cheat-item"><code>$</code><span>fin de línea</span></div>
+        <div class="regex-cheat-item"><code>*</code><span>0 o más veces</span></div>
+        <div class="regex-cheat-item"><code>+</code><span>1 o más veces</span></div>
+        <div class="regex-cheat-item"><code>?</code><span>0 o 1 vez</span></div>
+        <div class="regex-cheat-item"><code>{n,m}</code><span>de n a m veces</span></div>
+        <div class="regex-cheat-item"><code>[abc]</code><span>uno de estos caracteres</span></div>
+        <div class="regex-cheat-item"><code>(...)</code><span>grupo de captura</span></div>
+        <div class="regex-cheat-item"><code>(?:...)</code><span>grupo sin captura</span></div>
+        <div class="regex-cheat-item"><code>a|b</code><span>a o b</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Probador de expresiones regulares online</h2>
+    <p>La herramienta te permite probar patrones regex en tiempo real, ver las coincidencias resaltadas directamente en el texto y analizar los grupos de captura. Usa el motor de expresiones regulares de JavaScript.</p>
+
+    <!-- ENRICH-ES -->
+    <h3>Patrones listos para usar</h3>
+    <ul>
+      <li><strong>Fecha DD/MM/AAAA</strong> — <code>\b\d{2}\/\d{2}\/\d{4}\b</code></li>
+      <li><strong>Número con decimales (coma o punto)</strong> — <code>-?\d+(?:[.,]\d+)?</code></li>
+      <li><strong>Color HEX</strong> — <code>#(?:[0-9a-fA-F]{3}){1,2}\b</code></li>
+      <li><strong>Dirección web</strong> — <code>https?:\/\/[^\s]+</code></li>
+      <li><strong>Correo electrónico (simplificado)</strong> — <code>^[^\s@]+@[^\s@]+\.[^\s@]+$</code></li>
+      <li><strong>IPv4 (sin comprobar el rango)</strong> — <code>\b(?:\d{1,3}\.){3}\d{1,3}\b</code></li>
+    </ul>
+    <p>Estos patrones son útiles para buscar y extraer datos. Para una validación estricta (un correo electrónico, por ejemplo), una sola expresión regular normalmente no basta.</p>
+
+    <h3>Cuantificadores voraces y perezosos</h3>
+    <p>Los cuantificadores <code>*</code> y <code>+</code> son «voraces» por defecto: capturan todo lo posible. En el texto <code>&lt;b&gt;uno&lt;/b&gt; y &lt;b&gt;dos&lt;/b&gt;</code>, el patrón <code>&lt;b&gt;.*&lt;/b&gt;</code> captura todo desde la primera etiqueta hasta la última, mientras que el perezoso <code>&lt;b&gt;.*?&lt;/b&gt;</code> encuentra dos coincidencias separadas.</p>
+
+    <h3>Tildes y ñ en las expresiones regulares</h3>
+    <p>En JavaScript, <code>\w</code> y <code>\b</code> solo conocen las letras latinas sin acento, los dígitos y el guion bajo, así que palabras como «canción», «año» o «pingüino» se cortan en la letra con tilde, ñ o diéresis. Activa la bandera <code>u</code> y usa <code>\p{L}</code>, que reconoce letras de cualquier alfabeto, o un intervalo como <code>[a-záéíóúüñ]</code>.</p>
+
+    <h3>Construcciones útiles</h3>
+    <ul>
+      <li><code>(?&lt;anio&gt;\d{4})</code> — un grupo de captura con nombre.</li>
+      <li><code>(?=...)</code> y <code>(?!...)</code> — comprueban que a continuación hay (o no hay) cierto texto, sin consumirlo.</li>
+      <li><code>(?&lt;=...)</code> — comprueba lo que hay antes de la coincidencia (compatible con los navegadores modernos).</li>
+      <li>Los caracteres <code>. * + ? ( ) [ ] { } \ ^ $ |</code> hay que escaparlos con una barra invertida si quieres buscarlos tal cual.</li>
+    </ul>
+
+    <h3>Expresiones regulares lentas</h3>
+    <p>Los cuantificadores anidados como <code>(a+)+</code> pueden provocar un retroceso catastrófico en textos largos: la comprobación empieza a tardar segundos o más. Si el probador se bloquea con tu texto, simplifica el patrón y evita las repeticiones anidadas.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuál es la diferencia entre las banderas g, i, m?</div>
+        <div class="faq-a">g (global) encuentra todas las coincidencias, no solo la primera. i (ignore case) no distingue mayúsculas de minúsculas. m (multiline) hace que ^ y $ funcionen por línea en vez de para todo el texto.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué son los grupos de captura?</div>
+        <div class="faq-a">Partes del patrón entre paréntesis (...) que se «recuerdan» por separado. Por ejemplo, en /(\d{3})-(\d{4})/ el primer grupo captura el código, el segundo el número.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué \w no reconoce las letras con tilde ni la ñ?</div>
+        <div class="faq-a">En JavaScript, \w solo significa letras latinas A–Z sin acento, dígitos y guion bajo. Para letras como é o ñ, usa \p{L} con la bandera u activada.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Son iguales las expresiones regulares en JavaScript, PHP y Python?</div>
+        <div class="faq-a">Las construcciones básicas coinciden, pero hay diferencias: la sintaxis de los grupos con nombre, la compatibilidad con lookbehind, las banderas y el manejo de Unicode. Este probador usa el motor de JavaScript, así que revisa el resultado en tu propio lenguaje.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Visualización de Datos</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">Minificador de CSS y JS</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">Herramientas JSON</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">Conversor CSV ↔ JSON</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">Codificar / Decodificar URL</span></a>
+    </div>
+    <p class="related-note">La sección "Herramientas para Desarrolladores" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/regex-tester.js?v=20261208"></script>
+</body>
+</html>

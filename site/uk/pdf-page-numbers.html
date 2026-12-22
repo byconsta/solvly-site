@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Нумерація сторінок PDF онлайн — проставити номери сторінок | Solvly</title>
+  <meta name="description" content="Проставте номери сторінок у PDF прямо в браузері: вибір позиції, формату й шрифту, початкова сторінка. Файл не завантажується на сервер.">
+  <meta name="keywords" content="нумерація сторінок pdf, проставити номери сторінок, пронумерувати pdf онлайн, номери сторінок у pdf безкоштовно">
+  <link rel="canonical" href="https://solvly.xyz/uk/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-page-numbers.html">
+  <meta property="og:title" content="Нумерація сторінок PDF — Solvly">
+  <meta property="og:description" content="Проставте номери сторінок у PDF: позиція, формат, шрифт. Усе в браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/pdf-page-numbers.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-page-numbers.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Нумерація сторінок PDF онлайн — проставити номери сторінок">
+  <meta name="twitter:description" content="Проставте номери сторінок у PDF прямо в браузері: вибір позиції, формату й шрифту, початкова сторінка. Файл не завантажується на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/pdf-page-numbers.html#app",
+      "name": "Нумерація сторінок PDF",
+      "url": "https://solvly.xyz/uk/pdf-page-numbers.html",
+      "description": "Проставте номери сторінок у PDF прямо в браузері: вибір позиції, формату й шрифту, початкова сторінка. Файл не завантажується на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Нумерація сторінок PDF",
+          "item": "https://solvly.xyz/uk/pdf-page-numbers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/pdf-page-numbers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи завантажується файл на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Номери домальовуються прямо в браузері через pdf-lib — вміст документа не залишає ваш пристрій."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна не нумерувати титульний аркуш?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Поставте «Почати зі сторінки» рівним 2 — титульний залишиться чистим. Якщо при цьому друга сторінка має отримати номер 1, вкажіть «Перший номер» рівним одиниці."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи не перекриє номер текст документа?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Інструмент малює номер у полі сторінки, але не знає про вашу верстку. Якщо документ має щільні поля або там уже є колонтитул, номер може лягти поверх. Подивіться прев’ю й за потреби збільште відступ від краю або змініть позицію."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна прибрати номери потім?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні — номер стає частиною вмісту сторінки, так ніби він був там із самого початку. Збережіть оригінал, якщо він ще може знадобитися."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Нумерація сторінок PDF</span></nav>
+    <h1 class="tool-title">Нумерація сторінок PDF</h1>
+    <p class="tool-desc">Проставте номери сторінок у документі: виберіть позицію, формат і розмір. Прев’ю показує результат до збереження.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">🔢</div>
+      <div class="img-dropzone-title">Перетягніть PDF сюди</div>
+      <div class="img-dropzone-sub">Номери додадуться поверх сторінок, вміст не зміниться</div>
+      <button class="btn-action" style="pointer-events:none;">Вибрати PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="pn-notice" id="notice" style="display:none;"></div>
+
+    <!-- ЗАГРУЗКА -->
+    <div class="pn-loading" id="loading" style="display:none;">
+      <div class="pn-loading-text">Читаємо документ…</div>
+    </div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="pn-panel" id="panel" style="display:none;">
+
+      <div class="pn-file" id="file-meta"></div>
+
+      <div class="pn-layout">
+
+        <!-- Превью -->
+        <div class="pn-preview-col">
+          <span class="pn-col-label">Прев’ю</span>
+          <div class="pn-preview-box">
+            <div class="pn-preview" id="preview">
+              <div class="pn-num-mark" id="num-mark">1</div>
+            </div>
+          </div>
+          <div class="pn-preview-nav">
+            <button class="format-copy" id="btn-prev">← Назад</button>
+            <span class="pn-preview-page" id="preview-page">Сторінка 1</span>
+            <button class="format-copy" id="btn-next">Вперед →</button>
+          </div>
+        </div>
+
+        <!-- Настройки -->
+        <div class="pn-settings-col">
+
+          <div class="pn-group"><span class="pn-col-label">Положення на сторінці</span> <div class="pn-pos-grid" id="pos-grid"> <button class="pn-pos" data-pos="tl" title="Зверху ліворуч"></button> <button class="pn-pos" data-pos="tc" title="Зверху по центру"></button> <button class="pn-pos" data-pos="tr" title="Зверху праворуч"></button> <button class="pn-pos" data-pos="bl" title="Знизу ліворуч"></button> <button class="pn-pos active" data-pos="bc" title="Знизу по центру"></button> <button class="pn-pos" data-pos="br" title="Знизу праворуч"></button> </div>        </div>
+
+          <div class="pn-group">
+            <label class="pn-label" for="f-format">Формат номера</label>
+            <div class="select-wrap">
+              <select id="f-format">
+                <option value="n" selected>1</option>
+                <option value="n_total">1 / 12</option>
+                <option value="dash">— 1 —</option>
+                <option value="dot">1.</option>
+                <option value="page_en">Page 1</option>
+                <option value="page_of_en">Page 1 of 12</option>
+              </select>
+            </div>
+            <div class="pn-hint" id="format-hint">Лише цифра — найуніверсальніший варіант.</div>
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label">Розмір: <strong id="size-val">11</strong> pt</label>
+            <input type="range" id="f-size" class="img-range pn-range" min="7" max="20" step="1" value="11">
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label">Відступ від краю: <strong id="margin-val">28</strong> pt</label>
+            <input type="range" id="f-margin" class="img-range pn-range" min="10" max="60" step="2" value="28">
+          </div>
+
+          <div class="pn-row">
+            <div class="pn-group pn-group--half">
+              <label class="pn-label" for="f-start">Почати зі сторінки</label>
+              <input type="number" id="f-start" class="pn-input" value="1" min="1" step="1">
+            </div>
+            <div class="pn-group pn-group--half">
+              <label class="pn-label" for="f-first">Перший номер</label>
+              <input type="number" id="f-first" class="pn-input" value="1" min="0" step="1">
+            </div>
+          </div>
+          <div class="pn-hint">Наприклад: нумерувати з 3-ї сторінки, але вважати її першою.</div>
+
+          <div class="pn-group">
+            <label class="pn-label" for="f-color">Колір</label>
+            <div class="pn-color-row">
+              <input type="color" id="f-color" class="pn-color" value="#333333">
+              <button class="format-copy" data-color="#333333">Темний</button>
+              <button class="format-copy" data-color="#888888">Сірий</button>
+              <button class="format-copy" data-color="#2563EB">Синій</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="pn-actions">
+        <button class="btn-action" id="btn-save">Проставити номери й завантажити</button>
+        <button class="btn-action-outline" id="btn-clear">Завантажити інший PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як пронумерувати сторінки PDF</h2>
+    <p>Інструмент додає номери поверх готового документа за допомогою бібліотеки pdf-lib прямо в браузері. Вміст сторінок не перемальовується: текст лишається виділюваним, зображення зберігають якість — номер просто домальовується зверху. Документ не завантажується на сервер, тому працювати можна з будь-якими файлами, включно з конфіденційними.</p>
+
+    <h3>Що можна налаштувати</h3>
+    <ul>
+      <li><strong>Положення</strong> — шість точок: три зверху й три знизу. Класика для документів — знизу по центру або знизу праворуч.</li>
+      <li><strong>Формат</strong> — просто цифра, «1 / 12» із загальною кількістю, номер у тире або з крапкою.</li>
+      <li><strong>Початкова сторінка</strong> — якщо титульний аркуш нумерувати не потрібно, почніть з другої або третьої.</li>
+      <li><strong>Перший номер</strong> — можна почати відлік не з одиниці: зручно, коли документ продовжує інший.</li>
+    </ul>
+
+    <h3>Про кирилицю в номерах</h3>
+    <p>Формати зі словами доступні лише англійською — і на те є технічна причина. Стандартні шрифти, вбудовані у формат PDF, не містять кириличних символів: щоб написати «Сторінка 5», у документ довелося б упроваджувати цілий шрифтовий файл, а це кілька сотень кілобайтів до ваги кожного документа. Тому текстові варіанти лишилися англійськими, а для українських документів краще підходять суто цифрові формати — вони універсальні й нічого не важать.</p>
+
+    <h3>Куди ставити номер</h3>
+    <p>Для документів, які зшиватимуть або підшиватимуть, номер зазвичай ставлять знизу по центру — так він не потрапить під скріпку й не обріжеться під час підрізання. Для звітів і презентацій частіше обирають нижній правий кут: погляд під час гортання природно падає саме туди. Відступ від краю варто тримати не менше 20 пунктів, інакше принтер може обрізати номер під час друку.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажується файл на сервер?</div>
+        <div class="faq-a">Ні. Номери домальовуються прямо в браузері через pdf-lib — вміст документа не залишає ваш пристрій.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна не нумерувати титульний аркуш?</div>
+        <div class="faq-a">Так. Поставте «Почати зі сторінки» рівним 2 — титульний залишиться чистим. Якщо при цьому друга сторінка має отримати номер 1, вкажіть «Перший номер» рівним одиниці.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи не перекриє номер текст документа?</div>
+        <div class="faq-a">Інструмент малює номер у полі сторінки, але не знає про вашу верстку. Якщо документ має щільні поля або там уже є колонтитул, номер може лягти поверх. Подивіться прев’ю й за потреби збільште відступ від краю або змініть позицію.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна прибрати номери потім?</div>
+        <div class="faq-a">Ні — номер стає частиною вмісту сторінки, так ніби він був там із самого початку. Збережіть оригінал, якщо він ще може знадобитися.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Водяний знак на PDF</span></a> <a class="rel-card" href="/uk/pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF у текст</span></a> <a class="rel-card" href="/uk/viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Відкрити файл (перегляд)</span></a> <a class="rel-card" href="/uk/compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Стиснути PDF</span></a> <a class="rel-card" href="/uk/pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Об’єднати PDF</span></a> <a class="rel-card" href="/uk/img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Картинки у PDF</span></a></div>
+    <p class="related-note">Розділ «PDF» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-page-numbers.js?v=20261208" type="module"></script>
+</body>
+</html>

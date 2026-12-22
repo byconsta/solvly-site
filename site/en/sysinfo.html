@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online System Info — Screen, GPU, Battery | Solvly</title>
+  <meta name="description" content="Find your screen resolution, refresh rate, GPU model, core count, battery level, and network settings right in your browser. Copy the report with one click — handy for sending to support.">
+  <meta name="keywords" content="check screen resolution, what graphics card do I have, monitor refresh rate online, computer specs online, how many cpu cores, check system in browser">
+  <link rel="canonical" href="https://solvly.xyz/en/sysinfo.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sysinfo.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sysinfo.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sysinfo.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sysinfo.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sysinfo.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sysinfo.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Online System Info — Screen, GPU, Battery">
+  <meta property="og:description" content="Find your screen resolution, refresh rate, GPU model, core count, battery level, and network settings right in your browser. Copy the report with one click — handy for sending to support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/sysinfo.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online System Info — Screen, GPU, Battery">
+  <meta name="twitter:description" content="Find your screen resolution, refresh rate, GPU model, core count, battery level, and network settings right in your browser. Copy the report with one click — handy for sending to support.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/sysinfo.html#app",
+      "name": "System Info",
+      "url": "https://solvly.xyz/en/sysinfo.html",
+      "description": "Find your screen resolution, refresh rate, GPU model, core count, battery level, and network settings right in your browser. Copy the report with one click — handy for sending to support.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Devices",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "System Info",
+          "item": "https://solvly.xyz/en/sysinfo.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/sysinfo.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is any data sent somewhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, everything is read and shown right in your browser. The report is also built locally — it only ends up in your clipboard or in a file you choose to save."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't the refresh rate show exactly 60 or 144 Hz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no API that reports the refresh rate directly, so it's measured from the number of frames rendered per second. A few hertz of error is normal, and if the system is busy with a heavy task at that moment the reading can dip noticeably — just click \"Refresh\" again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My GPU was detected inaccurately or not at all",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The model comes from the graphics subsystem, and some browsers deliberately hide it to reduce fingerprinting — especially Firefox with enhanced tracking protection and private/incognito modes. In that case a generic description is shown instead of the model name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I find out my CPU temperature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not from a browser, and that's not a limitation of this particular site. Temperatures, voltages, and fan speeds require software that talks directly to system drivers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this page show my IP address?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your IP is seen by the server you connect to, not by the browser itself, so it doesn't appear here. The site has a separate IP-lookup tool for that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "So any site can see all this about me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and it's worth knowing. Screen resolution, GPU model, core count, time zone, languages, and the set of supported features are all available to any open page without asking permission. Together they form a \"browser fingerprint\" that can identify a device across sites. It can't be eliminated entirely, but Firefox's tracking protection and Safari's lockdown mode noticeably shrink what's available — you can see that right here, where some rows are left blank."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>System Info</span>
+    </nav>
+    <h1 class="tool-title">System Info</h1>
+    <p class="tool-desc">Screen resolution and refresh rate, GPU model, core count, battery level, connection type, and supported features — everything the browser knows about your computer. Nothing to install, the data is read on the spot and never sent anywhere. Copy the finished report with one click — handy when support asks you to send your specs.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="si-actions">
+      <button class="btn-action" id="btn-copy" type="button">📋 Copy report</button>
+      <button class="btn-action-outline" id="btn-save" type="button">⬇ Save to file</button>
+      <button class="btn-action-outline" id="btn-reload" type="button">↻ Refresh</button>
+    </div>
+
+    <div class="si-grid" id="si-root"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What a browser can tell you about a computer</h2>
+    <p>This page collects data that's available to any web page without installing software: screen size and pixel density, color depth and gamut, a measured refresh rate, operating system and browser version, number of logical cores, GPU model, battery level, network connection type, and the list of supported video codecs. All of it is read on your device and stays there.</p>
+    <p>A separate button assembles the results into a plain-text report. That's the most practical use case: your ISP's support line, a store clerk, or an admin at work asks you to "send your specs," and you don't know where to find them. Instead of hunting through settings, just copy the ready-made list and paste it into the conversation.</p>
+
+    <h3>What the browser can't see</h3>
+    <p>No web page — on Windows, macOS, or Linux — can read CPU or GPU temperature, voltages, fan speeds, or disk health; that data is only available to operating-system-level software, and no browser exposes it to sites. The exact CPU model and clock speed aren't available either, only the number of logical threads. For the battery, only percentage and charging status are available — not capacity, wear, or voltage. Disk size, installed programs, MAC address, and serial numbers aren't accessible at all.</p>
+
+    <h3>Why some rows are blank</h3>
+    <p>Browsers deliberately differ in what they expose. Battery level is only reported by Chrome, Edge, and Opera: Firefox removed that API back in 2017 after it turned out charge percentage could be used to track a user across sites, and Safari never supported it. RAM size and network details are also Chromium-only features, and memory is rounded and never shown above 8 GB. In these cases, instead of a made-up value, you'll see "browser doesn't report this."</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is any data sent somewhere?</div>
+        <div class="faq-a">No, everything is read and shown right in your browser. The report is also built locally — it only ends up in your clipboard or in a file you choose to save.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why doesn't the refresh rate show exactly 60 or 144 Hz?</div>
+        <div class="faq-a">There's no API that reports the refresh rate directly, so it's measured from the number of frames rendered per second. A few hertz of error is normal, and if the system is busy with a heavy task at that moment the reading can dip noticeably — just click "Refresh" again.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">My GPU was detected inaccurately or not at all</div>
+        <div class="faq-a">The model comes from the graphics subsystem, and some browsers deliberately hide it to reduce fingerprinting — especially Firefox with enhanced tracking protection and private/incognito modes. In that case a generic description is shown instead of the model name.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I find out my CPU temperature?</div>
+        <div class="faq-a">Not from a browser, and that's not a limitation of this particular site. Temperatures, voltages, and fan speeds require software that talks directly to system drivers.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does this page show my IP address?</div>
+        <div class="faq-a">No. Your IP is seen by the server you connect to, not by the browser itself, so it doesn't appear here. The site has a separate IP-lookup tool for that.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">So any site can see all this about me?</div>
+        <div class="faq-a">Yes, and it's worth knowing. Screen resolution, GPU model, core count, time zone, languages, and the set of supported features are all available to any open page without asking permission. Together they form a "browser fingerprint" that can identify a device across sites. It can't be eliminated entirely, but Firefox's tracking protection and Safari's lockdown mode noticeably shrink what's available — you can see that right here, where some rows are left blank.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Camera & Mic Test</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Contrast Checker</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Physics: Formulas & Constants</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">ZIP and 7z Archiver</span></a>
+    </div>
+    <p class="related-note">The "Devices" section and other categories are on the <a href="/en/">Solvly home page</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sysinfo.js?v=20261208"></script>
+</body>
+</html>

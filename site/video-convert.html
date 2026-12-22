@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конвертор видео онлайн — MP4, WebM, AVI, GIF | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн конвертор видео. Конвертируйте MP4, WebM, AVI, MOV, MKV, GIF прямо в браузере. Меняйте разрешение и качество без загрузки на сервер.">
+  <meta name="keywords" content="конвертор видео онлайн, mp4 в webm, видео в gif, конвертировать видео бесплатно, ffmpeg онлайн">
+  <link rel="canonical" href="https://solvly.xyz/video-convert.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-convert.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-convert.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-convert.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-convert.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-convert.html">
+  <meta property="og:title" content="Конвертор видео онлайн — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-convert.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн конвертор видео. Конвертируйте MP4, WebM, AVI, MOV, MKV, GIF прямо в браузере. Меняйте разрешение и качество без загрузки на сервер.">
+  <meta property="og:url" content="https://solvly.xyz/video-convert.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Конвертор видео онлайн — MP4, WebM, AVI, GIF">
+  <meta name="twitter:description" content="Бесплатный онлайн конвертор видео. Конвертируйте MP4, WebM, AVI, MOV, MKV, GIF прямо в браузере. Меняйте разрешение и качество без загрузки на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/video-convert.html#app",
+      "name": "Конвертор видео",
+      "url": "https://solvly.xyz/video-convert.html",
+      "description": "Бесплатный онлайн конвертор видео. Конвертируйте MP4, WebM, AVI, MOV, MKV, GIF прямо в браузере. Меняйте разрешение и качество без загрузки на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Видео и аудио",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Конвертор видео",
+          "item": "https://solvly.xyz/video-convert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/video-convert.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему первая конвертация долгая?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При первом использовании браузер загружает FFmpeg.wasm (~30MB). После этого файл кешируется и последующие конвертации запускаются мгновенно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой максимальный размер файла?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Жёсткий предел — 2 ГБ: конвертация идёт прямо в браузере, а движок FFmpeg.wasm не может адресовать больше памяти. Для стабильной и быстрой работы рекомендуем файлы до 500 МБ — крупные видео обрабатываются дольше и зависят от оперативной памяти вашего устройства."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Видео уходит на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. FFmpeg работает в браузере через WebAssembly. Ваши файлы не покидают устройство."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Конвертор видео</span>
+    </nav>
+    <h1 class="tool-title">Конвертор видео</h1>
+    <p class="tool-desc">Конвертируйте видео в нужный формат, меняйте разрешение и качество. Всё происходит в браузере — файлы не уходят на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*,.mkv,.avi,.mov,.webm,.mp4,.gif">
+      <div class="img-dropzone-icon">🎬</div>
+      <div class="img-dropzone-title">Перетащите видео сюда</div>
+      <div class="img-dropzone-sub">MP4, WebM, AVI, MOV, MKV, GIF · до 2 ГБ</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать файл</button>
+    </div>
+
+    <!-- НАСТРОЙКИ -->
+    <div id="vc-settings" style="display:none;">
+      <div class="vc-settings-wrap">
+
+        <!-- Инфо о файле -->
+        <div class="vc-file-info" id="vc-file-info"></div>
+
+        <div class="vc-settings-grid">
+
+          <!-- Формат -->
+          <div class="img-setting-group">
+            <label class="img-setting-label">Выходной формат</label>
+            <div class="vc-format-grid">
+              <button class="vc-format-btn active" data-format="mp4" data-ext="mp4">
+                <span class="vc-format-icon">🎬</span>
+                <span class="vc-format-name">MP4</span>
+                <span class="vc-format-desc">Универсальный</span>
+              </button>
+              <button class="vc-format-btn" data-format="webm" data-ext="webm">
+                <span class="vc-format-icon">🌐</span>
+                <span class="vc-format-name">WebM</span>
+                <span class="vc-format-desc">Для веба</span>
+              </button>
+              <button class="vc-format-btn" data-format="avi" data-ext="avi">
+                <span class="vc-format-icon">📼</span>
+                <span class="vc-format-name">AVI</span>
+                <span class="vc-format-desc">Классика</span>
+              </button>
+              <button class="vc-format-btn" data-format="mov" data-ext="mov">
+                <span class="vc-format-icon">🍎</span>
+                <span class="vc-format-name">MOV</span>
+                <span class="vc-format-desc">Apple</span>
+              </button>
+              <button class="vc-format-btn" data-format="gif" data-ext="gif">
+                <span class="vc-format-icon">🎭</span>
+                <span class="vc-format-name">GIF</span>
+                <span class="vc-format-desc">Анимация</span>
+              </button>
+              <button class="vc-format-btn" data-format="mp3" data-ext="mp3">
+                <span class="vc-format-icon">🎵</span>
+                <span class="vc-format-name">MP3</span>
+                <span class="vc-format-desc">Только аудио</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Разрешение -->
+          <div class="img-setting-group" id="resolution-group">
+            <label class="img-setting-label">Разрешение</label>
+            <div class="img-format-tabs" style="flex-wrap:wrap;">
+              <button class="img-format-tab active" data-res="original">Оригинал</button>
+              <button class="img-format-tab" data-res="3840x2160">4K</button>
+              <button class="img-format-tab" data-res="1920x1080">1080p</button>
+              <button class="img-format-tab" data-res="1280x720">720p</button>
+              <button class="img-format-tab" data-res="854x480">480p</button>
+              <button class="img-format-tab" data-res="640x360">360p</button>
+            </div>
+          </div>
+
+          <!-- Качество -->
+          <div class="img-setting-group" id="quality-group">
+            <label class="img-setting-label">Качество: <strong id="quality-val">Высокое</strong></label>
+            <input type="range" id="quality" min="1" max="3" value="2" step="1" class="img-range">
+            <div class="vc-quality-labels">
+              <span>Маленький файл</span>
+              <span>Баланс</span>
+              <span>Высокое</span>
+            </div>
+          </div>
+
+          <!-- GIF настройки -->
+          <div class="img-setting-group" id="gif-group" style="display:none;">
+            <label class="img-setting-label">Размер GIF: <strong id="gif-size-val">320px</strong></label>
+            <input type="range" id="gif-size" min="160" max="640" value="320" step="80" class="img-range">
+            <label class="img-setting-label" style="margin-top:12px;">FPS: <strong id="gif-fps-val">10</strong></label>
+            <input type="range" id="gif-fps" min="5" max="25" value="10" step="5" class="img-range">
+          </div>
+
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+          <button class="btn-action" id="btn-convert">⚡ Конвертировать</button>
+          <button class="btn-action-outline" id="btn-reset">✕ Другое видео</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div id="vc-progress" style="display:none;">
+      <div class="upscale-loading-wrap">
+        <div class="upscale-loading-bar">
+          <div class="upscale-loading-fill" id="vc-progress-fill"></div>
+        </div>
+        <div class="upscale-loading-text" id="vc-progress-text">Загружаем FFmpeg...</div>
+        <div class="upscale-loading-sub" id="vc-progress-sub">Первый запуск: загружается FFmpeg.wasm (~30MB). Последующие конвертации будут быстрее.</div>
+        <button class="btn-action-outline" id="btn-cancel" style="margin-top:16px;">Отмена</button>
+      </div>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div id="vc-result" style="display:none;">
+      <div class="section-header" style="margin-top:8px;">
+        <span class="section-title">Готово!</span>
+        <div class="section-line"></div>
+        <button class="btn-action" id="btn-download">⬇ Скачать</button>
+      </div>
+
+      <div class="vc-result-info" id="vc-result-info"></div>
+
+      <div id="vc-preview-wrap" style="display:none;margin-top:12px;padding:0 24px;">
+        <video id="vc-video-preview" controls style="max-width:100%;border-radius:var(--radius);max-height:400px;"></video>
+      </div>
+
+      <div id="vc-gif-preview-wrap" style="display:none;margin-top:12px;padding:0 24px;">
+        <img id="vc-gif-preview" src="" alt="GIF preview" style="max-width:100%;border-radius:var(--radius);">
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:8px;padding:0 24px;">
+        <button class="btn-action-outline" id="btn-convert-again">Конвертировать ещё раз</button>
+        <button class="btn-action-outline" id="btn-reset2">✕ Другое видео</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Конвертор видео онлайн</h2>
+    <p>Инструмент использует FFmpeg.wasm — браузерную версию профессионального видеоредактора FFmpeg. Конвертация происходит прямо на вашем устройстве без загрузки файлов на сервер.</p>
+
+    <h3>Поддерживаемые форматы</h3>
+    <ul>
+      <li><strong>MP4 (H.264)</strong> — универсальный формат, поддерживается везде</li>
+      <li><strong>WebM (VP9)</strong> — оптимизирован для веба и YouTube</li>
+      <li><strong>AVI</strong> — классический формат Windows</li>
+      <li><strong>MOV</strong> — формат Apple для iPhone и Mac</li>
+      <li><strong>GIF</strong> — анимация для мессенджеров и соцсетей</li>
+      <li><strong>MP3</strong> — извлечение аудиодорожки из видео</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему первая конвертация долгая?</div>
+        <div class="faq-a">При первом использовании браузер загружает FFmpeg.wasm (~30MB). После этого файл кешируется и последующие конвертации запускаются мгновенно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой максимальный размер файла?</div>
+        <div class="faq-a">Жёсткий предел — 2 ГБ: конвертация идёт прямо в браузере, а движок FFmpeg.wasm не может адресовать больше памяти. Для стабильной и быстрой работы рекомендуем файлы до 500 МБ — крупные видео обрабатываются дольше и зависят от оперативной памяти вашего устройства.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Видео уходит на сервер?</div>
+        <div class="faq-a">Нет. FFmpeg работает в браузере через WebAssembly. Ваши файлы не покидают устройство.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезать видео</span></a>
+      <a class="rel-card" href="video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Извлечь звук из видео</span></a>
+      <a class="rel-card" href="transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Речь в текст (расшифровка)</span></a>
+      <a class="rel-card" href="video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Убрать звук из видео</span></a>
+      <a class="rel-card" href="video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Видео в GIF</span></a>
+      <a class="rel-card" href="screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запись экрана</span></a>
+    </div>
+    <p class="related-note">Раздел «Видео и аудио» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-convert.js?v=20261208"></script>
+</body>
+</html>

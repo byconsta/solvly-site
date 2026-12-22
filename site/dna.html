@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ДНК онлайн: комплементарная цепь, транскрипция, генетический код | Solvly</title>
+  <meta name="description" content="Постройте комплементарную цепь ДНК, переведите её в мРНК и в белок по всем шести рамкам считывания. Таблица генетического кода, GC-состав, поиск открытых рамок. Бесплатно, в браузере.">
+  <meta name="keywords" content="комплементарная цепь днк онлайн, транскрипция днк в рнк, таблица генетического кода, трансляция белка по кодонам, gc состав днк, биология задачи по днк">
+  <link rel="canonical" href="https://solvly.xyz/dna.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dna.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dna.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dna.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dna.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dna.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dna.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="ДНК онлайн: комплементарная цепь, транскрипция, генетический код">
+  <meta property="og:description" content="Постройте комплементарную цепь ДНК, переведите её в мРНК и в белок по всем шести рамкам считывания. Таблица генетического кода, GC-состав, поиск открытых рамок. Бесплатно, в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/dna.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ДНК онлайн: комплементарная цепь, транскрипция, генетический код">
+  <meta name="twitter:description" content="Постройте комплементарную цепь ДНК, переведите её в мРНК и в белок по всем шести рамкам считывания. Таблица генетического кода, GC-состав, поиск открытых рамок. Бесплатно, в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/dna.html#app",
+      "name": "ДНК и генетический код",
+      "url": "https://solvly.xyz/dna.html",
+      "description": "Постройте комплементарную цепь ДНК, переведите её в мРНК и в белок по всем шести рамкам считывания. Таблица генетического кода, GC-состав, поиск открытых рамок. Бесплатно, в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Науки",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ДНК и генетический код",
+          "item": "https://solvly.xyz/dna.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/dna.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли вставить последовательность в формате FASTA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, строка с заголовком, начинающаяся со знака «больше», отбрасывается автоматически. Пробелы, переносы строк и нумерация позиций тоже убираются — можно копировать прямо из базы данных или из учебника."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как инструмент отличает ДНК от РНК?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По наличию урацила: если в последовательности есть U и нет T, она считается РНК. В остальных случаях — ДНК. Обрабатываются обе, преобразования выполняются в нужную сторону автоматически."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что означает символ N в последовательности?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это неопределённый нуклеотид: при секвенировании прибор не смог однозначно прочитать позицию. Такие символы допускаются, но кодон с ними перевести нельзя — вместо аминокислоты появится вопросительный знак."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему в белке появляются стоп-кодоны в середине?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Потому что показаны все рамки считывания подряд, а не только настоящая. В неправильной рамке стоп-кодоны встречаются часто — это как раз признак того, что рамка не та. Настоящая кодирующая рамка обычно начинается с метионина и идёт до стопа без разрывов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что такое открытая рамка считывания?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это участок от стартового кодона AUG до ближайшего стоп-кодона в той же рамке. Длинная открытая рамка — признак того, что участок действительно кодирует белок, а не является случайной последовательностью. Инструмент показывает самую длинную из найденных."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные куда-то отправляются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, всё считается прямо в браузере, последовательность не покидает ваше устройство."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>ДНК и генетический код</span>
+    </nav>
+    <h1 class="tool-title">ДНК и генетический код</h1>
+    <p class="tool-desc">Вставьте последовательность — получите комплементарную цепь, мРНК и белок по всем шести рамкам считывания, состав нуклеотидов и GC-долю. Рядом полная таблица генетического кода. То, что в задачах расписывают вручную по клеточкам, считается мгновенно.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="dn-form">
+      <textarea id="dn-input" class="dn-input" spellcheck="false" placeholder="Вставьте последовательность ДНК или РНК, например ATGGCCATTGTAATGGGCCGC…"></textarea>
+      <div class="dn-form-bar">
+        <div class="dn-examples" id="dn-examples">
+          <button class="dn-ex" data-s="ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG" type="button">пример гена</button>
+          <button class="dn-ex" data-s="AUGGCCAUUGUAAUGGGCCGCUGA" type="button">РНК</button>
+          <button class="dn-ex" data-s="ATGAAACGCATTAGCACCACCATTACCACCACCATCACCATTACCACAGGTAACGGTGCGGGCTGA" type="button">длинная цепь</button>
+        </div>
+        <button class="dn-clear" id="dn-clear" type="button">Очистить</button>
+      </div>
+    </div>
+
+    <div class="dn-error" id="dn-error"></div>
+
+    <div class="dn-stats" id="dn-stats"></div>
+
+    <h2 class="dn-h2">Цепи</h2>
+    <div class="dn-chains" id="dn-chains"></div>
+
+    <h2 class="dn-h2">Рамки считывания и белок</h2>
+    <p class="dn-lead">Метионин выделен зелёным — с него начинается синтез, стоп-кодоны показаны квадратом. Наведите на букву, чтобы увидеть название аминокислоты.</p>
+    <div class="dn-frames" id="dn-frames"></div>
+
+    <h2 class="dn-h2">Таблица генетического кода</h2>
+    <p class="dn-lead">Все 64 кодона стандартного кода. AUG выделен как старт, три стоп-кодона — красным.</p>
+    <div class="dn-table" id="dn-table"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Что здесь считается</h2>
+    <p>Комплементарная цепь строится по правилу Чаргаффа: аденин соединяется с тимином, гуанин с цитозином. В РНК вместо тимина стоит урацил, поэтому при транскрипции все Т заменяются на U. Трансляция разбивает последовательность на тройки-кодоны и переводит каждую в аминокислоту по таблице генетического кода.</p>
+    <p>Рамок считывания шесть: три на прямой цепи, со сдвигом на ноль, один и два нуклеотида, и ещё три на обратной. Ограничиваться первой было бы ошибкой — в реальных последовательностях ген нередко закодирован именно в другой рамке или на второй цепи, и в учебных задачах это часто и есть подвох.</p>
+
+    <h3>Про GC-состав</h3>
+    <p>Доля гуанина и цитозина — одна из первых характеристик, которую смотрят у любой последовательности. Пара G–C держится тремя водородными связями против двух у A–T, поэтому участки, богатые ими, плавятся при более высокой температуре. От этого зависит подбор температуры для полимеразной цепной реакции, а у разных организмов GC-состав заметно различается и служит признаком при определении вида.</p>
+
+    <h3>Важная оговорка про таблицу кода</h3>
+    <p>Здесь стандартный генетический код — тот, что работает в ядерных генах человека и подавляющего большинства организмов. Но он не единственный: в митохондриях код отличается, например, AGA и AGG там читаются как стоп-сигналы, а не как аргинин, и UGA кодирует триптофан вместо остановки. Для митохондриальной ДНК и ряда простейших эту таблицу применять нельзя.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли вставить последовательность в формате FASTA?</div>
+        <div class="faq-a">Да, строка с заголовком, начинающаяся со знака «больше», отбрасывается автоматически. Пробелы, переносы строк и нумерация позиций тоже убираются — можно копировать прямо из базы данных или из учебника.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как инструмент отличает ДНК от РНК?</div>
+        <div class="faq-a">По наличию урацила: если в последовательности есть U и нет T, она считается РНК. В остальных случаях — ДНК. Обрабатываются обе, преобразования выполняются в нужную сторону автоматически.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что означает символ N в последовательности?</div>
+        <div class="faq-a">Это неопределённый нуклеотид: при секвенировании прибор не смог однозначно прочитать позицию. Такие символы допускаются, но кодон с ними перевести нельзя — вместо аминокислоты появится вопросительный знак.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему в белке появляются стоп-кодоны в середине?</div>
+        <div class="faq-a">Потому что показаны все рамки считывания подряд, а не только настоящая. В неправильной рамке стоп-кодоны встречаются часто — это как раз признак того, что рамка не та. Настоящая кодирующая рамка обычно начинается с метионина и идёт до стопа без разрывов.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что такое открытая рамка считывания?</div>
+        <div class="faq-a">Это участок от стартового кодона AUG до ближайшего стоп-кодона в той же рамке. Длинная открытая рамка — признак того, что участок действительно кодирует белок, а не является случайной последовательностью. Инструмент показывает самую длинную из найденных.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные куда-то отправляются?</div>
+        <div class="faq-a">Нет, всё считается прямо в браузере, последовательность не покидает ваше устройство.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Уравнять реакцию</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Молярная масса</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Физика: формулы и константы</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Таблица Менделеева</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Решение уравнений</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Генератор цветовых палитр</span></a>
+    </div>
+    <p class="related-note">Раздел «Науки» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dna.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online Text Editor — WYSIWYG with HTML Copy | Solvly</title>
+  <meta name="description" content="Free online WYSIWYG text editor. Format text like in Word — bold, italic, lists, alignment. Copy the ready-made HTML to paste into your site.">
+  <meta name="keywords" content="online text editor, wysiwyg editor, online text editor, html editor, format text online">
+  <link rel="canonical" href="https://solvly.xyz/en/editor.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/editor.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/editor.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/editor.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/editor.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/editor.html">
+  <meta property="og:title" content="Online Text Editor — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/editor.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/editor.css?v=20261208">
+
+  <!-- Quill -->
+  <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online WYSIWYG text editor. Format text like in Word — bold, italic, lists, alignment. Copy the ready-made HTML to paste into your site.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Text Editor — WYSIWYG with HTML Copy">
+  <meta name="twitter:description" content="Free online WYSIWYG text editor. Format text like in Word — bold, italic, lists, alignment. Copy the ready-made HTML to paste into your site.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/editor.html#app",
+      "name": "Online Text Editor",
+      "url": "https://solvly.xyz/en/editor.html",
+      "description": "Free online WYSIWYG text editor. Format text like in Word — bold, italic, lists, alignment. Copy the ready-made HTML to paste into your site.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Online Text Editor",
+          "item": "https://solvly.xyz/en/editor.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/editor.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I paste formatted text into my site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click \"Copy HTML\" — the clipboard will hold formatted HTML code. Paste it into your CMS's HTML editor (the \"Text\" mode in WordPress, an HTML block in Tilda)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I paste text from Word?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Copy text from Word and paste it into the editor — basic formatting (bold, italic, lists) is preserved automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the text saved after closing the page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The text is saved automatically in your browser (localStorage) and restored the next time you open the page."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:20px;">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Text Editor</span>
+    </nav>
+    <h1 class="tool-title">Online Text Editor</h1>
+    <p class="tool-desc">Format text like in Word — bold, italic, lists, alignment, headings. Copy the ready-made HTML to paste into any site.</p>
+  </section>
+
+  <div class="editor-wrap">
+
+    <!-- Action buttons -->
+    <div class="editor-actions">
+      <button class="btn-action" id="btn-copy-html">⎘ Copy HTML</button>
+      <button class="btn-action-outline" id="btn-copy-text">Copy text</button>
+      <button class="btn-action-outline" id="btn-strip">✕ Reset formatting</button>
+      <button class="btn-action-outline" id="btn-clear">🗑 Clear everything</button>
+      <div class="editor-stats" id="editor-stats">0 words · 0 characters</div>
+    </div>
+
+    <!-- Editor -->
+    <div id="quill-editor"></div>
+
+    <!-- HTML output -->
+    <div class="editor-html-wrap" id="html-wrap" style="display:none;">
+      <div class="editor-html-header">
+        <span class="textarea-label">HTML code</span>
+        <button class="format-copy" id="btn-copy-html2">Copy</button>
+      </div>
+      <pre class="json-output" id="html-output" style="max-height:300px;font-size:12px;"></pre>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>Online text editor with formatting</h2>
+    <p>A WYSIWYG (What You See Is What You Get) editor lets you format text visually, with no HTML knowledge needed. The result can be copied as ready-made HTML code and pasted into any CMS — WordPress, Tilda, Bitrix, or your own site.</p>
+
+    <h3>What the editor can do</h3>
+    <ul>
+      <li>Bold, italic, underline, strikethrough text</li>
+      <li>Headings H1, H2, H3</li>
+      <li>Bulleted and numbered lists</li>
+      <li>Text alignment — left, center, right, justified</li>
+      <li>Insert links and code blocks</li>
+      <li>Text and background color</li>
+      <li>Indents and blockquotes</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I paste formatted text into my site?</div>
+        <div class="faq-a">Click "Copy HTML" — the clipboard will hold formatted HTML code. Paste it into your CMS's HTML editor (the "Text" mode in WordPress, an HTML block in Tilda).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I paste text from Word?</div>
+        <div class="faq-a">Yes. Copy text from Word and paste it into the editor — basic formatting (bold, italic, lists) is preserved automatically.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the text saved after closing the page?</div>
+        <div class="faq-a">The text is saved automatically in your browser (localStorage) and restored the next time you open the page.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Spell Checker</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Character & Word Counter</span></a>
+      <a class="rel-card" href="/en/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Text Compare (Diff)</span></a>
+      <a class="rel-card" href="/en/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Text Translator</span></a>
+      <a class="rel-card" href="/en/sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Sort Lines</span></a>
+      <a class="rel-card" href="/en/perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Fix Keyboard Layout</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/editor.js?v=20261208"></script>
+</body>
+</html>

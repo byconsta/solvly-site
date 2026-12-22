@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>How a Site Looks on Different Screens — Responsive Check | Solvly</title>
+  <meta name="description" content="View a site at once on a phone, tablet, and monitor: ten ready-made resolutions, custom sizes, screen rotation. Checks in advance whether the site allows being shown in a frame.">
+  <meta name="keywords" content="check site responsiveness, how a site looks on a phone, test site at different resolutions, online device emulator, responsive layout check">
+  <link rel="canonical" href="https://solvly.xyz/en/viewport.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/viewport.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/viewport.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/viewport.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/viewport.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/viewport.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/viewport.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="How a Site Looks on Different Screens — Responsive Check">
+  <meta property="og:description" content="View a site at once on a phone, tablet, and monitor: ten ready-made resolutions, custom sizes, screen rotation. Checks in advance whether the site allows being shown in a frame.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/viewport.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How a Site Looks on Different Screens — Responsive Check">
+  <meta name="twitter:description" content="View a site at once on a phone, tablet, and monitor: ten ready-made resolutions, custom sizes, screen rotation. Checks in advance whether the site allows being shown in a frame.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/viewport.html#app",
+      "name": "How a Site Looks on Different Screens",
+      "url": "https://solvly.xyz/en/viewport.html",
+      "description": "View a site at once on a phone, tablet, and monitor: ten ready-made resolutions, custom sizes, screen rotation. Checks in advance whether the site allows being shown in a frame.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How a Site Looks on Different Screens",
+          "item": "https://solvly.xyz/en/viewport.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/viewport.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "The area stayed empty, what do I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost always the cause is a restriction on embedding — a message about this appears above the frames. Less often, the site only blocks display on certain pages, such as the login page. In that case you can only check the whole site by opening it directly and shrinking the browser window."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an exact copy of what a phone user sees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In terms of sizes and layout — yes, the page gets exactly the same width as on the device. There are differences elsewhere: a phone has a different engine, different fonts, and scrolling and the on-screen keyboard behave differently. This is enough for checking responsive layout; fine debugging needs a real phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many screens can I place side by side?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to four. More would fit, but each becomes too small to see anything. If you need to compare many sizes, it's more convenient to look at two or three at a time and switch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it say 390 pixels when the iPhone screen is bigger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because layout depends on logical pixels, not physical ones. The iPhone 14 screen has 1170 physical dots, but the site sees a width of 390 — the rest is pixel density, which affects sharpness but not layout. All the sizes in the list are given exactly as the page sees them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the site owner see the visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the site will get ordinary page requests — one per frame. In analytics this looks like several page views. Nothing unusual or harmful happens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check a site on my local computer this way?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if it's reachable at a network address. Addresses like localhost only work on your own machine, and the frame would reach your own computer — sometimes that works if the server is running, but you shouldn't rely on this kind of check for that."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Site on Different Screens</span>
+    </nav>
+    <h1 class="tool-title">How a Site Looks on Different Screens</h1>
+    <p class="tool-desc">Open a page at once on a phone, tablet, and monitor and compare them side by side. Ten ready-made resolutions, custom sizes, landscape rotation. The tool checks in advance whether the site allows being shown in a frame, and tells you plainly if it doesn't.</p>
+  </section>
+
+  <section class="converter vp-wide">
+
+    <div class="vp-form">
+      <input type="text" id="vp-input" class="vp-input" placeholder="example.com or https://example.com" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="vp-go" type="button">View</button>
+    </div>
+
+    <div class="vp-note">
+      This is a check of <b>screen sizes</b>, not browsers. Your own browser renders the page — showing
+      how a site looks in Safari on an iPhone from a different browser is technically impossible; that
+      requires real devices.
+    </div>
+
+    <div class="vp-chips" id="vp-chips"></div>
+
+    <div class="vp-tools">
+      <div class="vp-custom">
+        <span>Custom size</span>
+        <input type="number" id="vp-w" placeholder="width" min="200" max="4000">
+        <span class="vp-x">×</span>
+        <input type="number" id="vp-h" placeholder="height" min="200" max="4000">
+        <button class="vp-btn" id="vp-add" type="button">Add</button>
+      </div>
+      <div class="vp-right">
+        <label class="vp-zoom">
+          <span>Scale</span>
+          <select id="vp-zoom">
+            <option value="0" selected>Fit width</option>
+            <option value="1">100%</option>
+            <option value="0.75">75%</option>
+            <option value="0.5">50%</option>
+            <option value="0.33">33%</option>
+          </select>
+        </label>
+        <button class="vp-btn" id="vp-rotate" type="button">⟳ Landscape</button>
+        <a class="vp-btn" id="vp-open" href="#" target="_blank" rel="noopener noreferrer">Open in a new tab ↗</a>
+      </div>
+    </div>
+
+    <div class="vp-stage" id="vp-stage">
+      <div class="vp-status" id="vp-status"></div>
+      <div class="vp-frames" id="vp-frames"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why view a site on different screens</h2>
+    <p>More than half of visitors come from phones, but layout is almost always done on a large monitor. The most common breakages show up right away: a menu overlapping the logo, a table running off the edge and causing horizontal scrolling, a button crammed against text so a finger can't hit it, an image stretched across the whole screen. All of this is visible within a minute if you put a phone, tablet, and monitor side by side.</p>
+    <p>The tool opens your page in several frames of set sizes at once. You can rotate the screens to landscape — the mode people forget most often, and exactly where headers and modal windows tend to break. A custom size comes in handy for a client's specific device.</p>
+
+    <h3>Why some sites won't open</h3>
+    <p>A site can block itself from being shown inside a frame — with an X-Frame-Options header or a CSP directive. This protects against clickjacking: a technique where an attacker hides someone else's page under their own and tricks the user into clicking. That's why banks, government portals, social networks, and search engines lock themselves down like this, and rightly so.</p>
+    <p>There's no way around the restriction — the browser itself enforces it, and no service can help here. We read the site's headers in advance and tell you what to expect right away, instead of showing an empty white rectangle with no explanation. If you're checking your own site and it's locked, you can view it by temporarily relaxing this header in your server settings.</p>
+
+    <h3>How this differs from checking in different browsers</h3>
+    <p>Here, only the size of the area the page is drawn in changes. The engine stays the same — your own browser. Differences in rendering between Chrome, Safari, and Firefox can't be seen this way; that requires real devices or paid device-farm services. We don't pass one off as the other, because false confidence from "I checked in Safari" is worse than not checking at all.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The area stayed empty, what do I do?</div>
+        <div class="faq-a">Almost always the cause is a restriction on embedding — a message about this appears above the frames. Less often, the site only blocks display on certain pages, such as the login page. In that case you can only check the whole site by opening it directly and shrinking the browser window.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is this an exact copy of what a phone user sees?</div>
+        <div class="faq-a">In terms of sizes and layout — yes, the page gets exactly the same width as on the device. There are differences elsewhere: a phone has a different engine, different fonts, and scrolling and the on-screen keyboard behave differently. This is enough for checking responsive layout; fine debugging needs a real phone.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many screens can I place side by side?</div>
+        <div class="faq-a">Up to four. More would fit, but each becomes too small to see anything. If you need to compare many sizes, it's more convenient to look at two or three at a time and switch.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does it say 390 pixels when the iPhone screen is bigger?</div>
+        <div class="faq-a">Because layout depends on logical pixels, not physical ones. The iPhone 14 screen has 1170 physical dots, but the site sees a width of 390 — the rest is pixel density, which affects sharpness but not layout. All the sizes in the list are given exactly as the page sees them.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will the site owner see the visit?</div>
+        <div class="faq-a">Yes, the site will get ordinary page requests — one per frame. In analytics this looks like several page views. Nothing unusual or harmful happens.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I check a site on my local computer this way?</div>
+        <div class="faq-a">Only if it's reachable at a network address. Addresses like localhost only work on your own machine, and the frame would reach your own computer — sometimes that works if the server is running, but you shouldn't rely on this kind of check for that.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Meta Tag Generator</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">SSL Certificate Check</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Code & Link Security Check</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP Headers & Redirects</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detect Site CMS</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/viewport.js?v=20261208"></script>
+</body>
+</html>

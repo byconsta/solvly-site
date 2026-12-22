@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rotate PDF Online — Rotate Document Pages | Solvly</title>
+  <meta name="description" content="Rotate PDF pages right in your browser: each one separately or all at once. No quality loss, the file is never uploaded to a server.">
+  <meta name="keywords" content="rotate pdf, rotate pdf pages, pdf rotation online, flip pdf free, rotate pdf online">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-rotate.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-rotate.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-rotate.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-rotate.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-rotate.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-rotate.html">
+  <meta property="og:title" content="Rotate PDF Online — Solvly">
+  <meta property="og:description" content="Rotate PDF pages by 90, 180 or 270 degrees. All in your browser, with no loss of quality.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-rotate.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-rotate.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rotate PDF Online — Rotate Document Pages">
+  <meta name="twitter:description" content="Rotate PDF pages right in your browser: each one separately or all at once. No quality loss, the file is never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-rotate.html#app",
+      "name": "Rotate PDF",
+      "url": "https://solvly.xyz/en/pdf-rotate.html",
+      "description": "Rotate PDF pages right in your browser: each one separately or all at once. No quality loss, the file is never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rotate PDF",
+          "item": "https://solvly.xyz/en/pdf-rotate.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-rotate.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The document is read and rebuilt right in your browser — the content never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I rotate just one page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each thumbnail has its own rotation buttons — rotate only the pages you need. The buttons at the top apply a rotation to all of them at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the text stay selectable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Only the page's rotation property changes — the content itself isn't touched: text stays text, images keep their original resolution. The file size barely changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about password-protected files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A PDF protected against opening can't be processed — first remove the password with the Remove PDF Password tool."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Rotate PDF</span>
+    </nav>
+    <h1 class="tool-title">Rotate PDF</h1>
+    <p class="tool-desc">Rotate the document's pages — each one separately or all at once. Pages are copied without recompression, so the quality stays exactly as it was.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">🔄</div>
+      <div class="img-dropzone-title">Drop a PDF here</div>
+      <div class="img-dropzone-sub">Pages will show up as thumbnails — rotate the ones you need</div>
+      <button class="btn-action" style="pointer-events:none;">Choose PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="pr-notice" id="notice" style="display:none;"></div>
+
+    <!-- ЗАГРУЗКА МИНИАТЮР -->
+    <div class="pr-loading" id="loading" style="display:none;">
+      <div class="pr-loading-bar"><div class="pr-loading-fill" id="loading-fill"></div></div>
+      <div class="pr-loading-text" id="loading-text">Preparing pages…</div>
+    </div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="pr-panel" id="panel" style="display:none;">
+
+      <div class="pr-file" id="file-meta"></div>
+
+      <!-- Массовые действия -->
+      <div class="pr-bulk">
+        <span class="pr-bulk-label">Rotate all:</span>
+        <button class="format-copy" data-all="-90">↺ 90° left</button>
+        <button class="format-copy" data-all="90">↻ 90° right</button>
+        <button class="format-copy" data-all="180">↻ 180°</button>
+        <button class="format-copy" data-all="0">Reset</button>
+      </div>
+
+      <!-- Страницы -->
+      <div class="pr-pages" id="pages"></div>
+
+      <div class="pr-actions">
+        <button class="btn-action" id="btn-save">Save and download</button>
+        <button class="btn-action-outline" id="btn-clear">Upload another PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to rotate PDF pages</h2>
+    <p>The tool rotates the document's pages using the pdf-lib library right in your browser. The rotation is written into the page's own properties — the content itself isn't redrawn or recompressed: text stays selectable, images keep their original quality. The file isn't uploaded to a server, so it's fine to work with confidential documents too.</p>
+
+    <h3>When you need this</h3>
+    <ul>
+      <li><strong>Upside-down scans</strong> — a common story when pages were placed in the scanner however they landed.</li>
+      <li><strong>Mixed orientation</strong> — tables and drawings kept in landscape orientation inside a portrait document.</li>
+      <li><strong>Photographed documents</strong> — pages shot sideways stay rotated once assembled into a PDF.</li>
+      <li><strong>Printing</strong> — sometimes it's easier to rotate a page in the file than to fight with printer settings.</li>
+    </ul>
+
+    <h3>Why quality doesn't suffer</h3>
+    <p>In the PDF format, every page has a rotation property — the angle it should be displayed at. The tool changes exactly that property, rather than rebuilding the content. This is fundamentally different from the "render the page as an image and rotate the picture" approach: that way the text would turn into pixels, the file size would balloon, and copying would stop working.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file uploaded to a server?</div>
+        <div class="faq-a">No. The document is read and rebuilt right in your browser — the content never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I rotate just one page?</div>
+        <div class="faq-a">Yes. Each thumbnail has its own rotation buttons — rotate only the pages you need. The buttons at the top apply a rotation to all of them at once.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will the text stay selectable?</div>
+        <div class="faq-a">Yes. Only the page's rotation property changes — the content itself isn't touched: text stays text, images keep their original resolution. The file size barely changes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What about password-protected files?</div>
+        <div class="faq-a">A PDF protected against opening can't be processed — first remove the password with the <a href="https://solvly.xyz/en/pdf-unlock.html">Remove PDF Password</a> tool.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/pdf-page-numbers.html"><span class="rel-icon">🔢</span><span class="rel-name">PDF Page Numbers</span></a>
+      <a class="rel-card" href="/en/pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Watermark PDF</span></a>
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF to Text</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Open File (viewer)</span></a>
+      <a class="rel-card" href="compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress PDF</span></a>
+      <a class="rel-card" href="pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Merge PDF</span></a>
+    </div>
+    <p class="related-note">The "PDF" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-rotate.js?v=20261208" type="module"></script>
+</body>
+</html>

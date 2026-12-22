@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>JSON Explorer — View JSON as a Tree | Solvly</title>
+  <meta name="description" content="Free online JSON Explorer. Paste JSON and explore its structure as an interactive tree. Expand and collapse objects and arrays.">
+  <meta name="keywords" content="json explorer online, json tree, json viewer, view json structure, json tree viewer">
+  <link rel="canonical" href="https://solvly.xyz/en/json-explorer.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/json-explorer.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/json-explorer.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/json-explorer.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/json-explorer.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/json-explorer.html">
+  <meta property="og:title" content="JSON Explorer — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+
+  <style>
+    .explorer-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .explorer-input-col { display: flex; flex-direction: column; gap: 12px; }
+    .explorer-output-col { position: sticky; top: 80px; min-width: 0; overflow: hidden; }
+
+    .explorer-textarea {
+      width: 100%;
+      height: 400px;
+      padding: 14px 16px;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.6;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--text);
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .explorer-textarea:focus {
+      border-color: var(--accent);
+      background: #fff;
+    }
+
+    /* TREE */
+    .json-tree-wrap {
+      background: #1e1e2e;
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-height: 200px;
+      min-width: 0;
+    }
+
+    .json-tree-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: #2a2a3e;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .json-tree-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #cdd6f4;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .json-tree-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .tree-action-btn {
+      padding: 4px 10px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #cdd6f4;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      transition: background 0.15s;
+    }
+
+    .tree-action-btn:hover { background: rgba(255,255,255,0.15); }
+
+    .json-tree {
+      padding: 16px;
+      overflow-x: hidden;
+      overflow-y: auto;
+      max-height: 600px;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.8;
+      word-break: break-all;
+      overflow-wrap: anywhere;
+    }
+
+    .json-tree-empty {
+      padding: 40px 16px;
+      text-align: center;
+      color: rgba(255,255,255,0.3);
+      font-size: 14px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Tree nodes */
+    .jn { display: block; }
+
+    .jn-toggle {
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      gap: 4px;
+    }
+
+    .jn-arrow {
+      display: inline-block;
+      width: 14px;
+      color: rgba(255,255,255,0.4);
+      font-style: normal;
+      font-size: 10px;
+      transition: transform 0.15s;
+      flex-shrink: 0;
+    }
+
+    .jn.collapsed .jn-arrow { transform: rotate(-90deg); }
+
+    .jn-key { color: #89b4fa; }
+    .jn-colon { color: rgba(255,255,255,0.3); margin: 0 4px; }
+    .jn-str { color: #a6e3a1; }
+    .jn-num { color: #fab387; }
+    .jn-bool { color: #cba6f7; }
+    .jn-null { color: #f38ba8; }
+    .jn-bracket { color: rgba(255,255,255,0.5); }
+    .jn-count { color: rgba(255,255,255,0.3); font-size: 11px; margin-left: 6px; }
+    .jn-preview { color: rgba(255,255,255,0.25); font-size: 11px; margin-left: 6px; }
+
+    .jn-children {
+      padding-left: 20px;
+      border-left: 1px solid rgba(255,255,255,0.06);
+      margin-left: 6px;
+    }
+
+    .jn.collapsed .jn-children { display: none; }
+    .jn.collapsed .jn-inline { display: inline; }
+    .jn-inline { display: none; }
+
+    /* Tree search */
+    .explorer-search {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .explorer-search input {
+      flex: 1;
+      padding: 8px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      outline: none;
+    }
+
+    .explorer-search input:focus { border-color: var(--accent); }
+
+    .jn-highlight { background: rgba(250, 179, 135, 0.3); border-radius: 2px; }
+
+    /* Stats */
+    .json-stats {
+      display: flex;
+      gap: 16px;
+      padding: 10px 16px;
+      background: rgba(255,255,255,0.04);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+    }
+
+    .json-stat {
+      font-size: 11px;
+      color: rgba(255,255,255,0.4);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .json-stat strong { color: rgba(255,255,255,0.7); }
+
+    /* Error */
+    .json-error {
+      padding: 20px 16px;
+      color: #f38ba8;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .explorer-wrap { grid-template-columns: 1fr; }
+      .explorer-output-col { position: static; }
+    }
+  </style>
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online JSON Explorer. Paste JSON and explore its structure as an interactive tree. Expand and collapse objects and arrays.">
+  <meta property="og:url" content="https://solvly.xyz/en/json-explorer.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JSON Explorer — View JSON as a Tree">
+  <meta name="twitter:description" content="Free online JSON Explorer. Paste JSON and explore its structure as an interactive tree. Expand and collapse objects and arrays.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/json-explorer.html#app",
+      "name": "JSON Explorer",
+      "url": "https://solvly.xyz/en/json-explorer.html",
+      "description": "Free online JSON Explorer. Paste JSON and explore its structure as an interactive tree. Expand and collapse objects and arrays.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "JSON Explorer",
+          "item": "https://solvly.xyz/en/json-explorer.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/json-explorer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All parsing and rendering happens in the browser. Your data never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the maximum JSON size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no technical limit, but very large files (>1 MB) may slow down the browser when rendering the tree."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>JSON Explorer</span>
+    </nav>
+    <h1 class="tool-title">JSON Explorer</h1>
+    <p class="tool-desc">Paste JSON on the left — see its structure as an interactive tree on the right. Expand and collapse objects and arrays, search keys and values.</p>
+  </section>
+
+  <div class="explorer-wrap">
+
+    <!-- LEFT: INPUT -->
+    <div class="explorer-input-col">
+      <div class="textarea-wrap">
+        <label class="textarea-label">JSON</label>
+        <textarea id="json-input" class="explorer-textarea" placeholder='Paste JSON here...
+
+For example:
+{
+  "name": "John",
+  "age": 30,
+  "skills": ["JS", "PHP"],
+  "address": {
+    "city": "New York",
+    "zip": "10001"
+  }
+}' spellcheck="false"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="json-hint">0 characters</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Clear</button>
+            <button class="btn-copy" id="btn-sample">Sample</button>
+            <button class="btn-action" id="btn-parse">Parse →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: TREE -->
+    <div class="explorer-output-col">
+
+      <div class="explorer-search" id="search-wrap" style="display:none;">
+        <input type="text" id="tree-search" placeholder="🔍 Search keys and values...">
+        <span class="char-count" id="search-count"></span>
+      </div>
+
+      <div class="json-tree-wrap">
+        <div class="json-tree-header">
+          <span class="json-tree-title">Tree</span>
+          <div class="json-tree-actions">
+            <button class="tree-action-btn" id="btn-expand-all">Expand all</button>
+            <button class="tree-action-btn" id="btn-collapse-all">Collapse all</button>
+          </div>
+        </div>
+        <div class="json-tree" id="json-tree">
+          <div class="json-tree-empty">Paste JSON and click "Parse"</div>
+        </div>
+        <div class="json-stats" id="json-stats" style="display:none;"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>JSON Explorer — interactive JSON structure viewer</h2>
+    <p>The tool converts JSON into a convenient expandable tree. Perfect for analyzing complex API responses, config files, and data structures.</p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Interactive tree with expand/collapse nodes</li>
+      <li>Syntax highlighting — strings, numbers, booleans, null in different colors</li>
+      <li>Search keys and values with match highlighting</li>
+      <li>Stats — total keys, nesting depth, size</li>
+      <li>"Expand all" and "Collapse all" buttons</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the data sent to a server?</div>
+        <div class="faq-a">No. All parsing and rendering happens in the browser. Your data never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the maximum JSON size?</div>
+        <div class="faq-a">There's no technical limit, but very large files (>1 MB) may slow down the browser when rendering the tree.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON Tools</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON Converter</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Encode / Decode</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron Expressions</span></a>
+      <a class="rel-card" href="hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/json-explorer.js?v=20261208"></script>
+</body>
+</html>

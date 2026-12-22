@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Проверка контраста цветов онлайн — WCAG AA и AAA | Solvly</title>
+  <meta name="description" content="Бесплатная проверка контрастности текста и фона по стандарту WCAG. Коэффициент контраста, оценки AA и AAA, живое превью и подбор проходящего оттенка.">
+  <meta name="keywords" content="проверка контраста, контрастность цветов wcag, коэффициент контраста, доступность текста, contrast checker онлайн, читаемость текста">
+  <link rel="canonical" href="https://solvly.xyz/contrast-checker.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/contrast-checker.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/contrast-checker.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/contrast-checker.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/contrast-checker.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/contrast-checker.html">
+  <meta property="og:title" content="Проверка контраста цветов — Solvly">
+  <meta property="og:description" content="Проверьте контраст текста и фона по WCAG: коэффициент, оценки AA/AAA, живое превью.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/contrast-checker.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/contrast-checker.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Проверка контраста цветов онлайн — WCAG AA и AAA">
+  <meta name="twitter:description" content="Бесплатная проверка контрастности текста и фона по стандарту WCAG. Коэффициент контраста, оценки AA и AAA, живое превью и подбор проходящего оттенка.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/contrast-checker.html#app",
+      "name": "Проверка контраста",
+      "url": "https://solvly.xyz/contrast-checker.html",
+      "description": "Бесплатная проверка контрастности текста и фона по стандарту WCAG. Коэффициент контраста, оценки AA и AAA, живое превью и подбор проходящего оттенка.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Дизайн",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Проверка контраста",
+          "item": "https://solvly.xyz/contrast-checker.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/contrast-checker.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что означают AA и AAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это уровни соответствия стандарту доступности WCAG. AA — общепринятая планка, на которую ориентируется большинство сайтов и на которую часто ссылаются законы о доступности. AAA — усиленный уровень: пройти его сложнее, и он оправдан там, где аудитория заведомо включает людей с нарушениями зрения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой текст считается крупным?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По стандарту — от 24px обычного начертания или от 18.66px жирного. Для такого текста порог мягче, потому что крупные буквы читаются легче даже при меньшем контрасте."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему жёлтый на белом проваливает проверку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Потому что контраст считается по яркости, а не по различию оттенков. Жёлтый очень светлый — по яркости он близок к белому, хотя цвета кажутся разными. Глаз отличает их по тону, но читать такой текст тяжело, что стандарт и фиксирует."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли проверять иконки и границы?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, для интерфейсных элементов действует отдельное требование: значимые графические элементы и границы полей должны иметь контраст не ниже 3. Иначе пользователь просто не увидит, где заканчивается поле ввода."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные передаются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Расчёт выполняется прямо в браузере по формуле из спецификации — цвета никуда не отправляются."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Проверка контраста</span>
+    </nav>
+    <h1 class="tool-title">Проверка контраста</h1>
+    <p class="tool-desc">Проверьте, читается ли текст на выбранном фоне: коэффициент контраста, оценки по стандарту WCAG и живое превью. Всё считается в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ВЫБОР ЦВЕТОВ -->
+    <div class="cc-colors">
+      <div class="cc-color-field">
+        <label class="cc-label" for="fg-text">Цвет текста</label>
+        <div class="cc-color-row">
+          <input type="color" id="fg-picker" class="cc-picker" value="#64748B">
+          <input type="text" id="fg-text" class="cc-input" value="#64748B" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+
+      <button class="cc-swap" id="btn-swap" title="Поменять местами">⇄</button>
+
+      <div class="cc-color-field">
+        <label class="cc-label" for="bg-text">Цвет фона</label>
+        <div class="cc-color-row">
+          <input type="color" id="bg-picker" class="cc-picker" value="#FFFFFF">
+          <input type="text" id="bg-text" class="cc-input" value="#FFFFFF" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+    </div>
+
+    <!-- ПРЕВЬЮ -->
+    <div class="cc-preview-wrap">
+      <span class="textarea-label">Как это выглядит</span>
+      <div class="cc-preview" id="preview">
+        <div class="cc-prev-large" id="prev-large">Крупный заголовок</div>
+        <div class="cc-prev-normal" id="prev-normal">Обычный текст в абзаце — именно на нём чаще всего и спотыкается читаемость. Проверьте, комфортно ли его читать.</div>
+        <div class="cc-prev-small" id="prev-small">Мелкий текст: сноски, подписи, служебные пометки</div>
+      </div>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="cc-ratio-box" id="ratio-box">
+      <div class="cc-ratio-main">
+        <div class="cc-ratio-num" id="ratio-num">4.6</div>
+        <div class="cc-ratio-label">коэффициент контраста</div>
+      </div>
+      <div class="cc-verdict" id="verdict"></div>
+    </div>
+
+    <!-- ОЦЕНКИ -->
+    <div class="cc-grades" id="grades"></div>
+
+    <!-- ПОДБОР -->
+    <div class="cc-fix" id="fix-box" style="display:none;">
+      <div class="cc-fix-head">
+        <span class="textarea-label">Ближайшие проходящие оттенки</span>
+        <span class="cc-fix-hint">Мы подобрали цвет текста, который проходит норму на вашем фоне</span>
+      </div>
+      <div class="cc-fix-items" id="fix-items"></div>
+    </div>
+
+    <!-- ПРЕСЕТЫ -->
+    <div class="cc-presets">
+      <span class="cc-presets-label">Примеры:</span>
+      <button class="format-copy" data-fg="#000000" data-bg="#FFFFFF">Чёрный на белом</button>
+      <button class="format-copy" data-fg="#64748B" data-bg="#FFFFFF">Серый на белом</button>
+      <button class="format-copy" data-fg="#FFFFFF" data-bg="#2563EB">Белый на синем</button>
+      <button class="format-copy" data-fg="#FFFF00" data-bg="#FFFFFF">Жёлтый на белом</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое контраст и почему он важен</h2>
+    <p>Контраст — это разница в яркости между текстом и фоном под ним. Чем она больше, тем легче читать. Дизайнеру светло-серый текст на белом кажется изящным, но человеку с ослабленным зрением, на дешёвом мониторе или просто на солнце такая надпись становится нечитаемой. Стандарт WCAG задаёт измеримый порог: контраст выражается числом от 1 (цвета совпадают) до 21 (чёрное на белом).</p>
+
+    <h3>Какие нормы нужно проходить</h3>
+    <ul>
+      <li><strong>AA для обычного текста — от 4.5</strong>. Базовое требование, к которому стоит стремиться на любом сайте.</li>
+      <li><strong>AA для крупного текста — от 3</strong>. Крупным считается текст от 24px или от 18.66px, если он жирный.</li>
+      <li><strong>AAA для обычного текста — от 7</strong>. Повышенное требование: сайты госорганов, медицина, аудитория старшего возраста.</li>
+      <li><strong>AAA для крупного текста — от 4.5</strong>.</li>
+    </ul>
+
+    <h3>Как считается коэффициент</h3>
+    <p>Формула из спецификации W3C учитывает не просто разницу цветов, а относительную яркость каждого. Значения каналов приводятся к линейному виду, затем складываются с разными весами: зелёный вносит наибольший вклад, синий — наименьший, потому что человеческий глаз именно так воспринимает яркость. Поэтому жёлтый на белом даёт плохой контраст, хотя визуально цвета кажутся очень разными, а синий на белом — хороший.</p>
+
+    <h3>Что учесть на практике</h3>
+    <ul>
+      <li><strong>Проверяйте реальные пары.</strong> Текст на кнопке, на баннере, на цветном блоке — везде свой фон.</li>
+      <li><strong>Текст поверх картинки</strong> формально не проверить: фон меняется от пикселя к пикселю. Решение — подложка или затемнение под текстом.</li>
+      <li><strong>Плейсхолдеры и подписи</strong> забывают чаще всего: их делают бледными, а это тоже текст, который нужно читать.</li>
+      <li><strong>Контраст — не единственное требование доступности</strong>, но самое простое и измеримое.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что означают AA и AAA?</div>
+        <div class="faq-a">Это уровни соответствия стандарту доступности WCAG. AA — общепринятая планка, на которую ориентируется большинство сайтов и на которую часто ссылаются законы о доступности. AAA — усиленный уровень: пройти его сложнее, и он оправдан там, где аудитория заведомо включает людей с нарушениями зрения.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой текст считается крупным?</div>
+        <div class="faq-a">По стандарту — от 24px обычного начертания или от 18.66px жирного. Для такого текста порог мягче, потому что крупные буквы читаются легче даже при меньшем контрасте.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему жёлтый на белом проваливает проверку?</div>
+        <div class="faq-a">Потому что контраст считается по яркости, а не по различию оттенков. Жёлтый очень светлый — по яркости он близок к белому, хотя цвета кажутся разными. Глаз отличает их по тону, но читать такой текст тяжело, что стандарт и фиксирует.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Нужно ли проверять иконки и границы?</div>
+        <div class="faq-a">Да, для интерфейсных элементов действует отдельное требование: значимые графические элементы и границы полей должны иметь контраст не ниже 3. Иначе пользователь просто не увидит, где заканчивается поле ввода.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные передаются на сервер?</div>
+        <div class="faq-a">Нет. Расчёт выполняется прямо в браузере по формуле из спецификации — цвета никуда не отправляются.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS градиентов</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Конвертор цветов HEX RGB</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Генератор цветовых палитр</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Тест камеры и микрофона</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Информация о системе</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Молярная масса</span></a>
+    </div>
+    <p class="related-note">Раздел «Дизайн» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/contrast-checker.js?v=20261208"></script>
+</body>
+</html>

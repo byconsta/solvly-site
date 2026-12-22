@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JWT декодер онлайн — расшифровать токен | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн JWT декодер. Расшифруйте payload и header JSON Web Token без проверки подписи. Без регистрации.">
+  <meta name="keywords" content="jwt декодер онлайн, расшифровать jwt токен, jwt parser, jwt decode online">
+  <link rel="canonical" href="https://solvly.xyz/jwt-decoder.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/jwt-decoder.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/jwt-decoder.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/jwt-decoder.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/jwt-decoder.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/jwt-decoder.html">
+  <meta property="og:title" content="JWT декодер — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/jwt-decoder.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн JWT декодер. Расшифруйте payload и header JSON Web Token без проверки подписи. Без регистрации.">
+  <meta property="og:url" content="https://solvly.xyz/jwt-decoder.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JWT декодер онлайн — расшифровать токен">
+  <meta name="twitter:description" content="Бесплатный онлайн JWT декодер. Расшифруйте payload и header JSON Web Token без проверки подписи. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/jwt-decoder.html#app",
+      "name": "JWT декодер",
+      "url": "https://solvly.xyz/jwt-decoder.html",
+      "description": "Бесплатный онлайн JWT декодер. Расшифруйте payload и header JSON Web Token без проверки подписи. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "JWT декодер",
+          "item": "https://solvly.xyz/jwt-decoder.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/jwt-decoder.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Безопасно ли вставлять JWT токен сюда?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Декодирование происходит полностью в браузере — токен не отправляется на сервер. Но помните: любой может декодировать JWT и увидеть payload, так как это просто Base64 кодирование, а не шифрование. Не храните секретные данные в payload."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему не проверяется подпись?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для проверки подписи нужен секретный ключ (для HS256) или публичный ключ (для RS256), который обычно есть только у сервера. Этот инструмент показывает содержимое токена, но не подтверждает его подлинность."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что означает поле exp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "exp (expiration) — время истечения токена в формате Unix timestamp. Инструмент автоматически переводит его в читаемую дату и показывает истёк ли токен."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>JWT декодер</span>
+    </nav>
+    <h1 class="tool-title">JWT декодер</h1>
+    <p class="tool-desc">Вставьте JWT токен — мгновенно увидите расшифрованные header и payload. Декодирование происходит в браузере, токен не покидает устройство.</p>
+  </section>
+
+  <section class="converter">
+    <div class="jwt-wrap">
+
+      <!-- INPUT -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">JWT токен</label>
+        <textarea id="jwt-input" class="json-textarea" style="height:140px;" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c" spellcheck="false"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="jwt-hint">Вставьте токен</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Очистить</button>
+            <button class="btn-copy" id="btn-sample">Пример</button>
+            <button class="btn-copy" id="btn-paste">📋 Вставить</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ОШИБКА -->
+      <div class="jwt-error" id="jwt-error" style="display:none;"></div>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div id="jwt-result" style="display:none;">
+
+        <!-- Цветные части токена -->
+        <div class="jwt-colored-token" id="jwt-colored-token"></div>
+
+        <div class="jwt-decoded-grid">
+
+          <!-- HEADER -->
+          <div class="jwt-section">
+            <div class="jwt-section-header header-color">
+              <span>HEADER</span>
+              <button class="format-copy" data-copy="header">Копировать</button>
+            </div>
+            <pre class="json-output" id="jwt-header-output"></pre>
+          </div>
+
+          <!-- PAYLOAD -->
+          <div class="jwt-section">
+            <div class="jwt-section-header payload-color">
+              <span>PAYLOAD</span>
+              <button class="format-copy" data-copy="payload">Копировать</button>
+            </div>
+            <pre class="json-output" id="jwt-payload-output"></pre>
+          </div>
+
+        </div>
+
+        <!-- Claims info -->
+        <div class="jwt-claims-info" id="jwt-claims-info"></div>
+
+        <!-- Signature -->
+        <div class="jwt-section" style="margin-top:16px;">
+          <div class="jwt-section-header signature-color">
+            <span>SIGNATURE</span>
+          </div>
+          <div class="jwt-signature-note">
+            ⚠️ Подпись не проверяется — этот инструмент только декодирует payload и header. Для верификации подписи нужен секретный ключ или публичный ключ сервера.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое JWT</h2>
+    <p>JWT (JSON Web Token) — компактный формат для передачи данных между сторонами в виде JSON-объекта, подписанного цифровой подписью. Состоит из трёх частей разделённых точками: header.payload.signature.</p>
+
+    <h3>Структура JWT</h3>
+    <ul>
+      <li><strong>Header</strong> — содержит тип токена и алгоритм подписи (например HS256, RS256)</li>
+      <li><strong>Payload</strong> — данные (claims): идентификатор пользователя, время истечения, права доступа</li>
+      <li><strong>Signature</strong> — подпись, подтверждающая что токен не был изменён</li>
+    </ul>
+
+    <h3>Стандартные claims в payload</h3>
+    <ul>
+      <li><code>iss</code> — кто выпустил токен</li>
+      <li><code>sub</code> — субъект (обычно ID пользователя)</li>
+      <li><code>exp</code> — время истечения (Unix timestamp)</li>
+      <li><code>iat</code> — время выпуска токена</li>
+      <li><code>aud</code> — для кого предназначен токен</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Безопасно ли вставлять JWT токен сюда?</div>
+        <div class="faq-a">Декодирование происходит полностью в браузере — токен не отправляется на сервер. Но помните: любой может декодировать JWT и увидеть payload, так как это просто Base64 кодирование, а не шифрование. Не храните секретные данные в payload.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему не проверяется подпись?</div>
+        <div class="faq-a">Для проверки подписи нужен секретный ключ (для HS256) или публичный ключ (для RS256), который обычно есть только у сервера. Этот инструмент показывает содержимое токена, но не подтверждает его подлинность.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что означает поле exp?</div>
+        <div class="faq-a">exp (expiration) — время истечения токена в формате Unix timestamp. Инструмент автоматически переводит его в читаемую дату и показывает истёк ли токен.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Тестер регулярных выражений</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Визуализация данных</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS и JS минификатор</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON инструменты</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON конвертор</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/jwt-decoder.js?v=20261208"></script>
+</body>
+</html>

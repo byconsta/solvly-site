@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Парсер сайтів онлайн — зібрати дані зі сторінки в CSV | Solvly</title>
+  <meta name="description" content="Зберіть зі сторінки посилання, картинки, пошту, телефони, таблиці або будь-які елементи за CSS-селектором. Вивантаження в CSV і JSON. Безкоштовно, без реєстрації та встановлення програм.">
+  <meta name="keywords" content="парсер сайтів онлайн, спарсити дані з сайту, зібрати посилання зі сторінки, витягти таблицю з сайту, css селектор парсинг, вивантажити дані в csv">
+  <link rel="canonical" href="https://solvly.xyz/uk/parser.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/parser.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/parser.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/parser.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/parser.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/parser.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/parser.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Парсер сайтів онлайн — зібрати дані зі сторінки в CSV">
+  <meta property="og:description" content="Зберіть зі сторінки посилання, картинки, пошту, телефони, таблиці або будь-які елементи за CSS-селектором. Вивантаження в CSV і JSON. Безкоштовно, без реєстрації та встановлення програм.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/parser.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Парсер сайтів онлайн — зібрати дані зі сторінки в CSV">
+  <meta name="twitter:description" content="Зберіть зі сторінки посилання, картинки, пошту, телефони, таблиці або будь-які елементи за CSS-селектором. Вивантаження в CSV і JSON. Безкоштовно, без реєстрації та встановлення програм.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/parser.html#app",
+      "name": "Парсер сайтів",
+      "url": "https://solvly.xyz/uk/parser.html",
+      "description": "Зберіть зі сторінки посилання, картинки, пошту, телефони, таблиці або будь-які елементи за CSS-селектором. Вивантаження в CSV і JSON. Безкоштовно, без реєстрації та встановлення програм.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмайстер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Парсер сайтів",
+          "item": "https://solvly.xyz/uk/parser.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/parser.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Скільки даних можна зібрати за раз?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "До 500 збігів з однієї сторінки — далі розбір зупиняється, щоб не перевантажувати браузер. Обходити одразу багато сторінок інструмент не вміє: він працює з однією адресою за запит. Для великих обсягів потрібна програма, запущена у вас на комп’ютері."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому таблиця зібралася не повністю?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Береться перша непорожня таблиця на сторінці. Якщо таблиць кілька і потрібна не перша, скористайтеся режимом за селектором — наприклад table.data td, щоб узяти клітинки конкретної таблиці."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "В Excel замість українських літер дивні знаки",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Такого бути не повинно: у файл CSV додається спеціальна мітка кодування, яку Excel розуміє. Якщо все ж не відкрилося правильно, спробуйте імпортувати файл через «Дані — Із тексту» й указати кодування UTF-8, або відкрийте його в Google Таблицях."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Які селектори підтримуються?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Теги, класи через крапку, ідентифікатори через решітку, атрибути у квадратних дужках, вкладеність через пробіл і через знак «більше», перелік через кому. Складні конструкції на кшталт :nth-child і :hover не підтримуються — їх можна замінити простішим селектором."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сайт бачить, що його розбирають?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сайт отримує звичайний запит сторінки, у його статистиці зʼявиться один перегляд. Ми не приховуємо, що запит автоматичний — інструмент чесно представляється в заголовку. Жодного сканування чи добору адрес не виконується."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна розібрати сторінку, що потребує входу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Інструмент звертається до сайту без ваших кукі й паролів, тому побачить лише те, що доступно будь-кому стороннім. Особисті кабінети, закриті розділи та вміст за авторизацією лишаться недоступними."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Парсер сайтів</span></nav>
+    <h1 class="tool-title">Парсер сайтів</h1>
+    <p class="tool-desc">Зберіть дані зі сторінки: усі посилання, картинки, адреси пошти, телефони, таблицю цілком — або будь-які елементи за CSS-селектором. Результат вивантажується в CSV для Excel і в JSON. Програми встановлювати не потрібно.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="pp-form">
+      <input type="text" id="pp-url" class="pp-url" placeholder="example.com/catalog" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="pp-go" type="button">Розібрати</button>
+    </div>
+
+    <div class="pp-modes" id="pp-modes">
+      <button class="pp-mode is-on" data-mode="select" type="button">За селектором</button>
+      <button class="pp-mode" data-mode="links" type="button">🔗 Посилання</button>
+      <button class="pp-mode" data-mode="images" type="button">🖼 Картинки</button>
+      <button class="pp-mode" data-mode="emails" type="button">✉️ Пошта</button>
+      <button class="pp-mode" data-mode="phones" type="button">📞 Телефони</button>
+      <button class="pp-mode" data-mode="table" type="button">📊 Таблиця</button>
+    </div>
+
+    <div class="pp-selwrap" id="pp-selwrap">
+      <div class="pp-selrow">
+        <label class="pp-field pp-field-wide"><span>CSS-селектор</span> <input type="text" id="pp-sel" placeholder="h2, .price, a.item" autocomplete="off" spellcheck="false"></label>
+        <label class="pp-field">
+          <span>Що взяти</span>
+          <select id="pp-attr">
+            <option value="text">Текст</option>
+            <option value="href">Посилання (href)</option>
+            <option value="src">Адресу файлу (src)</option>
+            <option value="title">Атрибут title</option>
+            <option value="alt">Атрибут alt</option>
+            <option value="html">HTML усередині</option>
+          </select>
+        </label>
+      </div>
+      <div class="pp-presets">
+        <span class="pp-presets-l">Часті:</span>
+        <button class="pp-preset" data-sel="h1, h2, h3" data-attr="text" type="button">заголовки</button>
+        <button class="pp-preset" data-sel=".price" data-attr="text" type="button">.price</button>
+        <button class="pp-preset" data-sel="li" data-attr="text" type="button">пункти списку</button>
+        <button class="pp-preset" data-sel="a" data-attr="href" type="button">адреси посилань</button>
+        <button class="pp-preset" data-sel="[data-id]" data-attr="data-id" type="button">за атрибутом</button>
+      </div>
+    </div>
+
+    <div class="pp-error" id="pp-error"></div>
+    <div class="pp-loading" id="pp-loading"><span></span> Завантажуємо сторінку й розбираємо…</div>
+    <div class="pp-result" id="pp-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як користуватися</h2>
+    <p>Введіть адресу сторінки й виберіть, що зібрати. Готові режими працюють одразу: «Посилання» зберуть усі адреси зі сторінки, «Картинки» — шляхи до зображень разом з підписами, «Пошта» й «Телефони» знайдуть контакти в тексті, «Таблиця» витягне першу таблицю цілком. Для цього нічого знати не потрібно.</p>
+    <p>Режим «За селектором» — для тих, кому потрібні конкретні елементи. Селектор пишеться як у CSS: <code>h2</code> візьме всі заголовки другого рівня, <code>.price</code> — елементи з класом price, <code>a.item</code> — посилання з цим класом, <code>div &gt; p</code> — абзаци, що лежать безпосередньо всередині блока. Поруч обирається, що саме брати: текст, адресу посилання, шлях до файлу чи значення атрибута.</p>
+
+    <h3>Як знайти потрібний селектор</h3>
+    <p>Відкрийте сторінку, натисніть правою кнопкою на потрібному елементі та виберіть «Переглянути код». У відкритій панелі буде видно тег і його класи — наприклад <code>&lt;span class="product-price"&gt;</code>. Отже, селектор буде <code>.product-price</code>. Якщо елементів із таким класом багато, усі вони й потраплять у результат — зазвичай це якраз те, що потрібно під час збору списку товарів чи оголошень.</p>
+
+    <h3>Чому на деяких сайтах порожньо</h3>
+    <p>Інструмент читає вихідний HTML сторінки — той, що сервер віддає браузеру. Багато сучасних сайтів підвантажують вміст скриптами вже після завантаження: картки товарів, відгуки, стрічки зʼявляються секундою пізніше. У вихідному HTML їх немає, і зібрати їх таким способом неможливо — для цього потрібен повноцінний браузер, що запускає сторінку цілком.</p>
+    <p>Друга причина — захист від ботів. Великі майданчики розпізнають автоматичні запити й замість сторінки віддають перевірку. Обійти її ми не намагаємося: це і технічно складно, і неправильно щодо власників сайтів.</p>
+
+    <h3>Про законність і ввічливість</h3>
+    <p>Збір загальнодоступних даних сам по собі не заборонений, але є рамки. Не збирайте персональні дані людей без підстав — це регулюється законом (зокрема Законом України «Про захист персональних даних»). Поважайте умови використання сайту та файл robots.txt, де власник указує, що можна обходити автоматично. Не надсилайте запити потоком: інструмент обмежує частоту, але й вручну не варто смикати чужий сервер десятками запитів поспіль. І памʼятайте, що вміст сайтів захищено авторським правом — зібрані тексти не можна просто переопублікувати в себе.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Скільки даних можна зібрати за раз?</div>
+        <div class="faq-a">До 500 збігів з однієї сторінки — далі розбір зупиняється, щоб не перевантажувати браузер. Обходити одразу багато сторінок інструмент не вміє: він працює з однією адресою за запит. Для великих обсягів потрібна програма, запущена у вас на комп’ютері.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому таблиця зібралася не повністю?</div>
+        <div class="faq-a">Береться перша непорожня таблиця на сторінці. Якщо таблиць кілька і потрібна не перша, скористайтеся режимом за селектором — наприклад <code>table.data td</code>, щоб узяти клітинки конкретної таблиці.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">В Excel замість українських літер дивні знаки</div>
+        <div class="faq-a">Такого бути не повинно: у файл CSV додається спеціальна мітка кодування, яку Excel розуміє. Якщо все ж не відкрилося правильно, спробуйте імпортувати файл через «Дані — Із тексту» й указати кодування UTF-8, або відкрийте його в Google Таблицях.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Які селектори підтримуються?</div>
+        <div class="faq-a">Теги, класи через крапку, ідентифікатори через решітку, атрибути у квадратних дужках, вкладеність через пробіл і через знак «більше», перелік через кому. Складні конструкції на кшталт <code>:nth-child</code> і <code>:hover</code> не підтримуються — їх можна замінити простішим селектором.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сайт бачить, що його розбирають?</div>
+        <div class="faq-a">Сайт отримує звичайний запит сторінки, у його статистиці зʼявиться один перегляд. Ми не приховуємо, що запит автоматичний — інструмент чесно представляється в заголовку. Жодного сканування чи добору адрес не виконується.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна розібрати сторінку, що потребує входу?</div>
+        <div class="faq-a">Ні. Інструмент звертається до сайту без ваших кукі й паролів, тому побачить лише те, що доступно будь-кому стороннім. Особисті кабінети, закриті розділи та вміст за авторизацією лишаться недоступними.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Доступність сайту</span></a> <a class="rel-card" href="/uk/port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Перевірка порту</span></a> <a class="rel-card" href="/uk/whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois домену</span></a> <a class="rel-card" href="/uk/ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Мій IP і геолокація</span></a> <a class="rel-card" href="/uk/subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Калькулятор підмереж</span></a> <a class="rel-card" href="/uk/slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Генератор URL-слагів</span></a></div>
+    <p class="related-note">Розділ «Вебмайстер» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/parser.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+/* ===== SPELLCHECK ===== */
+.spell-status {
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.spell-status.ok {
+  background: #F0FDF4;
+  border: 1.5px solid #BBF7D0;
+  color: #16A34A;
+}
+
+.spell-status.errors {
+  background: #FFF7ED;
+  border: 1.5px solid #FED7AA;
+  color: #C2410C;
+}
+
+.spell-result-text {
+  min-height: 120px;
+  padding: 14px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.spell-highlight {
+  background: #FEF08A;
+  border-bottom: 2px solid #EAB308;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 1px 2px;
+  transition: background 0.15s;
+}
+
+.spell-highlight:hover { background: #FDE047; }
+
+.spell-fixed {
+  background: #DCFCE7;
+  border-bottom: 2px solid #16A34A;
+  border-radius: 3px;
+  padding: 1px 2px;
+  color: #15803D;
+  font-weight: 600;
+}
+
+.spell-errors-list {
+  margin-top: 20px;
+}
+
+.spell-errors-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.spell-error-item {
+  padding: 12px 16px;
+  background: var(--surface);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  border: 1.5px solid transparent;
+  transition: opacity 0.2s;
+}
+
+.spell-error-item.done {
+  opacity: 0.4;
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+}
+
+.spell-error-item.skipped {
+  opacity: 0.4;
+}
+
+.spell-error-word {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.spell-wrong {
+  font-weight: 700;
+  color: #DC2626;
+  text-decoration: line-through;
+  font-size: 15px;
+}
+
+.spell-arrow {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.spell-suggests {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.spell-suggest {
+  padding: 4px 12px;
+  background: #fff;
+  border: 1.5px solid var(--accent);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: background 0.15s;
+}
+
+.spell-suggest:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.spell-skip {
+  padding: 4px 10px;
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  font-size: 12px;
+  color: var(--muted);
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.15s;
+  white-space: nowrap;
+}
+
+.spell-skip:hover { border-color: var(--muted); }
+
+.spell-no-suggest {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.spell-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 48px;
+  font-size: 15px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* Спиннер переехал в css/tool-base.css: этот файл подключает только
+   spellcheck.html, а класс .spell-spinner используют ещё девять страниц
+   и js/calendar.js — у них он не отображался вовсе. */

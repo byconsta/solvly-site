@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Stemming de Texto en Español Online — Frecuencia de Palabras | Solvly</title>
+  <meta name="description" content="Herramienta online gratuita de análisis de texto: stemming para español, frecuencia de palabras, número de caracteres, palabras y frases. Sin registro.">
+  <meta name="keywords" content="stemming de texto online, stemmer en español, frecuencia de palabras en texto, análisis de texto, contar caracteres, análisis seo de texto">
+  <link rel="canonical" href="https://solvly.xyz/es/stemming.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/stemming.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/stemming.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/stemming.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/stemming.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/stemming.html">
+
+  <meta property="og:title" content="Stemming de Texto en Español Online — Solvly">
+  <meta property="og:description" content="Análisis de texto: frecuencia de palabras con stemming, estadísticas de caracteres, palabras y frases.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/stemming.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stemming de Texto en Español Online — Frecuencia de Palabras">
+  <meta name="twitter:description" content="Herramienta online gratuita de análisis de texto: stemming para español, frecuencia de palabras, número de caracteres, palabras y frases. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/stemming.html#app",
+      "name": "Stemming de texto",
+      "url": "https://solvly.xyz/es/stemming.html",
+      "description": "Herramienta online gratuita de análisis de texto: stemming para español, frecuencia de palabras, número de caracteres, palabras y frases. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Texto",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stemming de texto",
+          "item": "https://solvly.xyz/es/stemming.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/stemming.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué la raíz de la palabra parece «incorrecta»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El stemmer de Porter es un algoritmo sin diccionario, funciona según reglas de eliminación de terminaciones. Por eso a veces comete errores al determinar la raíz, pero funciona muy rápido y no necesita recursos externos. Para una lematización precisa hace falta un enfoque basado en diccionario."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se tienen en cuenta las palabras en otros idiomas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, en el análisis de frecuencia solo se incluyen palabras en español de 3 caracteres o más. Las palabras en otros alfabetos y los números no entran en las estadísticas de frecuencia, pero sí se cuentan en el total general de caracteres y palabras."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los datos se envían a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todo el análisis ocurre en tu navegador. El texto no sale de tu dispositivo."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Stemming de texto</span>
+    </nav>
+    <h1 class="tool-title">Stemming de texto</h1>
+    <p class="tool-desc">Análisis de frecuencia de palabras teniendo en cuenta las formas gramaticales, con el algoritmo de Porter. Estadísticas de caracteres, palabras y frases — para SEO y trabajo con contenido.</p>
+  </section>
+
+  <section class="converter">
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="input-text">📄 Texto original</label>
+      <textarea
+        id="input-text"
+        placeholder="Pega o escribe el texto a analizar..."
+        spellcheck="true"
+        style="height: 220px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span></span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+          <button class="btn-copy" id="btn-clear">✕ Borrar</button>
+          <button class="btn-action" id="btn-analyze">Analizar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" style="display:none;">
+    <div class="stats-grid-wrap">
+      <div class="stats-cards">
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-with-spaces">0</div>
+          <div class="stat-card-label">caracteres con espacios</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-no-spaces">0</div>
+          <div class="stat-card-label">caracteres sin espacios</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-words">0</div>
+          <div class="stat-card-label">palabras</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-sentences">0</div>
+          <div class="stat-card-label">frases</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="freq-section">
+      <div class="section-header" style="max-width:860px;margin:0 auto;padding:0 24px 16px;">
+        <span class="section-title">Frecuencia de palabras (stemming de Porter)</span>
+        <div class="section-line"></div>
+        <span style="font-size:13px;color:var(--muted);">top 50</span>
+      </div>
+      <div id="freq-block" class="freq-list"></div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es el stemming de texto</h2>
+    <p>El stemming consiste en extraer la raíz de una palabra eliminando sus terminaciones y sufijos. El algoritmo agrupa distintas formas de una palabra («casa», «casas», «casita») bajo una misma raíz, permitiendo evaluar con más precisión la frecuencia real con la que aparece un concepto en el texto.</p>
+
+    <h3>Indicadores de las estadísticas</h3>
+    <ul>
+      <li><strong>Caracteres con espacios</strong> — la longitud total del texto, incluyendo espacios y signos de puntuación.</li>
+      <li><strong>Caracteres sin espacios</strong> — este es el valor que suele indicarse en el brief para un redactor.</li>
+      <li><strong>Palabras</strong> — el número de tokens separados por espacios.</li>
+      <li><strong>Frases</strong> — el número de frases completas (según puntos, signos de exclamación e interrogación).</li>
+    </ul>
+
+    <h3>Para qué sirve el análisis de frecuencia de palabras</h3>
+    <p>La herramienta ayuda a especialistas en SEO y redactores a evaluar la densidad de palabras clave en un texto, detectar sobreoptimización o, al contrario, un uso insuficiente de los conceptos necesarios. También es útil para analizar los textos de la competencia.</p>
+
+    <h3>Longitud del texto para SEO</h3>
+    <p>En los briefs para redactores suele indicarse el número de caracteres sin espacios. El volumen óptimo depende del tema y de la competencia — no existe un número universal. Regla práctica: el texto debe tener exactamente la extensión necesaria para responder por completo a la pregunta del usuario.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q">¿Por qué la raíz de la palabra parece «incorrecta»?</div>
+        <div class="faq-a">El stemmer de Porter es un algoritmo sin diccionario, funciona según reglas de eliminación de terminaciones. Por eso a veces comete errores al determinar la raíz, pero funciona muy rápido y no necesita recursos externos. Para una lematización precisa hace falta un enfoque basado en diccionario.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Se tienen en cuenta las palabras en otros idiomas?</div>
+        <div class="faq-a">No, en el análisis de frecuencia solo se incluyen palabras en español de 3 caracteres o más. Las palabras en otros alfabetos y los números no entran en las estadísticas de frecuencia, pero sí se cuentan en el total general de caracteres y palabras.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Los datos se envían a algún sitio?</div>
+        <div class="faq-a">No. Todo el análisis ocurre en tu navegador. El texto no sale de tu dispositivo.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Convertir mayúsculas y minúsculas</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Limpiar texto</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Corrector tipográfico</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Editor de texto</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Corrector ortográfico</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Contador de caracteres y palabras</span></a>
+    </div>
+    <p class="related-note">La sección «Texto» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/stemming.js?v=20261208"></script>
+</body>
+</html>

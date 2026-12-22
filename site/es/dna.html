@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ADN online: cadena complementaria, transcripción, código genético | Solvly</title>
+  <meta name="description" content="Construye la cadena complementaria de ADN, transcríbela a ARNm y tradúcela a proteína en los seis marcos de lectura. Tabla del código genético, contenido GC, búsqueda de marcos de lectura abiertos. Gratis, en el navegador.">
+  <meta name="keywords" content="cadena complementaria de adn online, transcripción de adn a arn, tabla del código genético, traducción de proteína por codón, contenido gc del adn, ejercicios de biología con adn">
+  <link rel="canonical" href="https://solvly.xyz/es/dna.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dna.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dna.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dna.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dna.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dna.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dna.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="ADN online: cadena complementaria, transcripción, código genético">
+  <meta property="og:description" content="Construye la cadena complementaria de ADN, transcríbela a ARNm y tradúcela a proteína en los seis marcos de lectura. Tabla del código genético, contenido GC, búsqueda de marcos de lectura abiertos. Gratis, en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/dna.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ADN online: cadena complementaria, transcripción, código genético">
+  <meta name="twitter:description" content="Construye la cadena complementaria de ADN, transcríbela a ARNm y tradúcela a proteína en los seis marcos de lectura. Tabla del código genético, contenido GC, búsqueda de marcos de lectura abiertos. Gratis, en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/dna.html#app",
+      "name": "ADN y código genético",
+      "url": "https://solvly.xyz/es/dna.html",
+      "description": "Construye la cadena complementaria de ADN, transcríbela a ARNm y tradúcela a proteína en los seis marcos de lectura. Tabla del código genético, contenido GC, búsqueda de marcos de lectura abiertos. Gratis, en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Ciencias",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ADN y código genético",
+          "item": "https://solvly.xyz/es/dna.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/dna.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se puede pegar una secuencia en formato FASTA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, la línea de cabecera que empieza con el signo «mayor que» se descarta automáticamente. Los espacios, los saltos de línea y la numeración de posiciones también se eliminan — puedes copiar directamente desde una base de datos o un libro de texto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo distingue la herramienta el ADN del ARN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por la presencia de uracilo: si la secuencia tiene U y no tiene T, se considera ARN. En cualquier otro caso, es ADN. Se procesan ambos, y las conversiones se hacen automáticamente en la dirección que corresponda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significa el símbolo N en la secuencia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es un nucleótido indeterminado: durante la secuenciación, el equipo no pudo leer esa posición con certeza. Estos caracteres se admiten, pero un codón que los contenga no se puede traducir — aparece un signo de interrogación en lugar de un aminoácido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué aparecen codones de parada en medio de la proteína?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque se muestran todos los marcos de lectura, no solo el correcto. En un marco incorrecto los codones de parada aparecen con frecuencia — esa es precisamente la señal de que no es el marco adecuado. El marco codificante real suele empezar con metionina y llegar hasta un codón de parada sin interrupciones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es un marco de lectura abierto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es el tramo que va desde un codón de inicio (AUG) hasta el codón de parada más cercano en el mismo marco. Un marco de lectura abierto largo es señal de que esa región codifica realmente una proteína, y no es una secuencia al azar. La herramienta muestra el más largo que encuentra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los datos se envían a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, todo se calcula directamente en el navegador — la secuencia nunca sale de tu dispositivo."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>ADN y código genético</span>
+    </nav>
+    <h1 class="tool-title">ADN y código genético</h1>
+    <p class="tool-desc">Pega una secuencia y obtén la cadena complementaria, el ARNm y la proteína en los seis marcos de lectura, además de la composición de nucleótidos y el contenido GC. Al lado tienes la tabla completa del código genético. Lo que en los ejercicios se hace a mano, casilla por casilla, aquí se calcula al instante.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="dn-form">
+      <textarea id="dn-input" class="dn-input" spellcheck="false" placeholder="Pega una secuencia de ADN o ARN, por ejemplo ATGGCCATTGTAATGGGCCGC…"></textarea>
+      <div class="dn-form-bar">
+        <div class="dn-examples" id="dn-examples">
+          <button class="dn-ex" data-s="ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG" type="button">ejemplo de gen</button>
+          <button class="dn-ex" data-s="AUGGCCAUUGUAAUGGGCCGCUGA" type="button">ARN</button>
+          <button class="dn-ex" data-s="ATGAAACGCATTAGCACCACCATTACCACCACCATCACCATTACCACAGGTAACGGTGCGGGCTGA" type="button">cadena larga</button>
+        </div>
+        <button class="dn-clear" id="dn-clear" type="button">Limpiar</button>
+      </div>
+    </div>
+
+    <div class="dn-error" id="dn-error"></div>
+
+    <div class="dn-stats" id="dn-stats"></div>
+
+    <h2 class="dn-h2">Cadenas</h2>
+    <div class="dn-chains" id="dn-chains"></div>
+
+    <h2 class="dn-h2">Marcos de lectura y proteína</h2>
+    <p class="dn-lead">La metionina está resaltada en verde — ahí empieza la síntesis — y los codones de parada se muestran como un cuadrado. Pasa el cursor sobre una letra para ver el nombre del aminoácido.</p>
+    <div class="dn-frames" id="dn-frames"></div>
+
+    <h2 class="dn-h2">Tabla del código genético</h2>
+    <p class="dn-lead">Los 64 codones del código estándar. AUG está marcado como inicio, los tres codones de parada aparecen en rojo.</p>
+    <div class="dn-table" id="dn-table"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué calcula esta herramienta</h2>
+    <p>La cadena complementaria se construye según la regla de Chargaff: la adenina se empareja con la timina, la guanina con la citosina. El ARN usa uracilo en lugar de timina, así que en la transcripción cada T se convierte en U. La traducción divide la secuencia en tripletes (codones) y convierte cada uno en un aminoácido según la tabla del código genético.</p>
+    <p>Hay seis marcos de lectura: tres en la cadena directa, desplazados cero, uno y dos nucleótidos, y otros tres en la cadena inversa. Limitarse al primero sería un error: en secuencias reales el gen a menudo está codificado justo en otro marco o en la otra cadena, y en los ejercicios eso suele ser precisamente la trampa.</p>
+
+    <h3>Sobre el contenido GC</h3>
+    <p>La proporción de guanina y citosina es una de las primeras características que se miran en cualquier secuencia. Un par G–C se mantiene unido por tres enlaces de hidrógeno frente a los dos del par A–T, así que las regiones ricas en GC se funden a una temperatura más alta. De eso depende la temperatura que se elige para una PCR, y el contenido GC también varía notablemente entre organismos, lo que lo hace útil para identificar especies.</p>
+
+    <h3>Una advertencia importante sobre la tabla del código</h3>
+    <p>Esta es la tabla del código genético estándar, la que se usa en los genes nucleares humanos y en la inmensa mayoría de los organismos. Pero no es la única: en las mitocondrias el código es algo distinto — por ejemplo, AGA y AGG se leen ahí como señales de parada en lugar de arginina, y UGA codifica triptófano en vez de detener la traducción. Esta tabla no debe aplicarse al ADN mitocondrial ni a ciertos protistas.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede pegar una secuencia en formato FASTA?</div>
+        <div class="faq-a">Sí, la línea de cabecera que empieza con el signo «mayor que» se descarta automáticamente. Los espacios, los saltos de línea y la numeración de posiciones también se eliminan — puedes copiar directamente desde una base de datos o un libro de texto.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo distingue la herramienta el ADN del ARN?</div>
+        <div class="faq-a">Por la presencia de uracilo: si la secuencia tiene U y no tiene T, se considera ARN. En cualquier otro caso, es ADN. Se procesan ambos, y las conversiones se hacen automáticamente en la dirección que corresponda.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significa el símbolo N en la secuencia?</div>
+        <div class="faq-a">Es un nucleótido indeterminado: durante la secuenciación, el equipo no pudo leer esa posición con certeza. Estos caracteres se admiten, pero un codón que los contenga no se puede traducir — aparece un signo de interrogación en lugar de un aminoácido.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué aparecen codones de parada en medio de la proteína?</div>
+        <div class="faq-a">Porque se muestran todos los marcos de lectura, no solo el correcto. En un marco incorrecto los codones de parada aparecen con frecuencia — esa es precisamente la señal de que no es el marco adecuado. El marco codificante real suele empezar con metionina y llegar hasta un codón de parada sin interrupciones.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es un marco de lectura abierto?</div>
+        <div class="faq-a">Es el tramo que va desde un codón de inicio (AUG) hasta el codón de parada más cercano en el mismo marco. Un marco de lectura abierto largo es señal de que esa región codifica realmente una proteína, y no es una secuencia al azar. La herramienta muestra el más largo que encuentra.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Los datos se envían a algún sitio?</div>
+        <div class="faq-a">No, todo se calcula directamente en el navegador — la secuencia nunca sale de tu dispositivo.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Igualar una reacción</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Masa molar</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Física: fórmulas y constantes</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Tabla periódica</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Resolver ecuaciones</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Generador de paletas de color</span></a>
+    </div>
+    <p class="related-note">La sección «Ciencias» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dna.js?v=20261208"></script>
+</body>
+</html>

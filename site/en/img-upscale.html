@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Upscaler Online — Enlarge a Photo with No Quality Loss | Solvly</title>
+  <meta name="description" content="Free online image upscaler. Enlarge a photo 2-4x with no quality loss using AI right in your browser. No sign-up.">
+  <meta name="keywords" content="image upscaler online, enlarge photo no quality loss, upscale image online, ai photo upscaling">
+  <link rel="canonical" href="https://solvly.xyz/en/img-upscale.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-upscale.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-upscale.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-upscale.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-upscale.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-upscale.html">
+  <meta property="og:title" content="Image Upscaler — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-upscale.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online image upscaler. Enlarge a photo 2-4x with no quality loss using AI right in your browser. No sign-up.">
+  <meta property="og:url" content="https://solvly.xyz/en/img-upscale.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Image Upscaler Online — Enlarge a Photo with No Quality Loss">
+  <meta name="twitter:description" content="Free online image upscaler. Enlarge a photo 2-4x with no quality loss using AI right in your browser. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-upscale.html#app",
+      "name": "Image Upscaler",
+      "url": "https://solvly.xyz/en/img-upscale.html",
+      "description": "Free online image upscaler. Enlarge a photo 2-4x with no quality loss using AI right in your browser. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Image Upscaler",
+          "item": "https://solvly.xyz/en/img-upscale.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-upscale.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does processing take a while?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The AI model loads on first use (~5MB), then processes the image in your browser. Large images and ×4 scale require more computation. We recommend images up to 1000×1000px."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are files sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All processing happens in the browser via TensorFlow.js. Your images never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which scale should I choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "×2 — fast, good for most tasks. ×4 — maximum quality, but processing takes longer. For large images, we recommend starting with ×2."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Image Upscaler</span>
+    </nav>
+    <h1 class="tool-title">Image Upscaler</h1>
+    <p class="tool-desc">Enlarge a photo 2x or 4x using AI — with no pixelation or blur. Processing happens right in your browser, files are never sent to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp">
+      <div class="img-dropzone-icon">🔍</div>
+      <div class="img-dropzone-title">Drop your image here</div>
+      <div class="img-dropzone-sub">PNG, JPG, WebP · up to 1000×1000px recommended for fast processing</div>
+      <button class="btn-action" style="pointer-events:none;">Choose File</button>
+    </div>
+
+    <!-- SETTINGS -->
+    <div id="upscale-settings" style="display:none;">
+      <div class="svg-settings-wrap">
+
+        <div class="upscale-preview-row">
+          <img id="upscale-orig-preview" src="" alt="" style="max-height:120px;border-radius:8px;border:1.5px solid var(--border);">
+          <div class="upscale-orig-info">
+            <div class="upscale-orig-name" id="upscale-orig-name"></div>
+            <div class="upscale-orig-dims" id="upscale-orig-dims"></div>
+            <div class="upscale-orig-size" id="upscale-orig-size"></div>
+          </div>
+        </div>
+
+        <div class="img-setting-group">
+          <label class="img-setting-label">Enlargement scale</label>
+          <div class="img-format-tabs">
+            <button class="img-format-tab active" data-scale="2">×2</button>
+            <button class="img-format-tab" data-scale="3">×3</button>
+            <button class="img-format-tab" data-scale="4">×4</button>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin-top:6px;" id="scale-hint"></div>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn-action" id="btn-upscale">🚀 Upscale</button>
+          <button class="btn-action-outline" id="btn-reset">✕ Another Photo</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LOADING -->
+    <div id="upscale-loading" style="display:none;">
+      <div class="upscale-loading-wrap">
+        <div class="upscale-loading-bar">
+          <div class="upscale-loading-fill" id="upscale-loading-fill"></div>
+        </div>
+        <div class="upscale-loading-text" id="upscale-loading-text">Loading AI model...</div>
+        <div class="upscale-loading-sub">The first run may take 30-60 seconds — the model (~5MB) is downloading</div>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="upscale-result" style="display:none;">
+      <div class="section-header" style="margin-top:8px;">
+        <span class="section-title">Result</span>
+        <div class="section-line"></div>
+        <button class="btn-action" id="btn-download">⬇ Download</button>
+      </div>
+
+      <div class="svg-compare">
+        <div class="svg-compare-box">
+          <div class="svg-compare-label">Original</div>
+          <img id="result-orig" src="" alt="Original" style="width:100%;border-radius:var(--radius);border:1.5px solid var(--border);">
+          <div class="svg-compare-meta" id="result-orig-meta"></div>
+        </div>
+        <div class="svg-compare-arrow">→</div>
+        <div class="svg-compare-box">
+          <div class="svg-compare-label" id="result-label">Upscale ×2</div>
+          <img id="result-upscaled" src="" alt="Result" style="width:100%;border-radius:var(--radius);border:1.5px solid var(--border);">
+          <div class="svg-compare-meta" id="result-upscaled-meta"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:8px;padding:0 24px;">
+        <button class="btn-action-outline" id="btn-try-again">Try Another Scale</button>
+        <button class="btn-action-outline" id="btn-reset2">✕ Another Photo</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What is image upscaling</h2>
+    <p>Upscaling means increasing an image's resolution with artificial intelligence. Unlike regular resizing, AI restores detail and creates new pixels based on analyzing the image, rather than simply stretching the existing ones.</p>
+
+    <h3>When to use upscaling</h3>
+    <ul>
+      <li>Enlarging old, low-resolution photos</li>
+      <li>Preparing images for large-format printing</li>
+      <li>Improving the quality of screenshots and icons</li>
+      <li>Recovering detail from compressed images</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does processing take a while?</div>
+        <div class="faq-a">The AI model loads on first use (~5MB), then processes the image in your browser. Large images and ×4 scale require more computation. We recommend images up to 1000×1000px.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are files sent to a server?</div>
+        <div class="faq-a">No. All processing happens in the browser via TensorFlow.js. Your images never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which scale should I choose?</div>
+        <div class="faq-a">×2 — fast, good for most tasks. ×4 — maximum quality, but processing takes longer. For large images, we recommend starting with ×2.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+      <a class="rel-card" href="bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Background Removal</span></a>
+      <a class="rel-card" href="img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Image Converter</span></a>
+      <a class="rel-card" href="heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+      <a class="rel-card" href="exif.html"><span class="rel-icon">🕵️</span><span class="rel-name">EXIF: View and Remove</span></a>
+      <a class="rel-card" href="photo-id.html"><span class="rel-icon">🪪</span><span class="rel-name">ID Photo</span></a>
+    </div>
+    <p class="related-note">The "Images" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.20.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/upscaler@1.0.0-beta.18/dist/browser/upscaler.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-upscale.js?v=20261208"></script>
+</body>
+</html>

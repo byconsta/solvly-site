@@ -1,0 +1,111 @@
+/* ===== PDF TO TEXT ===== */
+
+/* Прогресс */
+.pdf-progress {
+  margin-top: 20px;
+}
+.pdf-progress-bar {
+  height: 8px;
+  background: var(--surface);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.pdf-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 20px;
+  transition: width 0.2s ease;
+}
+.pdf-progress-text {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Уведомление / ошибка */
+.pdf-notice {
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+.pdf-notice a { color: var(--accent); font-weight: 600; }
+.pdf-notice--warn {
+  color: #B45309;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+}
+.pdf-notice--err {
+  color: #B91C1C;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+}
+
+/* Результат */
+.pdf-result {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pdf-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.pdf-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.pdf-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#output {
+  width: 100%;
+  height: 420px;
+  padding: 20px 22px;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.8;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  resize: vertical;
+  outline: none;
+  white-space: pre-wrap;
+  word-break: break-word;
+  transition: border-color 0.15s;
+}
+#output:focus { border-color: var(--accent); background: #fff; }
+
+.pdf-stats {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.pdf-result .btn-action-outline { margin-top: 4px; align-self: flex-start; }
+
+@media (max-width: 600px) {
+  #output { height: 300px; }
+  .pdf-toolbar { align-items: flex-start; }
+}

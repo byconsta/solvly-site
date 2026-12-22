@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Remove Background Online — Free in Your Browser | Solvly</title>
+  <meta name="description" content="Free online background removal from photos. Works right in your browser, no server upload. AI-powered, no sign-up.">
+  <meta name="keywords" content="remove background online, remove image background, background remover free, transparent background online">
+  <link rel="canonical" href="https://solvly.xyz/en/bg-remove.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/bg-remove.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/bg-remove.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/bg-remove.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/bg-remove.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/bg-remove.html">
+
+  <meta property="og:title" content="Remove Photo Background Online — Solvly">
+  <meta property="og:description" content="Remove the background from any photo right in your browser, for free. AI processing with no data sent to a server.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/bg-remove.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+
+  <style>
+    .upload-zone {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 40px;
+    }
+
+    .dropzone {
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 56px 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      position: relative;
+    }
+
+    .dropzone:hover, .dropzone.drag-over {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .dropzone input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+
+    .dropzone-icon { font-size: 48px; margin-bottom: 16px; }
+
+    .dropzone-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .dropzone-sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .btn-upload {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 24px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      pointer-events: none;
+    }
+
+    /* PROGRESS */
+    .progress-wrap {
+      display: none;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 40px;
+    }
+
+    .progress-box {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .progress-label {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .progress-bar-outer {
+      height: 8px;
+      background: var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-bar-inner {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 4px;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* RESULT */
+    .result-wrap {
+      display: none;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+    }
+
+    .result-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .result-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .result-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-action-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn-action-outline:hover {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .result-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .result-panel {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+    }
+
+    .result-panel-label {
+      padding: 10px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .result-panel-img {
+      width: 100%;
+      display: block;
+      background: repeating-conic-gradient(#e2e8f0 0% 25%, #fff 0% 50%) 0 0 / 20px 20px;
+    }
+
+    .result-panel-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* BG PICKER */
+    .bg-picker {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .bg-picker-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .bg-swatch {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.1s, border-color 0.1s;
+    }
+
+    .bg-swatch:hover, .bg-swatch.active { transform: scale(1.2); border-color: var(--accent); }
+    .bg-swatch.transparent {
+      background: repeating-conic-gradient(#ccc 0% 25%, #fff 0% 50%) 0 0 / 10px 10px;
+    }
+
+    /* ERROR */
+    .error-box {
+      display: none;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 40px;
+    }
+
+    .error-inner {
+      background: #FEF2F2;
+      border: 1.5px solid #FECACA;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      color: #991B1B;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .result-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Remove Background Online — Free in Your Browser">
+  <meta name="twitter:description" content="Free online background removal from photos. Works right in your browser, no server upload. AI-powered, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/bg-remove.html#app",
+      "name": "Background Removal",
+      "url": "https://solvly.xyz/en/bg-remove.html",
+      "description": "Free online background removal from photos. Works right in your browser, no server upload. AI-powered, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Background Removal",
+          "item": "https://solvly.xyz/en/bg-remove.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/bg-remove.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are my photos uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All processing happens right in your browser. The photo is never sent to any server — this is the key difference from most alternatives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the first run slow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On first use, the browser downloads the AI model (~50 MB). After that, the model is cached and subsequent runs are fast."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What format is the result saved in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The result is downloaded as a PNG with a transparent background (alpha channel). You can also pick a solid background color right on the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a file size limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The maximum file size is 10 MB. Very large images may process more slowly due to the computational load on your browser."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Background Removal</span>
+    </nav>
+    <h1 class="tool-title">Background Removal</h1>
+    <p class="tool-desc">AI removes the background right in your browser — the photo is never sent to a server. Free, no sign-up.</p>
+  </section>
+
+  <!-- UPLOAD -->
+  <div class="upload-zone" id="upload-zone">
+    <div class="dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp">
+      <div class="dropzone-icon">🖼️</div>
+      <div class="dropzone-title">Drop your photo here</div>
+      <div class="dropzone-sub">or click to choose a file · PNG, JPG, WEBP · up to 10 MB</div>
+      <span class="btn-upload">📁 Choose File</span>
+    </div>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="progress-wrap" id="progress-wrap">
+    <div class="progress-box">
+      <div class="progress-label" id="progress-label">Loading AI model...</div>
+      <div class="progress-bar-outer">
+        <div class="progress-bar-inner" id="progress-bar"></div>
+      </div>
+      <div class="progress-sub" id="progress-sub">The first run takes up to 30 seconds — the model is cached in your browser</div>
+    </div>
+  </div>
+
+  <!-- ERROR -->
+  <div class="error-box" id="error-box">
+    <div class="error-inner" id="error-text"></div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="result-wrap" id="result-wrap">
+    <div class="result-header">
+      <div class="result-title">✅ Done! Background removed</div>
+      <div class="result-actions">
+        <button class="btn-action-outline" id="btn-new">🔄 New Photo</button>
+        <button class="btn-action" id="btn-download">⬇ Download PNG</button>
+      </div>
+    </div>
+
+    <div class="result-grid">
+      <div class="result-panel">
+        <div class="result-panel-label">Original</div>
+        <div class="result-panel-img"><img id="img-original" src="" alt="Original"></div>
+      </div>
+      <div class="result-panel">
+        <div class="result-panel-label">No Background</div>
+        <div class="result-panel-img" id="result-preview-wrap"><img id="img-result" src="" alt="No background"></div>
+      </div>
+    </div>
+
+    <div class="bg-picker">
+      <span class="bg-picker-label">Result background:</span>
+      <div class="bg-swatch transparent active" data-bg="transparent" title="Transparent"></div>
+      <div class="bg-swatch" style="background:#ffffff;" data-bg="#ffffff" title="White"></div>
+      <div class="bg-swatch" style="background:#000000;" data-bg="#000000" title="Black"></div>
+      <div class="bg-swatch" style="background:#2563EB;" data-bg="#2563EB" title="Blue"></div>
+      <div class="bg-swatch" style="background:#16A34A;" data-bg="#16A34A" title="Green"></div>
+      <div class="bg-swatch" style="background:#DC2626;" data-bg="#DC2626" title="Red"></div>
+      <div class="bg-swatch" style="background:#F59E0B;" data-bg="#F59E0B" title="Yellow"></div>
+    </div>
+  </div>
+
+  <section class="seo-section">
+    <h2>How background removal works</h2>
+    <p>The tool uses the RMBG neural network model, which runs right in your browser via WebAssembly. The photo never leaves your device — everything is computed locally on your CPU or GPU.</p>
+
+    <h3>Advantages</h3>
+    <ul>
+      <li><strong>Full privacy</strong> — the photo isn't uploaded to a server, processing happens on your device</li>
+      <li><strong>Free with no limits</strong> — no paid tiers and no cap on the number of photos</li>
+      <li><strong>No sign-up</strong> — just upload a photo and get the result</li>
+      <li><strong>Model caching</strong> — after the first run the model is stored in your browser, so subsequent photos process faster</li>
+    </ul>
+
+    <h3>Which photos work best</h3>
+    <ul>
+      <li>Portraits and photos of people</li>
+      <li>Product photos for online stores</li>
+      <li>Animals</li>
+      <li>Logos and objects with clean outlines</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are my photos uploaded anywhere?</div>
+        <div class="faq-a">No. All processing happens right in your browser. The photo is never sent to any server — this is the key difference from most alternatives.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is the first run slow?</div>
+        <div class="faq-a">On first use, the browser downloads the AI model (~50 MB). After that, the model is cached and subsequent runs are fast.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What format is the result saved in?</div>
+        <div class="faq-a">The result is downloaded as a PNG with a transparent background (alpha channel). You can also pick a solid background color right on the page.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a file size limit?</div>
+        <div class="faq-a">The maximum file size is 10 MB. Very large images may process more slowly due to the computational load on your browser.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Image Converter</span></a>
+      <a class="rel-card" href="heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+      <a class="rel-card" href="exif.html"><span class="rel-icon">🕵️</span><span class="rel-name">EXIF: View and Remove</span></a>
+      <a class="rel-card" href="photo-id.html"><span class="rel-icon">🪪</span><span class="rel-name">ID Photo</span></a>
+    </div>
+    <p class="related-note">The "Images" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "onnxruntime-web": "/js/bgremoval/ort.mjs",
+      "onnxruntime-web/webgpu": "/js/bgremoval/ort.mjs"
+    }
+  }
+  </script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script type="module">
+    import { removeBackground } from '/js/bgremoval/index.mjs';
+
+    const fileInput     = document.getElementById('file-input');
+    const dropzone      = document.getElementById('dropzone');
+    const uploadZone    = document.getElementById('upload-zone');
+    const progressWrap  = document.getElementById('progress-wrap');
+    const progressBar   = document.getElementById('progress-bar');
+    const progressLabel = document.getElementById('progress-label');
+    const progressSub   = document.getElementById('progress-sub');
+    const resultWrap    = document.getElementById('result-wrap');
+    const errorBox      = document.getElementById('error-box');
+    const errorText     = document.getElementById('error-text');
+    const imgOriginal   = document.getElementById('img-original');
+    const imgResult     = document.getElementById('img-result');
+    const btnDownload   = document.getElementById('btn-download');
+    const btnNew        = document.getElementById('btn-new');
+    const previewWrap   = document.getElementById('result-preview-wrap');
+    const toast         = document.getElementById('toast');
+
+    let resultBlob = null;
+    let originalName = 'image';
+
+    // Drag & drop
+    dropzone.addEventListener('dragover', e => { e.preventDefault(); dropzone.classList.add('drag-over'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('drag-over'));
+    dropzone.addEventListener('drop', e => {
+      e.preventDefault();
+      dropzone.classList.remove('drag-over');
+      const file = e.dataTransfer.files[0];
+      if (file) processFile(file);
+    });
+
+    fileInput.addEventListener('change', () => {
+      if (fileInput.files[0]) processFile(fileInput.files[0]);
+    });
+
+    async function processFile(file) {
+      if (file.size > 10 * 1024 * 1024) {
+        showError('The file is too large. Maximum size is 10 MB.');
+        return;
+      }
+      if (!file.type.startsWith('image/')) {
+        showError('Please choose an image (PNG, JPG, WEBP).');
+        return;
+      }
+
+      originalName = file.name.replace(/\.[^.]+$/, '');
+
+      // Show the original
+      imgOriginal.src = URL.createObjectURL(file);
+
+      // Switch to progress mode
+      uploadZone.style.display = 'none';
+      errorBox.style.display = 'none';
+      resultWrap.style.display = 'none';
+      progressWrap.style.display = 'block';
+      setProgress(0, 'Preparing...');
+
+      try {
+        const config = {
+          progress: (key, current, total) => {
+            const pct = total > 0 ? Math.round(current / total * 100) : 0;
+            if (key.includes('fetch') || key.includes('load')) {
+              setProgress(pct * 0.7, `Loading AI model... ${pct}%`);
+            } else {
+              setProgress(70 + pct * 0.3, `Processing image... ${pct}%`);
+            }
+          },
+        };
+
+        setProgress(5, 'Loading AI model...');
+        const blob = await removeBackground(file, config);
+        resultBlob = blob;
+
+        // Show the result
+        const url = URL.createObjectURL(blob);
+        imgResult.src = url;
+        setProgress(100, 'Done!');
+
+        setTimeout(() => {
+          progressWrap.style.display = 'none';
+          resultWrap.style.display = 'block';
+        }, 400);
+
+      } catch (err) {
+        console.error(err);
+        showError('Could not process the image. Try another file or update your browser.<br><small>' + err.message + '</small>');
+      }
+    }
+
+    function setProgress(pct, label) {
+      progressBar.style.width = pct + '%';
+      progressLabel.textContent = label;
+    }
+
+    function showError(msg) {
+      progressWrap.style.display = 'none';
+      uploadZone.style.display = 'block';
+      errorBox.style.display = 'block';
+      errorText.innerHTML = '⚠️ ' + msg;
+    }
+
+    // Download
+    btnDownload.addEventListener('click', () => {
+      if (!resultBlob) return;
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(resultBlob);
+      a.download = originalName + '_no_bg.png';
+      a.click();
+    });
+
+    // New photo
+    btnNew.addEventListener('click', () => {
+      resultWrap.style.display = 'none';
+      uploadZone.style.display = 'block';
+      fileInput.value = '';
+      resultBlob = null;
+      // Reset background
+      previewWrap.style.background = '';
+      document.querySelectorAll('.bg-swatch').forEach(s => s.classList.remove('active'));
+      document.querySelector('.bg-swatch.transparent').classList.add('active');
+    });
+
+    // Result background picker
+    document.querySelectorAll('.bg-swatch').forEach(swatch => {
+      swatch.addEventListener('click', () => {
+        document.querySelectorAll('.bg-swatch').forEach(s => s.classList.remove('active'));
+        swatch.classList.add('active');
+        const bg = swatch.dataset.bg;
+        if (bg === 'transparent') {
+          previewWrap.style.background = '';
+        } else {
+          previewWrap.style.background = bg;
+        }
+      });
+    });
+
+    // FAQ inside module
+    document.querySelectorAll('.faq-q').forEach(q => {
+      q.addEventListener('click', () => q.closest('.faq-item').classList.toggle('open'));
+    });
+  </script>
+  <script>
+    // FAQ
+    var faqItems = document.querySelectorAll('.faq-q');
+    console.log('FAQ items found:', faqItems.length);
+    faqItems.forEach(q => {
+      q.addEventListener('click', () => q.closest('.faq-item').classList.toggle('open'));
+    });
+  </script>
+</body>
+</html>

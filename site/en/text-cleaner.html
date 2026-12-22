@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Text Cleaner Online — Remove HTML, Extra Spaces, Invisible Characters | Solvly</title>
+  <meta name="description" content="Free text cleaner: remove HTML tags, extra spaces, empty lines, invisible characters and line breaks. Everything processed in your browser.">
+  <meta name="keywords" content="text cleaner online, remove html tags from text, remove extra spaces, remove line breaks, strip formatting from text, invisible characters">
+  <link rel="canonical" href="https://solvly.xyz/en/text-cleaner.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/text-cleaner.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/text-cleaner.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/text-cleaner.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/text-cleaner.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/text-cleaner.html">
+  <meta property="og:title" content="Text Cleaner Online — Solvly">
+  <meta property="og:description" content="Remove HTML, extra spaces, invisible characters and line breaks — get clean text.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/text-cleaner.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/text-cleaner.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Text Cleaner Online — Remove HTML, Extra Spaces, Invisible Characters">
+  <meta name="twitter:description" content="Free text cleaner: remove HTML tags, extra spaces, empty lines, invisible characters and line breaks. Everything processed in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/text-cleaner.html#app",
+      "name": "Text Cleaner",
+      "url": "https://solvly.xyz/en/text-cleaner.html",
+      "description": "Free text cleaner: remove HTML tags, extra spaces, empty lines, invisible characters and line breaks. Everything processed in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Text Cleaner",
+          "item": "https://solvly.xyz/en/text-cleaner.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/text-cleaner.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the text sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All processing happens in your browser, on your device. Feel free to clean work documents and correspondence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is text pasted from a PDF choppy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDFs don't have paragraphs in the usual sense — they have lines positioned by coordinates. When you copy them, each line becomes separate, and words hyphenated across a line break stay broken. The \"Text from PDF\" preset glues those words back together and merges lines into paragraphs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is \"remove HTML tags\" different from \"decode entities\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first removes the tags themselves, like <p> and <div>. The second turns encoded entities into normal characters: &nbsp; becomes a space, &amp; becomes an ampersand, &quot; becomes a quotation mark. Often you need both at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can cleaning be undone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The source text in the left field stays untouched — uncheck the boxes and the result recalculates. Nothing is lost: the rules are reapplied to the original every time something changes."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Text Cleaner</span>
+    </nav>
+    <h1 class="tool-title">Text Cleaner</h1>
+    <p class="tool-desc">Remove HTML tags, extra spaces, invisible characters and line breaks from your text. Pick the rules you need — the result updates instantly.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- PRESETS -->
+    <div class="tc-presets">
+      <span class="tc-presets-label">Quick presets:</span>
+      <button class="format-copy" data-preset="web">Text from a site</button>
+      <button class="format-copy" data-preset="pdf">Text from PDF</button>
+      <button class="format-copy" data-preset="soft">Light cleanup</button>
+      <button class="format-copy" data-preset="hard">Letters only</button>
+      <button class="format-copy" data-preset="none">Reset</button>
+    </div>
+
+    <!-- RULES -->
+    <div class="tc-rules">
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Markup and characters</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="html" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove HTML tags</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="entities">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Decode HTML entities (&amp;nbsp; → space)</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="invisible" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove invisible characters</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="emoji">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove emoji</span>
+        </label>
+      </div>
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Spaces and lines</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="spaces" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Collapse repeated spaces</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="trim" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Trim spaces at line edges</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="empty">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove empty lines</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="breaks">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Merge into one paragraph (remove line breaks)</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="hyphen">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Rejoin words split by a hyphen</span>
+        </label>
+      </div>
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Content</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="urls">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove links</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="numbers">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove digits</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="punct">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Remove punctuation</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="quotes">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Normalize quotes and dashes</span>
+        </label>
+      </div>
+
+    </div>
+
+    <!-- FIELDS -->
+    <div class="tc-panes">
+      <div class="tc-pane">
+        <div class="tc-pane-head">
+          <span class="textarea-label">Source text</span>
+          <button class="format-copy" id="btn-clear-in">Clear</button>
+        </div>
+        <textarea id="input" class="tc-textarea" spellcheck="false" placeholder="Paste text here…"></textarea>
+        <div class="tc-stat" id="stat-in">0 characters</div>
+      </div>
+
+      <div class="tc-pane">
+        <div class="tc-pane-head">
+          <span class="textarea-label">Result</span>
+          <div class="tc-pane-actions">
+            <button class="format-copy" id="btn-copy">Copy</button>
+            <button class="format-copy" id="btn-download">Download .txt</button>
+          </div>
+        </div>
+        <textarea id="output" class="tc-textarea tc-textarea--out" spellcheck="false" readonly placeholder="The cleaned text will appear here"></textarea>
+        <div class="tc-stat" id="stat-out">0 characters</div>
+      </div>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="tc-summary" id="summary" style="display:none;"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why clean text</h2>
+    <p>Text copied from a browser, a PDF, or a document is rarely clean. Along with the letters come HTML tags, non-breaking spaces, soft hyphens, double indents, and invisible characters you can't see in an editor but that break layout, search, and data imports. This tool strips out the clutter according to the rules you pick — right in your browser, with nothing sent to a server.</p>
+
+    <h3>What invisible characters are</h3>
+    <p>These are characters with no visible glyph: non-breaking spaces, zero-width spaces, soft hyphens, text-direction marks. The text looks normal, but a search for a word won't find a match, and importing it into a database produces odd values. This happens especially often when copying from web pages and from PDFs.</p>
+
+    <h3>Ready-made presets</h3>
+    <ul>
+      <li><strong>Text from a site</strong> — removes markup, invisible characters, and extra spaces. Good when you've copied an article straight from a browser.</li>
+      <li><strong>Text from PDF</strong> — additionally rejoins words hyphenated across a line break and merges lines into paragraphs. PDFs break text line by line, and without this the result comes out choppy.</li>
+      <li><strong>Light cleanup</strong> — spaces and line edges only, content is left alone.</li>
+      <li><strong>Letters only</strong> — maximum stripping: no digits, punctuation, or links. Needed for linguistic analysis and building word lists.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the text sent to a server?</div>
+        <div class="faq-a">No. All processing happens in your browser, on your device. Feel free to clean work documents and correspondence.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is text pasted from a PDF choppy?</div>
+        <div class="faq-a">PDFs don't have paragraphs in the usual sense — they have lines positioned by coordinates. When you copy them, each line becomes separate, and words hyphenated across a line break stay broken. The "Text from PDF" preset glues those words back together and merges lines into paragraphs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How is "remove HTML tags" different from "decode entities"?</div>
+        <div class="faq-a">The first removes the tags themselves, like &lt;p&gt; and &lt;div&gt;. The second turns encoded entities into normal characters: &amp;nbsp; becomes a space, &amp;amp; becomes an ampersand, &amp;quot; becomes a quotation mark. Often you need both at once.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can cleaning be undone?</div>
+        <div class="faq-a">The source text in the left field stays untouched — uncheck the boxes and the result recalculates. Nothing is lost: the rules are reapplied to the original every time something changes.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Typography Fixer</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Text Editor</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Spell Checker</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Character & Word Counter</span></a>
+      <a class="rel-card" href="/en/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Text Compare (Diff)</span></a>
+      <a class="rel-card" href="/en/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Text Translator</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/text-cleaner.js?v=20261208"></script>
+</body>
+</html>

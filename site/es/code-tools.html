@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Minificador de CSS y JS Online — Minify y Unminify | Solvly</title>
+  <meta name="description" content="Minificador y formateador de CSS y JavaScript online gratuito. Comprime y restaura código directamente en tu navegador. Sin registro.">
+  <meta name="keywords" content="minificar css online, minificar js online, css unminify, js beautify, minificador css, minificador javascript">
+  <link rel="canonical" href="https://solvly.xyz/es/code-tools.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/code-tools.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/code-tools.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/code-tools.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/code-tools.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/code-tools.html">
+  <meta property="og:title" content="Minificador de CSS y JS Online — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/code-tools.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/code-tools.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Minificador y formateador de CSS y JavaScript online gratuito. Comprime y restaura código directamente en tu navegador. Sin registro.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minificador de CSS y JS Online — Minify y Unminify">
+  <meta name="twitter:description" content="Minificador y formateador de CSS y JavaScript online gratuito. Comprime y restaura código directamente en tu navegador. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/code-tools.html#app",
+      "name": "Minificador de CSS y JS",
+      "url": "https://solvly.xyz/es/code-tools.html",
+      "description": "Minificador y formateador de CSS y JavaScript online gratuito. Comprime y restaura código directamente en tu navegador. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para Desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Minificador de CSS y JS",
+          "item": "https://solvly.xyz/es/code-tools.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/code-tools.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto se reduce el tamaño del archivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El CSS suele reducirse entre un 20–40%, el JavaScript entre un 30–60%. Los archivos con muchos comentarios y sangrías se comprimen más."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede restaurar el código original a partir del código minificado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El formateador restaura una estructura legible con sangrías y saltos de línea. Pero los comentarios y los nombres originales de las variables (si fueron cambiados por un ofuscador) no se pueden recuperar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envía el código a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todo el procesamiento ocurre directamente en el navegador mediante JavaScript. Tu código nunca sale de tu dispositivo."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Herramientas CSS y JS</span>
+    </nav>
+    <h1 class="tool-title">Minificador de CSS y JS</h1>
+    <p class="tool-desc">Minifica CSS y JavaScript para acelerar tu sitio, o formatea código minificado para leerlo. Todo en el navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- PESTAÑAS DE LENGUAJE -->
+    <div class="json-tabs">
+      <button class="json-tab active" data-lang="css">🎨 CSS</button>
+      <button class="json-tab" data-lang="js">⚡ JavaScript</button>
+    </div>
+
+    <!-- PESTAÑAS DE MODO -->
+    <div class="code-mode-tabs" id="code-mode-tabs">
+      <button class="code-mode-tab active" data-mode="minify">🗜 Minificador</button>
+      <button class="code-mode-tab" data-mode="beautify">✨ Formateador</button>
+    </div>
+
+    <div class="json-editor-wrap">
+
+      <!-- ENTRADA -->
+      <div class="textarea-wrap">
+        <label class="textarea-label" id="input-label">Código CSS</label>
+        <textarea id="code-input" class="json-textarea" placeholder="Pega el código CSS..." spellcheck="false" style="height:260px;"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="code-hint">0 caracteres</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Borrar</button>
+            <button class="btn-copy" id="btn-paste">📋 Pegar</button>
+            <button class="btn-action" id="btn-run">Ejecutar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SALIDA -->
+      <div id="code-output-wrap" style="display:none;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <div>
+            <label class="textarea-label" id="output-label">Resultado</label>
+            <span class="code-stats" id="code-stats"></span>
+          </div>
+          <button class="format-copy" id="btn-copy-out">Copiar</button>
+        </div>
+        <pre class="json-output" id="code-output" style="max-height:400px;"></pre>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Por qué minificar CSS y JavaScript</h2>
+    <p>La minificación elimina del código todos los comentarios, espacios y saltos de línea innecesarios para el navegador. Esto reduce el tamaño de los archivos entre un 30–70% y acelera la carga de la página.</p>
+
+    <h3>Minificación vs formateo</h3>
+    <ul>
+      <li><strong>Minificación</strong> — comprime el código para producción. El archivo es más pequeño y carga más rápido, pero no es legible para humanos.</li>
+      <li><strong>Formateo (unminify)</strong> — restaura la legibilidad del código minificado. Útil cuando necesitas entender código minificado ajeno.</li>
+    </ul>
+
+    <h3>Consejos</h3>
+    <ul>
+      <li>Minifica CSS y JS antes de desplegar a producción</li>
+      <li>Guarda el código original (sin minificar) en tu repositorio</li>
+      <li>Usa Webpack, Vite o gulp para la minificación automática</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuánto se reduce el tamaño del archivo?</div>
+        <div class="faq-a">El CSS suele reducirse entre un 20–40%, el JavaScript entre un 30–60%. Los archivos con muchos comentarios y sangrías se comprimen más.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede restaurar el código original a partir del código minificado?</div>
+        <div class="faq-a">El formateador restaura una estructura legible con sangrías y saltos de línea. Pero los comentarios y los nombres originales de las variables (si fueron cambiados por un ofuscador) no se pueden recuperar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía el código a un servidor?</div>
+        <div class="faq-a">No. Todo el procesamiento ocurre directamente en el navegador mediante JavaScript. Tu código nunca sale de tu dispositivo.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">Herramientas JSON</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">Conversor CSV ↔ JSON</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">Codificar / Decodificar URL</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Expresiones Cron</span></a>
+    </div>
+    <p class="related-note">La sección "Herramientas para Desarrolladores" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/code-tools.js?v=20261208"></script>
+</body>
+</html>

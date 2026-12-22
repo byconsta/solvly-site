@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text to Speech Online — Browser Speech Synthesis | Solvly</title>
+  <meta name="description" content="Read any text aloud for free: choose the voice, speed and pitch. Works right in your browser and nothing is uploaded.">
+  <meta name="keywords" content="text to speech, tts online, read text aloud, speech synthesis, text reader voice">
+  <link rel="canonical" href="https://solvly.xyz/en/tts.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/tts.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/tts.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/tts.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/tts.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/tts.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/tts.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Text to Speech Online — Browser Speech Synthesis">
+  <meta property="og:description" content="Read any text aloud for free: choose the voice, speed and pitch. Works right in your browser and nothing is uploaded.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/tts.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Text to Speech Online — Browser Speech Synthesis">
+  <meta name="twitter:description" content="Read any text aloud for free: choose the voice, speed and pitch. Works right in your browser and nothing is uploaded.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/tts.html#app",
+      "name": "Text to Speech",
+      "url": "https://solvly.xyz/en/tts.html",
+      "description": "Read any text aloud for free: choose the voice, speed and pitch. Works right in your browser and nothing is uploaded.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Text to Speech",
+          "item": "https://solvly.xyz/en/tts.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/tts.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my text sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, speech is synthesized on your device by the browser itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is there no voice for my language?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The set of voices depends on the system. Install the language in your OS settings and restart the browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save the audio to a file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the browser plays speech but does not provide an audio file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a length limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no hard limit, but very long texts are better read in parts."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Text to Speech</span>
+    </nav>
+    <h1 class="tool-title">Text to Speech</h1>
+    <p class="tool-desc">Paste text, choose a voice and speed, and press Play. Everything happens in your browser.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="tts-wrap">
+      <label class="tts-field"><span>Text to read</span><textarea id="tts-text" rows="7">Hello! This is a sample of text read aloud right in your browser.</textarea></label>
+      <div class="tts-grid">
+        <label class="tts-field tts-wide"><span>Voice</span><select id="tts-voice"><option value="">No voices found</option></select></label>
+        <label class="tts-field"><span>Speed: <b id="tts-rv">1.0×</b></span><input type="range" id="tts-rate" min="0.5" max="2" step="0.1" value="1"></label>
+        <label class="tts-field"><span>Pitch: <b id="tts-pv">1.0</b></span><input type="range" id="tts-pitch" min="0.5" max="2" step="0.1" value="1"></label>
+      </div>
+      <div class="tts-bar">
+        <button type="button" class="tts-btn" id="tts-play">Play</button>
+        <button type="button" class="tts-btn tts-ghost" id="tts-pause">Pause</button>
+        <button type="button" class="tts-btn tts-ghost" id="tts-stop">Stop</button>
+      </div>
+      <div class="tts-msg" id="tts-msg" role="status"></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How it works</h2>
+    <p>The tool uses your browser's built-in speech synthesizer (Web Speech API). The text is not sent to our server, and the available voices depend on your operating system and browser.</p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Choose a voice and language from those installed on your device.</li>
+      <li>Speed from 0.5× to 2× and pitch control.</li>
+      <li>Pause, resume and stop.</li>
+    </ul>
+
+    <h3>If the voice you need is missing</h3>
+    <p>Extra voices can be installed in system settings (language and speech). Chrome and Edge offer different sets on different platforms, and Safari uses macOS and iOS voices.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is my text sent to a server?</div>
+        <div class="faq-a">No, speech is synthesized on your device by the browser itself.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is there no voice for my language?</div>
+        <div class="faq-a">The set of voices depends on the system. Install the language in your OS settings and restart the browser.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I save the audio to a file?</div>
+        <div class="faq-a">No, the browser plays speech but does not provide an audio file.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a length limit?</div>
+        <div class="faq-a">There is no hard limit, but very long texts are better read in parts.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Character &amp; Word Counter</span></a>
+      <a class="rel-card" href="markdown.html"><span class="rel-icon">📝</span><span class="rel-name">Markdown Editor &amp; Live Preview</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="morse.html"><span class="rel-icon">📡</span><span class="rel-name">Morse Code Translator</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum Generator</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Timer &amp; Stopwatch</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/tts.js?v=20261208"></script>
+</body>
+</html>

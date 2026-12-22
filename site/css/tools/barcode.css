@@ -1,0 +1,176 @@
+/* ===== ГЕНЕРАТОР ШТРИХКОДОВ ===== */
+
+.bc-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.bc-tab {
+  padding: 9px 17px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+.bc-tab:hover { border-color: var(--accent); color: var(--accent); }
+.bc-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.bc-note {
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 22px;
+}
+
+.bc-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.bc-side { min-width: 0; }
+
+.bc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.bc-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.bc-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.bc-input:focus { border-color: var(--accent); }
+.bc-input::placeholder { color: var(--muted); letter-spacing: 0; }
+
+.bc-input-sm {
+  width: 120px;
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: 0;
+  padding: 9px 12px;
+}
+
+.bc-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13.5px;
+  color: var(--text);
+  cursor: pointer;
+}
+.bc-check input { flex-shrink: 0; }
+
+/* Приговор о контрольной цифре: от него зависит, пробьётся товар на кассе
+   или нет, поэтому он заметный, а не сноской мелким шрифтом. */
+.bc-verdict {
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 600;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+.bc-verdict:empty { display: none; }
+
+.bc-verdict.ok {
+  padding: 11px 13px;
+  color: #166534;
+  background: #F0FDF4;
+  border: 1.5px solid #BBF7D0;
+}
+.bc-verdict.err {
+  padding: 11px 13px;
+  color: #991B1B;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+}
+.bc-verdict.warn {
+  padding: 11px 13px;
+  color: #92400E;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+}
+
+/* Показ кода. Белая подложка обязательна: штрихкод читается только
+   тёмным по светлому, и предпросмотр не должен об этом врать. */
+.bc-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  padding: 20px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.bc-preview svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.bc-empty {
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.bc-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  align-items: center;
+}
+.bc-actions .btn-action,
+.bc-actions .btn-action-outline {
+  justify-content: center;
+  line-height: 1;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+.bc-actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 820px) {
+  .bc-cols { grid-template-columns: 1fr; gap: 20px; }
+}
+
+@media (max-width: 600px) {
+  .bc-input-sm { width: 100%; }
+  .bc-preview  { min-height: 140px; padding: 14px; }
+}

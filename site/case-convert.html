@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>camelCase, snake_case, kebab-case конвертер онлайн | Solvly</title>
+  <meta name="description" content="Преобразуйте имена переменных между camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Мгновенно, прямо в браузере.">
+  <meta name="keywords" content="camelcase конвертер, snake case онлайн, kebab case, pascalcase, преобразовать имя переменной">
+  <link rel="canonical" href="https://solvly.xyz/case-convert.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/case-convert.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/case-convert.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/case-convert.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/case-convert.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/case-convert.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/case-convert.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="camelCase, snake_case, kebab-case конвертер онлайн">
+  <meta property="og:description" content="Преобразуйте имена переменных между camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Мгновенно, прямо в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/case-convert.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="camelCase, snake_case, kebab-case конвертер онлайн">
+  <meta name="twitter:description" content="Преобразуйте имена переменных между camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Мгновенно, прямо в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/case-convert.html#app",
+      "name": "camelCase · snake_case · kebab-case",
+      "url": "https://solvly.xyz/case-convert.html",
+      "description": "Преобразуйте имена переменных между camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Мгновенно, прямо в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "camelCase · snake_case · kebab-case",
+          "item": "https://solvly.xyz/case-convert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/case-convert.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли обработать несколько строк сразу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Каждая строка обрабатывается независимо — вставьте список имён, и получите преобразованный список в том же порядке."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как распознаются границы слов?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Инструмент понимает разделители (пробел, дефис, подчёркивание, точка) и переходы регистра. Например, «getHTTPResponse» разбивается на get + HTTP + Response, а не на каждую заглавную букву отдельно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные отправляются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Всё преобразование выполняется в браузере. Текст не покидает ваше устройство."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Конвертер регистров</span>
+    </nav>
+    <h1 class="tool-title">camelCase · snake_case · kebab-case</h1>
+    <p class="tool-desc">Введите имя переменной в любом формате — получите все остальные варианты. Поддерживает списки: каждая строка обрабатывается отдельно.</p>
+  </section>
+
+  <section class="converter">
+    <div class="cc-wrap">
+
+      <!-- Ввод -->
+      <div class="cc-input-block">
+        <div class="cc-input-head">
+          <span class="cc-input-label">Исходный текст</span>
+          <div class="cc-input-actions">
+            <button class="btn-copy" id="btn-sample">Пример</button>
+            <button class="btn-copy" id="btn-paste">📋</button>
+            <button class="btn-copy" id="btn-clear">✕</button>
+          </div>
+        </div>
+        <textarea id="cc-input" class="cc-textarea" spellcheck="false" placeholder="userName&#10;user_first_name&#10;API-response-data"></textarea>
+        <div class="cc-input-foot"><span id="cc-stats">0 строк</span></div>
+      </div>
+
+      <!-- Результаты -->
+      <div class="cc-results" id="cc-results"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Соглашения именования в программировании</h2>
+    <p>Разные языки и команды используют разные стили именования переменных, функций и файлов. При переносе кода между проектами или языками часто требуется преобразовать имена из одного формата в другой.</p>
+
+    <h3>Основные форматы</h3>
+    <ul>
+      <li><strong>camelCase</strong> — первое слово со строчной, остальные с заглавной. JavaScript, Java</li>
+      <li><strong>PascalCase</strong> — все слова с заглавной. Имена классов, C#, TypeScript-типы</li>
+      <li><strong>snake_case</strong> — слова через подчёркивание, строчными. Python, Ruby, SQL</li>
+      <li><strong>SCREAMING_SNAKE_CASE</strong> — заглавными через подчёркивание. Константы</li>
+      <li><strong>kebab-case</strong> — слова через дефис. CSS-классы, URL, имена файлов</li>
+      <li><strong>dot.case</strong> — через точку. Конфигурационные ключи</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли обработать несколько строк сразу?</div>
+        <div class="faq-a">Да. Каждая строка обрабатывается независимо — вставьте список имён, и получите преобразованный список в том же порядке.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как распознаются границы слов?</div>
+        <div class="faq-a">Инструмент понимает разделители (пробел, дефис, подчёркивание, точка) и переходы регистра. Например, «getHTTPResponse» разбивается на get + HTTP + Response, а не на каждую заглавную букву отдельно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные отправляются на сервер?</div>
+        <div class="faq-a">Нет. Всё преобразование выполняется в браузере. Текст не покидает ваше устройство.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron-выражения</span></a>
+      <a class="rel-card" href="hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Архиватор ZIP и 7z</span></a>
+      <a class="rel-card" href="ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF в WOFF (шрифты)</span></a>
+      <a class="rel-card" href="scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS в CSS</span></a>
+      <a class="rel-card" href="timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Конвертор Unix Timestamp</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/case-convert.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Сканер QR-кода из картинки — узнать, куда ведёт ссылка | Solvly</title>
+  <meta name="description" content="Загрузите картинку или скриншот с QR-кодом и посмотрите, что внутри, до перехода. Инструмент проверяет ссылку на подмену домена, сокращатели и другие приёмы QR-фишинга. Бесплатно, в браузере.">
+  <meta name="keywords" content="сканер qr кода онлайн, распознать qr код с картинки, что зашифровано в qr коде, проверить qr код на мошенничество, прочитать qr код из фото, qr сканер без приложения">
+  <link rel="canonical" href="https://solvly.xyz/qr-scan.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/qr-scan.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/qr-scan.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/qr-scan.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/qr-scan.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/qr-scan.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/qr-scan.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Сканер QR-кода из картинки — узнать, куда ведёт ссылка">
+  <meta property="og:description" content="Загрузите картинку или скриншот с QR-кодом и посмотрите, что внутри, до перехода. Инструмент проверяет ссылку на подмену домена, сокращатели и другие приёмы QR-фишинга. Бесплатно, в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/qr-scan.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Сканер QR-кода из картинки — узнать, куда ведёт ссылка">
+  <meta name="twitter:description" content="Загрузите картинку или скриншот с QR-кодом и посмотрите, что внутри, до перехода. Инструмент проверяет ссылку на подмену домена, сокращатели и другие приёмы QR-фишинга. Бесплатно, в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/qr-scan.html#app",
+      "name": "Сканер QR-кода",
+      "url": "https://solvly.xyz/qr-scan.html",
+      "description": "Загрузите картинку или скриншот с QR-кодом и посмотрите, что внутри, до перехода. Инструмент проверяет ссылку на подмену домена, сокращатели и другие приёмы QR-фишинга. Бесплатно, в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Генераторы",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Сканер QR-кода",
+          "item": "https://solvly.xyz/qr-scan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/qr-scan.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Картинка загружается на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Распознавание идёт прямо в браузере, изображение никуда не передаётся. Это важно, потому что через сканер часто проходят квитанции и платёжные документы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Значит ли «признаков подмены не найдено», что сайт безопасен?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, и инструмент прямо об этом пишет. Проверяется только сам адрес: подделка может жить и на технически безупречном домене, купленном час назад. Главная защита — убедиться, что домен именно тот, который вы ожидали, и не вводить данные карты на странице, открытой по коду с наклейки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Код не распознаётся, что делать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Чаще всего мешают обрезанные края, блики, сильный наклон или слишком мелкий код на большом скриншоте. Попробуйте кадр покрупнее и ровнее. Инструмент сам делает несколько попыток в разном масштабе и с инверсией цветов, но физически повреждённый или закрытый наполовину код не восстановит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Читает ли он штрихкоды с товаров?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, только QR-коды — квадратные, с тремя крупными квадратами по углам. Линейные штрихкоды на упаковках устроены иначе и здесь не распознаются."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли сканировать камерой?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, кнопка включения камеры есть, и на телефоне это удобнее всего. Браузер спросит разрешение, изображение с камеры обрабатывается на устройстве и никуда не отправляется, а как только код распознан, камера выключается сама."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "А создать свой QR-код можно?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для этого на сайте есть отдельный генератор QR-кодов — он делает коды для ссылок, текста, Wi-Fi и визиток."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Сканер QR-кода</span>
+    </nav>
+    <h1 class="tool-title">Сканер QR-кода</h1>
+    <p class="tool-desc">Загрузите картинку, скриншот или фотографию с QR-кодом — и увидите, что внутри, ещё до перехода. Если это ссылка, инструмент разберёт адрес и предупредит о признаках подмены: имя банка в чужом домене, буквы другого алфавита, сокращатели. Переход происходит только по вашему клику. Картинка обрабатывается в браузере и никуда не отправляется.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">🔍</div>
+      <div class="img-dropzone-title">Перетащите картинку с QR-кодом</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP или скриншот · можно просто вставить из буфера обмена (Ctrl+V)</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать картинку</button>
+    </div>
+
+    <div class="qr-cam" id="cam-wrap">
+      <video id="cam-video" playsinline muted></video>
+      <div class="qr-cam-hint">Наведите камеру на код</div>
+      <button class="btn-action-outline qr-cam-stop" id="btn-cam-stop" type="button">■ Остановить</button>
+    </div>
+
+    <div class="qr-camrow">
+      <button class="btn-action-outline" id="btn-camera" type="button">📷 Сканировать камерой</button>
+    </div>
+
+    <div class="qr-stage" id="qr-stage">
+      <div class="qr-grid">
+        <div class="qr-preview" id="qr-preview"></div>
+        <div class="qr-result" id="qr-result"></div>
+      </div>
+      <button class="btn-action-outline qr-new" id="btn-new" type="button">Другая картинка</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем проверять QR-код перед переходом</h2>
+    <p>QR-код нечитаем глазом — в этом его удобство и его слабое место. Мошенники пользуются именно этим: наклейку с кодом переклеивают на парковочном автомате, на квитанции, на объявлении в подъезде или в меню кафе. Человек наводит камеру, телефон открывает страницу, внешне неотличимую от банка или Госуслуг, и данные карты уходят посторонним. У приёма даже есть название — квишинг.</p>
+    <p>Этот сканер устроен наоборот: он ничего не открывает сам. Сначала показывает содержимое кода, а для ссылок отдельно выделяет домен — тот самый кусок адреса, который решает всё, — и разбирает его на признаки подделки. Кнопка перехода появляется рядом, но нажимаете её вы, уже зная, куда идёте.</p>
+
+    <h3>Что инструмент проверяет в ссылке</h3>
+    <p>Имя известного сервиса не на своём месте: в адресе вида sberbank.ru.pay-verify.top настоящий домен — pay-verify.top, а знакомое слово стоит в поддоменах и служит приманкой. Домены, записанные буквами других алфавитов: русская «а» и латинская «a» на экране неразличимы, поэтому в предупреждении показывается, как домен выглядит на самом деле. Также отмечаются сокращённые ссылки, за которыми настоящий адрес не виден, соединение без шифрования, спрятанные в адресе логин с паролем и IP-адрес вместо домена.</p>
+
+    <h3>Что ещё бывает в QR-кодах</h3>
+    <p>Кроме ссылок, коды содержат данные для подключения к Wi-Fi — тогда видно имя сети, пароль и тип шифрования; визитки с именем, телефоном и почтой; адреса электронной почты и телефоны; географические координаты; события календаря; адреса криптокошельков. Всё это распознаётся и показывается в разобранном виде, а не строкой служебного текста.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Картинка загружается на сервер?</div>
+        <div class="faq-a">Нет. Распознавание идёт прямо в браузере, изображение никуда не передаётся. Это важно, потому что через сканер часто проходят квитанции и платёжные документы.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Значит ли «признаков подмены не найдено», что сайт безопасен?</div>
+        <div class="faq-a">Нет, и инструмент прямо об этом пишет. Проверяется только сам адрес: подделка может жить и на технически безупречном домене, купленном час назад. Главная защита — убедиться, что домен именно тот, который вы ожидали, и не вводить данные карты на странице, открытой по коду с наклейки.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Код не распознаётся, что делать?</div>
+        <div class="faq-a">Чаще всего мешают обрезанные края, блики, сильный наклон или слишком мелкий код на большом скриншоте. Попробуйте кадр покрупнее и ровнее. Инструмент сам делает несколько попыток в разном масштабе и с инверсией цветов, но физически повреждённый или закрытый наполовину код не восстановит.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Читает ли он штрихкоды с товаров?</div>
+        <div class="faq-a">Нет, только QR-коды — квадратные, с тремя крупными квадратами по углам. Линейные штрихкоды на упаковках устроены иначе и здесь не распознаются.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли сканировать камерой?</div>
+        <div class="faq-a">Да, кнопка включения камеры есть, и на телефоне это удобнее всего. Браузер спросит разрешение, изображение с камеры обрабатывается на устройстве и никуда не отправляется, а как только код распознан, камера выключается сама.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">А создать свой QR-код можно?</div>
+        <div class="faq-a">Для этого на сайте есть отдельный генератор QR-кодов — он делает коды для ссылок, текста, Wi-Fi и визиток.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Генератор паролей</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка пароля</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Бросить кубик</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum (рыба)</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">Генератор UUID/GUID</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">Генератор QR-кодов</span></a>
+    </div>
+    <p class="related-note">Раздел «Генераторы» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/qr-scan.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Enviar un archivo directamente entre navegadores — sin nube | Solvly</title>
+  <meta name="description" content="Envía un archivo directamente a otra persona: de navegador a navegador, sin pasar por la nube. El archivo no se sube a ningún servidor ni se almacena. Sin registro ni límites de tamaño.">
+  <meta name="keywords" content="enviar archivo directamente, transferir archivo sin subirlo al servidor, transferencia de archivos p2p, compartir archivos online, transferencia de archivos webrtc">
+  <link rel="canonical" href="https://solvly.xyz/es/share.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/share.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/share.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/share.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/share.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/share.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <!-- SEO-OG:start -->
+  <meta property="og:title" content="Enviar un archivo directamente entre navegadores — sin nube | Solvly">
+  <meta property="og:description" content="Envía un archivo directamente a otra persona: de navegador a navegador, sin pasar por la nube. El archivo no se sube a ningún servidor ni se almacena. Sin registro ni límites de tamaño.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/share.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Enviar un archivo directamente entre navegadores — sin nube | Solvly">
+  <meta name="twitter:description" content="Envía un archivo directamente a otra persona: de navegador a navegador, sin pasar por la nube. El archivo no se sube a ningún servidor ni se almacena. Sin registro ni límites de tamaño.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+  <!-- SEO-OG:end -->
+  <!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/share.html#app",
+      "name": "Enviar un archivo directamente",
+      "url": "https://solvly.xyz/es/share.html",
+      "description": "Envía un archivo directamente a otra persona: de navegador a navegador, sin pasar por la nube. El archivo no se sube a ningún servidor ni se almacena. Sin registro ni límites de tamaño.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Transferencia de archivos",
+          "item": "https://solvly.xyz/es/share.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/share.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Hay un límite de tamaño de archivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En teoría no — el archivo no se sube a ningún servidor, así que nuestros límites no aplican. En la práctica, la velocidad de conexión y la paciencia marcan el límite: un archivo de varios gigabytes se transferirá, pero no rápido, y ambas pestañas deben permanecer abiertas todo ese tiempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si se corta internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La transferencia se pausa y verás un mensaje intentando restablecer la conexión. Cuando vuelva internet, la conexión se restablecerá y la transferencia continuará desde donde se quedó — el receptor confirma cada fragmento recibido, así que solo se reenvía lo que falta. Lo importante es no cerrar las pestañas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El archivo se guarda en algún lugar de vuestro lado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Por nuestro servidor solo pasan los datos de servicio necesarios para establecer la conexión — unos pocos kilobytes que se eliminan a los diez minutos. El archivo en sí viaja directamente entre los navegadores y físicamente nunca llega hasta nosotros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede enviar un archivo a un móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, en ambas direcciones. Lo más cómodo es mostrar el código QR: apunta la cámara del móvil y abrirá la página con el código ya puesto. Ten en cuenta que algunos operadores móviles bloquean las conexiones directas — si no conecta, prueba con Wi-Fi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura el código?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Diez minutos desde que se crea. Es tiempo suficiente para pasárselo a la otra persona e iniciar la transferencia — la transferencia en sí puede durar más, el límite solo afecta a la conexión. Si el código caducó, vuelve a elegir el archivo para obtener uno nuevo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede enviar a varias personas a la vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, la conexión siempre es entre dos navegadores: un código, un destinatario. Para enviarlo a otra persona, crea una nueva transferencia. Si necesitas repartir un archivo entre muchas personas, una nube habitual funcionará mejor."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- SEO-LD:end -->
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/share.css?v=20261208">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Transferencia de archivos</span>
+    </nav>
+    <h1 class="tool-title">Enviar un archivo directamente</h1>
+    <p class="tool-desc">Envía un archivo a otra persona de navegador a navegador, sin pasar por la nube. El archivo no se sube a ningún servidor ni se guarda en ninguna parte — va directo al ordenador del destinatario. Sin límites de tamaño ni necesidad de registrarse.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sh-warn">
+      <span class="sh-warn-i">⚠️</span>
+      <div>
+        <b>Ambas pestañas deben permanecer abiertas hasta que termine la transferencia.</b>
+        El archivo no se guarda en ningún sitio — viaja directamente, así que solo existe mientras
+        ambas páginas están abiertas. Si se corta la conexión, la transferencia se reanudará sola
+        desde donde se quedó. Pero si cierras la pestaña, tendrás que enviarlo de nuevo desde cero.
+      </div>
+    </div>
+
+    <div id="sh-start">
+      <div class="sh-modes">
+        <button class="sh-mode is-on" id="sh-mode-send" type="button">📤 Enviar archivo</button>
+        <button class="sh-mode" id="sh-mode-recv" type="button">📥 Recibir archivo</button>
+      </div>
+
+      <!-- ENVIAR -->
+      <div class="sh-pane show" id="sh-send">
+        <div class="img-dropzone" id="dropzone">
+          <input type="file" id="file-input">
+          <div class="img-dropzone-icon">📤</div>
+          <div class="img-dropzone-title">Arrastra un archivo aquí</div>
+          <div class="img-dropzone-sub">Cualquier archivo, de cualquier tamaño — no se sube a ninguna parte</div>
+          <button class="btn-action" style="pointer-events:none;">Elegir archivo</button>
+        </div>
+
+        <div class="sh-filebox" id="sh-filebox">
+          <div class="sh-file">
+            <span class="sh-file-i">📄</span>
+            <div class="sh-file-t">
+              <b id="sh-filename"></b>
+              <span id="sh-filemeta"></span>
+            </div>
+            <button class="sh-newbtn" id="sh-newfile" type="button">Otro archivo</button>
+          </div>
+
+          <div class="sh-codebox" id="sh-codebox">
+            <div class="sh-code-left">
+              <div class="sh-code-label">Código para el destinatario</div>
+              <div class="sh-code" id="sh-code">— — —</div>
+              <button class="sh-btn" id="sh-copycode" type="button">Copiar código</button>
+
+              <div class="sh-code-label sh-mt">O envía el enlace</div>
+              <input type="text" id="sh-link" class="sh-link" readonly>
+              <button class="sh-btn" id="sh-copylink" type="button">Copiar enlace</button>
+            </div>
+            <div class="sh-code-right">
+              <div class="sh-qr" id="sh-qr"></div>
+              <div class="sh-qr-l">Apunta la cámara del móvil</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECIBIR -->
+      <div class="sh-pane" id="sh-recv">
+        <div class="sh-join">
+          <div class="sh-join-t">Introduce el código que te dio el remitente</div>
+          <div class="sh-join-row">
+            <input type="text" id="sh-input-code" class="sh-input" inputmode="numeric"
+                   maxlength="7" placeholder="000000" autocomplete="off">
+            <button class="btn-action" id="sh-join" type="button">Conectar</button>
+          </div>
+        </div>
+      </div>
+
+      <a class="sh-back" id="sh-back" href="share.html">¿Lo necesitas al revés — enviar un archivo?</a>
+
+      <div class="sh-msg" id="sh-status"></div>
+
+      <div class="sh-progress" id="sh-progress">
+        <div class="sh-bar-wrap"><div class="sh-bar" id="sh-bar"></div></div>
+        <div class="sh-progtext" id="sh-progtext"></div>
+      </div>
+
+      <label class="sh-again" id="sh-again">
+        <input type="file" id="sh-again-input">
+        <span>📤 Enviar otro archivo — la conexión ya está establecida</span>
+      </label>
+
+      <div class="sh-reshead" id="sh-reshead"></div>
+      <div class="sh-result" id="sh-result"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo funciona</h2>
+    <p>El remitente elige un archivo y recibe un código de seis dígitos. El destinatario abre la misma página, cambia a «Recibir archivo» e introduce el código — o simplemente sigue el enlace, que se puede enviar por un mensajero o mostrar como código QR. A partir de ahí los navegadores se conectan directamente y el archivo viaja de un ordenador a otro.</p>
+    <p>Por nuestro servidor solo pasa la presentación inicial: los navegadores intercambian unos pocos kilobytes de datos de servicio para encontrarse. El archivo en sí nunca aparece ahí, ni siquiera un instante — no se sube, no se guarda y nadie más puede leerlo. Por eso no hay límite de tamaño: no almacenamos nada.</p>
+
+    <h3>Por qué no se pueden cerrar las pestañas</h3>
+    <p>Los servicios de intercambio de archivos habituales primero reciben el archivo y luego lo entregan al destinatario — por eso el remitente puede desconectarse. Aquí funciona distinto: el archivo no se guarda en ningún sitio, se lee directamente del disco del remitente y va enseguida al destinatario. Mientras ambas páginas estén abiertas, la conexión sigue viva. Si internet se corta y vuelve, la transferencia continúa desde donde se detuvo. Pero una pestaña cerrada significa que ya no hay de dónde sacar los datos — habrá que empezar de nuevo.</p>
+
+    <h3>Cuándo no se establece la conexión directa</h3>
+    <p>Aproximadamente una vez de cada cinco, los navegadores no logran conectarse directamente — normalmente lo impiden redes corporativas con reglas estrictas y algunos operadores móviles. La herramienta lo avisará con claridad en vez de dejarte esperando indefinidamente. Suele ayudar cambiar de red: por ejemplo, que ambos se conecten desde Wi-Fi doméstico o, al contrario, desde datos móviles.</p>
+
+    <h3>Qué tan seguro es esto</h3>
+    <p>La conexión entre navegadores está cifrada — eso viene integrado en la propia tecnología y no se puede desactivar. El archivo no pasa por servidores intermedios, así que no hay dónde interceptarlo ni guardarlo. El código dura diez minutos y es de un solo uso: tras la transferencia, la sala se cierra. Ten en cuenta que lo que está protegido es la transferencia en sí, no lo que ocurra después — mantener el archivo a salvo en tu propio ordenador es responsabilidad del destinatario.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se pueden enviar varios archivos seguidos?</div>
+        <div class="faq-a">Sí. Tras el primer archivo, la conexión sigue abierta — al remitente le aparecerá un botón «Enviar otro archivo» y no hará falta un código nuevo. El destinatario no tiene que hacer nada, los archivos irán llegando uno tras otro y se acumularán en una lista. Lo único importante es mantener ambas pestañas abiertas.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Hay un límite de tamaño de archivo?</div>
+        <div class="faq-a">En teoría no — el archivo no se sube a ningún servidor, así que nuestros límites no aplican. En la práctica, la velocidad de conexión y la paciencia marcan el límite: un archivo de varios gigabytes se transferirá, pero no rápido, y ambas pestañas deben permanecer abiertas todo ese tiempo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué pasa si se corta internet?</div>
+        <div class="faq-a">La transferencia se pausa y verás un mensaje intentando restablecer la conexión. Cuando vuelva internet, la conexión se restablecerá y la transferencia continuará desde donde se quedó — el receptor confirma cada fragmento recibido, así que solo se reenvía lo que falta. Lo importante es no cerrar las pestañas.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El archivo se guarda en algún lugar de vuestro lado?</div>
+        <div class="faq-a">No. Por nuestro servidor solo pasan los datos de servicio necesarios para establecer la conexión — unos pocos kilobytes que se eliminan a los diez minutos. El archivo en sí viaja directamente entre los navegadores y físicamente nunca llega hasta nosotros.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede enviar un archivo a un móvil?</div>
+        <div class="faq-a">Sí, en ambas direcciones. Lo más cómodo es mostrar el código QR: apunta la cámara del móvil y abrirá la página con el código ya puesto. Ten en cuenta que algunos operadores móviles bloquean las conexiones directas — si no conecta, prueba con Wi-Fi.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuánto dura el código?</div>
+        <div class="faq-a">Diez minutos desde que se crea. Es tiempo suficiente para pasárselo a la otra persona e iniciar la transferencia — la transferencia en sí puede durar más, el límite solo afecta a la conexión. Si el código caducó, vuelve a elegir el archivo para obtener uno nuevo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede enviar a varias personas a la vez?</div>
+        <div class="faq-a">No, la conexión siempre es entre dos navegadores: un código, un destinatario. Para enviarlo a otra persona, crea una nueva transferencia. Si necesitas repartir un archivo entre muchas personas, una nube habitual funcionará mejor.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/share.js?v=20261208"></script>
+</body>
+</html>

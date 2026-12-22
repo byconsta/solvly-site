@@ -1,0 +1,141 @@
+/* ===== УРАВНИВАНИЕ РЕАКЦИЙ ===== */
+/* Общее из tool-base.css: .btn-action, .toast */
+
+.bl-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.bl-input {
+  flex: 1;
+  min-width: 260px;
+  padding: 13px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.bl-input:focus { border-color: var(--accent); }
+.bl-form .btn-action { padding: 13px 26px; }
+
+/* --- ошибка --- */
+.bl-error {
+  display: none;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #B91C1C;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: 10px;
+}
+.bl-error.show { display: block; }
+
+/* --- примеры --- */
+.bl-examples {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.bl-ex-label { font-size: 12.5px; color: var(--muted); }
+.bl-ex {
+  padding: 6px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.bl-ex:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+
+/* --- результат --- */
+.bl-result { display: none; }
+.bl-result.show { display: block; }
+
+.bl-eq {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 22px 24px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  font-size: 23px;
+  line-height: 1.45;
+  color: var(--text);
+}
+.bl-term { display: inline-flex; align-items: baseline; }
+/* коэффициент крупнее и цветной — именно он и есть ответ */
+.bl-k {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--accent);
+  margin-right: 3px;
+}
+.bl-f { font-weight: 600; }
+.bl-f sub { font-size: 0.62em; }
+.bl-plus { margin: 0 9px; color: var(--muted); }
+.bl-arrow { margin: 0 14px; color: var(--accent); font-weight: 700; }
+
+.bl-check-title {
+  margin: 20px 0 9px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.bl-check { display: flex; gap: 8px; flex-wrap: wrap; }
+.bl-chk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  background: #F0FDF4;
+  border: 1.5px solid #BBF7D0;
+  border-radius: 9px;
+  font-size: 13px;
+}
+.bl-chk b { font-weight: 800; color: var(--text); }
+.bl-chk span { color: #15803D; font-weight: 600; }
+.bl-chk.is-bad { background: #FEF2F2; border-color: #FECACA; }
+.bl-chk.is-bad span { color: #B91C1C; }
+
+.bl-copy {
+  width: 100%;
+  margin-top: 18px;
+  padding: 11px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.bl-copy:hover { color: var(--accent); border-color: var(--accent); }
+
+/* --- мобильные --- */
+@media (max-width: 600px) {
+  .bl-form .btn-action { width: 100%; }
+  .bl-eq { font-size: 18px; padding: 16px; }
+  .bl-k { font-size: 20px; }
+  .bl-plus { margin: 0 5px; }
+  .bl-arrow { margin: 0 8px; }
+  .bl-chk { font-size: 12.5px; padding: 7px 10px; }
+}

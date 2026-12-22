@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de IP y Dominio en Listas Negras Online | Solvly</title>
+  <meta name="description" content="Comprueba gratis si una IP o un dominio están en listas negras DNSBL/URIBL (Spamhaus, SORBS, Barracuda y otras). Verificación online directa desde el navegador, sin registro.">
+  <meta name="keywords" content="verificar lista negra, dnsbl check, comprobar ip en spamhaus, verificar dominio en lista negra, blacklist check online">
+  <link rel="canonical" href="https://solvly.xyz/es/blacklist-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/blacklist-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/blacklist-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/blacklist-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/blacklist-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Verificación de IP y Dominio en Listas Negras Online">
+  <meta property="og:description" content="Comprueba gratis si una IP o un dominio están en listas negras DNSBL/URIBL (Spamhaus, SORBS, Barracuda y otras). Verificación online directa desde el navegador, sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/blacklist-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificación de IP y Dominio en Listas Negras Online">
+  <meta name="twitter:description" content="Comprueba gratis si una IP o un dominio están en listas negras DNSBL/URIBL (Spamhaus, SORBS, Barracuda y otras). Verificación online directa desde el navegador, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/blacklist-check.html#app",
+      "name": "Verificación en Listas Negras",
+      "url": "https://solvly.xyz/es/blacklist-check.html",
+      "description": "Comprueba gratis si una IP o un dominio están en listas negras DNSBL/URIBL (Spamhaus, SORBS, Barracuda y otras). Verificación online directa desde el navegador, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificación en Listas Negras",
+          "item": "https://solvly.xyz/es/blacklist-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/blacklist-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué algunas listas responden 'Rechazado'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Algunas listas negras (DNSBL) limitan las consultas públicas o solo aceptan consultas desde servidores de correo autorizados. Una respuesta 'Rechazado' no significa que la dirección esté limpia ni que esté en la lista — simplemente esa lista no respondió a la consulta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mi IP está en una lista — ¿qué hago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abre el enlace 'Comprobar y eliminar' de la lista correspondiente y sigue el procedimiento de esa lista para solicitar la eliminación (delisting). Antes de eso, conviene averiguar la causa: revisa si el servidor envía spam, si está mal configurado o si comparte IP con otros usuarios (hosting compartido)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La verificación dice 'no encontrado' — ¿significa que todo está bien?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Significa que no apareció en las listas consultadas en este momento. No es una garantía absoluta: existen muchas más listas negras de las que se comprueban aquí, y el estado puede cambiar en cualquier momento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué apareció mi dirección en una lista si nunca envié spam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En hosting compartido, varias personas usan la misma IP — si otro usuario envía spam, toda la IP puede quedar listada. También puede deberse a un servidor mal configurado, un formulario vulnerable a envíos automatizados, o un dispositivo infectado en la red."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían los datos a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La IP o el dominio introducidos se consultan directamente mediante DNS sobre HTTPS (DoH) para comprobar cada lista negra. No se guarda ningún historial en nuestros servidores."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Verificación en Listas Negras</span>
+    </nav>
+    <h1 class="tool-title">Verificación de IP y Dominio en Listas Negras</h1>
+    <p class="tool-desc">Introduce una IP o un dominio y comprueba si están en listas negras DNSBL/URIBL conocidas (Spamhaus, SORBS, Barracuda y otras). La verificación se hace directamente desde el navegador mediante DNS seguro.</p>
+  </section>
+
+  <section class="converter">
+    <div class="bl-wrap">
+
+      <div class="bl-input-row">
+        <input type="text" id="bl-target" class="bl-input" placeholder="8.8.8.8 o example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Comprobar</button>
+      </div>
+      <p class="bl-hint">Si introduces un dominio, primero se resolverán sus direcciones IP y se comprobará cada una.</p>
+
+      <div id="bl-loading" class="bl-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Comprobando...</span>
+      </div>
+
+      <div id="bl-error" class="bl-error" style="display:none;"></div>
+
+      <div id="bl-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué son las listas negras DNSBL</h2>
+    <p>Una lista negra DNS (DNSBL) o basada en URI (URIBL) es un servicio público que registra direcciones IP o dominios asociados con el envío de spam, malware u otra actividad abusiva. Los servidores de correo consultan estas listas antes de aceptar un mensaje: si la IP del remitente está listada, el correo puede rechazarse o marcarse como spam.</p>
+
+    <h3>Cómo interpretar los resultados</h3>
+    <ul>
+      <li><strong>No encontrado</strong> — la dirección no aparece en esa lista en este momento</li>
+      <li><strong>En la lista</strong> — la dirección está registrada como fuente de spam o abuso</li>
+      <li><strong>Rechazado</strong> — la lista no respondió a la consulta pública (límite de consultas o política propia)</li>
+      <li><strong>Sin respuesta</strong> — no se pudo contactar con esa lista en este momento</li>
+    </ul>
+
+    <h3>Límites honestos de esta herramienta</h3>
+    <p>Existen cientos de listas negras en uso; esta herramienta comprueba solo un conjunto de las más conocidas y consultables públicamente. Un resultado "limpio" aquí no garantiza que la dirección no esté en alguna otra lista, y algunas listas relevantes para servidores de correo pueden no incluirse en absoluto.</p>
+
+    <h3>Qué hacer si tu dirección está listada</h3>
+    <p>Primero averigua la causa: revisa los registros del servidor en busca de envíos sospechosos, comprueba si el hosting es compartido con otros usuarios, y verifica la configuración de <a href="mail-check.html">SPF, DKIM y DMARC</a>. Después, sigue el procedimiento de eliminación (delisting) de cada lista concreta — normalmente un formulario en su propio sitio web.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué algunas listas responden "Rechazado"?</div>
+        <div class="faq-a">Algunas listas negras (DNSBL) limitan las consultas públicas o solo aceptan consultas desde servidores de correo autorizados. Una respuesta "Rechazado" no significa que la dirección esté limpia ni que esté en la lista — simplemente esa lista no respondió a la consulta.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Mi IP está en una lista — ¿qué hago?</div>
+        <div class="faq-a">Abre el enlace "Comprobar y eliminar" de la lista correspondiente y sigue el procedimiento de esa lista para solicitar la eliminación (delisting). Antes de eso, conviene averiguar la causa: revisa si el servidor envía spam, si está mal configurado o si comparte IP con otros usuarios (hosting compartido).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">La verificación dice "no encontrado" — ¿significa que todo está bien?</div>
+        <div class="faq-a">Significa que no apareció en las listas consultadas en este momento. No es una garantía absoluta: existen muchas más listas negras de las que se comprueban aquí, y el estado puede cambiar en cualquier momento.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué apareció mi dirección en una lista si nunca envié spam?</div>
+        <div class="faq-a">En hosting compartido, varias personas usan la misma IP — si otro usuario envía spam, toda la IP puede quedar listada. También puede deberse a un servidor mal configurado, un formulario vulnerable a envíos automatizados, o un dispositivo infectado en la red.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían los datos a algún sitio?</div>
+        <div class="faq-a">La IP o el dominio introducidos se consultan directamente mediante DNS sobre HTTPS (DoH) para comprobar cada lista negra. No se guarda ningún historial en nuestros servidores.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="mail-check.html"><span class="rel-icon">📧</span><span class="rel-name">Verificación SPF, DKIM, DMARC</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🌐</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">📍</span><span class="rel-name">Información de IP</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">🗂️</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Verificación de Certificado SSL</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Verificación de Código y Enlaces</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/blacklist-check.js?v=20261208"></script>
+</body>
+</html>

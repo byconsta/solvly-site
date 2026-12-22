@@ -1,0 +1,129 @@
+/* ===== CASE CONVERTER ===== */
+.cc-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Ввод */
+.cc-input-block {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.cc-input-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-bottom: 1.5px solid var(--border);
+}
+
+.cc-input-label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cc-input-actions { display: flex; gap: 6px; }
+
+.cc-textarea {
+  width: 100%;
+  min-height: 130px;
+  padding: 14px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.7;
+  border: none;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  resize: vertical;
+}
+
+.cc-input-foot {
+  padding: 8px 14px;
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+/* Результаты */
+.cc-results {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cc-result {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.cc-result:hover { border-color: var(--accent); }
+
+.cc-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+}
+
+.cc-result-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.cc-result-name {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.cc-result-hint {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.cc-result-value {
+  margin: 0;
+  padding: 12px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text);
+  background: #fff;
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.cc-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+@media (max-width: 600px) {
+  .cc-result-head { flex-wrap: wrap; }
+}

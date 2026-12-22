@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Extractor de Datos de Sitios Web Online — Exportar a CSV | Solvly</title>
+  <meta name="description" content="Recoge enlaces, imágenes, correos, teléfonos, tablas o cualquier elemento por selector CSS de una página. Exporta a CSV y JSON. Gratis, sin registro ni instalar programas.">
+  <meta name="keywords" content="extractor de sitios online, extraer datos de un sitio, recoger enlaces de una página, extraer tabla de un sitio, selector css scraping, exportar datos a csv">
+  <link rel="canonical" href="https://solvly.xyz/es/parser.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/parser.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/parser.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/parser.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/parser.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/parser.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/parser.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Extractor de Datos de Sitios Web Online — Exportar a CSV">
+  <meta property="og:description" content="Recoge enlaces, imágenes, correos, teléfonos, tablas o cualquier elemento por selector CSS de una página. Exporta a CSV y JSON. Gratis, sin registro ni instalar programas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/parser.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Extractor de Datos de Sitios Web Online — Exportar a CSV">
+  <meta name="twitter:description" content="Recoge enlaces, imágenes, correos, teléfonos, tablas o cualquier elemento por selector CSS de una página. Exporta a CSV y JSON. Gratis, sin registro ni instalar programas.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/parser.html#app",
+      "name": "Extractor de Sitios Web",
+      "url": "https://solvly.xyz/es/parser.html",
+      "description": "Recoge enlaces, imágenes, correos, teléfonos, tablas o cualquier elemento por selector CSS de una página. Exporta a CSV y JSON. Gratis, sin registro ni instalar programas.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Extractor de Sitios Web",
+          "item": "https://solvly.xyz/es/parser.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/parser.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuántos datos se pueden recoger a la vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hasta 500 coincidencias de una sola página — a partir de ahí el análisis se detiene para no sobrecargar el navegador. La herramienta no puede recorrer varias páginas a la vez: trabaja con una dirección por solicitud. Para volúmenes mayores necesitas un programa que se ejecute en tu propio ordenador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la tabla salió incompleta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se toma la primera tabla no vacía de la página. Si hay varias tablas y necesitas otra distinta de la primera, usa el modo por selector — por ejemplo table.data td para tomar las celdas de una tabla concreta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En Excel aparecen caracteres extraños en vez de letras acentuadas",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eso no debería pasar: al archivo CSV se le añade una marca de codificación especial que Excel entiende. Si aun así no se abre bien, intenta importar el archivo mediante Datos → Desde texto e indica la codificación UTF-8, o ábrelo en Google Sheets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué selectores son compatibles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Etiquetas, clases con punto, identificadores con almohadilla, atributos entre corchetes, anidamiento con espacio o con el signo «mayor que», y listas separadas por comas. Construcciones complejas como :nth-child y :hover no son compatibles — normalmente se pueden sustituir por un selector más simple."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El sitio se da cuenta de que se está analizando?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El sitio recibe una solicitud normal de la página; aparecerá como una visita más en sus estadísticas. No ocultamos que la solicitud es automática — la herramienta se identifica honestamente en la cabecera. No se realiza ningún escaneo ni adivinación de direcciones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede analizar una página que requiere iniciar sesión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La herramienta accede al sitio sin tus cookies ni contraseñas, así que solo ve lo que está disponible para cualquier persona externa. Los paneles de usuario, secciones restringidas y contenido tras un inicio de sesión permanecen fuera de alcance."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Extractor de Sitios Web</span>
+    </nav>
+    <h1 class="tool-title">Extractor de Datos de Sitios Web</h1>
+    <p class="tool-desc">Recoge datos de una página: todos los enlaces, imágenes, direcciones de correo, teléfonos, una tabla completa — o cualquier elemento por selector CSS. El resultado se exporta a CSV para Excel y a JSON. No es necesario instalar ningún programa.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="pp-form">
+      <input type="text" id="pp-url" class="pp-url" placeholder="example.com/catalogo" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="pp-go" type="button">Analizar</button>
+    </div>
+
+    <div class="pp-modes" id="pp-modes">
+      <button class="pp-mode is-on" data-mode="select" type="button">Por selector</button>
+      <button class="pp-mode" data-mode="links" type="button">🔗 Enlaces</button>
+      <button class="pp-mode" data-mode="images" type="button">🖼 Imágenes</button>
+      <button class="pp-mode" data-mode="emails" type="button">✉️ Correos</button>
+      <button class="pp-mode" data-mode="phones" type="button">📞 Teléfonos</button>
+      <button class="pp-mode" data-mode="table" type="button">📊 Tabla</button>
+    </div>
+
+    <div class="pp-selwrap" id="pp-selwrap">
+      <div class="pp-selrow">
+        <label class="pp-field pp-field-wide">
+          <span>Selector CSS</span>
+          <input type="text" id="pp-sel" placeholder="h2, .price, a.item" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="pp-field">
+          <span>Qué tomar</span>
+          <select id="pp-attr">
+            <option value="text">Texto</option>
+            <option value="href">Enlace (href)</option>
+            <option value="src">Dirección del archivo (src)</option>
+            <option value="title">Atributo title</option>
+            <option value="alt">Atributo alt</option>
+            <option value="html">HTML interno</option>
+          </select>
+        </label>
+      </div>
+      <div class="pp-presets">
+        <span class="pp-presets-l">Frecuentes:</span>
+        <button class="pp-preset" data-sel="h1, h2, h3" data-attr="text" type="button">títulos</button>
+        <button class="pp-preset" data-sel=".price" data-attr="text" type="button">.price</button>
+        <button class="pp-preset" data-sel="li" data-attr="text" type="button">elementos de lista</button>
+        <button class="pp-preset" data-sel="a" data-attr="href" type="button">direcciones de enlaces</button>
+        <button class="pp-preset" data-sel="[data-id]" data-attr="data-id" type="button">por atributo</button>
+      </div>
+    </div>
+
+    <div class="pp-error" id="pp-error"></div>
+    <div class="pp-loading" id="pp-loading"><span></span> Cargando la página y analizando…</div>
+    <div class="pp-result" id="pp-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo usarlo</h2>
+    <p>Introduce la dirección de la página y elige qué recoger. Los modos predefinidos funcionan al instante: "Enlaces" recoge todas las direcciones de la página, "Imágenes" extrae las rutas de las imágenes junto con sus leyendas, "Correos" y "Teléfonos" encuentran contactos en el texto, "Tabla" extrae la primera tabla completa. No hace falta saber nada especial para esto.</p>
+    <p>El modo "Por selector" es para quienes necesitan elementos concretos. El selector se escribe igual que en CSS: <code>h2</code> toma todos los títulos de segundo nivel, <code>.price</code> — elementos con la clase price, <code>a.item</code> — enlaces con esa clase, <code>div &gt; p</code> — párrafos que están directamente dentro de un bloque. Al lado se elige qué tomar exactamente: el texto, la dirección del enlace, la ruta del archivo o el valor de un atributo.</p>
+
+    <h3>Cómo encontrar el selector adecuado</h3>
+    <p>Abre la página, haz clic derecho en el elemento que necesitas y elige "Inspeccionar". En el panel que se abre verás la etiqueta y sus clases — por ejemplo <code>&lt;span class="product-price"&gt;</code>. Eso significa que el selector será <code>.product-price</code>. Si hay muchos elementos con esa clase, todos aparecerán en el resultado — normalmente eso es justo lo que se necesita al recoger una lista de productos o anuncios.</p>
+
+    <h3>Por qué algunos sitios salen vacíos</h3>
+    <p>La herramienta lee el HTML de origen de la página — el que el servidor entrega al navegador. Muchos sitios modernos cargan el contenido mediante scripts después de la carga inicial: fichas de producto, reseñas, feeds aparecen un momento después. No están en el HTML de origen, y no es posible recogerlos de esta forma — para eso hace falta un navegador completo que renderice la página entera.</p>
+    <p>La segunda razón es la protección antibots. Las plataformas grandes reconocen las solicitudes automáticas y sirven una pantalla de verificación en lugar de la página. No intentamos evitarla: sería técnicamente complicado y también injusto para los dueños de los sitios.</p>
+
+    <h3>Sobre la legalidad y la cortesía</h3>
+    <p>Recoger datos públicamente disponibles no está prohibido en sí mismo, pero hay límites. No recojas datos personales de personas sin una base legal — eso está regulado por ley. Respeta las condiciones de uso del sitio y su archivo robots.txt, donde el propietario indica qué se puede rastrear automáticamente. No envíes solicitudes en avalancha: la herramienta limita la frecuencia, pero tampoco conviene golpear manualmente el servidor de otra persona con docenas de solicitudes seguidas. Y recuerda que el contenido de los sitios está protegido por derechos de autor — el texto recogido no se puede republicar sin más como propio.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuántos datos se pueden recoger a la vez?</div>
+        <div class="faq-a">Hasta 500 coincidencias de una sola página — a partir de ahí el análisis se detiene para no sobrecargar el navegador. La herramienta no puede recorrer varias páginas a la vez: trabaja con una dirección por solicitud. Para volúmenes mayores necesitas un programa que se ejecute en tu propio ordenador.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué la tabla salió incompleta?</div>
+        <div class="faq-a">Se toma la primera tabla no vacía de la página. Si hay varias tablas y necesitas otra distinta de la primera, usa el modo por selector — por ejemplo <code>table.data td</code> para tomar las celdas de una tabla concreta.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">En Excel aparecen caracteres extraños en vez de letras acentuadas</div>
+        <div class="faq-a">Eso no debería pasar: al archivo CSV se le añade una marca de codificación especial que Excel entiende. Si aun así no se abre bien, intenta importar el archivo mediante Datos → Desde texto e indica la codificación UTF-8, o ábrelo en Google Sheets.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué selectores son compatibles?</div>
+        <div class="faq-a">Etiquetas, clases con punto, identificadores con almohadilla, atributos entre corchetes, anidamiento con espacio o con el signo «mayor que», y listas separadas por comas. Construcciones complejas como <code>:nth-child</code> y <code>:hover</code> no son compatibles — normalmente se pueden sustituir por un selector más simple.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El sitio se da cuenta de que se está analizando?</div>
+        <div class="faq-a">El sitio recibe una solicitud normal de la página; aparecerá como una visita más en sus estadísticas. No ocultamos que la solicitud es automática — la herramienta se identifica honestamente en la cabecera. No se realiza ningún escaneo ni adivinación de direcciones.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede analizar una página que requiere iniciar sesión?</div>
+        <div class="faq-a">No. La herramienta accede al sitio sin tus cookies ni contraseñas, así que solo ve lo que está disponible para cualquier persona externa. Los paneles de usuario, secciones restringidas y contenido tras un inicio de sesión permanecen fuera de alcance.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Mi IP y Geolocalización</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Calculadora de Subredes</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Generador de Slugs URL</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/parser.js?v=20261208"></script>
+</body>
+</html>

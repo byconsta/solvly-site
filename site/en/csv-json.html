@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSV to JSON and back — free online converter | Solvly</title>
+  <meta name="description" content="Convert CSV to JSON and JSON to CSV online. Auto-detects the delimiter, file upload, download the result. All in your browser, nothing sent to a server.">
+  <meta name="keywords" content="csv to json online, json to csv converter, convert csv, free csv json converter">
+  <link rel="canonical" href="https://solvly.xyz/en/csv-json.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/csv-json.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/csv-json.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/csv-json.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/csv-json.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/csv-json.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/csv-json.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="CSV to JSON and back — free online converter">
+  <meta property="og:description" content="Convert CSV to JSON and JSON to CSV online. Auto-detects the delimiter, file upload, download the result. All in your browser, nothing sent to a server.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/csv-json.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSV to JSON and back — free online converter">
+  <meta name="twitter:description" content="Convert CSV to JSON and JSON to CSV online. Auto-detects the delimiter, file upload, download the result. All in your browser, nothing sent to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/csv-json.html#app",
+      "name": "CSV ↔ JSON Converter",
+      "url": "https://solvly.xyz/en/csv-json.html",
+      "description": "Convert CSV to JSON and JSON to CSV online. Auto-detects the delimiter, file upload, download the result. All in your browser, nothing sent to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CSV ↔ JSON Converter",
+          "item": "https://solvly.xyz/en/csv-json.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/csv-json.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Conversion happens entirely in your browser using JavaScript. Files and text never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kind of JSON is needed for conversion to CSV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An array of objects, for example: [{\"name\": \"John\", \"age\": 30}, {\"name\": \"Mary\", \"age\": 25}]. The keys of the first object become the column headers. A single object is accepted too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a value contains a comma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When exporting to CSV, such values are automatically wrapped in double quotes. When importing, quotes are correctly recognized, including escaped quotes inside a value."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>CSV ↔ JSON</span>
+    </nav>
+    <h1 class="tool-title">CSV ↔ JSON Converter</h1>
+    <p class="tool-desc">Convert a CSV table to JSON or the other way around. Everything runs in your browser — data is never sent to a server.</p>
+  </section>
+
+  <section class="converter">
+    <div class="cj-wrap">
+
+      <!-- Направление -->
+      <div class="cj-direction">
+        <button class="cj-dir-btn active" data-dir="csv2json">CSV → JSON</button>
+        <button class="cj-dir-btn" data-dir="json2csv">JSON → CSV</button>
+      </div>
+
+      <!-- Настройки -->
+      <div class="cj-settings">
+        <div class="cj-setting" id="set-delim">
+          <label class="cj-setting-label">Delimiter</label>
+          <select id="cj-delim" class="cj-select">
+            <option value="auto">Detect automatically</option>
+            <option value=",">Comma ,</option>
+            <option value=";">Semicolon ;</option>
+            <option value="\t">Tab</option>
+            <option value="|">Pipe |</option>
+          </select>
+        </div>
+
+        <div class="cj-setting" id="set-header">
+          <label class="pwd-check">
+            <input type="checkbox" id="cj-header" checked>
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">First row is headers</span>
+          </label>
+        </div>
+
+        <div class="cj-setting" id="set-types">
+          <label class="pwd-check">
+            <input type="checkbox" id="cj-types" checked>
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Detect numbers and true/false</span>
+          </label>
+        </div>
+
+        <div class="cj-setting" id="set-pretty">
+          <label class="pwd-check">
+            <input type="checkbox" id="cj-pretty" checked>
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Format JSON</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Панели -->
+      <div class="cj-panes">
+
+        <div class="cj-pane">
+          <div class="cj-pane-head">
+            <span class="cj-pane-title" id="in-title">CSV</span>
+            <div class="cj-pane-actions">
+              <label class="btn-copy cj-file-btn">
+                📁 File
+                <input type="file" id="cj-file" accept=".csv,.tsv,.txt,.json" hidden>
+              </label>
+              <button class="btn-copy" id="btn-sample">Example</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="cj-input" class="cj-textarea" spellcheck="false" placeholder="Paste your data or upload a file..."></textarea>
+          <div class="cj-pane-foot"><span id="in-stats">0 rows</span></div>
+        </div>
+
+        <div class="cj-pane">
+          <div class="cj-pane-head">
+            <span class="cj-pane-title" id="out-title">JSON</span>
+            <div class="cj-pane-actions">
+              <button class="btn-copy" id="btn-copy-out">Copy</button>
+              <button class="btn-copy" id="btn-download">⬇ Download</button>
+            </div>
+          </div>
+          <textarea id="cj-output" class="cj-textarea cj-out" spellcheck="false" readonly placeholder="The result will appear here..."></textarea>
+          <div class="cj-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+
+      </div>
+
+      <div class="cj-error" id="cj-error" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Why convert between CSV and JSON</h2>
+    <p>CSV is a simple table format that opens in Excel and Google Sheets. JSON is a structured format used by APIs and web apps. Converting between them is handy when table data needs to go into code, or the other way around — exporting an API response into a spreadsheet.</p>
+
+    <h3>What the tool can do</h3>
+    <ul>
+      <li><strong>Auto-detects the delimiter</strong> — comma, semicolon, tab, or pipe</li>
+      <li><strong>Quotes and line breaks</strong> — correctly handles quoted values, even with commas inside</li>
+      <li><strong>Data types</strong> — numbers and true/false are recognized automatically instead of staying strings</li>
+      <li><strong>File upload</strong> — drag in a .csv or .json file instead of copy-pasting</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data sent to a server?</div>
+        <div class="faq-a">No. Conversion happens entirely in your browser using JavaScript. Files and text never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What kind of JSON is needed for conversion to CSV?</div>
+        <div class="faq-a">An array of objects, for example: [{"name": "John", "age": 30}, {"name": "Mary", "age": 25}]. The keys of the first object become the column headers. A single object is accepted too.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What if a value contains a comma?</div>
+        <div class="faq-a">When exporting to CSV, such values are automatically wrapped in double quotes. When importing, quotes are correctly recognized, including escaped quotes inside a value.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a>
+      <a class="rel-card" href="/en/case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="/en/cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron expressions</span></a>
+      <a class="rel-card" href="/en/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">ZIP and 7z Archiver</span></a>
+      <a class="rel-card" href="/en/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF to WOFF (fonts)</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on <a href="/en/">Solvly's homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/csv-json.js?v=20261208"></script>
+</body>
+</html>

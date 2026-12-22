@@ -1,0 +1,15 @@
+/* ===== TTS ===== */
+.tts-wrap { display: flex; flex-direction: column; gap: 16px; max-width: 700px; margin: 0 auto; }
+.tts-field { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.tts-field b { color: var(--accent); }
+.tts-field textarea, .tts-field select { width: 100%; box-sizing: border-box; padding: 12px 14px; font-family: 'Inter', sans-serif; font-size: 16px; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 12px; outline: none; }
+.tts-field textarea { min-height: 150px; resize: vertical; line-height: 1.5; }
+.tts-field textarea:focus, .tts-field select:focus { border-color: var(--accent); }
+.tts-field input[type=range] { width: 100%; accent-color: var(--accent); }
+.tts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.tts-wide { grid-column: 1 / -1; }
+.tts-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+.tts-btn { padding: 11px 20px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; color: #fff; background: var(--accent); border: none; border-radius: 10px; cursor: pointer; }
+.tts-ghost { background: var(--surface); color: var(--text); border: 1.5px solid var(--border); }
+.tts-msg { min-height: 20px; font-size: 13px; color: var(--muted); }
+@media (max-width: 560px) { .tts-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,227 @@
+/* ===== ASPECT RATIO ===== */
+
+#mode-tabs { margin-bottom: 24px; }
+
+/* Превью пропорции */
+.ar-preview-wrap {
+  margin-bottom: 28px;
+}
+
+.ar-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 174px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.ar-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-light);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  transition: width 0.25s ease, height 0.25s ease;
+}
+
+.ar-box-label {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+}
+
+/* Группы */
+.ar-group {
+  margin-bottom: 28px;
+}
+.ar-group .textarea-label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.ar-hint-inline {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+/* Строка размеров */
+.ar-size-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ar-field {
+  flex: 1 1 140px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ar-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.ar-input {
+  width: 100%;
+  padding: 13px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.ar-input:focus { border-color: var(--accent); }
+.ar-input--accent { color: var(--accent); }
+.ar-input::-webkit-outer-spin-button,
+.ar-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.ar-input[type=number] { -moz-appearance: textfield; }
+
+.ar-x {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--muted);
+  padding-bottom: 13px;
+  flex-shrink: 0;
+}
+
+.ar-swap {
+  flex-shrink: 0;
+  width: 46px;
+  height: 47px;
+  font-size: 15px;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.ar-swap:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-light);
+}
+
+.ar-check { margin-top: 14px; }
+
+/* Результат */
+.ar-result {
+  margin-bottom: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.ar-res-cards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.ar-res-card {
+  flex: 1 1 150px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  text-align: center;
+}
+.ar-res-card.accent {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.ar-res-val {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--text);
+  word-break: break-all;
+}
+.ar-res-card.accent .ar-res-val { color: var(--accent); }
+
+.ar-res-label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+/* Известный формат */
+.ar-known {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.ar-known-badge {
+  font-size: 12px;
+  font-weight: 800;
+  color: #16A34A;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: 20px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+.ar-known-badge--near {
+  color: #B45309;
+  background: #FFFBEB;
+  border-color: #FDE68A;
+}
+
+.ar-known-text {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Пресеты */
+.ar-presets-wrap {
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.ar-presets-head { margin-bottom: 18px; }
+.ar-presets-head .textarea-label { display: block; }
+
+.ar-preset-group { margin-bottom: 20px; }
+.ar-preset-group:last-child { margin-bottom: 0; }
+
+.ar-preset-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.ar-presets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .ar-x { display: none; }
+  .ar-input { font-size: 17px; }
+  .ar-res-val { font-size: 20px; }
+}

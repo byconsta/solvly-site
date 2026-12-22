@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Gradient Generator Online — Linear and Radial | Solvly</title>
+  <meta name="description" content="Free online CSS gradient generator. Build a linear or radial gradient visually and copy the ready-made CSS code.">
+  <meta name="keywords" content="css gradient generator, linear gradient online, radial gradient css, gradient maker">
+  <link rel="canonical" href="https://solvly.xyz/en/css-gradient.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/css-gradient.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/css-gradient.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/css-gradient.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/css-gradient.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/css-gradient.html">
+  <meta property="og:title" content="CSS Gradient Generator — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/css-gradient.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online CSS gradient generator. Build a linear or radial gradient visually and copy the ready-made CSS code.">
+  <meta property="og:url" content="https://solvly.xyz/en/css-gradient.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSS Gradient Generator Online — Linear and Radial">
+  <meta name="twitter:description" content="Free online CSS gradient generator. Build a linear or radial gradient visually and copy the ready-made CSS code.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/css-gradient.html#app",
+      "name": "CSS Gradient Generator",
+      "url": "https://solvly.xyz/en/css-gradient.html",
+      "description": "Free online CSS gradient generator. Build a linear or radial gradient visually and copy the ready-made CSS code.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Design",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CSS Gradient Generator",
+          "item": "https://solvly.xyz/en/css-gradient.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/css-gradient.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use more than two colors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, click \"Add color\" — you can create a gradient with any number of color stops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it supported in older browsers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "linear-gradient and radial-gradient are supported by all modern browsers. conic-gradient requires Chrome 69+, Firefox 83+, Safari 12.1+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make gradient text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Give the text a gradient background and clip the background to the letters: background: linear-gradient(90deg, #2563eb, #db2777); -webkit-background-clip: text; background-clip: text; color: transparent;"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Gradient generator</span>
+    </nav>
+    <h1 class="tool-title">CSS Gradient Generator</h1>
+    <p class="tool-desc">Build a gradient visually — add colors, change the angle and type. Copy the ready CSS code with one click.</p>
+  </section>
+
+  <section class="converter">
+    <div class="grad-wrap">
+
+      <!-- PREVIEW -->
+      <div class="grad-preview" id="grad-preview"></div>
+
+      <!-- TYPE -->
+      <div class="grad-type-tabs">
+        <button class="img-format-tab active" data-type="linear">📐 Linear</button>
+        <button class="img-format-tab" data-type="radial">⭕ Radial</button>
+        <button class="img-format-tab" data-type="conic">🌀 Conic</button>
+      </div>
+
+      <!-- ANGLE (for linear) -->
+      <div class="img-setting-group" id="angle-group">
+        <label class="img-setting-label">Angle: <strong id="angle-val">90</strong>°</label>
+        <input type="range" id="angle" min="0" max="360" value="90" class="img-range">
+        <div class="grad-angle-presets">
+          <button data-angle="0">↑ 0°</button>
+          <button data-angle="45">↗ 45°</button>
+          <button data-angle="90" class="active">→ 90°</button>
+          <button data-angle="135">↘ 135°</button>
+          <button data-angle="180">↓ 180°</button>
+          <button data-angle="270">← 270°</button>
+        </div>
+      </div>
+
+      <!-- SHAPE (for radial) -->
+      <div class="img-setting-group" id="shape-group" style="display:none;">
+        <label class="img-setting-label">Shape</label>
+        <div class="img-format-tabs">
+          <button class="img-format-tab active" data-shape="circle">Circle</button>
+          <button class="img-format-tab" data-shape="ellipse">Ellipse</button>
+        </div>
+      </div>
+
+      <!-- COLORS -->
+      <div class="img-setting-group">
+        <label class="img-setting-label">Color stops</label>
+        <div class="grad-stops" id="grad-stops"></div>
+        <button class="btn-copy" id="btn-add-stop">+ Add color</button>
+      </div>
+
+      <!-- RESULT -->
+      <div class="grad-code-wrap">
+        <div class="grad-code-header">
+          <span class="textarea-label">CSS code</span>
+          <button class="format-copy" id="btn-copy-css">Copy</button>
+        </div>
+        <pre class="json-output" id="grad-code"></pre>
+      </div>
+
+      <!-- PRESETS -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Ready-made gradients</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="grad-presets" id="grad-presets"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>CSS gradients — types and uses</h2>
+    <p>A gradient is a smooth transition between two or more colors. CSS supports linear, radial, and conic gradients, which can be used as the background of any element.</p>
+
+    <h3>Gradient types</h3>
+    <ul>
+      <li><strong>linear-gradient</strong> — colors transition along a straight line at a given angle</li>
+      <li><strong>radial-gradient</strong> — colors radiate outward from a center point</li>
+      <li><strong>conic-gradient</strong> — colors rotate around a center point, like a clock face</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Syntax and angles</h3>
+    <p>A linear gradient is defined by an angle and color stops: <code>linear-gradient(90deg, #2563eb, #7c3aed)</code>. An angle of 0deg points the gradient from bottom to top, 90deg from left to right, 180deg from top to bottom. Instead of an angle you can write a direction: <code>to right</code>, <code>to bottom right</code>.</p>
+
+    <h3>Color stop positions</h3>
+    <p>Each color can have a position: <code>#2563eb 0%, #7c3aed 60%, #db2777 100%</code>. If two stops sit at the same position, the transition is a hard edge: <code>linear-gradient(90deg, #2563eb 50%, #7c3aed 50%)</code> splits the background exactly in half.</p>
+
+    <h3>Radial and conic gradients</h3>
+    <ul>
+      <li><code>radial-gradient(circle at center, #fff, #2563eb)</code> spreads out from the center in a circle; use <code>ellipse</code> instead of <code>circle</code> for an oval.</li>
+      <li><code>conic-gradient(#2563eb 0 40%, #e5e7eb 0)</code> sweeps colors around a point, which makes simple pie charts and color wheels.</li>
+    </ul>
+
+    <h3>Practical tips</h3>
+    <ul>
+      <li>A gradient weighs nothing and needs no extra request, unlike an image.</li>
+      <li>Add a fallback <code>background-color</code> for browsers that don't understand the gradient.</li>
+      <li>If text sits on top of a gradient, check contrast on both the lightest and the darkest areas with the <a href="contrast-checker.html">Contrast Checker</a>.</li>
+      <li>Need colors that work together? Pick them in the <a href="color-palette.html">Color Palette Generator</a>.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I use more than two colors?</div>
+        <div class="faq-a">Yes, click "Add color" — you can create a gradient with any number of color stops.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is it supported in older browsers?</div>
+        <div class="faq-a">linear-gradient and radial-gradient are supported by all modern browsers. conic-gradient requires Chrome 69+, Firefox 83+, Safari 12.1+.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I make gradient text?</div>
+        <div class="faq-a">Give the text a gradient background and clip the background to the letters: background: linear-gradient(90deg, #2563eb, #db2777); -webkit-background-clip: text; background-clip: text; color: transparent;</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">HEX RGB Color Converter</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Color Palette Generator</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Contrast Checker</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Camera & Mic Test</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">System Information</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Balance a Chemical Equation</span></a>
+    </div>
+    <p class="related-note">The "Design" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/css-gradient.js?v=20261208"></script>
+</body>
+</html>

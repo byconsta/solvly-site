@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MD5, SHA-1, SHA-256, Base64 онлайн — хешування та кодування | Solvly</title>
+  <meta name="description" content="Безкоштовний онлайн-інструмент для хешування рядків: MD5, SHA-1, SHA-256, SHA-512. Кодування й декодування Base64. Без реєстрації, усе в браузері.">
+  <meta name="keywords" content="md5 онлайн, sha1 онлайн, sha256 онлайн, base64 кодування, base64 декодування, хеш рядка онлайн">
+  <link rel="canonical" href="https://solvly.xyz/uk/hash.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/hash.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/hash.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/hash.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/hash.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/hash.html">
+  <meta property="og:title" content="MD5, SHA-1, SHA-256, Base64 онлайн — Solvly">
+  <meta property="og:description" content="Хешуйте рядки в MD5, SHA-1, SHA-256, SHA-512 і кодуйте/декодуйте Base64 прямо в браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/hash.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/hash.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MD5, SHA-1, SHA-256, Base64 онлайн — хешування та кодування">
+  <meta name="twitter:description" content="Безкоштовний онлайн-інструмент для хешування рядків: MD5, SHA-1, SHA-256, SHA-512. Кодування й декодування Base64. Без реєстрації, усе в браузері.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/hash.html#app",
+      "name": "MD5, SHA-1, SHA-256, Base64",
+      "url": "https://solvly.xyz/uk/hash.html",
+      "description": "Безкоштовний онлайн-інструмент для хешування рядків: MD5, SHA-1, SHA-256, SHA-512. Кодування й декодування Base64. Без реєстрації, усе в браузері.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Розробникам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MD5, SHA-1, SHA-256, Base64",
+          "item": "https://solvly.xyz/uk/hash.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/hash.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи можна відновити вихідний текст із MD5 або SHA хешу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Хеш-функції працюють в один бік — відновити вихідний текст із хешу математично неможливо. Можна лише підібрати колізію перебором, що для SHA-256 практично нереально."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи надсилаються дані на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. MD5 реалізовано на JavaScript, SHA — через вбудований у браузер Web Crypto API. Base64 — стандартні функції браузера. Ніщо не залишає ваш пристрій."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому MD5 застарів?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для MD5 знайдено практичні колізії — різні вхідні дані, що дають однаковий хеш. Для нових проєктів рекомендовано SHA-256 або SHA-512."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Як змінити пароль у WordPress через БД?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Захешуйте новий пароль у MD5, потім у phpmyadmin знайдіть таблицю wp_users і замініть значення поля user_pass на отриманий хеш. Або скористайтеся безпечнішим способом — функцією wp_set_password через wp-cli."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>MD5, SHA, Base64</span></nav>
+    <h1 class="tool-title">MD5, SHA-1, SHA-256, Base64</h1>
+    <p class="tool-desc">Хешування рядків і кодування Base64 прямо в браузері. Дані не надсилаються на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- INPUT -->
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="hash-input">Вихідний рядок</label>
+      <textarea
+        id="hash-input"
+        placeholder="Введіть текст або рядок для обробки..."
+        spellcheck="false"
+        style="height:120px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span class="char-count" id="hash-hint">0 символів</span>
+        <button class="btn-copy" id="hash-clear">✕ Очистити</button>
+      </div>
+    </div>
+
+    <!-- ALGO TABS -->
+    <div class="hash-tabs" id="hash-tabs">
+      <button class="hash-tab active" data-algo="md5">MD5</button>
+      <button class="hash-tab" data-algo="sha1">SHA-1</button>
+      <button class="hash-tab" data-algo="sha256">SHA-256</button>
+      <button class="hash-tab" data-algo="sha512">SHA-512</button>
+      <button class="hash-tab" data-algo="base64enc">Base64 Encode</button>
+      <button class="hash-tab" data-algo="base64dec">Base64 Decode</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="hash-result-wrap">
+      <div class="hash-result-label" id="hash-result-label">MD5 хеш</div>
+      <div class="hash-result-row">
+        <div class="hash-result-text" id="hash-result-text">Введіть текст вище...</div>
+        <button class="format-copy" id="hash-copy">Копіювати</button>
+      </div>
+      <div class="hash-result-meta" id="hash-result-meta"></div>
+    </div>
+
+    <!-- ALL HASHES -->
+    <div class="hash-all-wrap" id="hash-all-wrap" style="display:none;">
+      <div class="section-header" style="margin-top:32px;"><span class="section-title">Усі хеші одразу</span> <div class="section-line"></div></div>
+      <div class="hash-all-list" id="hash-all-list"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Алгоритми хешування та кодування</h2>
+
+    <h3>MD5</h3>
+    <p>Видає 128-бітний хеш у вигляді 32 шістнадцяткових символів. Алгоритм застарів з погляду криптографічної безпеки, але досі широко використовується для перевірки цілісності файлів і зберігання паролів у старих CMS (WordPress, Joomla).</p>
+
+    <h3>SHA-1</h3>
+    <p>160-бітний хеш (40 символів). Також вважається застарілим для криптографії, але трапляється в цифрових підписах і сертифікатах старого покоління.</p>
+
+    <h3>SHA-256 і SHA-512</h3>
+    <p>Сучасні та надійні алгоритми з родини SHA-2. SHA-256 використовується в Bitcoin, SSL-сертифікатах і сучасних системах автентифікації. SHA-512 дає довший хеш і застосовується там, де потрібна максимальна стійкість.</p>
+
+    <h3>Base64</h3>
+    <p>Не є алгоритмом шифрування — це спосіб кодування бінарних даних у текстовий формат. Використовується для передавання даних в URL, email, JSON і HTML. Зловмисники іноді ховають шкідливий код у Base64 — декодер допоможе його прочитати.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна відновити вихідний текст із MD5 або SHA хешу?</div>
+        <div class="faq-a">Ні. Хеш-функції працюють в один бік — відновити вихідний текст із хешу математично неможливо. Можна лише підібрати колізію перебором, що для SHA-256 практично нереально.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи надсилаються дані на сервер?</div>
+        <div class="faq-a">Ні. MD5 реалізовано на JavaScript, SHA — через вбудований у браузер Web Crypto API. Base64 — стандартні функції браузера. Ніщо не залишає ваш пристрій.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому MD5 застарів?</div>
+        <div class="faq-a">Для MD5 знайдено практичні колізії — різні вхідні дані, що дають однаковий хеш. Для нових проєктів рекомендовано SHA-256 або SHA-512.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як змінити пароль у WordPress через БД?</div>
+        <div class="faq-a">Захешуйте новий пароль у MD5, потім у phpmyadmin знайдіть таблицю wp_users і замініть значення поля user_pass на отриманий хеш. Або скористайтеся безпечнішим способом — функцією wp_set_password через wp-cli.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Архіватор ZIP та 7z</span></a> <a class="rel-card" href="/uk/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF у WOFF (шрифти)</span></a> <a class="rel-card" href="/uk/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS у CSS</span></a> <a class="rel-card" href="/uk/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Конвертер Unix Timestamp</span></a> <a class="rel-card" href="/uk/base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Системи числення</span></a> <a class="rel-card" href="/uk/jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT декодер</span></a></div>
+    <p class="related-note">Розділ «Розробникам» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/hash.js?v=20261208"></script>
+</body>
+</html>

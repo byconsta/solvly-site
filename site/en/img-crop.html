@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Online Image Cropper — Crop Photos Instantly | Solvly</title>
+  <meta name="description" content="Free online image cropping tool. Crop photos to the exact ratio you need — Instagram, YouTube, avatar. No sign-up required.">
+  <meta name="keywords" content="crop image online, crop photo free, image cropper, cut photo online">
+  <link rel="canonical" href="https://solvly.xyz/en/img-crop.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-crop.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-crop.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-crop.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-crop.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-crop.html">
+  <meta property="og:title" content="Free Online Image Cropper — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-crop.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online image cropping tool. Crop photos to the exact ratio you need — Instagram, YouTube, avatar. No sign-up required.">
+  <meta property="og:url" content="https://solvly.xyz/en/img-crop.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Online Image Cropper — Crop Photos Instantly">
+  <meta name="twitter:description" content="Free online image cropping tool. Crop photos to the exact ratio you need — Instagram, YouTube, avatar. No sign-up required.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-crop.html#app",
+      "name": "Image Crop",
+      "url": "https://solvly.xyz/en/img-crop.html",
+      "description": "Free online image cropping tool. Crop photos to the exact ratio you need — Instagram, YouTube, avatar. No sign-up required.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Image Crop",
+          "item": "https://solvly.xyz/en/img-crop.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-crop.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cropping happens entirely in your browser via the Canvas API. Your image never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I select the area freely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the “Free” mode lets you stretch the crop frame in any direction without a fixed ratio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does cropping reduce image quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cropping itself doesn't change the pixels inside the frame. Quality can only drop when you save as JPG or WebP, which use lossy compression. PNG keeps the pixels exactly."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Image Crop</span>
+    </nav>
+    <h1 class="tool-title">Image Crop</h1>
+    <p class="tool-desc">Upload a photo — pick a crop area manually or use ready-made ratios for social media.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp">
+      <div class="img-dropzone-icon">✂️</div>
+      <div class="img-dropzone-title">Drop your image here</div>
+      <div class="img-dropzone-sub">PNG, JPG, WebP · up to 20 MB</div>
+      <button class="btn-action" style="pointer-events:none;">Choose File</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div id="crop-editor" style="display:none;">
+
+      <!-- Ratios -->
+      <div class="crop-ratios">
+        <button class="img-format-tab active" data-ratio="free">Free</button>
+        <button class="img-format-tab" data-ratio="1:1">1:1 Square</button>
+        <button class="img-format-tab" data-ratio="4:5">4:5 Instagram</button>
+        <button class="img-format-tab" data-ratio="16:9">16:9 YouTube</button>
+        <button class="img-format-tab" data-ratio="9:16">9:16 Stories</button>
+        <button class="img-format-tab" data-ratio="3:2">3:2 Photo</button>
+        <button class="img-format-tab" data-ratio="2:3">2:3 Portrait</button>
+      </div>
+
+      <!-- Canvas area -->
+      <div class="crop-stage-wrap">
+        <div class="crop-stage" id="crop-stage">
+          <img id="crop-img" src="" alt="">
+          <div class="crop-box" id="crop-box">
+            <div class="crop-handle tl" data-handle="tl"></div>
+            <div class="crop-handle tr" data-handle="tr"></div>
+            <div class="crop-handle bl" data-handle="bl"></div>
+            <div class="crop-handle br" data-handle="br"></div>
+            <div class="crop-handle t" data-handle="t"></div>
+            <div class="crop-handle b" data-handle="b"></div>
+            <div class="crop-handle l" data-handle="l"></div>
+            <div class="crop-handle r" data-handle="r"></div>
+            <div class="crop-grid">
+              <div class="crop-grid-line v1"></div>
+              <div class="crop-grid-line v2"></div>
+              <div class="crop-grid-line h1"></div>
+              <div class="crop-grid-line h2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="crop-info" id="crop-info"></div>
+      </div>
+
+      <!-- Actions -->
+      <div class="crop-actions">
+        <select id="crop-format" class="select-wrap" style="padding:8px 14px;border:1.5px solid var(--border);border-radius:10px;font-family:Inter,sans-serif;font-size:13px;outline:none;">
+          <option value="png">PNG</option>
+          <option value="jpeg" selected>JPG</option>
+          <option value="webp">WebP</option>
+        </select>
+        <button class="btn-action-outline" id="btn-reset">↺ Reset Area</button>
+        <button class="btn-action-outline" id="btn-new-image">✕ New Photo</button>
+        <button class="btn-action" id="btn-crop">✂️ Crop &amp; Download</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to crop an image online</h2>
+    <p>Drop your photo into the upload area, pick a ratio, or adjust the crop area manually by dragging the frame's corners and edges. The result downloads instantly — nothing is sent to a server.</p>
+
+    <h3>Ready-made ratios</h3>
+    <ul>
+      <li><strong>1:1</strong> — square, perfect for Instagram posts and avatars</li>
+      <li><strong>4:5</strong> — vertical Instagram post</li>
+      <li><strong>16:9</strong> — widescreen video, YouTube thumbnails</li>
+      <li><strong>9:16</strong> — Stories, Reels, vertical video</li>
+      <li><strong>3:2</strong> — classic photo</li>
+      <li><strong>2:3</strong> — portrait orientation</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>How to choose the frame</h3>
+    <ul>
+      <li>Place the main subject on one of the intersections of an imaginary 3×3 grid (the rule of thirds): the frame feels more alive than with the subject dead center.</li>
+      <li>Leave a little breathing room around the subject so it doesn't look cramped.</li>
+      <li>For Stories and Reels, shoot with extra margin: in the vertical 9:16 format the app's interface covers the top and bottom of the frame.</li>
+    </ul>
+
+    <h3>Cropping and pixel size</h3>
+    <p>Cropping doesn't change the pixels inside the frame; it only removes the rest. The resulting size in pixels equals the size of the crop box. If you need exact dimensions, crop to the right proportions first, then scale with <a href="img-resize.html">Resize Photo</a>, and finally shrink the file with the <a href="img-compress.html">Image Compressor</a>.</p>
+
+    <h3>Avatars and round photos</h3>
+    <p>For a round avatar, upload a 1:1 square: the rounding is done by the site or app. On your own website, use <code>border-radius: 50%</code>. For passport or visa photos with specific requirements, see the <a href="photo-id.html">ID Photo Maker</a>.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file sent to a server?</div>
+        <div class="faq-a">No. Cropping happens entirely in your browser via the Canvas API. Your image never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I select the area freely?</div>
+        <div class="faq-a">Yes, the “Free” mode lets you stretch the crop frame in any direction without a fixed ratio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does cropping reduce image quality?</div>
+        <div class="faq-a">Cropping itself doesn't change the pixels inside the frame. Quality can only drop when you save as JPG or WebP, which use lossy compression. PNG keeps the pixels exactly.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Photo Annotator</span></a>
+      <a class="rel-card" href="/en/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate Photo</span></a>
+      <a class="rel-card" href="/en/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Image to Text (OCR)</span></a>
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="/en/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+      <a class="rel-card" href="/en/bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Background Remover</span></a>
+    </div>
+    <p class="related-note">The “Images” category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-crop.js?v=20261208"></script>
+</body>
+</html>

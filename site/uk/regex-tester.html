@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тестер регулярних виразів онлайн — regex tester | Solvly</title>
+  <meta name="description" content="Безкоштовний онлайн-тестер регулярних виразів. Перевіряйте regex у реальному часі з підсвічуванням збігів і групами захоплення.">
+  <meta name="keywords" content="тестер регулярних виразів, regex tester онлайн, перевірка regex, regex 101 українською">
+  <link rel="canonical" href="https://solvly.xyz/uk/regex-tester.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/regex-tester.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/regex-tester.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/regex-tester.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/regex-tester.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/regex-tester.html">
+  <meta property="og:title" content="Тестер регулярних виразів — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/regex-tester.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Безкоштовний онлайн-тестер регулярних виразів. Перевіряйте regex у реальному часі з підсвічуванням збігів і групами захоплення.">
+  <meta property="og:url" content="https://solvly.xyz/uk/regex-tester.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Тестер регулярних виразів онлайн — regex tester">
+  <meta name="twitter:description" content="Безкоштовний онлайн-тестер регулярних виразів. Перевіряйте regex у реальному часі з підсвічуванням збігів і групами захоплення.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/regex-tester.html#app",
+      "name": "Тестер регулярних виразів",
+      "url": "https://solvly.xyz/uk/regex-tester.html",
+      "description": "Безкоштовний онлайн-тестер регулярних виразів. Перевіряйте regex у реальному часі з підсвічуванням збігів і групами захоплення.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Розробникам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Тестер регулярних виразів",
+          "item": "https://solvly.xyz/uk/regex-tester.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/regex-tester.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чим відрізняються прапорці g, i, m?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "g (global) — знаходить усі збіги, а не лише перший. i (ignore case) — не враховує регістр літер. m (multiline) — ^ і $ працюють для кожного рядка окремо, а не лише для всього тексту."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що таке групи захоплення?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Частини патерна в круглих дужках (...), які «запам’ятовуються» окремо. Наприклад, у /(\\d{3})-(\\d{4})/ перша група захопить код, друга — номер."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому \\w не знаходить українські літери?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "У JavaScript \\w означає лише латинські літери, цифри та підкреслення. Для кирилиці використовуйте [а-щьюяіїєґ] або \\p{L} з увімкненим прапорцем u."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи однакові регулярні вирази в JavaScript, PHP і Python?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Основні конструкції збігаються, але є відмінності: синтаксис іменованих груп, підтримка перегляду назад, прапорці та робота з юнікодом. Тестер використовує рушій JavaScript, тому для іншої мови результат варто перевірити в ній."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Тестер regex</span></nav>
+    <h1 class="tool-title">Тестер регулярних виразів</h1>
+    <p class="tool-desc">Введіть regex і тестовий текст — збіги підсвітяться миттєво. Підтримує групи захоплення та всі прапорці JavaScript.</p>
+  </section>
+
+  <section class="converter">
+    <div class="regex-wrap">
+
+      <!-- ПАТТЕРН -->
+      <div class="regex-pattern-row">
+        <div class="regex-pattern-wrap">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-pattern" class="regex-pattern-input" placeholder="введіть патерн..." spellcheck="false">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-flags" class="regex-flags-input" placeholder="gi" maxlength="6" spellcheck="false">
+        </div>
+        <div class="regex-error" id="regex-error"></div>
+      </div>
+
+      <!-- ФЛАГИ -->
+      <div class="regex-flags-checks">
+        <label class="pwd-check small"><input type="checkbox" data-flag="g" checked> <span class="pwd-check-box"></span> <span class="pwd-check-label">g — глобальний</span></label>
+        <label class="pwd-check small"><input type="checkbox" data-flag="i" checked> <span class="pwd-check-box"></span> <span class="pwd-check-label">i — без урахування регістру</span></label>
+        <label class="pwd-check small"><input type="checkbox" data-flag="m"> <span class="pwd-check-box"></span> <span class="pwd-check-label">m — багаторядковий</span></label>
+        <label class="pwd-check small"><input type="checkbox" data-flag="s"> <span class="pwd-check-box"></span> <span class="pwd-check-label">s — крапка = будь-який символ</span></label>
+        <label class="pwd-check small"><input type="checkbox" data-flag="u"> <span class="pwd-check-box"></span> <span class="pwd-check-label">u — юнікод</span></label>
+      </div>
+
+      <!-- ТЕКСТ -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">Тестовий текст</label>
+        <div class="regex-highlight-wrap">
+          <div id="regex-highlight" class="regex-highlight"></div>
+          <textarea id="regex-test-text" class="regex-textarea" spellcheck="false" placeholder="Вставте текст для перевірки regex..."></textarea>
+        </div>
+      </div>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div class="regex-result-info" id="regex-result-info"></div>
+
+      <!-- ГРУППЫ -->
+      <div id="regex-groups-wrap" style="display:none;">
+        <div class="section-header" style="margin-top:20px;"><span class="section-title">Збіги та групи</span> <div class="section-line"></div></div>
+        <div class="regex-matches-list" id="regex-matches-list"></div>
+      </div>
+
+      <!-- ШПАРГАЛКА -->
+      <div class="section-header" style="margin-top:32px;"><span class="section-title">Шпаргалка з regex</span> <div class="section-line"></div></div>
+      <div class="regex-cheatsheet">
+        <div class="regex-cheat-item"><code>.</code><span>будь-який символ</span></div>
+        <div class="regex-cheat-item"><code>\d</code><span>цифра [0-9]</span></div>
+        <div class="regex-cheat-item"><code>\w</code><span>літера, цифра, _</span></div>
+        <div class="regex-cheat-item"><code>\s</code><span>пробільний символ</span></div>
+        <div class="regex-cheat-item"><code>^</code><span>початок рядка</span></div>
+        <div class="regex-cheat-item"><code>$</code><span>кінець рядка</span></div>
+        <div class="regex-cheat-item"><code>*</code><span>0 або більше разів</span></div>
+        <div class="regex-cheat-item"><code>+</code><span>1 або більше разів</span></div>
+        <div class="regex-cheat-item"><code>?</code><span>0 або 1 раз</span></div>
+        <div class="regex-cheat-item"><code>{n,m}</code><span>від n до m разів</span></div>
+        <div class="regex-cheat-item"><code>[abc]</code><span>один із символів</span></div>
+        <div class="regex-cheat-item"><code>(...)</code><span>група захоплення</span></div>
+        <div class="regex-cheat-item"><code>(?:...)</code><span>група без захоплення</span></div>
+        <div class="regex-cheat-item"><code>a|b</code><span>a або b</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Тестер регулярних виразів онлайн</h2>
+    <p>Інструмент дає змогу перевіряти regex-патерни в реальному часі, бачити підсвічені збіги прямо в тексті та аналізувати групи захоплення. Використовує рушій регулярних виразів JavaScript.</p>
+
+    <!-- ENRICH-RU -->
+    <h3>Готові шаблони</h3>
+    <ul>
+      <li><strong>Дата ДД.ММ.РРРР</strong> — <code>\b\d{2}\.\d{2}\.\d{4}\b</code></li>
+      <li><strong>Число з десятковою частиною</strong> — <code>-?\d+(?:[.,]\d+)?</code></li>
+      <li><strong>Колір HEX</strong> — <code>#(?:[0-9a-fA-F]{3}){1,2}\b</code></li>
+      <li><strong>Адреса сайту</strong> — <code>https?:\/\/[^\s]+</code></li>
+      <li><strong>Email (спрощено)</strong> — <code>^[^\s@]+@[^\s@]+\.[^\s@]+$</code></li>
+      <li><strong>IPv4 (без перевірки діапазону)</strong> — <code>\b(?:\d{1,3}\.){3}\d{1,3}\b</code></li>
+    </ul>
+    <p>Ці шаблони зручні для пошуку та вилучення даних. Для суворої перевірки (наприклад, адреси електронної пошти) одного регулярного виразу зазвичай недостатньо.</p>
+
+    <h3>Жадібні та ліниві квантифікатори</h3>
+    <p>Квантифікатори <code>*</code> і <code>+</code> за замовчуванням «жадібні»: вони захоплюють якомога більше. У тексті <code>&lt;b&gt;один&lt;/b&gt; і &lt;b&gt;два&lt;/b&gt;</code> шаблон <code>&lt;b&gt;.*&lt;/b&gt;</code> захопить усе від першого тега до останнього, а лінивий <code>&lt;b&gt;.*?&lt;/b&gt;</code> знайде два окремі збіги.</p>
+
+    <h3>Кирилиця в регулярних виразах</h3>
+    <p>У JavaScript <code>\w</code> і <code>\b</code> працюють лише з латиницею, цифрами та підкресленням, українських літер вони не враховують. Використовуйте діапазон <code>[а-щьюяіїєґ]</code> або, за ввімкненого прапорця <code>u</code>, клас <code>\p{L}</code>, який підходить для літер будь-якої абетки.</p>
+
+    <h3>Корисні конструкції</h3>
+    <ul>
+      <li><code>(?&lt;рік&gt;\d{4})</code> — іменована група захоплення.</li>
+      <li><code>(?=...)</code> і <code>(?!...)</code> — перевірка того, що далі є (або немає) потрібний текст, без захоплення.</li>
+      <li><code>(?&lt;=...)</code> — перевірка того, що стоїть перед збігом (підтримується в сучасних браузерах).</li>
+      <li>Символи <code>. * + ? ( ) [ ] { } \ ^ $ |</code> потрібно екранувати зворотною скісною рискою, якщо ви шукаєте їх як звичайні символи.</li>
+    </ul>
+
+    <h3>Повільні регулярні вирази</h3>
+    <p>Вкладені квантифікатори виду <code>(a+)+</code> на довгому тексті можуть спричинити катастрофічний відкат: перевірка почне займати секунди й довше. Якщо тестер «зависає» на вашому тексті, спростіть шаблон і уникайте вкладених повторів.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чим відрізняються прапорці g, i, m?</div>
+        <div class="faq-a">g (global) — знаходить усі збіги, а не лише перший. i (ignore case) — не враховує регістр літер. m (multiline) — ^ і $ працюють для кожного рядка окремо, а не лише для всього тексту.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що таке групи захоплення?</div>
+        <div class="faq-a">Частини патерна в круглих дужках (...), які «запам’ятовуються» окремо. Наприклад, у /(\d{3})-(\d{4})/ перша група захопить код, друга — номер.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому \w не знаходить українські літери?</div>
+        <div class="faq-a">У JavaScript \w означає лише латинські літери, цифри та підкреслення. Для кирилиці використовуйте [а-щьюяіїєґ] або \p{L} з увімкненим прапорцем u.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи однакові регулярні вирази в JavaScript, PHP і Python?</div>
+        <div class="faq-a">Основні конструкції збігаються, але є відмінності: синтаксис іменованих груп, підтримка перегляду назад, прапорці та робота з юнікодом. Тестер використовує рушій JavaScript, тому для іншої мови результат варто перевірити в ній.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Візуалізація даних</span></a> <a class="rel-card" href="/uk/code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">Мінімізатор CSS та JS</span></a> <a class="rel-card" href="/uk/json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a> <a class="rel-card" href="/uk/json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON-інструменти</span></a> <a class="rel-card" href="/uk/csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON конвертер</span></a> <a class="rel-card" href="/uk/url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a></div>
+    <p class="related-note">Розділ «Розробникам» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/regex-tester.js?v=20261208"></script>
+</body>
+</html>

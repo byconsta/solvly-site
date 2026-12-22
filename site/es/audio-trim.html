@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recortar MP3 Online — Cortar un Fragmento de Audio | Solvly</title>
+  <meta name="description" content="Recorta MP3, WAV, M4A, OGG o FLAC directamente en tu navegador. Sin recodificar, sin pérdida de calidad, con vista de forma de onda. Tu archivo nunca sale de tu dispositivo.">
+  <meta name="keywords" content="recortar mp3 online, cortar fragmento de audio, cortar canción, recortar música, tono de llamada, recortar wav">
+  <link rel="canonical" href="https://solvly.xyz/es/audio-trim.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/audio-trim.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/audio-trim.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/audio-trim.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/audio-trim.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/audio-trim.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/audio-trim.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Recortar MP3 Online — Cortar un Fragmento de Audio">
+  <meta property="og:description" content="Recorta MP3, WAV, M4A, OGG o FLAC directamente en tu navegador. Sin recodificar, sin pérdida de calidad, con vista de forma de onda. Tu archivo nunca sale de tu dispositivo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/audio-trim.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recortar MP3 Online — Cortar un Fragmento de Audio">
+  <meta name="twitter:description" content="Recorta MP3, WAV, M4A, OGG o FLAC directamente en tu navegador. Sin recodificar, sin pérdida de calidad, con vista de forma de onda. Tu archivo nunca sale de tu dispositivo.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/audio-trim.html#app",
+      "name": "Recortador de Audio",
+      "url": "https://solvly.xyz/es/audio-trim.html",
+      "description": "Recorta MP3, WAV, M4A, OGG o FLAC directamente en tu navegador. Sin recodificar, sin pérdida de calidad, con vista de forma de onda. Tu archivo nunca sale de tu dispositivo.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Recortador de Audio",
+          "item": "https://solvly.xyz/es/audio-trim.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/audio-trim.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se sube el archivo a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El procesamiento ocurre directamente en tu navegador: FFmpeg está compilado para WebAssembly y se ejecuta en tu dispositivo. El archivo nunca se envía a ningún lugar, no hay cola de espera, no hay marcas de agua, y el único límite de tamaño es la memoria de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pierde calidad al recortar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el modo sin recodificar — no. El audio se copia al nuevo archivo byte a byte, así que la calidad se mantiene exactamente igual y el proceso tarda segundos. En el modo con recodificación el audio se comprime de nuevo y la calidad baja un poco: volver a comprimir audio ya comprimido siempre pierde algo. Úsalo solo cuando necesites un corte exacto, otro formato o bordes suavizados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el corte se desplazó unas décimas de segundo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El audio comprimido no se almacena como un flujo continuo, sino en fotogramas de unos 26 milisegundos. Sin recodificar, los cortes solo pueden hacerse en los límites de esos fotogramas, así que el inicio y el final pueden desplazarse centésimas de segundo. No es perceptible al oído. Si necesitas precisión exacta, cambia al modo con recodificación — ahí el corte cae exactamente en el tiempo indicado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si se escucha un clic en el corte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El clic aparece cuando un fragmento se corta en medio de la onda sonora. Activa \"inicio y final suaves\" en el modo con recodificación: medio segundo de entrada gradual al inicio y de salida gradual al final elimina el corte brusco. Para fragmentos muy cortos, la duración del suavizado se reduce automáticamente para no consumir todo el fragmento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no se dibuja la forma de onda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dos razones. Para grabaciones de más de media hora no la generamos a propósito: dibujar la forma de onda requiere decodificar el audio a una forma sin comprimir, y una grabación de una hora ocuparía cientos de megabytes de memoria y podría bloquear la pestaña. La otra razón es que el navegador no puede analizar ese formato en particular. En ambos casos, el recorte sigue funcionando con normalidad — solo defines el fragmento con los deslizadores y los campos de tiempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es normal que la primera vez tarde tanto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. En el primer recorte, tu navegador descarga FFmpeg — unos 25 megabytes. Después queda en la caché del navegador y los siguientes recortes empiezan al instante."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Recortador de Audio</span>
+    </nav>
+    <h1 class="tool-title">Recortar MP3 y Otros Audios</h1>
+    <p class="tool-desc">Extrae el fragmento que necesitas de una canción, clase o podcast. Sin recodificar, la calidad no cambia en absoluto. El archivo se procesa en tu dispositivo y nunca se sube a ningún lado.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- SUBIR -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.opus,.flac">
+      <div class="img-dropzone-icon">✂️</div>
+      <div class="img-dropzone-title">Suelta tu archivo de audio aquí</div>
+      <div class="img-dropzone-sub">MP3, WAV, M4A, AAC, OGG, FLAC · procesado en tu dispositivo</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir Archivo</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div class="at-editor" id="editor" style="display:none;">
+
+      <div class="at-file" id="file-meta"></div>
+
+      <div class="at-wave-wrap">
+        <canvas id="wave" class="at-wave"></canvas>
+      </div>
+      <div class="at-wave-note" id="wave-note"></div>
+
+      <div class="at-audio-wrap">
+        <audio id="preview" controls preload="metadata"></audio>
+      </div>
+
+      <div class="at-timeline-box">
+        <div class="at-range-label">
+          <span class="textarea-label">Fragmento</span>
+          <span class="at-duration" id="clip-duration"></span>
+        </div>
+
+        <div class="at-sliders">
+          <div class="at-slider-row">
+            <span class="at-slider-name">Inicio</span>
+            <input type="range" id="start-range" class="img-range at-range" min="0" max="100" step="0.1" value="0">
+            <input type="text" id="start-time" class="at-time-input" value="0:00.0">
+          </div>
+          <div class="at-slider-row">
+            <span class="at-slider-name">Final</span>
+            <input type="range" id="end-range" class="img-range at-range" min="0" max="100" step="0.1" value="100">
+            <input type="text" id="end-time" class="at-time-input" value="0:00.0">
+          </div>
+        </div>
+
+        <div class="at-quick">
+          <button class="format-copy" id="btn-set-start">Inicio = punto actual</button>
+          <button class="format-copy" id="btn-set-end">Final = punto actual</button>
+          <button class="format-copy" id="btn-play-clip">▶ Reproducir fragmento</button>
+        </div>
+      </div>
+
+      <div class="at-mode-box">
+        <span class="textarea-label">Modo de recorte</span>
+        <div class="at-mode-tabs" id="mode-tabs">
+          <button class="at-mode-tab active" data-mode="copy">Sin recodificar</button>
+          <button class="at-mode-tab" data-mode="encode">Con recodificación</button>
+        </div>
+        <div class="at-mode-hint" id="mode-hint">
+          Recorta el fragmento sin recodificar — tarda segundos, la calidad no cambia en absoluto.
+          El corte sigue los límites de los fotogramas de audio, por lo que puede desplazarse centésimas de segundo. Se conserva el formato original.
+        </div>
+
+        <div class="at-encode-opts" id="encode-opts" style="display:none;">
+          <div class="at-opt-row">
+            <label class="at-opt-label" for="out-format">Formato</label>
+            <select id="out-format" class="at-select">
+              <option value="mp3">MP3 — universal</option>
+              <option value="m4a">M4A — misma compresión, sonido algo mejor</option>
+              <option value="wav">WAV — sin comprimir, archivo pesado</option>
+            </select>
+          </div>
+          <div class="at-opt-row" id="quality-row">
+            <label class="at-opt-label" for="out-quality">Calidad</label>
+            <select id="out-quality" class="at-select">
+              <option value="high">Alta — 320 kbps</option>
+              <option value="medium" selected>Estándar — 192 kbps</option>
+              <option value="low">Económica — 128 kbps</option>
+            </select>
+          </div>
+          <label class="at-check">
+            <input type="checkbox" id="use-fade">
+            <span>Inicio y final suaves — elimina el clic del corte</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="at-actions">
+        <button class="btn-action" id="btn-trim">Recortar</button>
+        <button class="btn-action-outline" id="btn-reset">Otro Archivo</button>
+      </div>
+    </div>
+
+    <!-- PROGRESO -->
+    <div class="at-progress" id="progress" style="display:none;">
+      <div class="at-progress-bar"><div class="at-progress-fill" id="progress-fill"></div></div>
+      <div class="at-progress-text" id="progress-text">Cargando FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Cancelar</button>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="at-result" id="result" style="display:none;">
+      <div class="at-result-info" id="result-info"></div>
+      <div class="at-audio-wrap">
+        <audio id="result-audio" controls></audio>
+      </div>
+      <div class="at-actions">
+        <button class="btn-action" id="btn-download">Descargar Fragmento</button>
+        <button class="btn-action-outline" id="btn-again">Recortar de Nuevo</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo recortar audio</h2>
+    <p>Suelta tu archivo, marca el inicio y el final del fragmento y pulsa "Recortar". Los límites se definen de tres formas: con los deslizadores, en los campos de tiempo con formato <code>minutos:segundos.décimas</code>, o con los botones "Inicio = punto actual" — reproduce la grabación, detente en el lugar exacto y coloca la marca. El botón "Reproducir fragmento" te permite escuchar la selección antes de recortar.</p>
+
+    <h3>Dos modos y la diferencia entre ellos</h3>
+    <ul>
+      <li><strong>Sin recodificar</strong> — el audio se copia al nuevo archivo tal cual. La calidad se mantiene exactamente igual, el proceso tarda segundos y se conserva el formato. Limitación: los cortes solo pueden hacerse en los límites de los fotogramas de audio, con una precisión de centésimas de segundo aproximadamente.</li>
+      <li><strong>Con recodificación</strong> — el audio se comprime de nuevo. El corte cae exactamente en el tiempo indicado, puedes cambiar el formato y suavizar los bordes. El costo es más tiempo de procesamiento y una pequeña pérdida de calidad: volver a comprimir audio ya comprimido siempre pierde algo.</li>
+    </ul>
+    <p>Por defecto está activado el primer modo — es el que necesitas la mayoría de las veces. Elige el segundo cuando necesites precisión exacta, otro formato o si se escucha un clic en el corte.</p>
+
+    <h3>Para qué sirve</h3>
+    <ul>
+      <li><strong>Tono de llamada</strong> — recorta el estribillo y ponlo como tono.</li>
+      <li><strong>Clase o reunión</strong> — quédate con los quince minutos que necesitas en lugar de una grabación de tres horas.</li>
+      <li><strong>Podcast</strong> — recorta un fragmento para compartir una cita.</li>
+      <li><strong>Edición</strong> — prepara un fragmento para seguir trabajándolo en un editor de audio.</li>
+    </ul>
+
+    <h3>Honestamente, sobre las limitaciones</h3>
+    <p>La herramienta recorta <em>un solo fragmento continuo</em>. No puede unir varios fragmentos, cambiar el volumen ni mezclar pistas — para eso hace falta un editor de audio completo.</p>
+    <p>La forma de onda solo se genera para grabaciones de menos de media hora. Dibujarla requiere decodificar el audio a una forma sin comprimir, y una grabación de una hora ocuparía cientos de megabytes de memoria — la pestaña podría simplemente bloquearse. Para archivos largos la forma de onda no se dibuja, pero el recorte sigue funcionando con normalidad.</p>
+    <p>En el primer recorte, tu navegador descarga FFmpeg, unos 25 megabytes. Después se sirve desde la caché y arranca al instante.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se sube el archivo a un servidor?</div>
+        <div class="faq-a">No. El procesamiento ocurre directamente en tu navegador: FFmpeg está compilado para WebAssembly y se ejecuta en tu dispositivo. El archivo nunca se envía a ningún lugar, no hay cola de espera, no hay marcas de agua, y el único límite de tamaño es la memoria de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se pierde calidad al recortar?</div>
+        <div class="faq-a">En el modo sin recodificar — no. El audio se copia al nuevo archivo byte a byte, así que la calidad se mantiene exactamente igual y el proceso tarda segundos. En el modo con recodificación el audio se comprime de nuevo y la calidad baja un poco: volver a comprimir audio ya comprimido siempre pierde algo. Úsalo solo cuando necesites un corte exacto, otro formato o bordes suavizados.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué el corte se desplazó unas décimas de segundo?</div>
+        <div class="faq-a">El audio comprimido no se almacena como un flujo continuo, sino en fotogramas de unos 26 milisegundos. Sin recodificar, los cortes solo pueden hacerse en los límites de esos fotogramas, así que el inicio y el final pueden desplazarse centésimas de segundo. No es perceptible al oído. Si necesitas precisión exacta, cambia al modo con recodificación — ahí el corte cae exactamente en el tiempo indicado.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué hago si se escucha un clic en el corte?</div>
+        <div class="faq-a">El clic aparece cuando un fragmento se corta en medio de la onda sonora. Activa "inicio y final suaves" en el modo con recodificación: medio segundo de entrada gradual al inicio y de salida gradual al final elimina el corte brusco. Para fragmentos muy cortos, la duración del suavizado se reduce automáticamente para no consumir todo el fragmento.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué no se dibuja la forma de onda?</div>
+        <div class="faq-a">Dos razones. Para grabaciones de más de media hora no la generamos a propósito: dibujar la forma de onda requiere decodificar el audio a una forma sin comprimir, y una grabación de una hora ocuparía cientos de megabytes de memoria y podría bloquear la pestaña. La otra razón es que el navegador no puede analizar ese formato en particular. En ambos casos, el recorte sigue funcionando con normalidad — solo defines el fragmento con los deslizadores y los campos de tiempo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es normal que la primera vez tarde tanto?</div>
+        <div class="faq-a">Sí. En el primer recorte, tu navegador descarga FFmpeg — unos 25 megabytes. Después queda en la caché del navegador y los siguientes recortes empiezan al instante.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extraer Audio de Video</span></a>
+      <a class="rel-card" href="/es/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar Video</span></a>
+      <a class="rel-card" href="/es/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Quitar Audio de Video</span></a>
+      <a class="rel-card" href="/es/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Voz a Texto (Transcripción)</span></a>
+      <a class="rel-card" href="/es/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Convertidor de Video</span></a>
+      <a class="rel-card" href="/es/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Grabadora de Pantalla</span></a>
+    </div>
+    <p class="related-note">La categoría "Video y Audio" y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/audio-trim.js?v=20261208"></script>
+</body>
+</html>

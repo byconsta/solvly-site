@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Punycode Domain Converter Online — Unicode to Punycode | Solvly</title>
+  <meta name="description" content="Free online converter for Unicode (IDN) domains to Punycode and back. Converts .рф and any internationalized domain. No sign-up required.">
+  <meta name="keywords" content="punycode converter, idn domain punycode, xn-- domain online, unicode domain converter, internationalized domain names">
+  <link rel="canonical" href="https://solvly.xyz/en/punycode.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/punycode.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/punycode.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/punycode.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/punycode.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/punycode.html">
+
+  <meta property="og:title" content="Punycode Domain Converter — Solvly">
+  <meta property="og:description" content="Convert internationalized domains (Cyrillic, Arabic, Chinese, etc.) to Punycode (xn--) and back. Free.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/punycode.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Punycode Domain Converter Online — Unicode to Punycode">
+  <meta name="twitter:description" content="Free online converter for Unicode (IDN) domains to Punycode and back. Converts .рф and any internationalized domain. No sign-up required.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/punycode.html#app",
+      "name": "Punycode Domain Converter",
+      "url": "https://solvly.xyz/en/punycode.html",
+      "description": "Free online converter for Unicode (IDN) domains to Punycode and back. Converts .рф and any internationalized domain. No sign-up required.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Punycode Domain Converter",
+          "item": "https://solvly.xyz/en/punycode.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/punycode.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does xn-- at the start of a domain mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The xn-- prefix is the standard ACE (ASCII Compatible Encoding) marker, indicating that this domain label is a Punycode encoding of a Unicode string. All internationalized TLDs (.рф, .москва, etc.) are stored this way in DNS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert several domains at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — enter each domain on its own line, and the results appear in the same order in the right-hand field."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are non-Cyrillic domains supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the converter supports any IDN domain with Unicode characters: Arabic, Chinese, Japanese and others. Punycode is a universal standard for every language."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is any data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The conversion is done using your browser's built-in tools, right on your device."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Punycode Converter</span>
+    </nav>
+    <h1 class="tool-title">Punycode Domain Converter</h1>
+    <p class="tool-desc">Convert internationalized domains to Punycode (xn--) and back. Every IDN domain is supported: .рф, .москва, .中国, and any other.</p>
+  </section>
+
+  <section class="converter">
+    <div class="converter-grid">
+
+      <!-- LEFT: Unicode -->
+      <div class="textarea-wrap">
+        <label class="textarea-label" for="input-cyrillic">🌐 Domain in Unicode</label>
+        <textarea
+          id="input-cyrillic"
+          placeholder="Enter a Unicode domain&#10;For example:&#10;алгоритм.рф&#10;пример.москва&#10;сайт.дети"
+          spellcheck="false"
+          style="height:160px;"
+        ></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="count-cyr">0 domains</span>
+          <button class="btn-copy" id="copy-cyr">Copy</button>
+        </div>
+      </div>
+
+      <!-- CENTER -->
+      <div class="converter-controls">
+        <button class="btn-convert" id="btn-to-pny" title="To Punycode →">→</button>
+        <button class="btn-convert" id="btn-to-cyr" title="← To Unicode" style="background:var(--surface);color:var(--text);border:1.5px solid var(--border);">←</button>
+        <button class="btn-clear" id="btn-clear">✕ clear</button>
+      </div>
+
+      <!-- RIGHT: punycode -->
+      <div class="textarea-wrap">
+        <label class="textarea-label" for="input-punycode">🔤 Punycode (xn--)</label>
+        <textarea
+          id="input-punycode"
+          placeholder="The result appears here&#10;For example:&#10;xn--80agpkhkor.xn--p1ai&#10;xn--e1afmapc.xn--80adxhks&#10;xn--e1afmkfd.xn--80aqecdr1a"
+          spellcheck="false"
+          style="height:160px;"
+          readonly
+        ></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="count-pny">0 domains</span>
+          <button class="btn-copy" id="copy-pny">Copy</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ERROR -->
+    <div id="error-msg" class="pny-error" style="display:none;"></div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What Punycode is and why it exists</h2>
+    <p>Punycode is a way to represent Unicode characters (Cyrillic, CJK ideographs, Arabic letters) using ASCII characters. A domain such as "алгоритм.рф" is stored in the DNS system as "xn--80agpkhkor.xn--p1ai". These domains are called IDNs (Internationalized Domain Names).</p>
+
+    <h3>Where Punycode is used</h3>
+    <ul>
+      <li>In mail server settings and older mail clients that don't support IDN</li>
+      <li>In absolute paths on hosts and servers when configuring virtual hosts</li>
+      <li>In Nginx and Apache configuration files, where an exact domain name is required</li>
+      <li>In SSL certificates and DNS records during manual configuration</li>
+      <li>When working with older APIs and systems that don't support Unicode</li>
+    </ul>
+
+    <h3>How to use the converter</h3>
+    <ul>
+      <li>Enter a domain (or several) in Unicode in the left field — one per line</li>
+      <li>Click → to convert to Punycode</li>
+      <li>Click ← to convert back from Punycode to Unicode</li>
+      <li>You can convert several domains at once — each on its own line</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q">What does xn-- at the start of a domain mean?</div>
+        <div class="faq-a">The xn-- prefix is the standard ACE (ASCII Compatible Encoding) marker, indicating that this domain label is a Punycode encoding of a Unicode string. All internationalized TLDs (.рф, .москва, etc.) are stored this way in DNS.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I convert several domains at once?</div>
+        <div class="faq-a">Yes — enter each domain on its own line, and the results appear in the same order in the right-hand field.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are non-Cyrillic domains supported?</div>
+        <div class="faq-a">Yes, the converter supports any IDN domain with Unicode characters: Arabic, Chinese, Japanese and others. Punycode is a universal standard for every language.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is any data sent anywhere?</div>
+        <div class="faq-a">No. The conversion is done using your browser's built-in tools, right on your device.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Yandex Disk Downloader</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Open Graph Preview Check</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Meta Tag Generator</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">SSL Certificate Check</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Code & Link Malware Check</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/punycode.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCR онлайн — распознавание текста с изображения | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн OCR. Загрузите фото, скриншот или сканированный документ — получите текст мгновенно. Поддерживает русский и английский.">
+  <meta name="keywords" content="ocr онлайн, распознавание текста с фото, конвертировать картинку в текст, распознать текст онлайн бесплатно">
+  <link rel="canonical" href="https://solvly.xyz/img-to-text.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-to-text.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-to-text.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-to-text.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-to-text.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-to-text.html">
+  <meta property="og:title" content="OCR — распознавание текста с изображения | Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-to-text.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн OCR. Загрузите фото, скриншот или сканированный документ — получите текст мгновенно. Поддерживает русский и английский.">
+  <meta property="og:url" content="https://solvly.xyz/img-to-text.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OCR онлайн — распознавание текста с изображения">
+  <meta name="twitter:description" content="Бесплатный онлайн OCR. Загрузите фото, скриншот или сканированный документ — получите текст мгновенно. Поддерживает русский и английский.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/img-to-text.html#app",
+      "name": "Картинка в текст (OCR)",
+      "url": "https://solvly.xyz/img-to-text.html",
+      "description": "Бесплатный онлайн OCR. Загрузите фото, скриншот или сканированный документ — получите текст мгновенно. Поддерживает русский и английский.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Изображения",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Картинка в текст (OCR)",
+          "item": "https://solvly.xyz/img-to-text.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/img-to-text.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Изображения отправляются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Tesseract.js работает полностью в браузере через WebAssembly. Ваши файлы не покидают устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему первое распознавание долгое?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При первом запуске браузер загружает языковые данные (~4 МБ на язык). После этого данные кешируются и повторные распознавания работают быстрее."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что означает процент уверенности?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tesseract оценивает насколько уверен в каждом распознанном символе. 90%+ — отличный результат. Ниже 70% — изображение размытое или текст нечёткий."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Картинка в текст</span>
+    </nav>
+    <h1 class="tool-title">Картинка в текст (OCR)</h1>
+    <p class="tool-desc">Загрузите фото, скриншот или сканированный документ — AI распознает текст прямо в браузере. Поддерживает русский, английский и другие языки.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ocr-wrap">
+
+      <!-- ЗАГРУЗКА -->
+      <div class="ocr-upload-area" id="ocr-upload-area">
+
+        <div class="img-dropzone" id="ocr-dropzone">
+          <input type="file" id="ocr-file-input" accept="image/*,.pdf">
+          <div class="img-dropzone-icon">🔍</div>
+          <div class="img-dropzone-title">Перетащите изображение сюда</div>
+          <div class="img-dropzone-sub">PNG, JPG, WebP, BMP, TIFF · до 20 МБ</div>
+          <button class="btn-action" style="pointer-events:none;">Выбрать файл</button>
+        </div>
+
+        <!-- Настройки языка -->
+        <div class="ocr-settings">
+          <div class="img-setting-group">
+            <label class="img-setting-label">Язык текста на изображении</label>
+            <div class="ocr-lang-grid">
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="rus" checked>
+                <span class="ocr-lang-box">🇷🇺 Русский</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="eng" checked>
+                <span class="ocr-lang-box">🇬🇧 English</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="deu">
+                <span class="ocr-lang-box">🇩🇪 Deutsch</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="fra">
+                <span class="ocr-lang-box">🇫🇷 Français</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="spa">
+                <span class="ocr-lang-box">🇪🇸 Español</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="chi_sim">
+                <span class="ocr-lang-box">🇨🇳 中文</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ПРОГРЕСС -->
+      <div id="ocr-progress" style="display:none;">
+        <div class="upscale-loading-wrap">
+          <div class="upscale-loading-bar">
+            <div class="upscale-loading-fill" id="ocr-progress-fill"></div>
+          </div>
+          <div class="upscale-loading-text" id="ocr-progress-text">Загружаем модель...</div>
+          <div class="upscale-loading-sub">Первый запуск загружает языковые данные (~10 МБ). Следующие распознавания будут быстрее.</div>
+        </div>
+      </div>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div id="ocr-result" style="display:none;">
+
+        <div class="ocr-result-layout">
+
+          <!-- Превью изображения -->
+          <div class="ocr-image-preview">
+            <img id="ocr-img-preview" src="" alt="Исходное изображение">
+          </div>
+
+          <!-- Распознанный текст -->
+          <div class="ocr-text-result">
+            <div class="ocr-result-header">
+              <div>
+                <span class="textarea-label">Распознанный текст</span>
+                <span class="ocr-confidence" id="ocr-confidence"></span>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="format-copy" id="btn-copy-text">Копировать</button>
+                <button class="btn-copy" id="btn-dl-txt">⬇ TXT</button>
+              </div>
+            </div>
+            <textarea id="ocr-text-output" class="ocr-output-textarea" spellcheck="false" placeholder="Здесь появится распознанный текст..."></textarea>
+            <div class="ocr-stats" id="ocr-stats"></div>
+          </div>
+
+        </div>
+
+        <div style="display:flex;gap:10px;margin-top:16px;">
+          <button class="btn-action" id="btn-new-image">📷 Другое изображение</button>
+          <button class="btn-action-outline" id="btn-recognize-again">🔄 Распознать снова</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>OCR — оптическое распознавание символов</h2>
+    <p>OCR (Optical Character Recognition) — технология которая анализирует изображение и извлекает текст. Инструмент использует Tesseract.js — браузерную версию движка Tesseract, разработанного Google.</p>
+
+    <h3>Для каких изображений подходит</h3>
+    <ul>
+      <li>✅ Скриншоты с текстом</li>
+      <li>✅ Фотографии документов, книг, чеков</li>
+      <li>✅ Сканированные PDF и изображения</li>
+      <li>✅ Фото табличек, вывесок, меню</li>
+      <li>⚠️ Рукописный текст — распознаётся хуже печатного</li>
+      <li>⚠️ Очень мелкий или размытый текст — качество ниже</li>
+    </ul>
+
+    <h3>Советы для лучшего качества</h3>
+    <ul>
+      <li>Используйте изображения с высоким контрастом (чёрный текст на белом фоне)</li>
+      <li>Чем выше разрешение — тем точнее распознавание</li>
+      <li>Выберите только нужные языки — лишние замедляют и ухудшают качество</li>
+      <li>Избегайте наклонных и искажённых изображений</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Изображения отправляются на сервер?</div>
+        <div class="faq-a">Нет. Tesseract.js работает полностью в браузере через WebAssembly. Ваши файлы не покидают устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему первое распознавание долгое?</div>
+        <div class="faq-a">При первом запуске браузер загружает языковые данные (~4 МБ на язык). После этого данные кешируются и повторные распознавания работают быстрее.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что означает процент уверенности?</div>
+        <div class="faq-a">Tesseract оценивает насколько уверен в каждом распознанном символе. 90%+ — отличный результат. Ниже 70% — изображение размытое или текст нечёткий.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Апскейл изображения</span></a>
+      <a class="rel-card" href="img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Изображение в вектор SVG</span></a>
+      <a class="rel-card" href="bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Удаление фона с фото</span></a>
+      <a class="rel-card" href="img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Конвертор изображений</span></a>
+      <a class="rel-card" href="heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+      <a class="rel-card" href="exif.html"><span class="rel-icon">🕵️</span><span class="rel-name">EXIF: просмотр и удаление</span></a>
+    </div>
+    <p class="related-note">Раздел «Изображения» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-to-text.js?v=20261208"></script>
+</body>
+</html>

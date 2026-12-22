@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Compresor de Imágenes Online — Reducir Peso de Fotos | Solvly</title>
+  <meta name="description" content="Compresión de imágenes online gratuita. Reduce el peso de archivos JPG, PNG, WebP sin pérdida visible de calidad, directamente en el navegador. Sin registro, los archivos no se suben a ningún servidor.">
+  <meta name="keywords" content="compresor de imagenes online, reducir peso de foto, comprimir jpg online, optimizacion de imagenes, comprimir imagen online">
+  <link rel="canonical" href="https://solvly.xyz/es/img-compress.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-compress.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-compress.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-compress.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-compress.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-compress.html">
+  <meta property="og:title" content="Compresor de Imágenes Online — Solvly">
+  <meta property="og:description" content="Comprime JPG, PNG, WebP directamente en el navegador. Comparación antes/después, control de calidad, procesamiento por lotes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/img-compress.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-compress.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Compresor de Imágenes Online — Reducir Peso de Fotos">
+  <meta name="twitter:description" content="Compresión de imágenes online gratuita. Reduce el peso de archivos JPG, PNG, WebP sin pérdida visible de calidad, directamente en el navegador. Sin registro, los archivos no se suben a ningún servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/img-compress.html#app",
+      "name": "Comprimir imágenes",
+      "url": "https://solvly.xyz/es/img-compress.html",
+      "description": "Compresión de imágenes online gratuita. Reduce el peso de archivos JPG, PNG, WebP sin pérdida visible de calidad, directamente en el navegador. Sin registro, los archivos no se suben a ningún servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Imágenes",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Comprimir imágenes",
+          "item": "https://solvly.xyz/es/img-compress.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/img-compress.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Los archivos se suben a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Toda la compresión se hace mediante la API Canvas directamente en el navegador. Tus fotos no salen de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué PNG se comprime peor que JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG usa compresión sin pérdida — cada píxel se conserva exactamente, por lo que el algoritmo no puede reducir el archivo de forma agresiva. JPG sacrifica detalles menores a cambio de un tamaño mucho más pequeño."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo comprimir un JPG que ya está comprimido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Técnicamente sí, pero cada compresión con pérdida adicional degrada más la calidad. Si un archivo ya está comprimido al 80% de calidad, comprimirlo de nuevo al 80% generará artefactos. Es mejor trabajar desde el original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué calidad elegir para una web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para fotos, suele bastar entre el 75 y el 85 %: la diferencia apenas se nota y el archivo pesa bastante menos que al 95–100 %. Comprueba el resultado en la vista de antes y después."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Comprimir imágenes</span>
+    </nav>
+    <h1 class="tool-title">Comprimir imágenes</h1>
+    <p class="tool-desc">Sube fotos — se comprimen directamente en el navegador. Compara el resultado antes y después, y ajusta la calidad a tu gusto.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🗜️</div>
+      <div class="img-dropzone-title">Arrastra imágenes aquí</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · hasta 20 MB cada una</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir archivos</button>
+    </div>
+
+    <!-- AJUSTES -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Calidad: <strong id="quality-val">82</strong>%</label>
+          <input type="range" id="quality-range" min="10" max="100" value="82" step="1" class="img-range">
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label">Preajustes</label>
+          <div style="display:flex;gap:6px;">
+            <button class="img-format-tab" data-q="60">Máximo</button>
+            <button class="img-format-tab active" data-q="82">Equilibrado</button>
+            <button class="img-format-tab" data-q="95">Calidad</button>
+          </div>
+        </div>
+      </div>
+      <button class="btn-action" id="btn-compress-all">⚡ Comprimir todo</button>
+    </div>
+
+    <!-- ARCHIVOS -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title">Archivos</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Limpiar todo</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Por qué comprimir imágenes</h2>
+    <p>Las imágenes pesadas son una de las principales causas de que los sitios carguen lento. Los buscadores tienen en cuenta la velocidad de carga al posicionar, y los usuarios se van si una página no abre en 3 segundos. Las imágenes bien comprimidas reducen el peso entre un 40 y un 80% con una pérdida de calidad prácticamente imperceptible.</p>
+
+    <h3>Qué calidad elegir</h3>
+    <ul>
+      <li><strong>Máximo (~60%)</strong> — compresión agresiva. El archivo se reduce entre un 70 y un 80%. Ideal para previsualizaciones y miniaturas.</li>
+      <li><strong>Equilibrado (~82%)</strong> — lo mejor para la mayoría de casos. Ahorro del 50–65% con una calidad prácticamente indistinguible del original.</li>
+      <li><strong>Calidad (~95%)</strong> — pérdida mínima. Ideal para portafolios y materiales de impresión.</li>
+    </ul>
+
+    <h3>Consejos de optimización</h3>
+    <ul>
+      <li>Para sitios web usa WebP — pesa un 25–35% menos que JPG con la misma calidad</li>
+      <li>Comprime antes de subir al hosting — es más rápido que procesarlo en el servidor</li>
+      <li>El PNG con transparencia es más difícil de comprimir — considera convertirlo a WebP</li>
+    </ul>
+
+    <!-- ENRICH-ES -->
+    <h3>Primero cambia el tamaño, luego comprime</h3>
+    <p>El peso del archivo depende sobre todo del número de píxeles. Una foto de móvil de 4000×3000 casi siempre es más de lo que necesita una web: primero redúcela al ancho que necesites con <a href="img-resize.html">Cambiar tamaño de foto</a> y después comprímela. Obtendrás un archivo varias veces más pequeño que bajando solo la calidad.</p>
+
+    <h3>Qué formato elegir</h3>
+    <ul>
+      <li><strong>JPG</strong> — fotografías.</li>
+      <li><strong>WebP</strong> — para webs: pesa menos que JPG y lo admiten todos los navegadores modernos.</li>
+      <li><strong>PNG</strong> — capturas de pantalla, logotipos y dibujos con bordes nítidos y transparencia. Las fotos guardadas como PNG suelen pesar varias veces más que en JPG.</li>
+    </ul>
+
+    <h3>Pesos orientativos para una web</h3>
+    <p>No hay un límite universal, pero como punto de partida: una imagen de fondo grande, hasta 200–300 KB; las imágenes dentro de un artículo, hasta 100–150 KB; las miniaturas, hasta 30–50 KB. ¿Necesitas un peso exacto, por ejemplo «máximo 200 KB» para un formulario? Usa <a href="compress-to-size.html">Comprimir foto a un tamaño exacto</a>.</p>
+
+    <h3>Metadatos al volver a guardar</h3>
+    <p>Al guardar de nuevo a través del Canvas, normalmente se pierden los metadatos EXIF (ubicación, modelo de cámara). Si quieres verlos o eliminarlos sin modificar la imagen, existe <a href="exif.html">EXIF: Ver y Eliminar Metadatos</a>.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Los archivos se suben a un servidor?</div>
+        <div class="faq-a">No. Toda la compresión se hace mediante la API Canvas directamente en el navegador. Tus fotos no salen de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué PNG se comprime peor que JPG?</div>
+        <div class="faq-a">PNG usa compresión sin pérdida — cada píxel se conserva exactamente, por lo que el algoritmo no puede reducir el archivo de forma agresiva. JPG sacrifica detalles menores a cambio de un tamaño mucho más pequeño.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo comprimir un JPG que ya está comprimido?</div>
+        <div class="faq-a">Técnicamente sí, pero cada compresión con pérdida adicional degrada más la calidad. Si un archivo ya está comprimido al 80% de calidad, comprimirlo de nuevo al 80% generará artefactos. Es mejor trabajar desde el original.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué calidad elegir para una web?</div>
+        <div class="faq-a">Para fotos, suele bastar entre el 75 y el 85 %: la diferencia apenas se nota y el archivo pesa bastante menos que al 95–100 %. Comprueba el resultado en la vista de antes y después.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Comprimir foto a un tamaño</span></a>
+      <a class="rel-card" href="/es/img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Marca de agua en foto</span></a>
+      <a class="rel-card" href="/es/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Cambiar tamaño de foto</span></a>
+      <a class="rel-card" href="/es/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar imagen</span></a>
+      <a class="rel-card" href="/es/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Anotar foto</span></a>
+      <a class="rel-card" href="/es/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Girar foto</span></a>
+    </div>
+    <p class="related-note">La sección «Imágenes» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/browser-image-compression@2.0.2/dist/browser-image-compression.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-compress.js?v=20261208"></script>
+</body>
+</html>

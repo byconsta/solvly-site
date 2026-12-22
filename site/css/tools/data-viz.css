@@ -1,0 +1,188 @@
+/* ===== DATA VISUALIZATION ===== */
+.viz-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.viz-step {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  padding: 20px 24px;
+}
+
+.viz-step-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.viz-step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.viz-step-header .viz-step-title { margin-bottom: 0; }
+
+/* SOURCE TABS */
+.viz-source-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.viz-source-tab {
+  padding: 7px 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.viz-source-tab:hover { border-color: var(--accent); color: var(--accent); }
+.viz-source-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.viz-source-panel { display: none; }
+.viz-source-panel.active { display: block; }
+
+/* SAMPLES */
+.viz-samples {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.viz-sample-btn {
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+}
+
+.viz-sample-btn:hover { border-color: var(--accent); background: var(--accent-light); color: var(--accent); }
+
+/* TABLE */
+.viz-data-info {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.viz-table-wrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.viz-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.viz-table th {
+  background: var(--surface);
+  padding: 8px 14px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text);
+  border-bottom: 1.5px solid var(--border);
+  white-space: nowrap;
+}
+
+.viz-table td {
+  padding: 7px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.viz-table tr:last-child td { border-bottom: none; }
+.viz-table tr:hover td { background: var(--surface); }
+
+/* CHART TYPES */
+.viz-chart-types {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.viz-chart-type {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 8px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.viz-chart-type:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-light); }
+.viz-chart-type.active { border-color: var(--accent); background: var(--accent-light); color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.viz-chart-icon { font-size: 22px; }
+
+.viz-axes-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.viz-select {
+  width: 100%;
+  padding: 8px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.viz-select:focus { border-color: var(--accent); }
+
+.viz-chart-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CHART OUTPUT */
+.viz-chart-wrap {
+  position: relative;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 20px;
+  min-height: 300px;
+}
+
+@media (max-width: 600px) {
+  .viz-chart-types { grid-template-columns: repeat(2, 1fr); }
+  .viz-samples { grid-template-columns: 1fr; }
+  .viz-axes-row { flex-direction: column; }
+}

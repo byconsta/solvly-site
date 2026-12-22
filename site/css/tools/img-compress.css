@@ -1,0 +1,119 @@
+/* ===== IMAGE COMPRESS ===== */
+
+/* Строка файла: горизонтальный ряд превью + инфо + кнопки */
+.img-file-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Контейнер превью — фиксированная область, картинка её не раздвигает */
+.img-file-preview-wrap {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Само превью: вписываем в контейнер, не выходим за границы, не растём */
+.img-file-preview {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Инфо-колонка — занимает оставшееся место, длинное имя обрезается */
+.img-file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.img-file-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* .img-file-status переехал в css/tool-base.css — им пользуются
+   также img-convert.html и heic-to-jpg.html. */
+.img-status-done    { color: #16A34A; font-weight: 600; }
+.img-status-pending { color: var(--muted); }
+
+/* Бейдж качества в строке варианта (история сжатий) */
+.compress-q-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-radius: 20px;
+  padding: 1px 8px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+/* Колонка кнопок */
+.img-file-actions {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+@media (max-width: 480px) {
+  .img-file-preview-wrap { width: 56px; height: 56px; }
+  .img-file-item { gap: 10px; padding: 10px; }
+}
+
+.img-file-item.compressed {
+  border-color: #BBF7D0;
+  background: #F0FDF4;
+}
+
+.compress-sizes {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+.compress-original { color: var(--muted); }
+.compress-arrow { color: var(--muted); }
+.compress-result { font-weight: 600; color: var(--text); }
+
+.compress-saving {
+  font-weight: 700;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.compress-saving.positive {
+  color: #16A34A;
+  background: #DCFCE7;
+}
+
+.compress-saving.negative {
+  color: #DC2626;
+  background: #FEE2E2;
+}

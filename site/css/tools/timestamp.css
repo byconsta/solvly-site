@@ -1,0 +1,124 @@
+/* ===== TIMESTAMP CONVERTER ===== */
+.ts-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ts-current {
+  background: linear-gradient(135deg, var(--accent) 0%, #1D4ED8 100%);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ts-current-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  width: 100%;
+}
+
+.ts-current-value {
+  font-size: 32px;
+  font-weight: 800;
+  font-family: monospace;
+  letter-spacing: -1px;
+}
+
+.ts-current-date {
+  font-size: 13px;
+  opacity: 0.85;
+  flex: 1;
+}
+
+.ts-current .btn-copy {
+  background: #fff;
+  color: var(--accent);
+  border: none;
+}
+
+.ts-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.ts-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ts-input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ts-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.ts-input:focus { border-color: var(--accent); }
+
+.ts-date-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.ts-date-inputs .ts-input { flex: 1; }
+
+.ts-result-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.ts-result-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+.ts-result-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  min-width: 110px;
+  flex-shrink: 0;
+}
+
+.ts-result-val {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  font-family: monospace;
+  flex: 1;
+  word-break: break-all;
+}
+
+@media (max-width: 700px) {
+  .ts-columns { grid-template-columns: 1fr; }
+  .ts-current-value { font-size: 24px; }
+}

@@ -1,0 +1,11 @@
+/* ===== ROMAN ===== */
+.rm-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 520px; margin: 0 auto; }
+.rm-field { display: flex; flex-direction: column; gap: 6px; width: 100%; font-size: 12px; font-weight: 600; color: var(--muted); }
+.rm-field input { width: 100%; box-sizing: border-box; padding: 14px 16px; font-family: 'Inter', sans-serif; font-size: 24px; font-weight: 700; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 12px; outline: none; text-align: center; }
+.rm-field input:focus { border-color: var(--accent); }
+.rm-arrow { font-size: 22px; color: var(--muted); }
+.rm-err { min-height: 20px; font-size: 13px; color: #dc2626; text-align: center; }
+.rm-h { font-size: 15px; font-weight: 700; margin: 6px 0 0; }
+.rm-syms { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.rm-sym { padding: 8px 12px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; font-size: 14px; color: var(--muted); }
+.rm-sym b { color: var(--accent); margin-right: 4px; font-size: 16px; }

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Перевірка коду та посилань на шкідливість онлайн | Solvly</title>
+  <meta name="description" content="Перевірте JavaScript-код або посилання на ознаки шкідливості прямо в браузері. Інструмент знаходить обфускацію, приховані в base64 URL, впровадження iframe, стеження й редіректи.">
+  <meta name="keywords" content="перевірити код на віруси, аналіз javascript, шкідливий код, перевірка посилання на безпеку, обфускація, деобфускація base64, перевірити сайт на віруси">
+  <link rel="canonical" href="https://solvly.xyz/uk/security-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/security-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/security-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/security-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/security-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/security-check.html">
+  <meta property="og:title" content="Перевірка коду та посилань на шкідливість">
+  <meta property="og:description" content="Знайдіть ознаки шкідливого коду: обфускацію, приховані посилання, iframe, стеження. Прямо в браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/security-check.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/security-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Перевірка коду та посилань на шкідливість онлайн">
+  <meta name="twitter:description" content="Перевірте JavaScript-код або посилання на ознаки шкідливості прямо в браузері. Інструмент знаходить обфускацію, приховані в base64 URL, впровадження iframe, стеження й редіректи.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/security-check.html#app",
+      "name": "Перевірка коду та посилань",
+      "url": "https://solvly.xyz/uk/security-check.html",
+      "description": "Перевірте JavaScript-код або посилання на ознаки шкідливості прямо в браузері. Інструмент знаходить обфускацію, приховані в base64 URL, впровадження iframe, стеження й редіректи.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмайстер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Перевірка коду та посилань",
+          "item": "https://solvly.xyz/uk/security-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/security-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи надсилається мій код на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Весь аналіз виконується у вашому браузері. Код і посилання нікуди не передаються, що важливо під час перевірки чутливих даних."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи дає інструмент стовідсоткову гарантію?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Це евристичний аналізатор: він ловить поширені прийоми шкідливого коду, але нові чи добре замасковані загрози може пропустити. Використовуйте його як першу перевірку, а не як єдиний захист."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому обфускація вважається підозрілою?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стиснуті (мінімізовані) бібліотеки виглядають компактно, але лишаються читабельними. Обфускація ж навмисно заплутує код — змінні виду _0x, масиви base64-рядків. У чесного коду немає причин так ховатися, тому це тривожна ознака."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна перевірити посилання за базами вірусів?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Прямо в браузері — лише структуру посилання. Для перевірки за базами відомих загроз інструмент дає швидкі посилання на VirusTotal і Google Safe Browsing, де домен перевіряється за актуальними чорними списками."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Перевірка безпеки</span></nav>
+    <h1 class="tool-title">Перевірка коду та посилань</h1>
+    <p class="tool-desc">Перевірте підозрілий JavaScript-код або посилання на ознаки шкідливості. Інструмент знаходить обфускацію, сховані в base64 адреси, впровадження iframe, приховане надсилання даних і редіректи — прямо в браузері, нічого не надсилається на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="vat-mode-tabs" style="margin-bottom:16px;">
+      <button class="vat-mode-tab active" data-mode="code">📜 Перевірити код</button>
+      <button class="vat-mode-tab" data-mode="url">🔗 Перевірити посилання</button>
+    </div>
+
+    <!-- РЕЖИМ: КОД -->
+    <div class="sec-box" id="code-box">
+      <textarea id="sec-code" class="sec-textarea" placeholder="Вставте підозрілий JavaScript-код сюди
+
+Наприклад, вміст .js-файлу, вставку із шаблону сайту чи скрипт із листа."></textarea>
+      <div class="sec-actions">
+        <button class="btn-copy" id="btn-example">Приклад</button>
+        <button class="btn-copy" id="btn-clear">✕ Очистити</button>
+        <button class="btn-action" id="btn-scan">🔍 Перевірити</button>
+      </div>
+    </div>
+
+    <!-- РЕЖИМ: URL -->
+    <div class="sec-box" id="url-box" style="display:none;">
+      <input type="text" id="sec-url" class="sec-url-input" placeholder="https://example.com/suspicious-link" spellcheck="false">
+      <div class="sec-actions">
+        <button class="btn-action" id="btn-scan-url">🔍 Перевірити</button>
+      </div>
+    </div>
+
+    <!-- ВЕРДИКТ -->
+    <div class="sec-verdict" id="sec-verdict">
+      <span class="sec-verdict-icon" id="verdict-icon"></span>
+      <div>
+        <div class="sec-verdict-title" id="verdict-title"></div>
+        <div class="sec-verdict-sub" id="verdict-sub"></div>
+      </div>
+    </div>
+
+    <!-- НАХОДКИ -->
+    <div class="sec-findings" id="sec-findings"></div>
+
+    <!-- РАСШИФРОВКА BASE64 -->
+    <div class="sec-decoded" id="sec-decoded">
+      <div class="sec-decoded-title">🔓 Розшифровані base64-рядки</div>
+      <div id="decoded-list"></div>
+    </div>
+
+    <div class="sec-note"><span class="sec-note-icon">ℹ️</span> <span>Це евристичний аналізатор: він шукає поширені ознаки шкідливого коду, але не замінює антивірус і не дає стовідсоткової гарантії. Відсутність знахідок не означає повної безпеки, а знахідки не завжди означають шкоду — іноді ті самі прийоми трапляються в легітимних скриптах. Для важливих випадків користуйтеся спеціалізованими сервісами та перевіркою в базах загроз.</span></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як перевірити код на шкідливість</h2>
+    <p>Вставте підозрілий JavaScript у поле перевірки — наприклад, вміст файлу із сайту, вставку із шаблону чи скрипт, який надіслали. Інструмент розбере код і покаже, чи є в ньому ознаки, характерні для шкідливих вставок: заплутування (обфускація), сховані всередині base64 адреси серверів, створення прихованих iframe, надсилання даних про відвідувачів і перенаправлення на інші сайти.</p>
+    <p>Окремо інструмент розшифровує знайдені base64-рядки — саме так шкідливий код найчастіше ховає адреси своїх серверів, щоб їх не було видно під час побіжного перегляду. Якщо всередині закодованих рядків опиняться посилання, ви одразу їх побачите.</p>
+
+    <h3>Які ознаки шкідливого коду знаходить інструмент</h3>
+    <ul>
+      <li><strong>Обфускація</strong> — змінні виду <code>_0x1a2b</code>, масиви закодованих рядків, динамічне виконання через eval.</li>
+      <li><strong>Приховані посилання</strong> — адреси серверів, сховані в base64 і розкодовані під час роботи.</li>
+      <li><strong>Впровадження iframe</strong> — вставка стороннього вікна поверх сайту для показу скаму чи фішингу.</li>
+      <li><strong>Стеження й надсилання даних</strong> — sendBeacon і фонові запити, що непомітно передають дані про відвідувачів.</li>
+      <li><strong>Редіректи</strong> — перенаправлення користувачів на сторонні сайти.</li>
+      <li><strong>Маскування</strong> — робота з кукі й перевірка операційної системи, щоб показувати шкідливий вміст вибірково.</li>
+    </ul>
+
+    <h3>Що робити, якщо знайшли шкідливий код</h3>
+    <p>Якщо інструмент підсвітив небезпечні ознаки в коді з вашого сайту — видаліть вставку, перевірте всі підключені скрипти (особливо сторонні бібліотеки, куди часто дописують шкідливий код наприкінці файлу), змініть паролі доступу до хостингу та панелі керування сайтом. Корисно порівняти файли з чистою резервною копією.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи надсилається мій код на сервер?</div>
+        <div class="faq-a">Ні. Весь аналіз виконується у вашому браузері. Код і посилання нікуди не передаються, що важливо під час перевірки чутливих даних.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи дає інструмент стовідсоткову гарантію?</div>
+        <div class="faq-a">Ні. Це евристичний аналізатор: він ловить поширені прийоми шкідливого коду, але нові чи добре замасковані загрози може пропустити. Використовуйте його як першу перевірку, а не як єдиний захист.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому обфускація вважається підозрілою?</div>
+        <div class="faq-a">Стиснуті (мінімізовані) бібліотеки виглядають компактно, але лишаються читабельними. Обфускація ж навмисно заплутує код — змінні виду _0x, масиви base64-рядків. У чесного коду немає причин так ховатися, тому це тривожна ознака.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна перевірити посилання за базами вірусів?</div>
+        <div class="faq-a">Прямо в браузері — лише структуру посилання. Для перевірки за базами відомих загроз інструмент дає швидкі посилання на VirusTotal і Google Safe Browsing, де домен перевіряється за актуальними чорними списками.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP-заголовки та редиректи</span></a> <a class="rel-card" href="/uk/cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Визначити CMS сайту</span></a> <a class="rel-card" href="/uk/uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Доступність сайту</span></a> <a class="rel-card" href="/uk/port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Перевірка порту</span></a> <a class="rel-card" href="/uk/whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois домену</span></a> <a class="rel-card" href="/uk/ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Мій IP і геолокація</span></a></div>
+    <p class="related-note">Розділ «Вебмайстер» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/security-check.js?v=20261208"></script>
+</body>
+</html>

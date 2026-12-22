@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>robots.txt Generator Online — Build a robots.txt for Your Site | Solvly</title>
+  <meta name="description" content="Free robots.txt generator. Ready-made templates for WordPress, OpenCart, Bitrix, plus Disallow, Sitemap, Crawl-delay and Clean-param settings. All in your browser.">
+  <meta name="keywords" content="robots.txt generator, create robots txt, robots txt online, robots txt for wordpress, robots txt setup, disallow rules">
+  <link rel="canonical" href="https://solvly.xyz/en/robots-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/robots-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/robots-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/robots-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/robots-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/robots-generator.html">
+  <meta property="og:title" content="robots.txt Generator Online — Solvly">
+  <meta property="og:description" content="Build a robots.txt from a template or from scratch: Disallow, Sitemap, Clean-param. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/robots-generator.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/robots-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="robots.txt Generator Online — Build a robots.txt for Your Site">
+  <meta name="twitter:description" content="Free robots.txt generator. Ready-made templates for WordPress, OpenCart, Bitrix, plus Disallow, Sitemap, Crawl-delay and Clean-param settings. All in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/robots-generator.html#app",
+      "name": "robots.txt Generator",
+      "url": "https://solvly.xyz/en/robots-generator.html",
+      "description": "Free robots.txt generator. Ready-made templates for WordPress, OpenCart, Bitrix, plus Disallow, Sitemap, Crawl-delay and Clean-param settings. All in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "robots.txt Generator",
+          "item": "https://solvly.xyz/en/robots-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/robots-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where should I put the file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Strictly in the site's root, so it opens at an address like your-site.com/robots.txt. Crawlers won't look for it in a subfolder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is robots.txt required?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Without it, a site is indexed in full — which is often fine for small projects. The file is needed when there's something to exclude from crawling: system sections, duplicates, filter pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will robots.txt hide a page from search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not guaranteed. A disallow rule means \"don't crawl,\" but if other sites link to the page, a search engine may still show it in results without a description. For a reliable exclusion, use a noindex meta tag on the page itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Google understand the Crawl-delay directive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, Google ignores it — crawl rate is configured in Search Console instead. Other search engines vary in how they handle it, and many now rely on their own internal settings too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check that the file works?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open it in your browser at your site's address — it should load as plain text. Then check the rules in your search engine's webmaster tools: they include tools that show whether crawling a specific address is allowed."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>robots.txt Generator</span>
+    </nav>
+    <h1 class="tool-title">robots.txt Generator</h1>
+    <p class="tool-desc">Build a robots.txt file for your site: start from a ready-made template for your CMS or set up the rules by hand. The file is generated right in your browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- TEMPLATE -->
+    <div class="rb-group">
+      <span class="textarea-label">Template</span>
+      <div class="vat-mode-tabs" id="preset-tabs">
+        <button class="vat-mode-tab active" data-preset="basic">Generic site</button>
+        <button class="vat-mode-tab" data-preset="wordpress">WordPress</button>
+        <button class="vat-mode-tab" data-preset="opencart">OpenCart</button>
+        <button class="vat-mode-tab" data-preset="bitrix">1C-Bitrix</button>
+        <button class="vat-mode-tab" data-preset="empty">From scratch</button>
+      </div>
+      <div class="rb-preset-hint" id="preset-hint">Basic rules: system sections are blocked, everything else is open.</div>
+    </div>
+
+    <!-- ACCESS -->
+    <div class="rb-group">
+      <span class="textarea-label">Search engine access</span>
+      <div class="vat-mode-tabs" id="access-tabs">
+        <button class="vat-mode-tab active" data-access="open">Open the site</button>
+        <button class="vat-mode-tab" data-access="closed">Block the whole site</button>
+      </div>
+      <div class="rb-warn" id="access-warn" style="display:none;">
+        ⚠️ The site will be completely blocked from indexing. Use this only for test environments and site copies.
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="rb-group">
+      <label class="rb-label" for="host-input">Site address</label>
+      <input type="text" id="host-input" class="rb-input" placeholder="example.com or https://example.com">
+      <div class="rb-hint">Needed for the Sitemap line. Can be left empty.</div>
+    </div>
+
+    <div class="rb-group">
+      <label class="rb-label" for="sitemap-input">Sitemap path</label>
+      <input type="text" id="sitemap-input" class="rb-input" value="/sitemap.xml" placeholder="/sitemap.xml">
+      <div class="rb-hint">Usually /sitemap.xml. If there's no sitemap, clear the field.</div>
+    </div>
+
+    <!-- DISALLOW -->
+    <div class="rb-group">
+      <label class="rb-label" for="disallow-input">Disallow</label>
+      <textarea id="disallow-input" class="rb-textarea" spellcheck="false" placeholder="/admin/&#10;/cart/&#10;/*?"></textarea>
+      <div class="rb-hint">One path per line. The * character means any sequence of characters.</div>
+    </div>
+
+    <div class="rb-group">
+      <label class="rb-label" for="allow-input">Allow</label>
+      <textarea id="allow-input" class="rb-textarea rb-textarea--sm" spellcheck="false" placeholder="/wp-admin/admin-ajax.php"></textarea>
+      <div class="rb-hint">Exceptions to the disallow rules. Usually needed for system scripts and styles.</div>
+    </div>
+
+    <!-- EXTRA -->
+    <div class="rb-group">
+      <span class="textarea-label">Additional</span>
+
+      <div class="rb-extra-row">
+        <label class="rb-label rb-label--inline" for="delay-input">Delay between requests (Crawl-delay)</label>
+        <input type="number" id="delay-input" class="rb-input rb-input--num" min="0" max="60" step="0.5" placeholder="none">
+        <span class="rb-unit">sec</span>
+      </div>
+      <div class="rb-hint">Google ignores this directive. Leave it empty unless server load is an issue.</div>
+
+      <div class="rb-extra-row" style="margin-top:16px;">
+        <label class="rb-label rb-label--inline" for="clean-input">Clean-param (Yandex only)</label>
+        <input type="text" id="clean-input" class="rb-input" placeholder="utm_source&utm_medium&sid">
+      </div>
+      <div class="rb-hint">URL parameters that don't change the page's content. Separate with &amp;</div>
+    </div>
+
+    <!-- BOTS -->
+    <div class="rb-group">
+      <span class="textarea-label">Separate rules for bots</span>
+      <div class="rb-bots" id="bots">
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="yandex">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Separate block for Yandex</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="google">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Separate block for Google</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="block-ai">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Block AI crawlers (GPTBot, etc.)</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="block-bad">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Block scraper bots (AhrefsBot, SemrushBot)</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="rb-result">
+      <div class="rb-result-head">
+        <span class="textarea-label">Generated robots.txt</span>
+        <div class="rb-result-actions">
+          <button class="format-copy" id="btn-copy">Copy</button>
+          <button class="format-copy" id="btn-download">Download file</button>
+        </div>
+      </div>
+      <pre class="rb-output" id="output"></pre>
+      <div class="rb-note">Place the file in your site's root so it's available at <span id="robots-url">example.com/robots.txt</span></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why you need robots.txt</h2>
+    <p>Robots.txt is a text file at the root of a site that tells search crawlers which sections to crawl and which to skip. It doesn't protect pages from outsiders and doesn't guarantee a blocked section won't end up in search results, but it helps avoid wasting crawl budget on system pages: the cart, filters, the admin panel, on-site search pages.</p>
+
+    <h3>How the file is structured</h3>
+    <ul>
+      <li><strong>User-agent</strong> — which crawler the block of rules is written for. An asterisk means "for everyone."</li>
+      <li><strong>Disallow</strong> — a path that shouldn't be crawled.</li>
+      <li><strong>Allow</strong> — an exception to a disallow rule: allows a specific address inside a blocked section.</li>
+      <li><strong>Sitemap</strong> — the full link to the sitemap. Specified once and applies to all crawlers.</li>
+      <li><strong>Clean-param</strong> — a Yandex directive: lists URL parameters that don't change the page's content.</li>
+    </ul>
+
+    <h3>Common mistakes</h3>
+    <ul>
+      <li><strong>Blocking the whole site and forgetting about it.</strong> A Disallow with just a slash on a live site removes it from search entirely.</li>
+      <li><strong>Trying to hide something sensitive via robots.txt.</strong> The file is open to everyone — don't list paths to private sections in it, as that's more of a hint to an attacker.</li>
+      <li><strong>Blocking styles and scripts.</strong> A search engine needs to see the page the way a visitor does, or it may consider it broken.</li>
+      <li><strong>Relying on robots.txt to remove a page from the index.</strong> If a page is already indexed, it's more reliable to block it with a noindex meta tag than with a crawl restriction.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Where should I put the file?</div>
+        <div class="faq-a">Strictly in the site's root, so it opens at an address like your-site.com/robots.txt. Crawlers won't look for it in a subfolder.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is robots.txt required?</div>
+        <div class="faq-a">No. Without it, a site is indexed in full — which is often fine for small projects. The file is needed when there's something to exclude from crawling: system sections, duplicates, filter pages.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will robots.txt hide a page from search?</div>
+        <div class="faq-a">Not guaranteed. A disallow rule means "don't crawl," but if other sites link to the page, a search engine may still show it in results without a description. For a reliable exclusion, use a noindex meta tag on the page itself.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does Google understand the Crawl-delay directive?</div>
+        <div class="faq-a">No, Google ignores it — crawl rate is configured in Search Console instead. Other search engines vary in how they handle it, and many now rely on their own internal settings too.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I check that the file works?</div>
+        <div class="faq-a">Open it in your browser at your site's address — it should load as plain text. Then check the rules in your search engine's webmaster tools: they include tools that show whether crawling a specific address is allowed.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">sitemap.xml Generator</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode Converter</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Yandex Disk Downloader</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Open Graph Preview Check</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Meta Tag Generator</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/robots-generator.js?v=20261208"></script>
+</body>
+</html>

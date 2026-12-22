@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Информация о компьютере онлайн — экран, видеокарта, батарея | Solvly</title>
+  <meta name="description" content="Узнайте разрешение экрана, частоту обновления, модель видеокарты, число ядер, заряд батареи и параметры сети прямо в браузере. Отчёт копируется одной кнопкой — удобно отправить в поддержку.">
+  <meta name="keywords" content="узнать разрешение экрана, какая у меня видеокарта, частота обновления монитора онлайн, характеристики компьютера онлайн, сколько ядер процессора, проверить систему в браузере">
+  <link rel="canonical" href="https://solvly.xyz/sysinfo.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sysinfo.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sysinfo.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sysinfo.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sysinfo.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sysinfo.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sysinfo.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Информация о компьютере онлайн — экран, видеокарта, батарея">
+  <meta property="og:description" content="Узнайте разрешение экрана, частоту обновления, модель видеокарты, число ядер, заряд батареи и параметры сети прямо в браузере. Отчёт копируется одной кнопкой — удобно отправить в поддержку.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/sysinfo.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Информация о компьютере онлайн — экран, видеокарта, батарея">
+  <meta name="twitter:description" content="Узнайте разрешение экрана, частоту обновления, модель видеокарты, число ядер, заряд батареи и параметры сети прямо в браузере. Отчёт копируется одной кнопкой — удобно отправить в поддержку.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/sysinfo.html#app",
+      "name": "Информация о системе",
+      "url": "https://solvly.xyz/sysinfo.html",
+      "description": "Узнайте разрешение экрана, частоту обновления, модель видеокарты, число ядер, заряд батареи и параметры сети прямо в браузере. Отчёт копируется одной кнопкой — удобно отправить в поддержку.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Устройства",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Информация о системе",
+          "item": "https://solvly.xyz/sysinfo.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/sysinfo.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Данные куда-то отправляются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, всё читается и отображается в вашем браузере. Отчёт формируется тоже локально — он попадает только в буфер обмена или в файл, который вы сами сохраните."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему частота обновления показывает не ровно 60 или 144 Гц?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Интерфейса, который сообщал бы частоту напрямую, не существует, поэтому она измеряется по количеству отрисованных кадров за секунду. Погрешность в несколько герц нормальна, а если в этот момент система занята тяжёлой задачей, значение может заметно просесть — тогда просто нажмите «Обновить»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Видеокарта определилась неточно или не определилась вовсе",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Модель берётся из графической подсистемы, и часть браузеров её намеренно скрывает ради защиты от слежки — особенно Firefox с усиленной защитой и режимы инкогнито. Тогда вместо названия показывается обобщённое описание."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли узнать температуру процессора?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Из браузера — нет, и это не ограничение конкретного сайта. Для температур, напряжений и оборотов вентиляторов нужны программы, работающие с драйверами системы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Показывает ли страница мой IP-адрес?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. IP видит сервер, к которому вы обращаетесь, а не сам браузер, поэтому здесь его нет. Для этого на сайте есть отдельный инструмент проверки IP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Значит, любой сайт видит обо мне всё это?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, и это стоит понимать. Разрешение экрана, модель видеокарты, число ядер, часовой пояс, языки и набор поддерживаемых технологий доступны любой открытой странице без всяких разрешений. Вместе они образуют «отпечаток браузера», по которому устройство узнают между сайтами. Полностью убрать его нельзя, но защита от отслеживания в Firefox и режим блокировки в Safari заметно сокращают набор доступных данных — это видно прямо здесь: часть строк в них пустует."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Информация о системе</span>
+    </nav>
+    <h1 class="tool-title">Информация о системе</h1>
+    <p class="tool-desc">Разрешение и частота обновления экрана, модель видеокарты, число ядер, заряд батареи, тип соединения и поддерживаемые технологии — всё, что браузер знает о вашем компьютере. Ничего устанавливать не нужно, данные читаются на месте и никуда не отправляются. Готовый отчёт копируется одной кнопкой: удобно, когда в поддержке просят прислать характеристики.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="si-actions">
+      <button class="btn-action" id="btn-copy" type="button">📋 Скопировать отчёт</button>
+      <button class="btn-action-outline" id="btn-save" type="button">⬇ Сохранить в файл</button>
+      <button class="btn-action-outline" id="btn-reload" type="button">↻ Обновить</button>
+    </div>
+
+    <div class="si-grid" id="si-root"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Что браузер может рассказать о компьютере</h2>
+    <p>Страница собирает данные, доступные веб-странице без установки программ: размер и плотность пикселей экрана, глубину цвета и цветовой охват, измеренную частоту обновления, операционную систему и версию браузера, количество логических ядер, модель видеокарты, заряд батареи, тип подключения к сети и список поддерживаемых видеокодеков. Всё это читается на вашем устройстве и остаётся на нём.</p>
+    <p>Отдельная кнопка складывает результат в текстовый отчёт. Это самый практичный сценарий: техподдержка провайдера, продавец в магазине или админ на работе просят «прислать характеристики», а человек не знает, где их взять. Вместо блужданий по настройкам достаточно скопировать готовый список и вставить в переписку.</p>
+
+    <h3>Чего браузер не видит</h3>
+    <p>Температуры процессора и видеокарты, напряжения, оборотов вентиляторов и состояния дисков веб-страница не получает ни в Windows, ни в macOS, ни в Linux — эти данные доступны только программам уровня операционной системы, и открывать их сайтам никто не будет. Точной модели процессора и его частоты тоже нет, есть лишь число логических потоков. По батарее доступны процент и статус зарядки, но не ёмкость, не износ и не напряжение. Объём диска, установленные программы, MAC-адрес и серийные номера недоступны в принципе.</p>
+
+    <h3>Почему часть строк пустует</h3>
+    <p>Браузеры намеренно расходятся в том, что отдавать. Уровень заряда батареи сообщают только Chrome, Edge и Opera: Firefox убрал этот интерфейс ещё в 2017 году, когда выяснилось, что по проценту заряда можно узнавать пользователя между сайтами, а Safari не поддерживал его никогда. Объём оперативной памяти и параметры сети — тоже возможности Chromium, причём память округляется и никогда не показывается больше 8 ГБ. В таких случаях вместо выдуманного значения стоит пометка «браузер не сообщает».</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные куда-то отправляются?</div>
+        <div class="faq-a">Нет, всё читается и отображается в вашем браузере. Отчёт формируется тоже локально — он попадает только в буфер обмена или в файл, который вы сами сохраните.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему частота обновления показывает не ровно 60 или 144 Гц?</div>
+        <div class="faq-a">Интерфейса, который сообщал бы частоту напрямую, не существует, поэтому она измеряется по количеству отрисованных кадров за секунду. Погрешность в несколько герц нормальна, а если в этот момент система занята тяжёлой задачей, значение может заметно просесть — тогда просто нажмите «Обновить».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Видеокарта определилась неточно или не определилась вовсе</div>
+        <div class="faq-a">Модель берётся из графической подсистемы, и часть браузеров её намеренно скрывает ради защиты от слежки — особенно Firefox с усиленной защитой и режимы инкогнито. Тогда вместо названия показывается обобщённое описание.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли узнать температуру процессора?</div>
+        <div class="faq-a">Из браузера — нет, и это не ограничение конкретного сайта. Для температур, напряжений и оборотов вентиляторов нужны программы, работающие с драйверами системы.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Показывает ли страница мой IP-адрес?</div>
+        <div class="faq-a">Нет. IP видит сервер, к которому вы обращаетесь, а не сам браузер, поэтому здесь его нет. Для этого на сайте есть отдельный инструмент проверки IP.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Значит, любой сайт видит обо мне всё это?</div>
+        <div class="faq-a">Да, и это стоит понимать. Разрешение экрана, модель видеокарты, число ядер, часовой пояс, языки и набор поддерживаемых технологий доступны любой открытой странице без всяких разрешений. Вместе они образуют «отпечаток браузера», по которому устройство узнают между сайтами. Полностью убрать его нельзя, но защита от отслеживания в Firefox и режим блокировки в Safari заметно сокращают набор доступных данных — это видно прямо здесь: часть строк в них пустует.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Тест камеры и микрофона</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Проверка контраста</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS градиентов</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Физика: формулы и константы</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Алко-конвертер</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Архиватор ZIP и 7z</span></a>
+    </div>
+    <p class="related-note">Раздел «Устройства» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sysinfo.js?v=20261208"></script>
+</body>
+</html>

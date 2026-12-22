@@ -1,0 +1,234 @@
+/* ===== АЛКО-КОНВЕРТЕР ===== */
+/* Общее из tool-base.css (.converter, .btn-action, .select-wrap, .toast).
+   Здесь — специфика: ввод напитка и сетка эквивалентов. */
+
+/* Блок ввода */
+.alc-input-box {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+.alc-input-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.alc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.alc-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.alc-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.alc-input {
+  width: 100%;
+  padding: 12px 44px 12px 14px;
+  -moz-appearance: textfield;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.alc-input::-webkit-outer-spin-button,
+.alc-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.alc-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.alc-input-suffix {
+  position: absolute;
+  right: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.alc-vol { width: 160px; }
+.alc-abv { width: 130px; }
+
+/* Пресеты напитков (быстрый выбор эталона ввода) */
+.alc-presets {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.alc-preset {
+  padding: 7px 14px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.alc-preset:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-light); }
+.alc-preset.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Сводка: сколько чистого спирта */
+.alc-summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #EFF6FF 0%, #F0FDF4 100%);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+}
+
+.alc-summary-icon { font-size: 30px; flex-shrink: 0; }
+
+.alc-summary-main {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+
+.alc-summary-main strong { color: var(--accent); }
+
+.alc-summary-sub {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Сетка эквивалентов */
+.alc-section-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.alc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.alc-drink {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.alc-drink.is-source {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.alc-drink-icon {
+  font-size: 26px;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.alc-drink-body { min-width: 0; flex: 1; }
+
+.alc-drink-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.alc-drink-abv {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 6px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.alc-drink-abv:hover { border-color: var(--accent); color: var(--accent); }
+
+.alc-drink-value {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+  margin-top: 4px;
+}
+
+.alc-drink-value small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 3px;
+}
+
+.alc-drink.is-source .alc-drink-value { color: var(--accent); }
+
+/* редактор крепости (маленький inline-инпут) */
+.alc-abv-edit {
+  width: 54px;
+  padding: 2px 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1.5px solid var(--accent);
+  border-radius: 6px;
+  outline: none;
+}
+
+@media (max-width: 600px) {
+  .alc-vol, .alc-abv { width: 100%; }
+  .alc-field { flex: 1; min-width: 130px; }
+}

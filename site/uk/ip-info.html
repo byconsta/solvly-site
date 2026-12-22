@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій IP-адрес і геолокація онлайн | Solvly</title>
+  <meta name="description" content="Дізнайтеся свою IP-адресу, країну, місто, провайдера й координати онлайн. Безкоштовно, без реєстрації.">
+  <meta name="keywords" content="мій ip адрес, дізнатися ip онлайн, геолокація за ip, де я перебуваю ip">
+  <link rel="canonical" href="https://solvly.xyz/uk/ip-info.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ip-info.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ip-info.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ip-info.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ip-info.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ip-info.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ip-info.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Мій IP-адрес і геолокація онлайн">
+  <meta property="og:description" content="Дізнайтеся свою IP-адресу, країну, місто, провайдера й координати онлайн. Безкоштовно, без реєстрації.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/ip-info.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Мій IP-адрес і геолокація онлайн">
+  <meta name="twitter:description" content="Дізнайтеся свою IP-адресу, країну, місто, провайдера й координати онлайн. Безкоштовно, без реєстрації.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/ip-info.html#app",
+      "name": "Мій IP-адрес і геолокація",
+      "url": "https://solvly.xyz/uk/ip-info.html",
+      "description": "Дізнайтеся свою IP-адресу, країну, місто, провайдера й координати онлайн. Безкоштовно, без реєстрації.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмайстер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Мій IP-адрес і геолокація",
+          "item": "https://solvly.xyz/uk/ip-info.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/ip-info.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи точна геолокація за IP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Геолокація за IP дає приблизне місцезнаходження — зазвичай із точністю до міста. Точні координати не збігаються з реальним місцем перебування, бо IP привʼязаний до точки підключення провайдера."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому в мене чуже місто?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Якщо ви використовуєте VPN, проксі чи мобільний інтернет — IP-адреса може показувати місцезнаходження сервера або вежі оператора, а не ваше реальне."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чим зовнішній IP відрізняється від внутрішнього?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Зовнішній IP видає провайдер, і його бачать сайти, до яких ви підключаєтеся. Внутрішній (наприклад, 192.168.1.5) видає роутер пристроям у вашій мережі, ззовні він не видимий. Ця сторінка показує саме зовнішню адресу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому мій IP змінюється?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Більшість домашніх і мобільних провайдерів видають динамічні адреси: під час перезавантаження роутера чи зміни сесії адреса може змінитися. Якщо потрібна постійна адреса, її замовляють у провайдера окремо."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Мій IP</span></nav>
+    <h1 class="tool-title">Мій IP-адрес і геолокація</h1>
+    <p class="tool-desc">Інформація про вашу IP-адресу, місцезнаходження, провайдера й браузер.</p>
+  </section>
+
+  <section class="converter">
+    <div id="ip-loading" class="ip-loading"><div class="spell-spinner"></div> <span>Визначаємо ваш IP...</span></div>
+
+    <div id="ip-result" style="display:none;">
+
+      <!-- Главный IP -->
+      <div class="ip-main-card">
+        <div class="ip-main-label">Ваша IP-адреса</div>
+        <div class="ip-main-value" id="ip-address">—</div>
+        <button class="btn-copy" id="btn-copy-ip">⎘ Копіювати</button>
+      </div>
+
+      <!-- Карточки -->
+      <div class="ip-cards-grid">
+        <div class="ip-card">
+          <div class="ip-card-icon">🌍</div>
+          <div class="ip-card-label">Країна</div>
+          <div class="ip-card-value" id="ip-country">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🏙</div>
+          <div class="ip-card-label">Місто</div>
+          <div class="ip-card-value" id="ip-city">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">📡</div>
+          <div class="ip-card-label">Провайдер</div>
+          <div class="ip-card-value" id="ip-isp">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🗺</div>
+          <div class="ip-card-label">Регіон</div>
+          <div class="ip-card-value" id="ip-region">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">⏰</div>
+          <div class="ip-card-label">Часовий пояс</div>
+          <div class="ip-card-value" id="ip-timezone">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">📍</div>
+          <div class="ip-card-label">Координати</div>
+          <div class="ip-card-value" id="ip-coords">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🔢</div>
+          <div class="ip-card-label">Тип IP</div>
+          <div class="ip-card-value" id="ip-type">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🏁</div>
+          <div class="ip-card-label">Код країни</div>
+          <div class="ip-card-value" id="ip-country-code">—</div>
+        </div>
+      </div>
+
+      <!-- Браузер и система -->
+      <div class="section-header" style="margin-top:32px;"><span class="section-title">Браузер і система</span> <div class="section-line"></div></div>
+
+      <div class="ip-cards-grid">
+        <div class="ip-card wide">
+          <div class="ip-card-icon">🌐</div>
+          <div class="ip-card-label">Браузер</div>
+          <div class="ip-card-value" id="ua-browser">—</div>
+        </div>
+        <div class="ip-card wide">
+          <div class="ip-card-icon">💻</div>
+          <div class="ip-card-label">ОС</div>
+          <div class="ip-card-value" id="ua-os">—</div>
+        </div>
+        <div class="ip-card wide">
+          <div class="ip-card-icon">🖥</div>
+          <div class="ip-card-label">Роздільність екрана</div>
+          <div class="ip-card-value" id="ua-screen">—</div>
+        </div>
+        <div class="ip-card wide">
+          <div class="ip-card-icon">🗣</div>
+          <div class="ip-card-label">Мова браузера</div>
+          <div class="ip-card-value" id="ua-lang">—</div>
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-refresh" style="margin-top:20px;">↻ Оновити дані</button>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке IP-адреса</h2>
+    <p>IP-адреса (Internet Protocol address) — унікальний числовий ідентифікатор пристрою в мережі. За IP-адресою можна визначити країну, місто та інтернет-провайдера користувача.</p>
+
+    <!-- ENRICH-RU -->
+    <h3>IPv4 та IPv6</h3>
+    <p>IPv4 — це чотири числа від 0 до 255 через крапки, наприклад 192.0.2.1 (32 біти). Адрес IPv4 бракує, тому з’явився IPv6 — 128-бітні адреси з шістнадцяткових груп, наприклад 2001:db8::1. Якщо провайдер підтримує обидва протоколи, сайти можуть бачити ваш IPv6, а не IPv4. У рядку «Тип IP» показано, яка адреса визначилася.</p>
+
+    <h3>Зовнішній і внутрішній IP</h3>
+    <p>Зовнішній (публічний) IP видно сайтам. Усередині домашньої мережі пристрої мають свої адреси, невидимі ззовні. Такі діапазони зарезервовано для приватних мереж: 10.0.0.0–10.255.255.255, 172.16.0.0–172.31.255.255 і 192.168.0.0–192.168.255.255. Адреса 127.0.0.1 завжди означає «цей самий комп’ютер».</p>
+
+    <h3>Чому IP може не збігатися з очікуваним</h3>
+    <ul>
+      <li><strong>VPN і проксі</strong> — сайти бачать адресу сервера, а не вашу.</li>
+      <li><strong>Мобільний інтернет</strong> — оператори часто видають одну адресу відразу багатьом абонентам (CGNAT), тому місто за IP може виявитися сусіднім або взагалі іншим.</li>
+      <li><strong>Динамічна адреса</strong> — більшість домашніх провайдерів періодично змінюють IP. Постійну (статичну) адресу зазвичай підключають окремо.</li>
+    </ul>
+
+    <h3>Що ще можна перевірити</h3>
+    <ul>
+      <li>Чия це адреса і кому належить мережа — «<a href="/uk/whois.html">Whois домену</a>».</li>
+      <li>Чи не потрапив IP до чорних списків — «<a href="/uk/blacklist-check.html">Перевірка в чорних списках</a>».</li>
+      <li>Чи відкритий порт на цій адресі — «<a href="/uk/port-check.html">Перевірка порту</a>».</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи точна геолокація за IP?</div>
+        <div class="faq-a">Геолокація за IP дає приблизне місцезнаходження — зазвичай із точністю до міста. Точні координати не збігаються з реальним місцем перебування, бо IP привʼязаний до точки підключення провайдера.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому в мене чуже місто?</div>
+        <div class="faq-a">Якщо ви використовуєте VPN, проксі чи мобільний інтернет — IP-адреса може показувати місцезнаходження сервера або вежі оператора, а не ваше реальне.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чим зовнішній IP відрізняється від внутрішнього?</div>
+        <div class="faq-a">Зовнішній IP видає провайдер, і його бачать сайти, до яких ви підключаєтеся. Внутрішній (наприклад, 192.168.1.5) видає роутер пристроям у вашій мережі, ззовні він не видимий. Ця сторінка показує саме зовнішню адресу.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому мій IP змінюється?</div>
+        <div class="faq-a">Більшість домашніх і мобільних провайдерів видають динамічні адреси: під час перезавантаження роутера чи зміни сесії адреса може змінитися. Якщо потрібна постійна адреса, її замовляють у провайдера окремо.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Калькулятор підмереж</span></a> <a class="rel-card" href="/uk/slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Генератор URL-слагів</span></a> <a class="rel-card" href="/uk/utm.html"><span class="rel-icon">📊</span><span class="rel-name">Генератор UTM-міток</span></a> <a class="rel-card" href="/uk/robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">Генератор robots.txt</span></a> <a class="rel-card" href="/uk/sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">Генератор sitemap.xml</span></a> <a class="rel-card" href="/uk/punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode конвертер</span></a></div>
+    <p class="related-note">Розділ «Вебмайстер» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ip-info.js?v=20261208"></script>
+</body>
+</html>

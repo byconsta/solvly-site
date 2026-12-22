@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Split PDF Online — Split PDF into Pages | Solvly</title>
+  <meta name="description" content="Free PDF splitting right in your browser. Split a document into separate pages, or extract the pages or ranges you need. Files are never uploaded to a server.">
+  <meta name="keywords" content="split pdf, split pdf into pages, split pdf online, extract pages from pdf, cut pdf pages, split pdf free">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-split.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-split.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-split.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-split.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-split.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-split.html">
+
+  <meta property="og:title" content="Split PDF Online — Solvly">
+  <meta property="og:description" content="Split a PDF into separate pages or extract the ranges you need. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-split.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-split.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Split PDF Online — Split PDF into Pages">
+  <meta name="twitter:description" content="Free PDF splitting right in your browser. Split a document into separate pages, or extract the pages or ranges you need. Files are never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-split.html#app",
+      "name": "Split PDF",
+      "url": "https://solvly.xyz/en/pdf-split.html",
+      "description": "Free PDF splitting right in your browser. Split a document into separate pages, or extract the pages or ranges you need. Files are never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Split PDF",
+          "item": "https://solvly.xyz/en/pdf-split.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-split.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Splitting is done with pdf-lib right in your browser — the document's contents never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I specify pages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comma-separated: individual numbers and ranges. For example \"1-3, 5, 8-10\" means pages 1, 2, 3, 5, 8, 9 and 10. Any order and duplicates are fine — the tool sorts them out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it lose quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pages are copied into the new document as-is — there's no rasterizing or recompressing. Text stays selectable, images keep their original resolution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about password-protected files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A PDF protected against opening can't be split — you need to remove the password first. The tool will let you know if the file is encrypted."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Split PDF</span>
+    </nav>
+    <h1 class="tool-title">Split PDF</h1>
+    <p class="tool-desc">Split a PDF into separate pages or extract just the ones you need — by number or range. Everything happens in your browser; the file never leaves for a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">✂️</div>
+      <div class="img-dropzone-title">Drop your PDF here</div>
+      <div class="img-dropzone-sub">One document · pages are copied without recompressing</div>
+      <button class="btn-action" style="pointer-events:none;">Choose PDF</button>
+    </div>
+
+    <!-- NOTICE -->
+    <div class="pdfs-notice" id="notice" style="display:none;"></div>
+
+    <!-- PANEL -->
+    <div class="pdfs-panel" id="panel" style="display:none;">
+
+      <div class="pdfs-file" id="file-meta"></div>
+
+      <!-- MODE -->
+      <div class="vat-mode-tabs" id="mode-tabs">
+        <button class="vat-mode-tab active" data-mode="each">Each page separately</button>
+        <button class="vat-mode-tab" data-mode="range">Selected pages</button>
+        <button class="vat-mode-tab" data-mode="every">Split every N pages</button>
+      </div>
+
+      <!-- Mode settings: selected pages -->
+      <div class="pdfs-mode-box" id="box-range" style="display:none;">
+        <label class="pdfs-label" for="range-input">Page numbers and ranges</label>
+        <input type="text" id="range-input" class="pdfs-input" placeholder="e.g. 1-3, 5, 8-10">
+        <div class="pdfs-hint" id="range-hint">Comma-separated. Range with a hyphen.</div>
+        <label class="pwd-check" style="margin-top:12px;">
+          <input type="checkbox" id="range-separate">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Each page as a separate file</span>
+        </label>
+      </div>
+
+      <!-- Mode settings: every N pages -->
+      <div class="pdfs-mode-box" id="box-every" style="display:none;">
+        <label class="pdfs-label" for="every-input">Pages per file</label>
+        <input type="number" id="every-input" class="pdfs-input pdfs-input--num" value="1" min="1" step="1">
+        <div class="pdfs-hint" id="every-hint"></div>
+      </div>
+
+      <!-- Page preview -->
+      <div class="pdfs-pages-head">
+        <span class="textarea-label">Document pages</span>
+        <span class="pdfs-selected" id="selected-count"></span>
+      </div>
+      <div class="pdfs-pages" id="pages"></div>
+
+      <div class="pdfs-actions">
+        <button class="btn-action" id="btn-split">⬇ Split and download</button>
+        <button class="btn-action-outline" id="btn-clear">Load another PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to split a PDF into pages</h2>
+    <p>The tool splits a PDF document into parts right in your browser using the pdf-lib library. Pages are copied as-is, without recompressing: text stays text, images keep their quality. The document is never uploaded to a server, so it's safe to work with confidential files too.</p>
+
+    <h3>Three splitting modes</h3>
+    <ul>
+      <li><strong>Each page separately</strong> — a 10-page document becomes 10 files. Everything is packed into a ZIP archive.</li>
+      <li><strong>Selected pages</strong> — enter numbers and ranges, for example "1-3, 5, 8-10". Get one file with those pages, or each one separately.</li>
+      <li><strong>Split every N pages</strong> — the document is split into chunks of a few pages: handy for cutting a large file into equal pieces.</li>
+    </ul>
+
+    <h3>When you'd need this</h3>
+    <ul>
+      <li><strong>Send just a part</strong> — cut the pages you need out of a contract without showing the rest.</li>
+      <li><strong>Break up a batch of scans</strong> — split one combined file into separate documents.</li>
+      <li><strong>Reduce the size</strong> — send a single page instead of a heavy whole document.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file uploaded to a server?</div>
+        <div class="faq-a">No. Splitting is done with pdf-lib right in your browser — the document's contents never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I specify pages?</div>
+        <div class="faq-a">Comma-separated: individual numbers and ranges. For example "1-3, 5, 8-10" means pages 1, 2, 3, 5, 8, 9 and 10. Any order and duplicates are fine — the tool sorts them out.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it lose quality?</div>
+        <div class="faq-a">No. Pages are copied into the new document as-is — there's no rasterizing or recompressing. Text stays selectable, images keep their original resolution.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What about password-protected files?</div>
+        <div class="faq-a">A PDF protected against opening can't be split — you need to remove the password first. The tool will let you know if the file is encrypted.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="pdf-unlock.html"><span class="rel-icon">🔓</span><span class="rel-name">Remove PDF password</span></a>
+      <a class="rel-card" href="sign-pdf.html"><span class="rel-icon">✍️</span><span class="rel-name">Sign PDF</span></a>
+      <a class="rel-card" href="pdf-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate PDF</span></a>
+      <a class="rel-card" href="pdf-page-numbers.html"><span class="rel-icon">🔢</span><span class="rel-name">PDF page numbering</span></a>
+      <a class="rel-card" href="pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">PDF watermark</span></a>
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF to text</span></a>
+    </div>
+    <p class="related-note">The "PDF" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-split.js?v=20261208"></script>
+</body>
+</html>

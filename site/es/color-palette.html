@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Generador de paletas de colores online — a partir de un color | Solvly</title>
+  <meta name="description" content="Generador gratuito de paletas de colores. Introduce un color y obtén una paleta armoniosa: colores complementarios, análogos, triádicos, monocromáticos.">
+  <meta name="keywords" content="generador de paletas de colores, paleta de colores online, selector de esquema de colores, colores complementarios, color palette generator">
+  <link rel="canonical" href="https://solvly.xyz/es/color-palette.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/color-palette.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/color-palette.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/color-palette.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/color-palette.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/color-palette.html">
+  <meta property="og:title" content="Generador de paletas de colores — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/color-palette.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Generador gratuito de paletas de colores. Introduce un color y obtén una paleta armoniosa: colores complementarios, análogos, triádicos, monocromáticos.">
+  <meta property="og:url" content="https://solvly.xyz/es/color-palette.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de paletas de colores online — a partir de un color">
+  <meta name="twitter:description" content="Generador gratuito de paletas de colores. Introduce un color y obtén una paleta armoniosa: colores complementarios, análogos, triádicos, monocromáticos.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/color-palette.html#app",
+      "name": "Generador de paletas de colores",
+      "url": "https://solvly.xyz/es/color-palette.html",
+      "description": "Generador gratuito de paletas de colores. Introduce un color y obtén una paleta armoniosa: colores complementarios, análogos, triádicos, monocromáticos.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Diseño",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Generador de paletas de colores",
+          "item": "https://solvly.xyz/es/color-palette.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/color-palette.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo copio un color?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haz clic en cualquier bloque de color — el código HEX se copia automáticamente al portapapeles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué esquema elegir para un sitio web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para la mayoría de los sitios web funcionan bien los esquemas análogos o monocromáticos — se ven tranquilos y profesionales. Usa los complementarios para acentos y llamadas a la acción."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significan HEX, RGB y HSL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HEX es la notación hexadecimal de un color (#FF0000). RGB significa rojo, verde, azul (0-255). HSL significa matiz, saturación, luminosidad. Para la web se suele usar HEX o RGB."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Generador de paletas</span>
+    </nav>
+    <h1 class="tool-title">Generador de paletas de colores</h1>
+    <p class="tool-desc">Elige un color base — obtén paletas armoniosas según las reglas del círculo cromático. Haz clic en cualquier color para copiar su código HEX.</p>
+  </section>
+
+  <section class="converter">
+    <div class="palette-wrap">
+
+      <!-- Selector de color -->
+      <div class="palette-picker-row">
+        <div class="palette-picker-wrap">
+          <input type="color" id="base-color" value="#2563EB">
+          <div class="palette-picker-info">
+            <div class="palette-base-hex" id="base-hex">#2563EB</div>
+            <div class="palette-base-label">Color base</div>
+          </div>
+        </div>
+
+        <div class="palette-random-btn-wrap">
+          <button class="btn-action-outline" id="btn-random">🎲 Color aleatorio</button>
+        </div>
+
+        <div class="img-format-tabs" style="flex-wrap:wrap;gap:6px;">
+          <button class="img-format-tab active" data-scheme="complementary">Complementarios</button>
+          <button class="img-format-tab" data-scheme="analogous">Análogos</button>
+          <button class="img-format-tab" data-scheme="triadic">Triádicos</button>
+          <button class="img-format-tab" data-scheme="tetradic">Tetrádicos</button>
+          <button class="img-format-tab" data-scheme="monochromatic">Monocromáticos</button>
+          <button class="img-format-tab" data-scheme="split">Compl. divididos</button>
+        </div>
+      </div>
+
+      <!-- Esquema -->
+      <div class="palette-scheme-desc" id="scheme-desc"></div>
+
+      <!-- Paleta -->
+      <div class="palette-colors" id="palette-colors"></div>
+
+      <!-- Todos los esquemas a la vez -->
+      <div class="section-header" style="margin-top:40px;">
+        <span class="section-title">Todos los esquemas</span>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="palette-all" id="palette-all"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Teoría del color: cómo elegir paletas armoniosas</h2>
+    <p>El círculo cromático es la herramienta principal de un diseñador para elegir colores que combinen bien. Todos los esquemas se basan en las relaciones angulares entre colores en el círculo.</p>
+
+    <h3>Esquemas de combinación de colores</h3>
+    <ul>
+      <li><strong>Complementarios</strong> — colores opuestos en el círculo (180°). Crean el máximo contraste y dinamismo.</li>
+      <li><strong>Análogos</strong> — colores vecinos (30°). Crean combinaciones tranquilas y armoniosas.</li>
+      <li><strong>Triádicos</strong> — tres colores equidistantes en el círculo (120°). Paletas vivas y equilibradas.</li>
+      <li><strong>Tetrádicos</strong> — cuatro colores formando un rectángulo (90°). Paletas ricas que requieren equilibrio.</li>
+      <li><strong>Monocromáticos</strong> — tonos de un mismo color con distinta luminosidad. Elegante y fácil de usar.</li>
+      <li><strong>Complementarios divididos</strong> — un color base y dos vecinos de su complementario. Más suaves que los complementarios.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo copio un color?</div>
+        <div class="faq-a">Haz clic en cualquier bloque de color — el código HEX se copia automáticamente al portapapeles.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué esquema elegir para un sitio web?</div>
+        <div class="faq-a">Para la mayoría de los sitios web funcionan bien los esquemas análogos o monocromáticos — se ven tranquilos y profesionales. Usa los complementarios para acentos y llamadas a la acción.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significan HEX, RGB y HSL?</div>
+        <div class="faq-a">HEX es la notación hexadecimal de un color (#FF0000). RGB significa rojo, verde, azul (0-255). HSL significa matiz, saturación, luminosidad. Para la web se suele usar HEX o RGB.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Verificador de contraste</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Generador de gradientes CSS</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Conversor de colores HEX RGB</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Prueba de cámara y micrófono</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Información del sistema</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Resolución de ecuaciones</span></a>
+    </div>
+    <p class="related-note">La sección «Diseño» y otras categorías están en la <a href="/es/">página de inicio de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/color-palette.js?v=20261208"></script>
+</body>
+</html>

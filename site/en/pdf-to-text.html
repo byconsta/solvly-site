@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PDF to Text Online — Extract Text from PDF | Solvly</title>
+  <meta name="description" content="Free text extraction from PDF right in your browser. Select and copy text from a PDF document, save as TXT. Files are never uploaded to a server.">
+  <meta name="keywords" content="pdf to text, extract text from pdf, pdf to text online, copy text from pdf, pdf txt converter, recognize pdf text">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-to-text.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-to-text.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-to-text.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-to-text.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-to-text.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-to-text.html">
+  <meta property="og:title" content="PDF to Text Online — Solvly">
+  <meta property="og:description" content="Extract text from a PDF right in your browser, copy it or save as TXT.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-to-text.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-to-text.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDF to Text Online — Extract Text from PDF">
+  <meta name="twitter:description" content="Free text extraction from PDF right in your browser. Select and copy text from a PDF document, save as TXT. Files are never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-to-text.html#app",
+      "name": "PDF to Text",
+      "url": "https://solvly.xyz/en/pdf-to-text.html",
+      "description": "Free text extraction from PDF right in your browser. Select and copy text from a PDF document, save as TXT. Files are never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF to Text",
+          "item": "https://solvly.xyz/en/pdf-to-text.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-to-text.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The PDF is read right in your browser via pdf.js. The file's content never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why wasn't text extracted from my PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's most likely a scan or a photo — that kind of PDF has no text layer, only an image of the page. You can recognize text from an image using the \"Image to Text (OCR)\" tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the formatting preserved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only the text itself is extracted, without styling: fonts, columns or images. Page breaks are kept if you enable that option."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a size limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no hard limit, but very large files take longer and depend on your device's memory, since everything is processed locally."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>PDF to Text</span>
+    </nav>
+    <h1 class="tool-title">PDF to Text</h1>
+    <p class="tool-desc">Extract text from a PDF document right in your browser — copy it or save as TXT. The file is never uploaded to a server, everything is processed on your device.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">📄</div>
+      <div class="img-dropzone-title">Drop a PDF here</div>
+      <div class="img-dropzone-sub">Extracts the text layer · scans are not supported</div>
+      <button class="btn-action" style="pointer-events:none;">Choose PDF</button>
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div class="pdf-progress" id="progress" style="display:none;">
+      <div class="pdf-progress-bar"><div class="pdf-progress-fill" id="progress-fill"></div></div>
+      <div class="pdf-progress-text" id="progress-text">Reading the PDF…</div>
+    </div>
+
+    <!-- ОШИБКА / ПРЕДУПРЕЖДЕНИЕ -->
+    <div class="pdf-notice" id="notice" style="display:none;"></div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="pdf-result" id="result" style="display:none;">
+
+      <div class="pdf-toolbar">
+        <div class="pdf-meta" id="pdf-meta"></div>
+        <div class="pdf-actions">
+          <label class="pwd-check" style="margin-right:6px;">
+            <input type="checkbox" id="page-breaks" checked>
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Split by page</span>
+          </label>
+          <button class="format-copy" id="btn-copy">Copy</button>
+          <button class="format-copy" id="btn-download">Download .txt</button>
+        </div>
+      </div>
+
+      <textarea id="output" readonly spellcheck="false"></textarea>
+      <div class="pdf-stats" id="stats"></div>
+
+      <button class="btn-action-outline" id="btn-clear">Upload another PDF</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to extract text from a PDF</h2>
+    <p>The tool pulls out the text layer from a PDF file — the part of the document you can select with a mouse. This works for ordinary PDFs: articles, contracts, reports, exports from editors. Everything happens in the browser via the pdf.js library: the file isn't sent to a server and stays on your device.</p>
+
+    <h3>When text extracts, and when it doesn't</h3>
+    <ul>
+      <li><strong>It extracts</strong> — if the PDF was created from a text editor, browser or converter and the text in it can be selected.</li>
+      <li><strong>It doesn't extract</strong> — if the PDF is a scan or a photo of a page. That kind of file has no text, only an image. Such documents need OCR — recognizing text from an image.</li>
+    </ul>
+
+    <h3>What to do with scans</h3>
+    <p>If your PDF is scanned pages, there's no text layer in it. Take a screenshot or export the page as an image and recognize it with the <a href="https://solvly.xyz/en/img-to-text.html">Image to Text (OCR)</a> tool — it can read text from images.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file uploaded to a server?</div>
+        <div class="faq-a">No. The PDF is read right in your browser via pdf.js. The file's content never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why wasn't text extracted from my PDF?</div>
+        <div class="faq-a">It's most likely a scan or a photo — that kind of PDF has no text layer, only an image of the page. You can recognize text from an image using the "Image to Text (OCR)" tool.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the formatting preserved?</div>
+        <div class="faq-a">Only the text itself is extracted, without styling: fonts, columns or images. Page breaks are kept if you enable that option.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a size limit?</div>
+        <div class="faq-a">There's no hard limit, but very large files take longer and depend on your device's memory, since everything is processed locally.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Open File (viewer)</span></a>
+      <a class="rel-card" href="/en/compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress PDF</span></a>
+      <a class="rel-card" href="/en/pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Merge PDF</span></a>
+      <a class="rel-card" href="/en/img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Images to PDF</span></a>
+      <a class="rel-card" href="/en/pdf-split.html"><span class="rel-icon">✂️</span><span class="rel-name">Split PDF</span></a>
+      <a class="rel-card" href="/en/pdf-unlock.html"><span class="rel-icon">🔓</span><span class="rel-name">Remove PDF Password</span></a>
+    </div>
+    <p class="related-note">The "PDF" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.0.379/pdf.min.mjs" type="module"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-to-text.js?v=20261208" type="module"></script>
+</body>
+</html>

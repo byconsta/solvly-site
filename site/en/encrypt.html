@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Encrypt Text and Files with a Password Online — AES-256 | Solvly</title>
+  <meta name="description" content="Encrypt a message or file with a password using the AES-256-GCM standard right in your browser. Data never leaves your device, tampering and corruption are detected. Free, no sign-up.">
+  <meta name="keywords" content="encrypt text with password online, aes encryption, encrypt file, decrypt text with password, browser encryption, aes-256 online">
+  <link rel="canonical" href="https://solvly.xyz/en/encrypt.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/encrypt.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/encrypt.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/encrypt.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/encrypt.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/encrypt.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <!-- SEO-OG:start -->
+  <meta property="og:title" content="Encrypt Text and Files with a Password Online — AES-256 | Solvly">
+  <meta property="og:description" content="Encrypt a message or file with a password using the AES-256-GCM standard right in your browser. Data never leaves your device, tampering and corruption are detected. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/encrypt.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Encrypt Text and Files with a Password Online — AES-256 | Solvly">
+  <meta name="twitter:description" content="Encrypt a message or file with a password using the AES-256-GCM standard right in your browser. Data never leaves your device, tampering and corruption are detected. Free, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+  <!-- SEO-OG:end -->
+  <!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/encrypt.html#app",
+      "name": "Encrypt Text or File",
+      "url": "https://solvly.xyz/en/encrypt.html",
+      "description": "Encrypt a message or file with a password using the AES-256-GCM standard right in your browser. Data never leaves your device, tampering and corruption are detected. Free, no sign-up.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Encryption",
+          "item": "https://solvly.xyz/en/encrypt.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/encrypt.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is data really never sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Encryption is performed by the cryptography built into your browser — it runs on your own device. Anyone can check this: open the developer tools' Network tab and confirm that no requests go out when you press the button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How secure is this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AES-256 itself cannot currently be broken — it's used to protect government and banking data. The weak point is the password: a short or dictionary one can be cracked regardless of the algorithm. Use at least twelve characters, ideally a random phrase of several words."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I decrypt this with a different service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Inside it's standard AES-GCM, but the container format is custom: a signature, version, salt, and initialization vector in a specific order. You can only decrypt it here, so don't rely on a single tool for long-term storage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "It says \"decryption failed\" even though the password is correct",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most often the string wasn't copied in full — for example, it got cut off when forwarded in a messaging app. Copy it entirely, from the first character to the last. If you encrypted a file, check that it wasn't corrupted in transfer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the encrypted text longer than the original?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Extra parts get added to the data: a format signature, salt, initialization vector, and integrity tag — around fifty bytes. The result is also encoded as text, which adds roughly a third to the length. For files the increase is negligible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The tool doesn't work and mentions cryptography",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Built-in cryptography is only available on sites with a secure connection. If you opened the page as a local file or over plain http, the browser disables it — open the tool at solvly.xyz."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- SEO-LD:end -->
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/encrypt.css?v=20261208">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Encryption</span>
+    </nav>
+    <h1 class="tool-title">Encrypt Text or File</h1>
+    <p class="tool-desc">Protect a message or file with a password using the AES-256 standard — the same one used by banks and messaging apps. Encryption happens right in your browser: neither the data nor the password is ever sent anywhere. Only someone who knows the password can decrypt it.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="cr-tabs" id="cr-tabs">
+      <button class="cr-tab is-on" data-tab="text" type="button">📝 Text</button>
+      <button class="cr-tab" data-tab="file" type="button">📁 File</button>
+    </div>
+
+    <div class="cr-passbox">
+      <div class="cr-passrow">
+        <label class="cr-field">
+          <span>Password</span>
+          <input type="password" id="cr-pass" autocomplete="new-password" placeholder="Choose a password">
+        </label>
+        <label class="cr-field">
+          <span>Repeat <i>(when encrypting)</i></span>
+          <input type="password" id="cr-pass2" autocomplete="new-password" placeholder="Once more">
+        </label>
+      </div>
+      <label class="pwd-check cr-show">
+        <input type="checkbox" id="cr-showpass">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Show password</span>
+      </label>
+      <div class="cr-strength" id="cr-strength"></div>
+      <div class="cr-warn">
+        ⚠️ <b>The password cannot be recovered.</b> We don't store or transmit it — if you forget it,
+        your data will be lost forever. That's how real encryption is supposed to work.
+      </div>
+    </div>
+
+    <!-- TEXT -->
+    <div class="cr-pane show" data-pane="text">
+      <label class="cr-area">
+        <span>Original text or encrypted string</span>
+        <textarea id="cr-in" rows="5" spellcheck="false" placeholder="Enter text to encrypt — or paste an encrypted string to decrypt it"></textarea>
+      </label>
+
+      <div class="cr-actions">
+        <button class="cr-btn cr-btn-main" id="cr-encrypt" type="button">🔒 Encrypt</button>
+        <button class="cr-btn" id="cr-decrypt" type="button">🔓 Decrypt</button>
+      </div>
+
+      <div class="cr-msg" id="cr-msg"></div>
+
+      <label class="cr-area">
+        <span>Result</span>
+        <textarea id="cr-out" rows="5" spellcheck="false" readonly placeholder="The result will appear here"></textarea>
+      </label>
+
+      <div class="cr-actions">
+        <button class="cr-btn" id="cr-copy" type="button">Copy</button>
+        <button class="cr-btn" id="cr-swap" type="button">↑ Move to top</button>
+      </div>
+    </div>
+
+    <!-- FILE -->
+    <div class="cr-pane" data-pane="file">
+      <div class="img-dropzone" id="dropzone">
+        <input type="file" id="file-input">
+        <div class="img-dropzone-icon">🔐</div>
+        <div class="img-dropzone-title">Drag a file here</div>
+        <div class="img-dropzone-sub">Any file up to 100 MB · encrypted files get the .svly extension</div>
+        <button class="btn-action" style="pointer-events:none;">Choose a file</button>
+      </div>
+
+      <div class="cr-filebox" id="cr-filebox">
+        <div class="cr-file">
+          <span class="cr-file-i">📄</span>
+          <div class="cr-file-t">
+            <b id="cr-filename"></b>
+            <span id="cr-filemeta"></span>
+          </div>
+          <button class="cr-newbtn" id="cr-fnew" type="button">Different file</button>
+        </div>
+
+        <div class="cr-actions">
+          <button class="cr-btn" id="cr-fenc" type="button">🔒 Encrypt file</button>
+          <button class="cr-btn" id="cr-fdec" type="button">🔓 Decrypt file</button>
+        </div>
+
+        <div class="cr-msg" id="cr-fmsg"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How it works</h2>
+    <p>Enter a password and some text — you'll get a string that reveals nothing without the password. You can send it through a messaging app, save it in notes, or store it anywhere: without the password it's a meaningless jumble of characters. To get the text back, paste the string in, enter the same password, and click "Decrypt". Files are encrypted the same way and download with a .svly extension.</p>
+    <p>It uses AES-256 in GCM mode — a modern standard adopted everywhere from banking systems to secure messaging apps. Everything runs on your own device through the cryptography built into your browser: neither the text, the file, nor the password is ever sent anywhere.</p>
+
+    <h3>Why the password isn't turned into a key directly</h3>
+    <p>A short password on its own makes a poor key — it could be cracked by brute force in minutes. So the password is run through three hundred and ten thousand rounds of a special function, which makes every brute-force attempt slow enough to be impractical. A random salt is added on every encryption, so even identical passwords produce different keys: cracking one message doesn't give an attacker access to the rest.</p>
+
+    <h3>What GCM mode adds</h3>
+    <p>Besides hiding the content, it checks integrity. If the encrypted string gets accidentally truncated while copying, or a file is corrupted in transit, decryption fails outright instead of producing garbled data that could be mistaken for the real thing. For the same reason, the tool doesn't distinguish "wrong password" from "corrupted data" — a hint like that would help with password guessing.</p>
+
+    <h3>What to keep in mind</h3>
+    <p>The password can't be recovered. We don't store it, transmit it, or have access to it even in theory — a forgotten password means lost data. That's not a shortcoming, it's the whole point of encryption: if there were a way around the password, an attacker could use it too.</p>
+    <p>One more thing: the original filename isn't stored in the encrypted file, so it doesn't give away the content. On decryption it's rebuilt from the file's name, so don't rename it carelessly. And keep in mind that encryption protects the data itself, but doesn't hide the fact that something was transferred and won't help if your device is compromised — a password can still be intercepted as you type it.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data really never sent anywhere?</div>
+        <div class="faq-a">Yes. Encryption is performed by the cryptography built into your browser — it runs on your own device. Anyone can check this: open the developer tools' Network tab and confirm that no requests go out when you press the button.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How secure is this?</div>
+        <div class="faq-a">AES-256 itself cannot currently be broken — it's used to protect government and banking data. The weak point is the password: a short or dictionary one can be cracked regardless of the algorithm. Use at least twelve characters, ideally a random phrase of several words.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I decrypt this with a different service?</div>
+        <div class="faq-a">No. Inside it's standard AES-GCM, but the container format is custom: a signature, version, salt, and initialization vector in a specific order. You can only decrypt it here, so don't rely on a single tool for long-term storage.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">It says "decryption failed" even though the password is correct</div>
+        <div class="faq-a">Most often the string wasn't copied in full — for example, it got cut off when forwarded in a messaging app. Copy it entirely, from the first character to the last. If you encrypted a file, check that it wasn't corrupted in transfer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is the encrypted text longer than the original?</div>
+        <div class="faq-a">Extra parts get added to the data: a format signature, salt, initialization vector, and integrity tag — around fifty bytes. The result is also encoded as text, which adds roughly a third to the length. For files the increase is negligible.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The tool doesn't work and mentions cryptography</div>
+        <div class="faq-a">Built-in cryptography is only available on sites with a secure connection. If you opened the page as a local file or over plain http, the browser disables it — open the tool at solvly.xyz.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/encrypt.js?v=20261208"></script>
+</body>
+</html>

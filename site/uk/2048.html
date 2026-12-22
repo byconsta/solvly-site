@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>2048 грати онлайн — головоломка з плитками в браузері | Solvly</title>
+  <meta name="description" content="Класична 2048: складайте однакові плитки й доберіться до омріяної. Керування стрілками та свайпами, рекорд зберігається в браузері. Без встановлення та реєстрації.">
+  <meta name="keywords" content="2048 грати онлайн, гра 2048 безкоштовно, головоломка з плитками, 2048 у браузері, грати в 2048 без реєстрації">
+  <link rel="canonical" href="https://solvly.xyz/uk/2048.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/2048.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/2048.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/2048.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/2048.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/2048.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/game2048.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="2048 грати онлайн — головоломка з плитками в браузері">
+  <meta property="og:description" content="Класична 2048: складайте однакові плитки й доберіться до омріяної. Керування стрілками та свайпами, рекорд зберігається в браузері. Без встановлення та реєстрації.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/2048.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2048 грати онлайн — головоломка з плитками в браузері">
+  <meta name="twitter:description" content="Класична 2048: складайте однакові плитки й доберіться до омріяної. Керування стрілками та свайпами, рекорд зберігається в браузері. Без встановлення та реєстрації.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/2048.html#app",
+      "name": "2048",
+      "url": "https://solvly.xyz/uk/2048.html",
+      "description": "Класична 2048: складайте однакові плитки й доберіться до омріяної. Керування стрілками та свайпами, рекорд зберігається в браузері. Без встановлення та реєстрації.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Ігри",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2048",
+          "item": "https://solvly.xyz/uk/2048.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/2048.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чому «2 2 4» перетворюється на «4 4», а не на «8»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Це правило оригінальної гри: за один хід плитка складається не більше ніж раз. Двійки зливаються в четвірку, але ця нова четвірка вже не може одразу злитися із сусідньою — вона зробить це наступним ходом. Без такого обмеження гра стала б помітно простішою."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Хід не спрацював, нічого не рухається",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Це означає, що в цьому напрямку рухати нічого: усі плитки вже притиснуті до краю й складати нічого. Такий хід не зараховується, і нова плитка не з’являється — це захист від випадкової втрати позиції."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Як рахуються очки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "За кожне злиття нараховується значення отриманої плитки: склали дві двійки — плюс чотири очки, дві четвірки — плюс вісім. Просто рухати плитки без злиттів очок не дає, тому рахунок відображає, наскільки далеко ви просунулися."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи зберігається рекорд?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, найкращий рахунок зберігається у вашому браузері й не зникає після закриття сторінки. У режимі інкогніто та на іншому пристрої він буде власний — жодні дані нікуди не надсилаються."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи зручно грати з телефона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, проводьте пальцем по полю в потрібний бік — прокручування сторінки при цьому не спрацьовує. Під полем є й екранні кнопки, якщо свайпи здаються неточними."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>2048</span></nav>
+    <h1 class="tool-title">2048</h1>
+    <p class="tool-desc">Рухайте плитки — однакові складаються в одну вдвічі більшу. Мета: зібрати плитку 2048, але гра на цьому не закінчується. Керування стрілками, WASD або свайпами. Рекорд зберігається в браузері.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="g-bar">
+      <div class="g-scores">
+        <div class="g-score"><b id="g-score">0</b><span>рахунок</span> <div class="g-add" id="g-add"></div></div>
+        <div class="g-score"><b id="g-best">0</b><span>рекорд</span></div>
+      </div>
+      <div class="g-btns">
+        <button class="g-btn g-btn-main" id="g-new" type="button">Нова гра</button>
+      </div>
+    </div>
+
+    <div class="g-wrap">
+      <div class="g-board" id="g-board">
+        <div class="g-cells" id="g-cells"></div>
+        <div class="g-tiles" id="g-tiles"></div>
+        <div class="g-overlay" id="g-overlay"></div>
+      </div>
+
+      <div class="g-pad" id="g-pad">
+        <button class="g-dir g-up" data-d="up" type="button">↑</button>
+        <button class="g-dir g-left" data-d="left" type="button">←</button>
+        <button class="g-dir g-down" data-d="down" type="button">↓</button>
+        <button class="g-dir g-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Правила</h2>
+    <p>Кожен хід зсуває всі плитки у вибраний бік до упору. Дві сусідні однакові плитки при цьому складаються в одну — з двох двійок виходить четвірка, з двох четвірок вісімка і так далі. Після кожного ходу на вільному місці з’являється нова плитка: зазвичай двійка, зрідка четвірка. Хід, який нічого не змінює на полі, не зараховується й нової плитки не додає.</p>
+    <p>Важлива тонкість: за один хід кожна плитка бере участь у додаванні лише раз. Якщо в ряду стоять «2 2 4», після ходу вийде «4 4», а не вісімка. Саме це правило робить гру складною — інакше все схлопувалося б надто легко.</p>
+
+    <h3>Як грати краще</h3>
+    <p>Головний прийом — тримати найбільшу плитку в кутку й не випускати її звідти. Для цього оберіть два основні напрямки, наприклад ліворуч і вниз, і намагайтеся ходити тільки ними. Небезпечний хід, після якого велика плитка від’їжджає з кутка: відновити порядок буває вже неможливо.</p>
+    <p>Будуйте плитки за спаданням уздовж одного краю — тоді сусідні значення завжди опиняються поруч і складаються ланцюжком. І стежте за вільним місцем: коли лишається одна-дві порожні клітинки, будь-який випадковий хід може завершити гру.</p>
+
+    <h3>Що далі після 2048</h3>
+    <p>Зібравши омріяну плитку, ви побачите привітання й зможете продовжити. Далі йдуть 4096, 8192 і теоретична межа в 131072 — для неї потрібно заповнити все поле ідеально вибудуваною послідовністю, що вдається одиницям. Більшість гравців вважає справжньою метою 4096.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому «2 2 4» перетворюється на «4 4», а не на «8»?</div>
+        <div class="faq-a">Це правило оригінальної гри: за один хід плитка складається не більше ніж раз. Двійки зливаються в четвірку, але ця нова четвірка вже не може одразу злитися із сусідньою — вона зробить це наступним ходом. Без такого обмеження гра стала б помітно простішою.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Хід не спрацював, нічого не рухається</div>
+        <div class="faq-a">Це означає, що в цьому напрямку рухати нічого: усі плитки вже притиснуті до краю й складати нічого. Такий хід не зараховується, і нова плитка не з’являється — це захист від випадкової втрати позиції.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як рахуються очки?</div>
+        <div class="faq-a">За кожне злиття нараховується значення отриманої плитки: склали дві двійки — плюс чотири очки, дві четвірки — плюс вісім. Просто рухати плитки без злиттів очок не дає, тому рахунок відображає, наскільки далеко ви просунулися.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи зберігається рекорд?</div>
+        <div class="faq-a">Так, найкращий рахунок зберігається у вашому браузері й не зникає після закриття сторінки. У режимі інкогніто та на іншому пристрої він буде власний — жодні дані нікуди не надсилаються.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи зручно грати з телефона?</div>
+        <div class="faq-a">Так, проводьте пальцем по полю в потрібний бік — прокручування сторінки при цьому не спрацьовує. Під полем є й екранні кнопки, якщо свайпи здаються неточними.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/snake.html"><span class="rel-icon">🐍</span><span class="rel-name">Змійка</span></a> <a class="rel-card" href="/uk/contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Перевірка контрасту</span></a> <a class="rel-card" href="/uk/css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS-градієнтів</span></a> <a class="rel-card" href="/uk/keyboard-test.html"><span class="rel-icon">⌨️</span><span class="rel-name">Перевірка клавіатури</span></a> <a class="rel-card" href="/uk/sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Інформація про систему</span></a> <a class="rel-card" href="/uk/typing-test.html"><span class="rel-icon">⏱️</span><span class="rel-name">Тест швидкості друку</span></a></div>
+    <p class="related-note">Розділ «Ігри» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/game2048.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Subnet Calculator Online — Network from IP & Mask | Solvly</title>
+  <meta name="description" content="Calculate the network address, broadcast, host range and address count from an IP and subnet mask. Supports CIDR and decimal masks. All in your browser.">
+  <meta name="keywords" content="subnet calculator, subnet calculation, ip subnet mask, cidr calculator, subnet calculator online, broadcast address calculation">
+  <link rel="canonical" href="https://solvly.xyz/en/subnet-calculator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/subnet-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/subnet-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/subnet-calculator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/subnet-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/subnet-calculator.html">
+  <meta property="og:title" content="Subnet Calculator — Solvly">
+  <meta property="og:description" content="Network address, broadcast, host range and mask from an IP and CIDR. Everything computed in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/subnet-calculator.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/subnet-calculator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Subnet Calculator Online — Network from IP & Mask">
+  <meta name="twitter:description" content="Calculate the network address, broadcast, host range and address count from an IP and subnet mask. Supports CIDR and decimal masks. All in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/subnet-calculator.html#app",
+      "name": "Subnet Calculator",
+      "url": "https://solvly.xyz/en/subnet-calculator.html",
+      "description": "Calculate the network address, broadcast, host range and address count from an IP and subnet mask. Supports CIDR and decimal masks. All in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Subnet Calculator",
+          "item": "https://solvly.xyz/en/subnet-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/subnet-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the difference between a mask and a prefix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They're the same thing written differently. The prefix /24 says the first 24 bits are reserved for the network. The mask 255.255.255.0 expresses the same idea in decimal: three full bytes of ones followed by one of zeros. The tool accepts both formats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which addresses are considered private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ranges 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16 are reserved for local networks and aren't routed on the internet. Home routers hand out addresses from these ranges. The tool labels the address type when it falls in such a range."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are classes A, B and C still relevant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Historically addresses were split into classes with fixed masks, but classless addressing (CIDR), where the prefix can be any length, has been used since 1993. The class is shown for reference — in practice today the prefix is what's used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is any data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It's pure bit arithmetic on the address — everything is computed right in your browser, nothing is sent anywhere."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Subnet Calculator</span>
+    </nav>
+    <h1 class="tool-title">Subnet Calculator</h1>
+    <p class="tool-desc">Enter an IP and mask to get the network address, broadcast, host range and address count. Everything is computed in your browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- INPUT -->
+    <div class="sn-form">
+      <div class="sn-field sn-field--ip">
+        <label class="sn-label" for="ip-input">IP address</label>
+        <input type="text" id="ip-input" class="sn-input" value="192.168.1.10" spellcheck="false" autocomplete="off" placeholder="192.168.1.10">
+      </div>
+      <div class="sn-field sn-field--mask">
+        <label class="sn-label" for="mask-input">Mask or prefix</label>
+        <input type="text" id="mask-input" class="sn-input" value="24" spellcheck="false" autocomplete="off" placeholder="24 or 255.255.255.0">
+      </div>
+    </div>
+
+    <div class="sn-hint-row">You can enter a prefix (24), a mask (255.255.255.0), or CIDR notation right in the IP field (192.168.1.10/24).</div>
+
+    <!-- Quick prefix picks -->
+    <div class="sn-quick">
+      <span class="sn-quick-label">Common:</span>
+      <button class="format-copy" data-cidr="8">/8</button>
+      <button class="format-copy" data-cidr="16">/16</button>
+      <button class="format-copy" data-cidr="24">/24</button>
+      <button class="format-copy" data-cidr="25">/25</button>
+      <button class="format-copy" data-cidr="26">/26</button>
+      <button class="format-copy" data-cidr="27">/27</button>
+      <button class="format-copy" data-cidr="28">/28</button>
+      <button class="format-copy" data-cidr="30">/30</button>
+    </div>
+
+    <!-- ERROR -->
+    <div class="sn-error" id="error" style="display:none;"></div>
+
+    <!-- RESULT -->
+    <div class="sn-result" id="result">
+
+      <!-- Main cards -->
+      <div class="sn-cards">
+        <div class="sn-card accent">
+          <div class="sn-card-label">Network address</div>
+          <div class="sn-card-val" id="r-network">—</div>
+        </div>
+        <div class="sn-card">
+          <div class="sn-card-label">Broadcast</div>
+          <div class="sn-card-val" id="r-broadcast">—</div>
+        </div>
+        <div class="sn-card">
+          <div class="sn-card-label">Usable hosts</div>
+          <div class="sn-card-val" id="r-hosts">—</div>
+        </div>
+      </div>
+
+      <!-- Range -->
+      <div class="sn-range-box">
+        <span class="sn-range-label">Host range</span>
+        <div class="sn-range-val" id="r-range">—</div>
+      </div>
+
+      <!-- Details -->
+      <div class="sn-details">
+        <div class="sn-row"><span class="sn-row-k">Subnet mask</span><span class="sn-row-v" id="r-mask">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">CIDR prefix</span><span class="sn-row-v" id="r-cidr">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Wildcard mask</span><span class="sn-row-v" id="r-wildcard">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Total addresses</span><span class="sn-row-v" id="r-total">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Address type</span><span class="sn-row-v" id="r-type">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Network class</span><span class="sn-row-v" id="r-class">—</span></div>
+      </div>
+
+      <!-- Bits -->
+      <div class="sn-bits-box">
+        <span class="sn-range-label">Binary representation</span>
+        <div class="sn-bits" id="r-bits"></div>
+        <div class="sn-bits-legend">
+          <span class="sn-legend-item"><span class="sn-legend-dot sn-legend-dot--net"></span>network bits</span>
+          <span class="sn-legend-item"><span class="sn-legend-dot sn-legend-dot--host"></span>host bits</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How a subnet works</h2>
+    <p>An IP address has two parts: one identifies the network, the other a specific device inside it. The subnet mask sets where the boundary falls. The notation 192.168.1.10/24 means the first 24 bits of the address belong to the network, and the remaining 8 to hosts. That's why such a network fits 254 devices: 256 combinations of eight bits minus the network address and the broadcast address.</p>
+
+    <h3>What the results mean</h3>
+    <ul>
+      <li><strong>Network address</strong> — the first address of the range. It identifies the network itself and can't be assigned to a device.</li>
+      <li><strong>Broadcast</strong> — the last address. A packet sent to it is received by every host on the network at once, so it's also unavailable for assignment.</li>
+      <li><strong>Host range</strong> — the addresses between those two. Only these can be handed out to devices.</li>
+      <li><strong>Wildcard mask</strong> — the inverted mask. Used in Cisco access lists and some routing rules.</li>
+    </ul>
+
+    <h3>Why there are always two fewer usable hosts</h3>
+    <p>In a regular network, two addresses are always reserved: the first identifies the network itself, and the last is used for broadcast. The exception is a /31 network, where by standard both addresses can be assigned to devices — such networks are used for point-to-point links between routers. A /32 network is a single address, usually used to describe one specific host in firewall rules.</p>
+
+    <h3>Common prefixes and their size</h3>
+    <ul>
+      <li><strong>/24</strong> — 254 hosts. The classic office or home network.</li>
+      <li><strong>/25</strong> — 126 hosts, <strong>/26</strong> — 62, <strong>/27</strong> — 30, <strong>/28</strong> — 14. Each step halves the network.</li>
+      <li><strong>/30</strong> — 2 hosts. The classic choice for a link between routers.</li>
+      <li><strong>/16</strong> — 65,534 hosts, <strong>/8</strong> — over 16 million. Ranges this large are usually split into smaller subnets.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the difference between a mask and a prefix?</div>
+        <div class="faq-a">They're the same thing written differently. The prefix /24 says the first 24 bits are reserved for the network. The mask 255.255.255.0 expresses the same idea in decimal: three full bytes of ones followed by one of zeros. The tool accepts both formats.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which addresses are considered private?</div>
+        <div class="faq-a">The ranges 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16 are reserved for local networks and aren't routed on the internet. Home routers hand out addresses from these ranges. The tool labels the address type when it falls in such a range.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are classes A, B and C still relevant?</div>
+        <div class="faq-a">Historically addresses were split into classes with fixed masks, but classless addressing (CIDR), where the prefix can be any length, has been used since 1993. The class is shown for reference — in practice today the prefix is what's used.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is any data sent to a server?</div>
+        <div class="faq-a">No. It's pure bit arithmetic on the address — everything is computed right in your browser, nothing is sent anywhere.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Slug Generator</span></a>
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">UTM Tag Generator</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">robots.txt Generator</span></a>
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">sitemap.xml Generator</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode Converter</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Yandex Disk Downloader</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/subnet-calculator.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+/* ===== SUBNET CALCULATOR ===== */
+
+/* Форма */
+.sn-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.sn-field { display: flex; flex-direction: column; }
+.sn-field--ip   { flex: 1 1 260px; min-width: 0; }
+.sn-field--mask { flex: 1 1 200px; min-width: 0; }
+
+.sn-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.sn-input {
+  width: 100%;
+  padding: 13px 16px;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 17px;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.sn-input:focus { border-color: var(--accent); }
+
+.sn-hint-row {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+/* Быстрый выбор */
+.sn-quick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.sn-quick-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Ошибка */
+.sn-error {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #B91C1C;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 24px;
+}
+
+/* Результат */
+.sn-result { transition: opacity 0.2s; }
+.sn-result--dim { opacity: 0.35; pointer-events: none; }
+
+/* Карточки */
+.sn-cards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.sn-card {
+  flex: 1 1 180px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  text-align: center;
+}
+.sn-card.accent {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.sn-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.sn-card.accent .sn-card-label { color: var(--accent); }
+
+.sn-card-val {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+  word-break: break-all;
+}
+.sn-card.accent .sn-card-val { color: var(--accent); }
+
+/* Диапазон */
+.sn-range-box {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 24px;
+}
+
+.sn-range-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.sn-range-val {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-all;
+  line-height: 1.5;
+}
+
+/* Детали */
+.sn-details {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.sn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.sn-row:last-child { border-bottom: none; }
+.sn-row:nth-child(odd) { background: var(--surface); }
+
+.sn-row-k {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.sn-row-v {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  text-align: right;
+  word-break: break-all;
+}
+
+.sn-type {
+  color: var(--accent);
+  font-weight: 800;
+}
+.sn-type-note {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* Биты */
+.sn-bits-box {
+  background: #1e1e2e;
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.sn-bits-box .sn-range-label { color: #7f849c; }
+
+.sn-bits {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.8;
+  word-break: break-all;
+  margin-bottom: 12px;
+}
+
+.sn-bit { font-weight: 700; }
+.sn-bit--net  { color: #89b4fa; }
+.sn-bit--host { color: #a6e3a1; }
+.sn-bit-dot { color: #7f849c; margin: 0 3px; }
+
+.sn-bits-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sn-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #a6adc8;
+}
+
+.sn-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.sn-legend-dot--net  { background: #89b4fa; }
+.sn-legend-dot--host { background: #a6e3a1; }
+
+@media (max-width: 600px) {
+  .sn-card-val { font-size: 16px; }
+  .sn-bits { font-size: 11px; }
+  .sn-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .sn-row-v { text-align: left; }
+}

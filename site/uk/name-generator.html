@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор ПІБ онлайн — випадкові прізвище, ім’я, по батькові | Solvly</title>
+  <meta name="description" content="Безкоштовний генератор ПІБ: випадкові прізвище, ім’я та по батькові з урахуванням статі. До 100 за раз, вивантаження в TXT, CSV і JSON. Без реєстрації, усе в браузері.">
+  <meta name="keywords" content="генератор піб, генератор піб онлайн, випадкове піб, генератор імен і прізвищ, випадкові імена та прізвища, згенерувати піб, тестові дані піб">
+  <link rel="canonical" href="https://solvly.xyz/uk/name-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/name-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/name-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/name-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/name-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/name-generator.html">
+  <meta property="og:title" content="Генератор ПІБ — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/name-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Безкоштовний генератор ПІБ: випадкові прізвище, ім’я та по батькові з урахуванням статі. До 100 за раз, вивантаження в TXT, CSV і JSON. Без реєстрації, усе в браузері.">
+  <meta property="og:url" content="https://solvly.xyz/uk/name-generator.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор ПІБ онлайн — прізвище, ім’я, по батькові">
+  <meta name="twitter:description" content="Безкоштовний генератор ПІБ: випадкові прізвище, ім’я та по батькові з урахуванням статі. До 100 за раз, вивантаження в TXT, CSV і JSON. Без реєстрації, усе в браузері.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/name-generator.html#app",
+      "name": "Генератор ПІБ",
+      "url": "https://solvly.xyz/uk/name-generator.html",
+      "description": "Безкоштовний генератор ПІБ: випадкові прізвище, ім’я та по батькові з урахуванням статі. До 100 за раз, вивантаження в TXT, CSV і JSON. Без реєстрації, усе в браузері.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Генератори",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор ПІБ",
+          "item": "https://solvly.xyz/uk/name-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/name-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Це імена реальних людей?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Імена, прізвища та по батькові беруться зі списків поширених варіантів і комбінуються випадково. Поєднання може збігтися з ім’ям реальної людини, але це випадковість: готових «людей» у генераторі немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Як утворюються жіночі прізвища та по батькові?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Жіночі прізвища будуються за правилами: Левицький — Левицька, Гладкий — Гладка, Білий — Біла. Прізвища на -енко, -ко, -ук, -юк, -ик і подібні не змінюються (Шевченко, Мельник, Ковальчук). По батькові будується від чоловічого імені: Сергій — Сергіївна, Дмитро — Дмитрівна, Лев — Львівна, Ілля — Іллівна."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна використовувати згенеровані ПІБ для тестування?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, для цього генератор і зроблений. Скопіюйте список або завантажте CSV чи JSON: у файлах окремі поля прізвища, імені, по батькові та статі, тому їх зручно завантажувати в базу чи імпортувати в таблицю. Для даних, які мають виглядати як реальні документи, генератор не підходить."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи повторюються ПІБ у списку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Усередині одного списку повторів немає. Між різними запусками збіги можливі, але комбінацій дуже багато: понад мільйон варіантів для кожної статі."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи передаються дані на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Генерація йде у вашому браузері, а випадкові числа беруться з вбудованого криптографічного генератора браузера."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Генератор ПІБ</span></nav>
+    <h1 class="tool-title">Генератор ПІБ</h1>
+    <p class="tool-desc">Випадкові прізвище, ім’я та по батькові в узгодженій формі: Іваненко Марія Сергіївна, Петренко Олексій Миколайович. Оберіть стать, формат і кількість.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ng-wrap">
+
+      <div class="img-setting-group">
+        <label class="img-setting-label">Стать</label>
+        <div class="img-format-tabs">
+          <button class="img-format-tab active" data-gender="any">Будь-яка</button>
+          <button class="img-format-tab" data-gender="male">Чоловіча</button>
+          <button class="img-format-tab" data-gender="female">Жіноча</button>
+        </div>
+      </div>
+
+      <div class="ng-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label" for="ng-format">Формат запису</label>
+          <select id="ng-format" class="ng-select">
+            <option value="fio">Прізвище Ім’я По батькові</option>
+            <option value="fi">Прізвище Ім’я</option>
+            <option value="if">Ім’я Прізвище</option>
+            <option value="ifo">Ім’я По батькові Прізвище</option>
+            <option value="initials">Прізвище І. П.</option>
+            <option value="initials2">І. П. Прізвище</option>
+          </select>
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label" for="ng-count">Скільки</label>
+          <select id="ng-count" class="ng-select">
+            <option value="1">1</option>
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="25">25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="pwd-check"><input type="checkbox" id="ng-oneline"> <span class="pwd-check-box"></span> <span class="pwd-check-label">Копіювати списком через кому (одним рядком)</span></label>
+
+      <button class="btn-action" id="ng-generate" style="width:100%;">🔄 Згенерувати</button>
+
+      <div class="section-header" style="margin-top:12px;">
+        <span class="section-title">Результат</span>
+        <div class="section-line"></div>
+        <div class="ng-tools">
+          <button class="btn-copy" id="ng-copy">Копіювати все</button>
+          <button class="btn-copy" id="ng-txt">TXT</button>
+          <button class="btn-copy" id="ng-csv">CSV</button>
+          <button class="btn-copy" id="ng-json">JSON</button>
+        </div>
+      </div>
+      <div class="ng-list" id="ng-list"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що робить генератор ПІБ</h2>
+
+    <p>Генератор збирає випадкові ПІБ зі списків поширених українських імен, прізвищ і по батькові. Усі частини узгоджені за статтю та між собою: у чоловіка виходить «Левицький Володимир Юрійович», у жінки — «Левицька Ксенія Юріївна». По батькові утворюється від окремо вибраного чоловічого імені за правилами української мови: Андрій — Андрійович (Андріївна), Василь — Васильович (Василівна), Микола — Миколайович (Миколаївна), Ілля — Ілліч (Іллівна). Жіночі прізвища будуються за правилами відмінювання (Левицький — Левицька, Білий — Біла), а незмінні (Шевченко, Мельник, Ковальчук) лишаються як є. Усе рахується у вашому браузері, дані нікуди не надсилаються.</p>
+
+    <h3>Для чого потрібні випадкові ПІБ</h3>
+
+    <ul>
+      <li><strong>Тестування</strong> форм, баз даних, CRM та імпортів: правдоподібні дані замість «ааа» і «Тест Тестович».</li>
+      <li><strong>Макети й прототипи</strong>: списки клієнтів, працівників, картки профілів із живими іменами.</li>
+      <li><strong>Персонажі</strong> для книжок, сценаріїв, ігор і настільних рольових кампаній.</li>
+      <li><strong>Приклади в документації</strong>, навчальних матеріалах і шаблонах договорів, де не можна використовувати реальні дані.</li>
+      <li><strong>Демо-дані</strong> для презентацій і скриншотів.</li>
+    </ul>
+
+    <h3>Формати запису</h3>
+
+    <p>Повне ПІБ («Іваненко Петро Сергійович»), «Прізвище Ім’я» для списків, «Ім’я Прізвище» для інтерфейсів, «Ім’я По батькові Прізвище» для звертань та ініціали у двох варіантах: «Іваненко П. С.» і «П. С. Іваненко». Формат можна змінювати, список перезбереться одразу.</p>
+
+    <h3>Вивантаження для розробників і тестувальників</h3>
+
+    <p>Список можна скопіювати повністю (по рядку або через кому) чи завантажити: TXT — по імені на рядок; CSV — колонки <code>last_name, first_name, patronymic, gender, full_name</code> в UTF-8 з BOM, щоб Excel правильно відкрив кирилицю; JSON — масив об’єктів із тими самими полями. За один раз створюється до 100 записів, генерацію можна повторювати.</p>
+
+    <h3>Важливо</h3>
+
+    <p>Усі поєднання вигадані. Випадкова комбінація може збігтися з ім’ям реальної людини, і цей збіг випадковий. Генератор призначений для тестових даних, прикладів і творчості. Не використовуйте його для подання даних до державних органів, банків і сервісів, для реєстрації під чужими даними та обходу перевірок. Паспортні дані, РНОКПП (ІПН) і номери карток генератор не створює.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Це імена реальних людей?</div>
+        <div class="faq-a">Ні. Імена, прізвища та по батькові беруться зі списків поширених варіантів і комбінуються випадково. Поєднання може збігтися з ім’ям реальної людини, але це випадковість: готових «людей» у генераторі немає.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як утворюються жіночі прізвища та по батькові?</div>
+        <div class="faq-a">Жіночі прізвища будуються за правилами: Левицький — Левицька, Гладкий — Гладка, Білий — Біла. Прізвища на -енко, -ко, -ук, -юк, -ик і подібні не змінюються (Шевченко, Мельник, Ковальчук). По батькові будується від чоловічого імені: Сергій — Сергіївна, Дмитро — Дмитрівна, Лев — Львівна, Ілля — Іллівна.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна використовувати згенеровані ПІБ для тестування?</div>
+        <div class="faq-a">Так, для цього генератор і зроблений. Скопіюйте список або завантажте CSV чи JSON: у файлах окремі поля прізвища, імені, по батькові та статі, тому їх зручно завантажувати в базу чи імпортувати в таблицю. Для даних, які мають виглядати як реальні документи, генератор не підходить.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи повторюються ПІБ у списку?</div>
+        <div class="faq-a">Усередині одного списку повторів немає. Між різними запусками збіги можливі, але комбінацій дуже багато: понад мільйон варіантів для кожної статі.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи передаються дані на сервер?</div>
+        <div class="faq-a">Ні. Генерація йде у вашому браузері, а випадкові числа беруться з вбудованого криптографічного генератора браузера.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">Генератор UUID/GUID</span></a> <a class="rel-card" href="/uk/password.html"><span class="rel-icon">🔑</span><span class="rel-name">Генератор паролів</span></a> <a class="rel-card" href="/uk/lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum (текст-«риба»)</span></a> <a class="rel-card" href="/uk/dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Кинути кубик</span></a> <a class="rel-card" href="/uk/qr.html"><span class="rel-icon">📱</span><span class="rel-name">Генератор QR-кодів</span></a> <a class="rel-card" href="/uk/counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Підрахунок знаків і слів</span></a></div>
+    <p class="related-note">Розділ «Генератори» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/name-generator.js?v=20261208"></script>
+</body>
+</html>

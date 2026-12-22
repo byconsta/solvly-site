@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка IP и домена в чёрных списках онлайн | Solvly</title>
+  <meta name="description" content="Проверьте IP-адрес или домен в чёрных списках рассылки: Spamhaus, SpamCop, Barracuda и другие. Ссылки на выход из списка. Без регистрации.">
+  <meta name="keywords" content="проверка ip в чёрных списках, dnsbl проверка, blacklist check, домен в спам-листе, spamhaus проверка, письма не доходят">
+  <link rel="canonical" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/blacklist-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/blacklist-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/blacklist-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/blacklist-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/blacklist-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Проверка IP и домена в чёрных списках онлайн">
+  <meta property="og:description" content="Проверьте IP-адрес или домен в чёрных списках рассылки: Spamhaus, SpamCop, Barracuda и другие. Ссылки на выход из списка. Без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/blacklist-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Проверка IP и домена в чёрных списках онлайн">
+  <meta name="twitter:description" content="Проверьте IP-адрес или домен в чёрных списках рассылки: Spamhaus, SpamCop, Barracuda и другие. Ссылки на выход из списка. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/blacklist-check.html#app",
+      "name": "Проверка в чёрных списках",
+      "url": "https://solvly.xyz/blacklist-check.html",
+      "description": "Проверьте IP-адрес или домен в чёрных списках рассылки: Spamhaus, SpamCop, Barracuda и другие. Ссылки на выход из списка. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Проверка в чёрных списках",
+          "item": "https://solvly.xyz/blacklist-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/blacklist-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему часть списков отвечает «Отказ»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Крупные списки — Spamhaus, URIBL, SURBL — запрещают обращаться к себе через публичные DNS-серверы. Запросов оттуда идёт слишком много, и вместо ответа о репутации такие списки возвращают служебный код отказа. Наша проверка работает из браузера через публичный DNS, поэтому от этих списков ответа обычно не будет. Мы честно показываем «Отказ», а не «Не найден»: разница принципиальная, потому что во втором случае вы решили бы, что всё чисто. Чтобы проверить их, зайдите на сайт списка напрямую — ссылка есть рядом с каждым."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Мой IP в списке — что делать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сначала найдите причину, иначе вас внесут обратно: проверьте, не рассылает ли спам заражённый сайт или скрипт обратной связи, закрыт ли открытый релей на почтовом сервере, не утёк ли пароль от почтового ящика. Затем подайте заявку на исключение — у каждого списка своя форма, ссылка есть рядом с результатом. Единой кнопки «выйти отовсюду» не существует. Если адрес динамический или выдан хостером, обращайтесь к нему: список может касаться всей подсети."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Проверка показала «не найден» — значит, всё хорошо?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Только в отношении тех списков, которые ответили. Чёрных списков в мире сотни, здесь проверяются пятнадцать распространённых. Кроме того, крупные почтовые службы вроде Gmail и Яндекса ведут собственную внутреннюю репутацию, которая нигде не публикуется, — письма могут попадать в спам и при чистых публичных списках."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему адрес попал в список, если я не рассылал спам?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Частые причины: адрес достался вам от прежнего владельца с испорченной репутацией; хостер выделил адрес из подсети, целиком внесённой в список за соседей; сайт был взломан и с него шла рассылка; форма обратной связи позволяла отправлять письма на произвольные адреса. Отдельные списки вносят целые диапазоны домашних и динамических адресов просто потому, что с них не принято отправлять почту напрямую."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные куда-то передаются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Проверка идёт из вашего браузера обычными DNS-запросами через публичный DNS-over-HTTPS компании Google. Наш сервер в этом не участвует и ничего не сохраняет. Проверяемый адрес виден Google и владельцам списков — так устроен любой запрос к DNSBL, включая тот, что делает почтовый сервер при получении письма."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Проверка в чёрных списках</span>
+    </nav>
+    <h1 class="tool-title">Проверка IP и домена в чёрных списках</h1>
+    <p class="tool-desc">Введите IP-адрес или домен — проверим по пятнадцати чёрным спискам, которыми пользуются почтовые серверы. Если адрес найден, покажем причину и ссылку на выход. Проверка идёт из браузера.</p>
+  </section>
+
+  <section class="converter">
+    <div class="bl-wrap">
+
+      <div class="bl-input-row">
+        <input type="text" id="bl-target" class="bl-input" placeholder="8.8.8.8 или example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Проверить</button>
+      </div>
+      <p class="bl-hint">Для домена сначала находим его IP-адреса (до трёх) и проверяем и адреса, и сам домен.</p>
+
+      <div id="bl-loading" class="bl-loading" style="display:none;">
+        <div class="bl-spinner"></div>
+        <span id="bl-loading-text">Проверяем…</span>
+      </div>
+
+      <div id="bl-error" class="bl-error" style="display:none;"></div>
+
+      <div id="bl-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое чёрные списки почты</h2>
+    <p>Чёрный список (DNSBL) — это перечень адресов, с которых замечена рассылка спама. Почтовый сервер при получении письма спрашивает такие списки об адресе отправителя и по ответу решает, принять письмо, положить в спам или отклонить. Проверка занимает доли секунды и происходит для каждого входящего письма, поэтому попадание в список отражается на доставке сразу.</p>
+
+    <h3>Как читать результат</h3>
+    <ul>
+      <li><strong>Не найден</strong> — список ответил и вашего адреса у него нет</li>
+      <li><strong>В списке</strong> — адрес числится; рядом причина и ссылка на форму исключения</li>
+      <li><strong>Отказ</strong> — список отказался отвечать на запрос через публичный DNS. Это <em>не</em> «чисто»: проверка по нему просто не состоялась</li>
+      <li><strong>Нет ответа</strong> — список недоступен или молчит</li>
+    </ul>
+
+    <h3>Честно об ограничениях</h3>
+    <p>Проверка работает из браузера, а значит через публичный DNS-сервер. Крупнейшие списки — Spamhaus, URIBL, SURBL — запросы из публичных резолверов не обслуживают и отвечают служебным кодом отказа. Мы это распознаём и показываем отдельным состоянием, потому что выдать отказ за чистый результат было бы обманом. Для этих списков рядом стоит ссылка на их собственную страницу проверки.</p>
+    <p>Второе ограничение общее для всех подобных инструментов: списков в мире сотни, здесь проверяются распространённые. И главное — Gmail, Яндекс, Mail.ru и другие крупные службы ведут внутреннюю репутацию отправителя, которая нигде не публикуется. Письма могут уходить в спам при полностью чистых публичных списках.</p>
+
+    <h3>Что делать, если адрес в списке</h3>
+    <ul>
+      <li>Найдите источник: взломанный сайт, форма обратной связи без защиты, утёкший пароль от ящика, открытый почтовый релей</li>
+      <li>Устраните причину — иначе после исключения вас внесут обратно, и повторное исключение будет труднее</li>
+      <li>Проверьте <a href="mail-check.html">SPF, DKIM и DMARC</a>: без них ваши письма и без чёрных списков вызывают подозрение</li>
+      <li>Подайте заявку в каждый список отдельно по ссылке рядом с результатом</li>
+      <li>Если адрес выдан хостером и в списке целая подсеть — вопрос решается только через хостера</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему часть списков отвечает «Отказ»?</div>
+        <div class="faq-a">Крупные списки — Spamhaus, URIBL, SURBL — запрещают обращаться к себе через публичные DNS-серверы. Запросов оттуда идёт слишком много, и вместо ответа о репутации такие списки возвращают служебный код отказа. Наша проверка работает из браузера через публичный DNS, поэтому от этих списков ответа обычно не будет. Мы честно показываем «Отказ», а не «Не найден»: разница принципиальная, потому что во втором случае вы решили бы, что всё чисто. Чтобы проверить их, зайдите на сайт списка напрямую — ссылка есть рядом с каждым.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Мой IP в списке — что делать?</div>
+        <div class="faq-a">Сначала найдите причину, иначе вас внесут обратно: проверьте, не рассылает ли спам заражённый сайт или скрипт обратной связи, закрыт ли открытый релей на почтовом сервере, не утёк ли пароль от почтового ящика. Затем подайте заявку на исключение — у каждого списка своя форма, ссылка есть рядом с результатом. Единой кнопки «выйти отовсюду» не существует. Если адрес динамический или выдан хостером, обращайтесь к нему: список может касаться всей подсети.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Проверка показала «не найден» — значит, всё хорошо?</div>
+        <div class="faq-a">Только в отношении тех списков, которые ответили. Чёрных списков в мире сотни, здесь проверяются пятнадцать распространённых. Кроме того, крупные почтовые службы вроде Gmail и Яндекса ведут собственную внутреннюю репутацию, которая нигде не публикуется, — письма могут попадать в спам и при чистых публичных списках.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему адрес попал в список, если я не рассылал спам?</div>
+        <div class="faq-a">Частые причины: адрес достался вам от прежнего владельца с испорченной репутацией; хостер выделил адрес из подсети, целиком внесённой в список за соседей; сайт был взломан и с него шла рассылка; форма обратной связи позволяла отправлять письма на произвольные адреса. Отдельные списки вносят целые диапазоны домашних и динамических адресов просто потому, что с них не принято отправлять почту напрямую.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные куда-то передаются?</div>
+        <div class="faq-a">Проверка идёт из вашего браузера обычными DNS-запросами через публичный DNS-over-HTTPS компании Google. Наш сервер в этом не участвует и ничего не сохраняет. Проверяемый адрес виден Google и владельцам списков — так устроен любой запрос к DNSBL, включая тот, что делает почтовый сервер при получении письма.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="mail-check.html"><span class="rel-icon">📧</span><span class="rel-name">Проверка SPF, DKIM, DMARC</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">📍</span><span class="rel-name">Информация об IP</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS домена</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Проверка SSL-сертификата</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка кода и ссылок</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/blacklist-check.js?v=20261208"></script>
+</body>
+</html>

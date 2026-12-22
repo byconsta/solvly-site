@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculadora de Proporción Online — Relación de Aspecto y Tamaños | Solvly</title>
+  <meta name="description" content="Calcula la relación de aspecto y recalcula tamaños manteniendo las proporciones. Formatos listos 16:9, 4:3, 1:1, 9:16 y tamaños para redes sociales. Todo en el navegador.">
+  <meta name="keywords" content="calculadora de proporción, relación de aspecto, recalcular tamaño con proporciones, calculadora aspect ratio, cálculo 16 por 9, tamaños de imagen proporciones">
+  <link rel="canonical" href="https://solvly.xyz/es/aspect-ratio.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/aspect-ratio.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/aspect-ratio.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/aspect-ratio.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/aspect-ratio.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/aspect-ratio.html">
+  <meta property="og:title" content="Calculadora de Proporción — Solvly">
+  <meta property="og:description" content="Relación de aspecto y recálculo de tamaños manteniendo las proporciones. Preajustes para vídeo y redes sociales.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/aspect-ratio.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/aspect-ratio.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de Proporción Online — Relación de Aspecto y Tamaños">
+  <meta name="twitter:description" content="Calcula la relación de aspecto y recalcula tamaños manteniendo las proporciones. Formatos listos 16:9, 4:3, 1:1, 9:16 y tamaños para redes sociales. Todo en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/aspect-ratio.html#app",
+      "name": "Calculadora de Proporción",
+      "url": "https://solvly.xyz/es/aspect-ratio.html",
+      "description": "Calcula la relación de aspecto y recalcula tamaños manteniendo las proporciones. Formatos listos 16:9, 4:3, 1:1, 9:16 y tamaños para redes sociales. Todo en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de Proporción",
+          "item": "https://solvly.xyz/es/aspect-ratio.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/aspect-ratio.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo averiguo la proporción de mi imagen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cambia al modo «Averiguar proporción» e introduce el ancho y el alto. La herramienta los reducirá a una forma simple — por ejemplo, 1920×1080 se convierte en 16:9 — e indicará si es un formato estándar conocido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué obtengo una proporción rara como 683:384?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Esto pasa cuando los tamaños no se reducen a números redondos, normalmente tras un redondeo en un cambio de tamaño anterior. Junto al resultado, la herramienta muestra el formato estándar más cercano si lo hay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si necesito otro formato y la imagen no encaja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un simple escalado no sirve aquí: cambiaría la propia proporción y aparecerían distorsiones. Hay que recortar el sobrante o añadir márgenes. Para recortar a un formato concreto, usa la herramienta de Recorte de Imagen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían los datos a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es pura aritmética: todo se calcula directamente en el navegador, no se envía ningún dato a ninguna parte."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calculadora de Proporción</span>
+    </nav>
+    <h1 class="tool-title">Calculadora de Proporción</h1>
+    <p class="tool-desc">Averigua la relación de aspecto y recalcula tamaños sin distorsión: cambias un lado y el otro se calcula solo. Todo se calcula en el navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- MODO -->
+    <div class="vat-mode-tabs" id="mode-tabs">
+      <button class="vat-mode-tab active" data-mode="resize">Recalcular tamaño</button>
+      <button class="vat-mode-tab" data-mode="ratio">Averiguar proporción</button>
+    </div>
+
+    <!-- VISTA PREVIA DE LA PROPORCIÓN -->
+    <div class="ar-preview-wrap">
+      <div class="ar-preview" id="ar-preview">
+        <div class="ar-box" id="ar-box">
+          <span class="ar-box-label" id="ar-box-label">16:9</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAMAÑO ORIGINAL -->
+    <div class="ar-group">
+      <span class="textarea-label" id="src-label">Tamaño original</span>
+      <div class="ar-size-row">
+        <div class="ar-field">
+          <label class="ar-label" for="w1">Ancho</label>
+          <input type="number" id="w1" class="ar-input" value="1920" min="0" step="any">
+        </div>
+        <span class="ar-x">×</span>
+        <div class="ar-field">
+          <label class="ar-label" for="h1">Alto</label>
+          <input type="number" id="h1" class="ar-input" value="1080" min="0" step="any">
+        </div>
+        <button class="ar-swap" id="btn-swap" title="Intercambiar">⇄</button>
+      </div>
+    </div>
+
+    <!-- NUEVO TAMAÑO (modo resize) -->
+    <div class="ar-group" id="target-group">
+      <span class="textarea-label">Nuevo tamaño</span>
+      <div class="ar-hint-inline">Rellena un campo — el otro se calcula automáticamente</div>
+      <div class="ar-size-row">
+        <div class="ar-field">
+          <label class="ar-label" for="w2">Ancho</label>
+          <input type="number" id="w2" class="ar-input ar-input--accent" placeholder="—" min="0" step="any">
+        </div>
+        <span class="ar-x">×</span>
+        <div class="ar-field">
+          <label class="ar-label" for="h2">Alto</label>
+          <input type="number" id="h2" class="ar-input ar-input--accent" placeholder="—" min="0" step="any">
+        </div>
+        <button class="ar-swap" id="btn-clear" title="Limpiar">✕</button>
+      </div>
+      <label class="pwd-check ar-check">
+        <input type="checkbox" id="round-int" checked>
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Redondear a píxeles enteros</span>
+      </label>
+    </div>
+
+    <!-- RESULTADO DE LA PROPORCIÓN -->
+    <div class="ar-result" id="ratio-result">
+      <div class="ar-res-cards">
+        <div class="ar-res-card accent">
+          <div class="ar-res-val" id="res-ratio">16:9</div>
+          <div class="ar-res-label">Relación de aspecto</div>
+        </div>
+        <div class="ar-res-card">
+          <div class="ar-res-val" id="res-decimal">1.778</div>
+          <div class="ar-res-label">Como número (An ÷ Al)</div>
+        </div>
+        <div class="ar-res-card">
+          <div class="ar-res-val" id="res-mp">2.07 MP</div>
+          <div class="ar-res-label">Píxeles totales</div>
+        </div>
+      </div>
+      <div class="ar-known" id="ar-known"></div>
+    </div>
+
+    <!-- PREAJUSTES -->
+    <div class="ar-presets-wrap">
+      <div class="ar-presets-head">
+        <span class="textarea-label">Formatos listos</span>
+      </div>
+
+      <div class="ar-preset-group">
+        <span class="ar-preset-title">Proporciones</span>
+        <div class="ar-presets" id="presets-ratio">
+          <button class="format-copy" data-ratio="16:9">16:9</button>
+          <button class="format-copy" data-ratio="4:3">4:3</button>
+          <button class="format-copy" data-ratio="1:1">1:1</button>
+          <button class="format-copy" data-ratio="9:16">9:16</button>
+          <button class="format-copy" data-ratio="3:2">3:2</button>
+          <button class="format-copy" data-ratio="21:9">21:9</button>
+          <button class="format-copy" data-ratio="4:5">4:5</button>
+          <button class="format-copy" data-ratio="2:3">2:3</button>
+        </div>
+      </div>
+
+      <div class="ar-preset-group">
+        <span class="ar-preset-title">Vídeo y pantallas</span>
+        <div class="ar-presets">
+          <button class="format-copy" data-size="3840x2160">4K UHD · 3840×2160</button>
+          <button class="format-copy" data-size="2560x1440">2K · 2560×1440</button>
+          <button class="format-copy" data-size="1920x1080">Full HD · 1920×1080</button>
+          <button class="format-copy" data-size="1280x720">HD · 1280×720</button>
+        </div>
+      </div>
+
+      <div class="ar-preset-group">
+        <span class="ar-preset-title">Redes sociales</span>
+        <div class="ar-presets">
+          <button class="format-copy" data-size="1080x1080">Publicación cuadrada · 1080×1080</button>
+          <button class="format-copy" data-size="1080x1350">Publicación vertical · 1080×1350</button>
+          <button class="format-copy" data-size="1080x1920">Historia · 1080×1920</button>
+          <button class="format-copy" data-size="1200x630">Vista previa de enlace · 1200×630</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es la relación de aspecto</h2>
+    <p>La relación de aspecto muestra cómo se relaciona el ancho con el alto. La notación 16:9 significa que por cada 16 unidades de ancho hay 9 unidades de alto — y da igual si hablamos de un fotograma de 1920×1080 o de una miniatura de 320×180: su proporción es la misma. Si cambias el tamaño con otra proporción, la imagen se estira o se recorta.</p>
+
+    <h3>Cómo recalcular el tamaño sin distorsión</h3>
+    <p>La regla es sencilla: ambos lados deben multiplicarse por el mismo número. Si el original es 1920×1080 y necesitas un ancho de 1280, el factor es 1280 ÷ 1920 = 0.667 — por lo que el alto será 1080 × 0.667 = 720. La herramienta hace este cálculo por ti: introduces un lado del nuevo tamaño y el otro aparece automáticamente.</p>
+
+    <h3>Dónde se usa cada proporción</h3>
+    <ul>
+      <li><strong>16:9</strong> — el estándar de vídeo y de la mayoría de pantallas. YouTube, televisores, monitores.</li>
+      <li><strong>9:16</strong> — vídeo vertical: historias, shorts, vídeos en el feed del móvil.</li>
+      <li><strong>1:1</strong> — cuadrado: avatares, publicaciones, fichas de producto.</li>
+      <li><strong>4:5</strong> — publicación vertical: ocupa más pantalla en el feed que el cuadrado.</li>
+      <li><strong>4:3</strong> — un formato de pantalla antiguo y de muchas cámaras fotográficas.</li>
+      <li><strong>3:2</strong> — fotografía clásica, herencia del fotograma de película de 36×24 mm.</li>
+      <li><strong>21:9</strong> — fotograma cinematográfico ancho y monitores ultraanchos.</li>
+    </ul>
+
+    <h3>Por qué conviene redondear a números enteros</h3>
+    <p>Un píxel es indivisible: un tamaño de 1279.5 no existe. Al recalcular casi siempre se obtienen valores decimales, por eso el resultado se redondea — y por eso la proporción final puede diferir de la original en centésimas. A simple vista es imperceptible, pero si la precisión al píxel importa, elige tamaños que se dividan exactamente: para 16:9 conviene usar valores múltiplos de 16 en el ancho.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo averiguo la proporción de mi imagen?</div>
+        <div class="faq-a">Cambia al modo «Averiguar proporción» e introduce el ancho y el alto. La herramienta los reducirá a una forma simple — por ejemplo, 1920×1080 se convierte en 16:9 — e indicará si es un formato estándar conocido.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué obtengo una proporción rara como 683:384?</div>
+        <div class="faq-a">Esto pasa cuando los tamaños no se reducen a números redondos, normalmente tras un redondeo en un cambio de tamaño anterior. Junto al resultado, la herramienta muestra el formato estándar más cercano si lo hay.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué hago si necesito otro formato y la imagen no encaja?</div>
+        <div class="faq-a">Un simple escalado no sirve aquí: cambiaría la propia proporción y aparecerían distorsiones. Hay que recortar el sobrante o añadir márgenes. Para recortar a un formato concreto, usa la herramienta de <a href="https://solvly.xyz/es/img-crop.html">Recorte de Imagen</a>.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían los datos a un servidor?</div>
+        <div class="faq-a">No. Es pura aritmética: todo se calcula directamente en el navegador, no se envía ningún dato a ninguna parte.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="vat.html"><span class="rel-icon">🧾</span><span class="rel-name">Calculadora de IVA</span></a>
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Número a Palabras</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculadora</span></a>
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">Calculadora de IMC</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Calculadora de Préstamos</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Diferencia de Fechas y Edad</span></a>
+    </div>
+    <p class="related-note">La sección "Números" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/aspect-ratio.js?v=20261208"></script>
+</body>
+</html>

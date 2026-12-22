@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Calendar — Date, World Time, Events of the Day | Solvly</title>
+  <meta name="description" content="Online calendar with world time and historical events. Find out what happened on any day in history.">
+  <link rel="canonical" href="https://solvly.xyz/en/calendar.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/calendar.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/calendar.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/calendar.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/calendar.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/calendar.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/calendar.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Online Calendar — Date, World Time, Events of the Day">
+  <meta property="og:description" content="Online calendar with world time and historical events. Find out what happened on any day in history.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/calendar.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Calendar — Date, World Time, Events of the Day">
+  <meta name="twitter:description" content="Online calendar with world time and historical events. Find out what happened on any day in history.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/calendar.html#app",
+      "name": "Calendar",
+      "url": "https://solvly.xyz/en/calendar.html",
+      "description": "Online calendar with world time and historical events. Find out what happened on any day in history.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calendar",
+          "item": "https://solvly.xyz/en/calendar.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/calendar.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where does the time for each city come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From your device's clock, converted to each time zone using the IANA time zone database. Daylight saving changes are applied automatically. If your device's clock is wrong, the city times will be wrong too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the gap between cities change during the year?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some places change their clocks for daylight saving time and others don't, and the US and Europe change on different dates. Moscow stays on UTC+3 all year, so New York is 8 hours behind Moscow in winter and 7 in summer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the historical events come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From the “On this day” section of English Wikipedia. Some dates have long lists and others short ones; it depends on Wikipedia itself."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:20px;">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calendar</span>
+    </nav>
+    <h1 class="tool-title">Calendar</h1>
+  </section>
+
+  <div class="cal-page">
+
+    <!-- YOUR TIME -->
+    <div class="cal-local-time" id="cal-local-time">
+      <div class="cal-local-left">
+        <div class="cal-local-label">🕐 Your time</div>
+        <div class="cal-local-clock" id="local-time"></div>
+        <div class="cal-local-date" id="local-date"></div>
+      </div>
+      <div class="cal-local-right" id="local-tz"></div>
+    </div>
+
+    <!-- WORLD TIME -->
+    <div class="cal-clocks" id="cal-clocks">
+      <div class="cal-clock" data-tz="Europe/Moscow" data-city="Moscow" data-emoji="🇷🇺"></div>
+      <div class="cal-clock" data-tz="Europe/Paris" data-city="Paris" data-emoji="🇫🇷"></div>
+      <div class="cal-clock" data-tz="America/New_York" data-city="New York" data-emoji="🇺🇸"></div>
+      <div class="cal-clock" data-tz="America/Los_Angeles" data-city="Los Angeles" data-emoji="🇺🇸"></div>
+      <div class="cal-clock" data-tz="Asia/Dubai" data-city="Dubai" data-emoji="🇦🇪"></div>
+      <div class="cal-clock" data-tz="Asia/Tokyo" data-city="Tokyo" data-emoji="🇯🇵"></div>
+      <div class="cal-clock" data-tz="Asia/Shanghai" data-city="Beijing" data-emoji="🇨🇳"></div>
+      <div class="cal-clock" data-tz="Asia/Singapore" data-city="Singapore" data-emoji="🇸🇬"></div>
+    </div>
+
+    <div class="cal-main">
+
+      <!-- CALENDAR -->
+      <div class="cal-widget">
+
+        <div class="cal-nav">
+          <button class="cal-nav-btn" id="cal-prev">‹</button>
+          <div class="cal-nav-title" id="cal-nav-title"></div>
+          <button class="cal-nav-btn" id="cal-next">›</button>
+        </div>
+
+        <div class="cal-year-row">
+          <button class="cal-nav-btn small" id="cal-prev-year">«</button>
+          <button class="cal-today-btn" id="cal-today">Today</button>
+          <button class="cal-nav-btn small" id="cal-next-year">»</button>
+        </div>
+
+        <div class="cal-grid-header">
+          <span>Mo</span><span>Tu</span><span>We</span>
+          <span>Th</span><span>Fr</span>
+          <span class="weekend">Sa</span><span class="weekend">Su</span>
+        </div>
+
+        <div class="cal-grid" id="cal-grid"></div>
+
+        <div class="cal-selected-info" id="cal-selected-info"></div>
+
+      </div>
+
+      <!-- EVENTS OF THE DAY -->
+      <div class="cal-events">
+        <div class="cal-events-header" id="cal-events-header">
+          <span class="cal-events-title">📅 Select a day</span>
+        </div>
+        <div class="cal-events-body" id="cal-events-body">
+          <div class="cal-events-placeholder">
+            Click any day on the calendar to see what happened on this day in history.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <section class="seo-section">
+    <!-- ENRICH-EN -->
+    <h2>Calendar, world time and today in history</h2>
+    <p>This page combines three things: a calendar for any month and year, clocks for eight cities, and a list of historical events for the selected date. The calendar opens on the current month: the ‹ › arrows move between months, « » between years, and the "Today" button jumps back to the current date. Weeks start on Monday, and Saturday and Sunday are highlighted.</p>
+
+    <h3>World time</h3>
+    <p>At the top you see your local time and time zone, taken from your device settings. Below are clocks for Moscow, Paris, New York, Los Angeles, Dubai, Tokyo, Beijing and Singapore. Relative to UTC: Moscow is UTC+3 all year, Dubai UTC+4, Beijing and Singapore UTC+8, Tokyo UTC+9. Paris is UTC+1 in winter and UTC+2 in summer; New York is UTC−5 in winter and UTC−4 in summer; Los Angeles is UTC−8 in winter and UTC−7 in summer.</p>
+
+    <h3>Scheduling calls across time zones</h3>
+    <ul>
+      <li>New York is normally 6 hours behind Paris in both winter and summer. For a few weeks a year the gap is 5 hours, because the US and Europe change their clocks on different dates.</li>
+      <li>The US switches to daylight saving time on the second Sunday of March and back on the first Sunday of November. Europe switches on the last Sunday of March and back on the last Sunday of October.</li>
+      <li>Los Angeles is 17 hours behind Tokyo in winter and 16 in summer, because Japan doesn't observe daylight saving time. Neither do Moscow, Dubai, Beijing or Singapore.</li>
+      <li>In an invitation, write the time together with a city or zone ("3:00 pm New York time"), not just the number.</li>
+    </ul>
+
+    <h3>Today in history</h3>
+    <p>Click a date and the events, births and notable dates for that day appear on the right: this is a selection from Wikipedia's "On this day" section, loaded when you pick the day. Handy for school assignments, "today in history" posts, or simple curiosity.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Where does the time for each city come from?</div>
+        <div class="faq-a">From your device's clock, converted to each time zone using the IANA time zone database. Daylight saving changes are applied automatically. If your device's clock is wrong, the city times will be wrong too.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does the gap between cities change during the year?</div>
+        <div class="faq-a">Some places change their clocks for daylight saving time and others don't, and the US and Europe change on different dates. Moscow stays on UTC+3 all year, so New York is 8 hours behind Moscow in winter and 7 in summer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Where do the historical events come from?</div>
+        <div class="faq-a">From the “On this day” section of English Wikipedia. Some dates have long lists and others short ones; it depends on Wikipedia itself.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Shoe Size Chart</span></a>
+      <a class="rel-card" href="clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Clothing Size Chart</span></a>
+      <a class="rel-card" href="bra-size.html"><span class="rel-icon">👙</span><span class="rel-name">Bra Size Calculator</span></a>
+      <a class="rel-card" href="aspect-ratio.html"><span class="rel-icon">📐</span><span class="rel-name">Aspect Ratio Calculator</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/calendar.js?v=20261208"></script>
+</body>
+</html>

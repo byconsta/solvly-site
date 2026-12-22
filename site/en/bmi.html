@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator Online — Body Mass Index Free | Solvly</title>
+  <meta name="description" content="Free BMI (Body Mass Index) calculator. Find out your weight category and recommended weight range. No sign-up.">
+  <meta name="keywords" content="bmi calculator online, body mass index, bmi calculator, calculate bmi free">
+  <link rel="canonical" href="https://solvly.xyz/en/bmi.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/bmi.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/bmi.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/bmi.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/bmi.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/bmi.html">
+  <meta property="og:title" content="BMI Calculator — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/bmi.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free BMI (Body Mass Index) calculator. Find out your weight category and recommended weight range. No sign-up.">
+  <meta property="og:url" content="https://solvly.xyz/en/bmi.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BMI Calculator Online — Body Mass Index Free">
+  <meta name="twitter:description" content="Free BMI (Body Mass Index) calculator. Find out your weight category and recommended weight range. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/bmi.html#app",
+      "name": "BMI Calculator",
+      "url": "https://solvly.xyz/en/bmi.html",
+      "description": "Free BMI (Body Mass Index) calculator. Find out your weight category and recommended weight range. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "BMI Calculator",
+          "item": "https://solvly.xyz/en/bmi.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/bmi.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How accurate is BMI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BMI is an approximate measure that doesn't account for the ratio of muscle to fat mass. Athletes with well-developed muscles may show as overweight on the BMI scale despite low body fat. For an accurate assessment, it's best to consult a doctor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are BMI norms the same for men and women?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The standard BMI scale is the same for adult men and women. However, women on average have a higher body fat percentage at the same BMI due to physiological differences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate BMI with height in feet and inches?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Convert your height to inches (1 foot = 12 inches) and use 703 × weight in pounds ÷ height in inches squared. The calculator does this for you when you choose feet and inches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can BMI be used to diagnose a condition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. BMI is a screening measure: it can flag a possible risk, but a diagnosis and conclusions about your health come from a doctor who looks at body composition, lab results and medical history."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>BMI Calculator</span>
+    </nav>
+    <h1 class="tool-title">BMI Calculator</h1>
+    <p class="tool-desc">Enter your height and weight to find your Body Mass Index and recommended weight range.</p>
+  </section>
+
+  <section class="converter">
+    <div class="bmi-wrap">
+
+      <!-- UNITS -->
+      <div class="img-format-tabs">
+        <button class="img-format-tab active" data-units="metric">Cm / Kg</button>
+        <button class="img-format-tab" data-units="imperial">Ft / Lb</button>
+      </div>
+
+      <!-- INPUT -->
+      <div class="bmi-inputs">
+
+        <div class="bmi-field-group">
+          <label class="vat-label">Height</label>
+          <div class="vat-input-wrap" id="height-metric-wrap">
+            <input type="number" id="height-cm" class="vat-input" placeholder="170" min="50" max="250">
+            <span class="vat-input-suffix">cm</span>
+          </div>
+          <div class="bmi-imperial-row" id="height-imperial-wrap" style="display:none;">
+            <div class="vat-input-wrap">
+              <input type="number" id="height-ft" class="vat-input" placeholder="5" min="1" max="8">
+              <span class="vat-input-suffix">ft</span>
+            </div>
+            <div class="vat-input-wrap">
+              <input type="number" id="height-in" class="vat-input" placeholder="7" min="0" max="11">
+              <span class="vat-input-suffix">in</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bmi-field-group">
+          <label class="vat-label">Weight</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="weight" class="vat-input" placeholder="70" min="20" max="300" step="0.1">
+            <span class="vat-input-suffix" id="weight-unit">kg</span>
+          </div>
+        </div>
+
+        <div class="bmi-field-group">
+          <label class="vat-label">Age (optional)</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="age" class="vat-input" placeholder="30" min="2" max="120">
+            <span class="vat-input-suffix">yrs</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RESULT -->
+      <div id="bmi-result" style="display:none;">
+
+        <div class="bmi-result-card">
+          <div class="bmi-result-value" id="bmi-value">0.0</div>
+          <div class="bmi-result-category" id="bmi-category">—</div>
+        </div>
+
+        <!-- Scale -->
+        <div class="bmi-scale-wrap">
+          <div class="bmi-scale">
+            <div class="bmi-scale-segment under">Underweight</div>
+            <div class="bmi-scale-segment normal">Normal</div>
+            <div class="bmi-scale-segment over">Overweight</div>
+            <div class="bmi-scale-segment obese">Obese</div>
+            <div class="bmi-scale-marker" id="bmi-marker"></div>
+          </div>
+          <div class="bmi-scale-labels">
+            <span>16</span><span>18.5</span><span>25</span><span>30</span><span>40+</span>
+          </div>
+        </div>
+
+        <!-- Recommended weight -->
+        <div class="bmi-range-info" id="bmi-range-info"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What is Body Mass Index</h2>
+    <p>BMI (Body Mass Index) is a measure of the ratio between a person's weight and height, used for an approximate assessment of whether body weight is proportional to height. Calculated as: weight (kg) / height² (m).</p>
+
+    <h3>BMI categories</h3>
+    <ul>
+      <li><strong>Below 18.5</strong> — underweight</li>
+      <li><strong>18.5–24.9</strong> — normal weight</li>
+      <li><strong>25–29.9</strong> — overweight</li>
+      <li><strong>30 and above</strong> — obese</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>How to calculate BMI by hand</h3>
+    <p>Divide your weight in kilograms by your height in meters squared. For example, at 70 kg and 175 cm: 70 ÷ (1.75 × 1.75) = 70 ÷ 3.0625 ≈ 22.9, which is a normal weight. If you use pounds and inches, the formula is 703 × weight (lb) ÷ height² (in).</p>
+
+    <h3>What weight is normal for your height</h3>
+    <p>The normal range (BMI 18.5–24.9) depends on height. For reference:</p>
+    <ul>
+      <li>160 cm (5 ft 3 in) — 47.4–63.7 kg (104–140 lb)</li>
+      <li>170 cm (5 ft 7 in) — 53.5–72.0 kg (118–159 lb)</li>
+      <li>180 cm (5 ft 11 in) — 59.9–80.7 kg (132–178 lb)</li>
+    </ul>
+
+    <h3>The detailed WHO scale</h3>
+    <ul>
+      <li>below 16 — severe thinness;</li>
+      <li>16–16.9 — moderate thinness;</li>
+      <li>17–18.4 — mild thinness;</li>
+      <li>30–34.9 — obesity class I;</li>
+      <li>35–39.9 — obesity class II;</li>
+      <li>40 and above — obesity class III.</li>
+    </ul>
+
+    <h3>When BMI doesn't apply</h3>
+    <ul>
+      <li><strong>Children and teens under 18</strong> — they are assessed with percentile charts for age and sex, not the adult scale.</li>
+      <li><strong>Pregnancy</strong> — weight changes follow different guidelines.</li>
+      <li><strong>Athletes with a lot of muscle</strong> — muscle is denser than fat, so BMI overstates "excess" weight.</li>
+      <li><strong>People of Asian descent</strong> — the WHO uses lower risk thresholds (23 and 27.5).</li>
+    </ul>
+
+    <h3>What to look at alongside BMI</h3>
+    <p>BMI says nothing about where body fat is stored. That is why waist circumference is often measured too: a common rule of thumb is a waist smaller than half your height. Trends matter as well: a sharp gain or loss over a short time says more than a single number. Conclusions about your health and decisions about diet are for a doctor to make.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How accurate is BMI?</div>
+        <div class="faq-a">BMI is an approximate measure that doesn't account for the ratio of muscle to fat mass. Athletes with well-developed muscles may show as overweight on the BMI scale despite low body fat. For an accurate assessment, it's best to consult a doctor.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are BMI norms the same for men and women?</div>
+        <div class="faq-a">The standard BMI scale is the same for adult men and women. However, women on average have a higher body fat percentage at the same BMI due to physiological differences.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I calculate BMI with height in feet and inches?</div>
+        <div class="faq-a">Convert your height to inches (1 foot = 12 inches) and use 703 × weight in pounds ÷ height in inches squared. The calculator does this for you when you choose feet and inches.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can BMI be used to diagnose a condition?</div>
+        <div class="faq-a">No. BMI is a screening measure: it can flag a possible risk, but a diagnosis and conclusions about your health come from a doctor who looks at body composition, lab results and medical history.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Loan Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference & Age</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendar & World Time</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Shoe Size Chart</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/bmi.js?v=20261208"></script>
+</body>
+</html>

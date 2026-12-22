@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My IP Address & Geolocation Online | Solvly</title>
+  <meta name="description" content="Find your IP address, country, city, ISP and coordinates online. Free, no sign-up required.">
+  <meta name="keywords" content="my ip address, find ip online, ip geolocation, where am i ip">
+  <link rel="canonical" href="https://solvly.xyz/en/ip-info.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ip-info.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ip-info.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ip-info.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ip-info.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ip-info.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ip-info.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="My IP Address & Geolocation Online">
+  <meta property="og:description" content="Find your IP address, country, city, ISP and coordinates online. Free, no sign-up required.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/ip-info.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My IP Address & Geolocation Online">
+  <meta name="twitter:description" content="Find your IP address, country, city, ISP and coordinates online. Free, no sign-up required.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/ip-info.html#app",
+      "name": "My IP Address & Geolocation",
+      "url": "https://solvly.xyz/en/ip-info.html",
+      "description": "Find your IP address, country, city, ISP and coordinates online. Free, no sign-up required.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "My IP Address & Geolocation",
+          "item": "https://solvly.xyz/en/ip-info.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/ip-info.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is IP-based geolocation accurate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IP-based geolocation gives an approximate location — usually accurate down to a city. The exact coordinates won't match your real location, since an IP is tied to your provider's connection point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it show the wrong city?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you're using a VPN, a proxy, or mobile internet, the IP address may show the location of the server or the carrier's tower rather than your real one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a public and a private IP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A public IP is assigned by your internet provider and is visible to the sites you connect to. A private IP (for example 192.168.1.5) is assigned by your router to devices on your network and isn't visible from outside. This page shows your public address."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my IP address keep changing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most home and mobile providers assign dynamic addresses: restarting your router or starting a new session can give you a new one. If you need a fixed address, you usually have to order a static IP from your provider."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>My IP</span>
+    </nav>
+    <h1 class="tool-title">My IP Address & Geolocation</h1>
+    <p class="tool-desc">Information about your IP address, location, internet provider and browser.</p>
+  </section>
+
+  <section class="converter">
+    <div id="ip-loading" class="ip-loading">
+      <div class="spell-spinner"></div>
+      <span>Detecting your IP...</span>
+    </div>
+
+    <div id="ip-result" style="display:none;">
+
+      <!-- Main IP -->
+      <div class="ip-main-card">
+        <div class="ip-main-label">Your IP address</div>
+        <div class="ip-main-value" id="ip-address">—</div>
+        <button class="btn-copy" id="btn-copy-ip">⎘ Copy</button>
+      </div>
+
+      <!-- Cards -->
+      <div class="ip-cards-grid">
+        <div class="ip-card">
+          <div class="ip-card-icon">🌍</div>
+          <div class="ip-card-label">Country</div>
+          <div class="ip-card-value" id="ip-country">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🏙</div>
+          <div class="ip-card-label">City</div>
+          <div class="ip-card-value" id="ip-city">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">📡</div>
+          <div class="ip-card-label">ISP</div>
+          <div class="ip-card-value" id="ip-isp">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🗺</div>
+          <div class="ip-card-label">Region</div>
+          <div class="ip-card-value" id="ip-region">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">⏰</div>
+          <div class="ip-card-label">Time zone</div>
+          <div class="ip-card-value" id="ip-timezone">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">📍</div>
+          <div class="ip-card-label">Coordinates</div>
+          <div class="ip-card-value" id="ip-coords">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🔢</div>
+          <div class="ip-card-label">IP type</div>
+          <div class="ip-card-value" id="ip-type">—</div>
+        </div>
+        <div class="ip-card">
+          <div class="ip-card-icon">🏁</div>
+          <div class="ip-card-label">Country code</div>
+          <div class="ip-card-value" id="ip-country-code">—</div>
+        </div>
+      </div>
+
+      <!-- Browser and system -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Browser and system</span>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="ip-cards-grid">
+        <div class="ip-card wide">
+          <div class="ip-card-icon">🌐</div>
+          <div class="ip-card-label">Browser</div>
+          <div class="ip-card-value" id="ua-browser">—</div>
+        </div>
+        <div class="ip-card wide">
+          <div class="ip-card-icon">💻</div>
+          <div class="ip-card-label">OS</div>
+          <div class="ip-card-value" id="ua-os">—</div>
+        </div>
+        <div class="ip-card wide">
+          <div class="ip-card-icon">🖥</div>
+          <div class="ip-card-label">Screen resolution</div>
+          <div class="ip-card-value" id="ua-screen">—</div>
+        </div>
+        <div class="ip-card wide">
+          <div class="ip-card-icon">🗣</div>
+          <div class="ip-card-label">Browser language</div>
+          <div class="ip-card-value" id="ua-lang">—</div>
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-refresh" style="margin-top:20px;">↻ Refresh data</button>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What is an IP address</h2>
+    <p>An IP address (Internet Protocol address) is a unique numeric identifier for a device on a network. An IP address can be used to determine a user's country, city and internet provider.</p>
+
+    <!-- ENRICH-EN -->
+    <h3>IPv4 and IPv6</h3>
+    <p>IPv4 is four numbers from 0 to 255 separated by dots, such as 192.0.2.1 (32 bits). IPv4 addresses ran short, so IPv6 appeared: 128-bit addresses made of hexadecimal groups, such as 2001:db8::1. If your provider supports both, websites may see your IPv6 address rather than IPv4. The “IP type” line shows which one was detected.</p>
+
+    <h3>Public vs private IP</h3>
+    <p>Your public IP is what websites see. Inside a home network, devices have their own addresses that are invisible from outside. These ranges are reserved for private networks: 10.0.0.0–10.255.255.255, 172.16.0.0–172.31.255.255 and 192.168.0.0–192.168.255.255. The address 127.0.0.1 always means “this same computer” (localhost).</p>
+
+    <h3>Why the location may look wrong</h3>
+    <ul>
+      <li><strong>VPN and proxies</strong> — websites see the server's address, not yours.</li>
+      <li><strong>Mobile data</strong> — carriers often put many subscribers behind one address (CGNAT), so the city may be a neighboring one or an entirely different one.</li>
+      <li><strong>Dynamic addresses</strong> — most home internet providers change your IP from time to time. A fixed (static) address is usually a separate paid option.</li>
+      <li>IP geolocation is based on provider databases, so it typically identifies a city or region, never a street address.</li>
+    </ul>
+
+    <h3>What else you can check</h3>
+    <ul>
+      <li>Who owns the address or the network: <a href="whois.html">Domain Whois</a>.</li>
+      <li>Whether an IP is on spam or abuse lists: <a href="blacklist-check.html">IP and Domain Blacklist Check</a>.</li>
+      <li>Whether a port is open on an address: <a href="port-check.html">Port Check</a>.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is IP-based geolocation accurate?</div>
+        <div class="faq-a">IP-based geolocation gives an approximate location — usually accurate down to a city. The exact coordinates won't match your real location, since an IP is tied to your provider's connection point.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does it show the wrong city?</div>
+        <div class="faq-a">If you're using a VPN, a proxy, or mobile internet, the IP address may show the location of the server or the carrier's tower rather than your real one.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is the difference between a public and a private IP?</div>
+        <div class="faq-a">A public IP is assigned by your internet provider and is visible to the sites you connect to. A private IP (for example 192.168.1.5) is assigned by your router to devices on your network and isn't visible from outside. This page shows your public address.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does my IP address keep changing?</div>
+        <div class="faq-a">Most home and mobile providers assign dynamic addresses: restarting your router or starting a new session can give you a new one. If you need a fixed address, you usually have to order a static IP from your provider.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Subnet Calculator</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Slug Generator</span></a>
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">UTM Tag Generator</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">robots.txt Generator</span></a>
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">sitemap.xml Generator</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode Converter</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ip-info.js?v=20261208"></script>
+</body>
+</html>

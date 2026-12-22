@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Online Transliteration — Russian Text in Latin Letters | Solvly</title>
+  <meta name="description" content="Free online transliteration for Russian text. Algorithms: Readable, GOST, URL Slug, ABC. Transliterate names, page addresses, any text. No sign-up.">
+  <meta name="keywords" content="transliteration online, russian text transliteration, russian in latin letters, translate to translit, translit url, gost transliteration">
+  <link rel="canonical" href="https://solvly.xyz/en/translit.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/translit.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/translit.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/translit.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/translit.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/translit.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Online Transliteration — Solvly">
+  <meta property="og:description" content="Transliterate Russian text into Latin letters using the Readable, GOST, URL or ABC algorithms. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/translit.html">
+
+  <!-- Schema.org -->
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Transliteration — Russian Text in Latin Letters">
+  <meta name="twitter:description" content="Free online transliteration for Russian text. Algorithms: Readable, GOST, URL Slug, ABC. Transliterate names, page addresses, any text. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/translit.html#app",
+      "name": "Transliteration",
+      "url": "https://solvly.xyz/en/translit.html",
+      "description": "Free online transliteration for Russian text. Algorithms: Readable, GOST, URL Slug, ABC. Transliterate names, page addresses, any text. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Transliteration",
+          "item": "https://solvly.xyz/en/translit.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/translit.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the difference between the algorithms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each algorithm uses its own letter-mapping table. \"Readable\" is aimed at a Russian-speaking reader, \"GOST\" at official documents, \"URL\" at website addresses, and \"ABC\" at international standards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All processing happens in your browser using JavaScript. Your text is never sent anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can transliteration be converted back to Russian?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reverse transliteration is ambiguous — one Latin sequence can correspond to several Russian variants. To fix text typed in the wrong keyboard layout, use the \"Fix Keyboard Layout\" tool instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on mobile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the page is fully adapted for phones and tablets."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Transliteration</span>
+    </nav>
+    <h1 class="tool-title">Transliteration</h1>
+    <p class="tool-desc">Transliterate Russian text into Latin letters. Pick the algorithm that fits your task — readable, for URLs, GOST, or the ABC standard.</p>
+  </section>
+
+  <!-- CONVERTER -->
+  <section class="converter">
+
+    <div class="algo-row">
+      <span class="algo-label">Algorithm type:</span>
+      <div class="select-wrap">
+        <select id="algo-select">
+          <option value="read">Readable</option>
+          <option value="gost">GOST</option>
+          <option value="url">URL Slug</option>
+          <option value="abc">ABC</option>
+        </select>
+      </div>
+      <span class="algo-hint" id="algo-hint">Readable transliteration for names and text</span>
+    </div>
+
+    <div class="converter-grid">
+
+      <!-- LEFT: RUS input -->
+      <div class="textarea-wrap">
+        <label class="textarea-label" for="input-rus">🇷🇺 Russian text</label>
+        <textarea
+          id="input-rus"
+          placeholder="Type or paste text in Russian&#10;For example: Привет, мир!"
+          spellcheck="true"
+        ></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="count-rus">0 characters</span>
+          <button class="btn-copy" id="copy-rus">Copy</button>
+        </div>
+      </div>
+
+      <!-- CENTER: controls -->
+      <div class="converter-controls">
+        <button class="btn-convert" id="btn-to-lat" title="Transliterate →">→</button>
+        <button class="btn-clear" id="btn-clear" title="Clear everything">✕ clear</button>
+      </div>
+
+      <!-- RIGHT: LAT output -->
+      <div class="textarea-wrap">
+        <label class="textarea-label" for="input-lat">🔤 Transliterated text</label>
+        <textarea
+          id="input-lat"
+          placeholder="The result will appear here&#10;For example: Privet, mir!"
+          spellcheck="false"
+          readonly
+        ></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="count-lat">0 characters</span>
+          <button class="btn-copy" id="copy-lat">Copy</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SEO TEXT -->
+  <section class="seo-section">
+    <h2>Online transliteration of Russian text</h2>
+    <p>The tool converts Cyrillic text into the Latin alphabet using the chosen standard. It's handy for writing a name for a passport, building a URL for a website, captioning a photo for publication, or simply sending a message on a device without a Russian keyboard.</p>
+
+    <h3>Transliteration algorithms</h3>
+    <ul>
+      <li><strong>Readable</strong> — the clearest transliteration for a Russian-speaking reader. "Привет" → "Privet". Good for names, messages, captions.</li>
+      <li><strong>GOST</strong> — transliteration under GOST R 52535.1-2006. Used in official documents and passports.</li>
+      <li><strong>URL Slug</strong> — transliteration optimized for page addresses (SEO-friendly URLs). Spaces become hyphens, letters are lowercased. Works well for Yandex and Google.</li>
+      <li><strong>ABC</strong> — an international transliteration standard, close to ISO 9. Used in academic and bibliographic texts.</li>
+    </ul>
+
+    <h3>How to use it</h3>
+    <ul>
+      <li>Pick the algorithm you need from the dropdown</li>
+      <li>Paste or type text into the left field — the result appears automatically</li>
+      <li>Click "Copy" under the right field to copy the transliteration</li>
+    </ul>
+
+    <h3>Transliteration for URLs and SEO</h3>
+    <p>The "URL Slug" algorithm is especially useful for SEO specialists and developers: it turns a Russian page or image title into a Latin slug following search engine conventions. For example: "Красная площадь" → "krasnaya-ploshchad".</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+
+      <div class="faq-item">
+        <div class="faq-q">What's the difference between the algorithms?</div>
+        <div class="faq-a">Each algorithm uses its own letter-mapping table. "Readable" is aimed at a Russian-speaking reader, "GOST" at official documents, "URL" at website addresses, and "ABC" at international standards.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Is data sent to a server?</div>
+        <div class="faq-a">No. All processing happens in your browser using JavaScript. Your text is never sent anywhere.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Can transliteration be converted back to Russian?</div>
+        <div class="faq-a">Reverse transliteration is ambiguous — one Latin sequence can correspond to several Russian variants. To fix text typed in the wrong keyboard layout, use the "Fix Keyboard Layout" tool instead.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Does it work on mobile?</div>
+        <div class="faq-a">Yes, the page is fully adapted for phones and tablets.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Text Stemming</span></a>
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Text Case Converter</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Text Cleaner</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Typography Fixer</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Text Editor</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Spell Checker</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/translit.js?v=20261208"></script>
+</body>
+</html>

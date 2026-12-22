@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cómo se Ve un Sitio en Distintas Pantallas — Verificación de Responsividad | Solvly</title>
+  <meta name="description" content="Mira un sitio a la vez en móvil, tablet y monitor: diez resoluciones ya listas, tamaños propios, rotación de pantalla. Comprueba de antemano si el sitio permite mostrarse en un marco.">
+  <meta name="keywords" content="comprobar responsividad de un sitio, cómo se ve un sitio en el móvil, probar sitio en distintas resoluciones, emulador de dispositivos online, verificación de diseño adaptable">
+  <link rel="canonical" href="https://solvly.xyz/es/viewport.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/viewport.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/viewport.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/viewport.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/viewport.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/viewport.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/viewport.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Cómo se Ve un Sitio en Distintas Pantallas — Verificación de Responsividad">
+  <meta property="og:description" content="Mira un sitio a la vez en móvil, tablet y monitor: diez resoluciones ya listas, tamaños propios, rotación de pantalla. Comprueba de antemano si el sitio permite mostrarse en un marco.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/viewport.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo se Ve un Sitio en Distintas Pantallas — Verificación de Responsividad">
+  <meta name="twitter:description" content="Mira un sitio a la vez en móvil, tablet y monitor: diez resoluciones ya listas, tamaños propios, rotación de pantalla. Comprueba de antemano si el sitio permite mostrarse en un marco.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/viewport.html#app",
+      "name": "Cómo se Ve un Sitio en Distintas Pantallas",
+      "url": "https://solvly.xyz/es/viewport.html",
+      "description": "Mira un sitio a la vez en móvil, tablet y monitor: diez resoluciones ya listas, tamaños propios, rotación de pantalla. Comprueba de antemano si el sitio permite mostrarse en un marco.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cómo se Ve un Sitio en Distintas Pantallas",
+          "item": "https://solvly.xyz/es/viewport.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/viewport.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "El área quedó vacía, ¿qué hago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Casi siempre la causa es una restricción de inserción — aparece un mensaje sobre esto encima de los marcos. Con menos frecuencia el sitio bloquea la visualización solo en páginas concretas, como la de inicio de sesión. En ese caso solo puedes comprobar el sitio completo abriéndolo directamente y reduciendo la ventana del navegador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es una copia exacta de lo que ve un usuario de móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En cuanto a tamaños y maquetación — sí, la página recibe exactamente el mismo ancho que en el dispositivo. Hay diferencias en lo demás: el móvil tiene otro motor, otras fuentes, y el desplazamiento y el teclado emergente funcionan de otra forma. Es suficiente para comprobar el diseño adaptable; para una depuración fina hace falta un móvil real."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas pantallas puedo colocar en paralelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hasta cuatro. Caben más, pero cada una se vuelve demasiado pequeña para distinguir algo. Si necesitas comparar muchos tamaños, es más cómodo ver dos o tres a la vez e ir cambiando."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué indica 390 píxeles si la pantalla del iPhone es mayor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque para la maquetación importan los píxeles lógicos, no los físicos. La pantalla del iPhone 14 tiene 1170 puntos físicos, pero el sitio ve un ancho de 390 — el resto lo aporta la densidad de píxeles, que afecta a la nitidez pero no a la maquetación. Todos los tamaños de la lista se indican tal como los ve la página."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El dueño del sitio ve la visita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, el sitio recibirá solicitudes de página normales — una por cada marco. En las estadísticas esto se ve como varias visitas. No ocurre nada inusual ni dañino."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo comprobar así un sitio en mi ordenador local?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo si es accesible mediante una dirección en la red. Direcciones como localhost solo funcionan en tu propia máquina, y el marco se dirigiría a tu propio ordenador — a veces funciona si el servidor está en marcha, pero no conviene confiar en esta comprobación para eso."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Sitio en Distintas Pantallas</span>
+    </nav>
+    <h1 class="tool-title">Cómo se Ve un Sitio en Distintas Pantallas</h1>
+    <p class="tool-desc">Abre una página a la vez en móvil, tablet y monitor, y compáralas una al lado de la otra. Diez resoluciones ya listas, tamaños propios, rotación a horizontal. La herramienta comprueba de antemano si el sitio permite mostrarse en un marco, y te avisa claramente si no.</p>
+  </section>
+
+  <section class="converter vp-wide">
+
+    <div class="vp-form">
+      <input type="text" id="vp-input" class="vp-input" placeholder="example.com o https://example.com" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="vp-go" type="button">Ver</button>
+    </div>
+
+    <div class="vp-note">
+      Esto es una comprobación de <b>tamaños de pantalla</b>, no de navegadores. La página la dibuja tu propio
+      navegador — mostrar cómo se ve un sitio en Safari en un iPhone desde otro navegador es técnicamente
+      imposible; para eso hacen falta dispositivos reales.
+    </div>
+
+    <div class="vp-chips" id="vp-chips"></div>
+
+    <div class="vp-tools">
+      <div class="vp-custom">
+        <span>Tamaño propio</span>
+        <input type="number" id="vp-w" placeholder="ancho" min="200" max="4000">
+        <span class="vp-x">×</span>
+        <input type="number" id="vp-h" placeholder="alto" min="200" max="4000">
+        <button class="vp-btn" id="vp-add" type="button">Añadir</button>
+      </div>
+      <div class="vp-right">
+        <label class="vp-zoom">
+          <span>Escala</span>
+          <select id="vp-zoom">
+            <option value="0" selected>Ajustar al ancho</option>
+            <option value="1">100 %</option>
+            <option value="0.75">75 %</option>
+            <option value="0.5">50 %</option>
+            <option value="0.33">33 %</option>
+          </select>
+        </label>
+        <button class="vp-btn" id="vp-rotate" type="button">⟳ Horizontal</button>
+        <a class="vp-btn" id="vp-open" href="#" target="_blank" rel="noopener noreferrer">Abrir en una nueva pestaña ↗</a>
+      </div>
+    </div>
+
+    <div class="vp-stage" id="vp-stage">
+      <div class="vp-status" id="vp-status"></div>
+      <div class="vp-frames" id="vp-frames"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué ver un sitio en distintas pantallas</h2>
+    <p>Más de la mitad de las visitas llegan desde el móvil, pero la maquetación casi siempre se hace en un monitor grande. Los fallos más habituales se ven al instante: un menú que se monta sobre el logo, una tabla que se sale del borde y provoca desplazamiento horizontal, un botón pegado al texto de forma que no se puede tocar con el dedo, una imagen estirada por toda la pantalla. Todo esto se nota en un minuto si pones un móvil, una tablet y un monitor uno al lado del otro.</p>
+    <p>La herramienta abre tu página en varios marcos de tamaños definidos a la vez. Puedes rotar las pantallas a horizontal — el modo que más se olvida comprobar, y precisamente donde se rompen las cabeceras y las ventanas modales. Un tamaño propio es útil para el dispositivo concreto de un cliente.</p>
+
+    <h3>Por qué algunos sitios no se abren</h3>
+    <p>Un sitio puede impedir mostrarse dentro de un marco mediante la cabecera X-Frame-Options o una directiva CSP. Es una protección contra el clickjacking: una técnica en la que se oculta la página de otro bajo la propia para engañar al usuario y hacer que haga clic sin saberlo. Por eso los bancos, portales gubernamentales, redes sociales y buscadores se protegen así, y hacen bien.</p>
+    <p>No hay forma de sortear la restricción — la comprueba el propio navegador, y ningún servicio puede ayudar aquí. Nosotros leemos de antemano las cabeceras del sitio y te decimos qué esperar, en lugar de mostrar un rectángulo blanco vacío sin explicación. Si estás comprobando tu propio sitio y está bloqueado, puedes verlo relajando temporalmente esta cabecera en la configuración del servidor.</p>
+
+    <h3>En qué se diferencia de comprobar en distintos navegadores</h3>
+    <p>Aquí solo cambia el tamaño del área en la que se dibuja la página. El motor sigue siendo el mismo — tu propio navegador. Las diferencias de renderizado entre Chrome, Safari y Firefox no se pueden ver así; para eso hacen falta dispositivos reales o servicios de pago con granjas de equipos. No hacemos pasar una cosa por otra, porque una falsa confianza de «lo comprobé en Safari» es peor que no comprobarlo.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El área quedó vacía, ¿qué hago?</div>
+        <div class="faq-a">Casi siempre la causa es una restricción de inserción — aparece un mensaje sobre esto encima de los marcos. Con menos frecuencia el sitio bloquea la visualización solo en páginas concretas, como la de inicio de sesión. En ese caso solo puedes comprobar el sitio completo abriéndolo directamente y reduciendo la ventana del navegador.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es una copia exacta de lo que ve un usuario de móvil?</div>
+        <div class="faq-a">En cuanto a tamaños y maquetación — sí, la página recibe exactamente el mismo ancho que en el dispositivo. Hay diferencias en lo demás: el móvil tiene otro motor, otras fuentes, y el desplazamiento y el teclado emergente funcionan de otra forma. Es suficiente para comprobar el diseño adaptable; para una depuración fina hace falta un móvil real.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuántas pantallas puedo colocar en paralelo?</div>
+        <div class="faq-a">Hasta cuatro. Caben más, pero cada una se vuelve demasiado pequeña para distinguir algo. Si necesitas comparar muchos tamaños, es más cómodo ver dos o tres a la vez e ir cambiando.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué indica 390 píxeles si la pantalla del iPhone es mayor?</div>
+        <div class="faq-a">Porque para la maquetación importan los píxeles lógicos, no los físicos. La pantalla del iPhone 14 tiene 1170 puntos físicos, pero el sitio ve un ancho de 390 — el resto lo aporta la densidad de píxeles, que afecta a la nitidez pero no a la maquetación. Todos los tamaños de la lista se indican tal como los ve la página.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El dueño del sitio ve la visita?</div>
+        <div class="faq-a">Sí, el sitio recibirá solicitudes de página normales — una por cada marco. En las estadísticas esto se ve como varias visitas. No ocurre nada inusual ni dañino.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo comprobar así un sitio en mi ordenador local?</div>
+        <div class="faq-a">Solo si es accesible mediante una dirección en la red. Direcciones como localhost solo funcionan en tu propia máquina, y el marco se dirigiría a tu propio ordenador — a veces funciona si el servidor está en marcha, pero no conviene confiar en esta comprobación para eso.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Generador de Metaetiquetas</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Verificación de Certificado SSL</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Verificación de Código y Enlaces</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">Cabeceras HTTP y Redirecciones</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detectar CMS del Sitio</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/viewport.js?v=20261208"></script>
+</body>
+</html>

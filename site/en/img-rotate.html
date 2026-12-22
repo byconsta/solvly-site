@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rotate Photo Online — Free Image Rotation & Flip | Solvly</title>
+  <meta name="description" content="Rotate a photo by 90°, 180° or a custom angle, and flip it horizontally or vertically right in your browser. Free, no server upload, no sign-up.">
+  <meta name="keywords" content="rotate photo online, rotate image online, flip photo, rotate picture 90 degrees, mirror photo online">
+  <link rel="canonical" href="https://solvly.xyz/en/img-rotate.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-rotate.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-rotate.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-rotate.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-rotate.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-rotate.html">
+  <meta property="og:title" content="Rotate Photo Online — Rotation & Flip">
+  <meta property="og:description" content="Rotate by 90°/180°/any angle and flip a photo right in your browser. Free.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/img-rotate.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-rotate.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rotate Photo Online — Free Image Rotation & Flip">
+  <meta name="twitter:description" content="Rotate a photo by 90°, 180° or a custom angle, and flip it horizontally or vertically right in your browser. Free, no server upload, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-rotate.html#app",
+      "name": "Rotate Photo",
+      "url": "https://solvly.xyz/en/img-rotate.html",
+      "description": "Rotate a photo by 90°, 180° or a custom angle, and flip it horizontally or vertically right in your browser. Free, no server upload, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rotate Photo",
+          "item": "https://solvly.xyz/en/img-rotate.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-rotate.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does rotating reduce quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotating by 90, 180 or 270 degrees is lossless. Rotating by a custom angle fills in the corners, but the image itself isn't recompressed if you save as PNG."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the photo uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything runs in your browser — the image never leaves your device. That makes it safe for personal photos and documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between rotating and flipping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotating spins the image around its center, keeping its content intact. Flipping creates a mirror copy — left and right (or top and bottom) swap places."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I straighten a tilted horizon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, there's a fine-angle slider for that. Rotate the image a small amount until the horizon looks level, then download the result."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Rotate Photo</span>
+    </nav>
+    <h1 class="tool-title">Rotate Photo</h1>
+    <p class="tool-desc">Rotate an image by 90°, 180° or a custom angle, and flip it horizontally or vertically. Everything happens right in your browser — the photo is never uploaded to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">🔄</div>
+      <div class="img-dropzone-title">Drop your image here</div>
+      <div class="img-dropzone-sub">PNG, JPG, WebP · up to 20 MB</div>
+      <button class="btn-action" style="pointer-events:none;">Choose File</button>
+    </div>
+
+    <!-- STAGE -->
+    <div class="rot-stage" id="rot-stage">
+
+      <div class="rot-preview-wrap">
+        <canvas class="rot-canvas" id="rot-canvas"></canvas>
+      </div>
+
+      <div class="rot-info" id="rot-info"></div>
+
+      <div class="rot-controls">
+        <!-- 90° rotation -->
+        <div class="rot-group">
+          <span class="rot-group-label">Rotate</span>
+          <div class="rot-btns">
+            <button class="rot-btn" id="rot-left">↺ Left 90°</button>
+            <button class="rot-btn" id="rot-right">↻ Right 90°</button>
+            <button class="rot-btn" id="rot-180">⤾ 180°</button>
+          </div>
+        </div>
+
+        <!-- flip -->
+        <div class="rot-group">
+          <span class="rot-group-label">Flip</span>
+          <div class="rot-btns">
+            <button class="rot-btn" id="flip-h">↔ Horizontal</button>
+            <button class="rot-btn" id="flip-v">↕ Vertical</button>
+          </div>
+        </div>
+
+        <!-- custom angle -->
+        <div class="rot-group">
+          <span class="rot-group-label">Fine angle</span>
+          <div class="rot-angle-row">
+            <input type="range" id="angle-slider" class="rot-slider" min="-45" max="45" step="1" value="0">
+            <span class="rot-angle-val" id="angle-val">0°</span>
+          </div>
+        </div>
+
+        <!-- format -->
+        <div class="rot-group">
+          <span class="rot-group-label">Save format</span>
+          <div class="img-format-tabs rot-format-tabs" id="format-tabs">
+            <button class="img-format-tab active" data-fmt="image/png">PNG</button>
+            <button class="img-format-tab" data-fmt="image/jpeg">JPG</button>
+            <button class="img-format-tab" data-fmt="image/webp">WebP</button>
+          </div>
+        </div>
+
+        <!-- actions -->
+        <div class="rot-actions">
+          <button class="btn-action-outline" id="btn-reset">↺ Reset</button>
+          <button class="btn-action-outline" id="btn-new">✕ New Photo</button>
+          <button class="btn-action" id="btn-download">⬇ Download</button>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to rotate or flip a photo</h2>
+    <p>Upload an image by dragging it in or using the button, then pick an action: rotate 90 degrees left or right, flip 180 degrees, or mirror it horizontally or vertically. To straighten a tilted horizon, use the fine-angle slider — it rotates the image by any value from −45 to 45 degrees. Download the result as PNG, JPG or WebP.</p>
+    <p>Processing happens right in your browser using built-in drawing capabilities, so the photo is never sent to a server and stays only with you. That makes it fast and safe even for personal photos and documents.</p>
+
+    <h3>When you'd need this</h3>
+    <ul>
+      <li>A phone photo came out sideways — restore the correct orientation.</li>
+      <li>A landscape's horizon is tilted — straighten it with the fine angle.</li>
+      <li>You need a mirrored image — for example, a selfie with “backwards” text.</li>
+      <li>Preparing an image for printing or uploading where orientation matters.</li>
+    </ul>
+
+    <h3>Which format to save in</h3>
+    <ul>
+      <li><strong>PNG</strong> — lossless, supports transparency. A universal choice.</li>
+      <li><strong>JPG</strong> — a compact file for photos where transparency isn't needed.</li>
+      <li><strong>WebP</strong> — a modern format with a smaller size at the same quality.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does rotating reduce quality?</div>
+        <div class="faq-a">Rotating by 90, 180 or 270 degrees is lossless. Rotating by a custom angle fills in the corners, but the image itself isn't recompressed if you save as PNG.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the photo uploaded to a server?</div>
+        <div class="faq-a">No. Everything runs in your browser — the image never leaves your device. That makes it safe for personal photos and documents.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the difference between rotating and flipping?</div>
+        <div class="faq-a">Rotating spins the image around its center, keeping its content intact. Flipping creates a mirror copy — left and right (or top and bottom) swap places.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I straighten a tilted horizon?</div>
+        <div class="faq-a">Yes, there's a fine-angle slider for that. Rotate the image a small amount until the horizon looks level, then download the result.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Image to Text (OCR)</span></a>
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="/en/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+      <a class="rel-card" href="/en/bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Background Remover</span></a>
+      <a class="rel-card" href="/en/img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Image Converter</span></a>
+      <a class="rel-card" href="/en/heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+    </div>
+    <p class="related-note">The “Images” category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-rotate.js?v=20261208"></script>
+</body>
+</html>

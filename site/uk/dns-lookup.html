@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DNS Lookup онлайн — перевірка DNS-записів домену (A, MX, TXT, NS) | Solvly</title>
+  <meta name="description" content="Безкоштовна перевірка DNS-записів домену онлайн. Дивіться A, AAAA, MX, TXT, NS, CNAME, SOA, CAA записи з TTL і пріоритетами. Без реєстрації.">
+  <meta name="keywords" content="dns lookup онлайн, перевірка dns записів, mx lookup, дізнатися dns домену, a запис домену, txt запис перевірка">
+  <link rel="canonical" href="https://solvly.xyz/uk/dns-lookup.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dns-lookup.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dns-lookup.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dns-lookup.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dns-lookup.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dns-lookup.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dns-lookup.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="DNS Lookup онлайн — перевірка DNS-записів домену (A, MX, TXT, NS)">
+  <meta property="og:description" content="Безкоштовна перевірка DNS-записів домену онлайн. Дивіться A, AAAA, MX, TXT, NS, CNAME, SOA, CAA записи з TTL і пріоритетами. Без реєстрації.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/dns-lookup.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DNS Lookup онлайн — перевірка DNS-записів домену (A, MX, TXT, NS)">
+  <meta name="twitter:description" content="Безкоштовна перевірка DNS-записів домену онлайн. Дивіться A, AAAA, MX, TXT, NS, CNAME, SOA, CAA записи з TTL і пріоритетами. Без реєстрації.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/dns-lookup.html#app",
+      "name": "DNS Lookup",
+      "url": "https://solvly.xyz/uk/dns-lookup.html",
+      "description": "Безкоштовна перевірка DNS-записів домену онлайн. Дивіться A, AAAA, MX, TXT, NS, CNAME, SOA, CAA записи з TTL і пріоритетами. Без реєстрації.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмайстер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "DNS Lookup",
+          "item": "https://solvly.xyz/uk/dns-lookup.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/dns-lookup.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Що означає пріоритет у MX-записів?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Пріоритет визначає порядок використання поштових серверів. Менше число (наприклад 10) — вищий пріоритет, такий сервер використовується першим. Якщо він недоступний, листи йдуть на сервер із наступним пріоритетом (наприклад 20)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що таке TTL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TTL (Time To Live) — час у секундах, який запис зберігається в кеші DNS-серверів. Наприклад, TTL 3600 означає, що зміни запису застосуються не раніше ніж через годину."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому зміни DNS не видно одразу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Через кешування за TTL зміни DNS-записів поширюються поступово — зазвичай від кількох хвилин до 48 годин. Наш інструмент запитує записи напряму, тому показує актуальні дані швидше."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>DNS Lookup</span></nav>
+    <h1 class="tool-title">DNS Lookup</h1>
+    <p class="tool-desc">Введіть домен — отримайте його DNS-записи: IP-адреси, поштові сервери, TXT-записи й інше. Перевірка йде через захищений DNS прямо в браузері.</p>
+  </section>
+
+  <section class="converter">
+    <div class="dns-wrap">
+
+      <!-- Ввод -->
+      <div class="dns-input-row">
+        <input type="text" id="dns-domain" class="dns-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-lookup">Перевірити</button>
+      </div>
+
+      <!-- Типы записей -->
+      <div class="dns-types" id="dns-types">
+        <button class="dns-type-btn active" data-type="ALL">ALL</button>
+        <button class="dns-type-btn" data-type="A">A</button>
+        <button class="dns-type-btn" data-type="AAAA">AAAA</button>
+        <button class="dns-type-btn" data-type="MX">MX</button>
+        <button class="dns-type-btn" data-type="CNAME">CNAME</button>
+        <button class="dns-type-btn" data-type="NS">NS</button>
+        <button class="dns-type-btn" data-type="TXT">TXT</button>
+        <button class="dns-type-btn" data-type="SOA">SOA</button>
+        <button class="dns-type-btn" data-type="CAA">CAA</button>
+      </div>
+
+      <!-- Загрузка -->
+      <div id="dns-loading" class="dns-loading" style="display:none;"><div class="spell-spinner"></div> <span>Запитуємо DNS...</span></div>
+
+      <!-- Ошибка -->
+      <div id="dns-error" class="dns-error" style="display:none;"></div>
+
+      <!-- Результаты -->
+      <div id="dns-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке DNS-записи</h2>
+    <p>DNS (Domain Name System) — система, що повʼязує доменні імена з IP-адресами та іншою інформацією про домен. DNS-записи — це налаштування, які визначають, куди веде домен, які сервери обробляють пошту і як перевіряється справжність.</p>
+
+    <h3>Типи DNS-записів</h3>
+    <ul>
+      <li><strong>A</strong> — IPv4-адреса сервера, на якому розташований сайт</li>
+      <li><strong>AAAA</strong> — IPv6-адреса сервера</li>
+      <li><strong>MX</strong> — поштові сервери домену та їхні пріоритети</li>
+      <li><strong>CNAME</strong> — псевдонім, що вказує на інший домен</li>
+      <li><strong>NS</strong> — DNS-сервери, що обслуговують домен</li>
+      <li><strong>TXT</strong> — текстові записи (SPF, DKIM, верифікації)</li>
+      <li><strong>SOA</strong> — основна інформація про DNS-зону</li>
+      <li><strong>CAA</strong> — які центри сертифікації можуть видавати SSL для домену</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що означає пріоритет у MX-записів?</div>
+        <div class="faq-a">Пріоритет визначає порядок використання поштових серверів. Менше число (наприклад 10) — вищий пріоритет, такий сервер використовується першим. Якщо він недоступний, листи йдуть на сервер із наступним пріоритетом (наприклад 20).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що таке TTL?</div>
+        <div class="faq-a">TTL (Time To Live) — час у секундах, який запис зберігається в кеші DNS-серверів. Наприклад, TTL 3600 означає, що зміни запису застосуються не раніше ніж через годину.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому зміни DNS не видно одразу?</div>
+        <div class="faq-a">Через кешування за TTL зміни DNS-записів поширюються поступово — зазвичай від кількох хвилин до 48 годин. Наш інструмент запитує записи напряму, тому показує актуальні дані швидше.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Перевірка SSL-сертифіката</span></a> <a class="rel-card" href="/uk/security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Перевірка коду та посилань</span></a> <a class="rel-card" href="/uk/http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP-заголовки та редиректи</span></a> <a class="rel-card" href="/uk/cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Визначити CMS сайту</span></a> <a class="rel-card" href="/uk/uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Доступність сайту</span></a> <a class="rel-card" href="/uk/port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Перевірка порту</span></a></div>
+    <p class="related-note">Розділ «Вебмайстер» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dns-lookup.js?v=20261208"></script>
+</body>
+</html>

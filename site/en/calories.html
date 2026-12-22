@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calorie Calculator Online — Daily Needs and BMR | Solvly</title>
+  <meta name="description" content="Calculate daily calorie needs with the Mifflin–St Jeor equation: BMR, maintenance, moderate loss and moderate gain.">
+  <meta name="keywords" content="calorie calculator, daily calories, bmr calculator, tdee calculator, maintenance calories">
+  <link rel="canonical" href="https://solvly.xyz/en/calories.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/calories.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/calories.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/calories.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/calories.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/calories.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/calories.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Calorie Calculator Online — Daily Needs and BMR">
+  <meta property="og:description" content="Calculate daily calorie needs with the Mifflin–St Jeor equation: BMR, maintenance, moderate loss and moderate gain.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/calories.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calorie Calculator Online — Daily Needs and BMR">
+  <meta name="twitter:description" content="Calculate daily calorie needs with the Mifflin–St Jeor equation: BMR, maintenance, moderate loss and moderate gain.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/calories.html#app",
+      "name": "Calorie Calculator",
+      "url": "https://solvly.xyz/en/calories.html",
+      "description": "Calculate daily calorie needs with the Mifflin–St Jeor equation: BMR, maintenance, moderate loss and moderate gain.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calorie Calculator",
+          "item": "https://solvly.xyz/en/calories.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/calories.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which formula is used?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mifflin–St Jeor: for men 10×weight + 6.25×height − 5×age + 5, for women the same but −161."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate is it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is an estimate; the error can reach 10–15%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this medical advice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. With specific health conditions consult a doctor or dietitian."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calorie Calculator</span>
+    </nav>
+    <h1 class="tool-title">Calorie Calculator</h1>
+    <p class="tool-desc">Enter sex, age, height, weight and activity to get your BMR and daily calorie needs.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="ca-wrap">
+      <div class="ca-form">
+        <label class="ca-field"><span>Sex</span><select id="ca-sex"><option value="m">Male</option><option value="f">Female</option></select></label>
+        <label class="ca-field"><span>Age, years</span><input type="number" id="ca-age" min="10" max="100" value="30" inputmode="numeric"></label>
+        <label class="ca-field"><span>Height, cm</span><input type="number" id="ca-h" min="100" max="250" value="175" inputmode="numeric"></label>
+        <label class="ca-field"><span>Weight, kg</span><input type="number" id="ca-w" min="30" max="300" step="0.1" value="70" inputmode="decimal"></label>
+        <label class="ca-field ca-wide"><span>Activity</span><select id="ca-act"><option value="1.2">Sedentary</option><option value="1.375" selected>Light (1–3 workouts a week)</option><option value="1.55">Moderate (3–5 workouts)</option><option value="1.725">High (6–7 workouts)</option><option value="1.9">Very high (physical job)</option></select></label>
+      </div>
+      <div class="ca-cards">
+        <div class="ca-card"><span>Basal metabolic rate (BMR)</span><b><i id="ca-bmr">—</i> kcal/day</b></div>
+        <div class="ca-card ca-main"><span>Maintain weight</span><b><i id="ca-tdee">—</i> kcal/day</b></div>
+        <div class="ca-card"><span>Moderate loss (−15%)</span><b><i id="ca-lose">—</i> kcal/day</b></div>
+        <div class="ca-card"><span>Moderate gain (+15%)</span><b><i id="ca-gain">—</i> kcal/day</b></div>
+      </div>
+      <p class="ca-note">Estimate based on the Mifflin–St Jeor equation. It is a guide, not medical advice.</p>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How the calculation works</h2>
+    <p>Basal metabolic rate (BMR) is the energy the body uses at rest. It is calculated with the Mifflin–St Jeor equation and multiplied by an activity factor from 1.2 to 1.9 to give total daily energy expenditure (TDEE).</p>
+
+    <h3>Using the result</h3>
+    <p>To maintain weight, aim for the TDEE value. A moderate deficit or surplus of about 15% is usually considered gentle. The result is an estimate; actual needs depend on health, body composition and habits, and with medical conditions you should consult a doctor.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which formula is used?</div>
+        <div class="faq-a">Mifflin–St Jeor: for men 10×weight + 6.25×height − 5×age + 5, for women the same but −161.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How accurate is it?</div>
+        <div class="faq-a">It is an estimate; the error can reach 10–15%.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is this medical advice?</div>
+        <div class="faq-a">No. With specific health conditions consult a doctor or dietitian.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">BMI Calculator</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Percentage Calculator</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Timer &amp; Stopwatch</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/calories.js?v=20261208"></script>
+</body>
+</html>

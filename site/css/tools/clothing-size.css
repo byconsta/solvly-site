@@ -1,0 +1,215 @@
+/* ===== РАЗМЕРЫ ОДЕЖДЫ ===== */
+/* Каскад: тип вещи → пол → система → размер. Стили близки к shoe-size. */
+
+.cl-input-box {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+/* Тип вещи — плитки */
+.cl-types {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.cl-type {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 18px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  min-width: 84px;
+}
+
+.cl-type-icon { font-size: 22px; }
+
+.cl-type:hover { border-color: var(--accent); color: var(--accent); }
+.cl-type.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.cl-controls-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.cl-field { display: flex; flex-direction: column; gap: 8px; }
+
+.cl-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Пол — компактные кнопки */
+.cl-genders { display: flex; gap: 6px; }
+
+.cl-gender {
+  padding: 10px 16px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.cl-gender:hover { border-color: var(--accent); color: var(--accent); }
+.cl-gender.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.cl-select-wrap { position: relative; }
+.cl-select-wrap::after {
+  content: '▾';
+  position: absolute;
+  right: 12px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px; color: var(--muted);
+  pointer-events: none;
+}
+
+.cl-select {
+  appearance: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 34px 11px 14px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+  min-width: 130px;
+}
+
+.cl-select:focus { border-color: var(--accent); }
+
+/* Результат-карточки */
+.cl-result { display: none; margin-bottom: 24px; }
+.cl-result.show { display: block; }
+
+.cl-result-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.cl-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.cl-card.accent { background: var(--accent-light); border-color: var(--accent); }
+
+.cl-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.cl-card-value {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+
+.cl-card.accent .cl-card-value { color: var(--accent); }
+
+@media (max-width: 560px) {
+  .cl-result-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Таблица */
+.cl-table-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.cl-table-scroll { overflow-x: auto; border-radius: var(--radius); border: 1.5px solid var(--border); }
+
+.cl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 440px;
+}
+
+.cl-table th {
+  background: var(--surface);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 12px 12px;
+  text-align: center;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.cl-table td {
+  padding: 11px 12px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.cl-table tr:last-child td { border-bottom: none; }
+.cl-table tbody tr:hover { background: var(--surface); }
+
+.cl-table tr.is-match td {
+  background: var(--accent-light);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.cl-table tr.is-match td:first-child::before { content: '▸ '; color: var(--accent); }
+
+/* Предупреждение */
+.cl-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 18px;
+  margin: 20px 0 0;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: #92400E;
+  line-height: 1.55;
+}
+
+.cl-note-icon { font-size: 16px; flex-shrink: 0; }

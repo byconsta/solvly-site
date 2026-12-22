@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>QR Code Scanner from an Image — see where the link leads | Solvly</title>
+  <meta name="description" content="Upload a picture or screenshot with a QR code and see what's inside before you visit it. The tool checks the link for domain spoofing, shorteners, and other QR-phishing tricks. Free, right in your browser.">
+  <meta name="keywords" content="qr code scanner online, decode qr code from image, what is encoded in a qr code, check qr code for scams, read qr code from photo, qr scanner without an app">
+  <link rel="canonical" href="https://solvly.xyz/en/qr-scan.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/qr-scan.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/qr-scan.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/qr-scan.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/qr-scan.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/qr-scan.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/qr-scan.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="QR Code Scanner from an Image — see where the link leads">
+  <meta property="og:description" content="Upload a picture or screenshot with a QR code and see what's inside before you visit it. The tool checks the link for domain spoofing, shorteners, and other QR-phishing tricks. Free, right in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/qr-scan.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="QR Code Scanner from an Image — see where the link leads">
+  <meta name="twitter:description" content="Upload a picture or screenshot with a QR code and see what's inside before you visit it. The tool checks the link for domain spoofing, shorteners, and other QR-phishing tricks. Free, right in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/qr-scan.html#app",
+      "name": "QR Code Scanner",
+      "url": "https://solvly.xyz/en/qr-scan.html",
+      "description": "Upload a picture or screenshot with a QR code and see what's inside before you visit it. The tool checks the link for domain spoofing, shorteners, and other QR-phishing tricks. Free, right in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generators",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "QR Code Scanner",
+          "item": "https://solvly.xyz/en/qr-scan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/qr-scan.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the image uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Recognition happens right in your browser — the image is never sent anywhere. That matters because receipts and payment documents often pass through this scanner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does \"no signs of tampering found\" mean the site is safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and the tool says so directly. Only the address itself is checked: a fake can live on a technically flawless domain registered an hour ago. Your main protection is confirming the domain is really the one you expected, and never entering card details on a page opened from a code on a sticker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The code won't scan — what can I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cropped edges, glare, a steep angle, or a code that's too small in a large screenshot are the usual culprits. Try a bigger, straighter shot. The tool automatically retries at different scales and with inverted colors, but it can't recover a code that's physically damaged or half covered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it read barcodes from products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, only QR codes — square, with three large squares in the corners. Linear barcodes on packaging work differently and aren't recognized here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I scan with the camera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, there's a camera button, and it's most convenient on a phone. The browser will ask permission, the camera feed is processed on your device and never sent anywhere, and the camera turns off automatically as soon as a code is recognized."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I create my own QR code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — there's a separate QR code generator on the site that makes codes for links, text, Wi-Fi, and contact cards."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>QR Code Scanner</span>
+    </nav>
+    <h1 class="tool-title">QR Code Scanner</h1>
+    <p class="tool-desc">Upload a picture, screenshot, or photo with a QR code — and see what's inside before you go anywhere. If it's a link, the tool breaks down the address and warns about signs of spoofing: a bank's name in someone else's domain, letters from another alphabet, link shorteners. Nothing opens until you click. The image is processed in your browser and never sent anywhere.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">🔍</div>
+      <div class="img-dropzone-title">Drag a picture with a QR code here</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP, or a screenshot · you can also just paste from the clipboard (Ctrl+V)</div>
+      <button class="btn-action" style="pointer-events:none;">Choose an image</button>
+    </div>
+
+    <div class="qr-cam" id="cam-wrap">
+      <video id="cam-video" playsinline muted></video>
+      <div class="qr-cam-hint">Point the camera at the code</div>
+      <button class="btn-action-outline qr-cam-stop" id="btn-cam-stop" type="button">■ Stop</button>
+    </div>
+
+    <div class="qr-camrow">
+      <button class="btn-action-outline" id="btn-camera" type="button">📷 Scan with camera</button>
+    </div>
+
+    <div class="qr-stage" id="qr-stage">
+      <div class="qr-grid">
+        <div class="qr-preview" id="qr-preview"></div>
+        <div class="qr-result" id="qr-result"></div>
+      </div>
+      <button class="btn-action-outline qr-new" id="btn-new" type="button">Another image</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why check a QR code before you visit it</h2>
+    <p>A QR code is unreadable to the naked eye — that's both its convenience and its weak point. Scammers rely on exactly that: a sticker with a code gets slapped on a parking meter, a receipt, a flyer in a stairwell, or a café menu. Someone points their camera at it, their phone opens a page that looks indistinguishable from a bank or a government portal, and their card details go straight to a stranger. The technique even has a name — "quishing" (QR phishing).</p>
+    <p>This scanner works the other way around: it never opens anything on its own. It shows you the code's contents first, and for links it specifically highlights the domain — the one part of the address that decides everything — and breaks it down for signs of a fake. A "visit" button appears next to it, but you're the one who clicks it, already knowing where you're going.</p>
+
+    <h3>What the tool checks in a link</h3>
+    <p>A known service's name in the wrong place: in an address like sberbank.com.pay-verify.top, the real domain is pay-verify.top, and the familiar word sits in a subdomain purely as bait. Domains written with letters from another alphabet: a Cyrillic "а" and a Latin "a" look identical on screen, so the warning shows what the domain actually is underneath. The tool also flags shortened links that hide the real address, unencrypted connections, a login and password hidden in the address, and an IP address used instead of a domain.</p>
+
+    <h3>What else QR codes can contain</h3>
+    <p>Besides links, codes can carry Wi-Fi credentials — showing the network name, password, and encryption type; contact cards with a name, phone, and email; email addresses and phone numbers; geographic coordinates; calendar events; and crypto wallet addresses. All of this is recognized and shown broken down into fields, not as one block of raw text.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the image uploaded to a server?</div>
+        <div class="faq-a">No. Recognition happens right in your browser — the image is never sent anywhere. That matters because receipts and payment documents often pass through this scanner.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does "no signs of tampering found" mean the site is safe?</div>
+        <div class="faq-a">No, and the tool says so directly. Only the address itself is checked: a fake can live on a technically flawless domain registered an hour ago. Your main protection is confirming the domain is really the one you expected, and never entering card details on a page opened from a code on a sticker.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The code won't scan — what can I do?</div>
+        <div class="faq-a">Cropped edges, glare, a steep angle, or a code that's too small in a large screenshot are the usual culprits. Try a bigger, straighter shot. The tool automatically retries at different scales and with inverted colors, but it can't recover a code that's physically damaged or half covered.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it read barcodes from products?</div>
+        <div class="faq-a">No, only QR codes — square, with three large squares in the corners. Linear barcodes on packaging work differently and aren't recognized here.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I scan with the camera?</div>
+        <div class="faq-a">Yes, there's a camera button, and it's most convenient on a phone. The browser will ask permission, the camera feed is processed on your device and never sent anywhere, and the camera turns off automatically as soon as a code is recognized.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I create my own QR code?</div>
+        <div class="faq-a">Yes — there's a separate QR code generator on the site that makes codes for links, text, Wi-Fi, and contact cards.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Password Generator</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Password Strength Check</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Dice Roller</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">UUID/GUID Generator</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">QR Code Generator</span></a>
+    </div>
+    <p class="related-note">The "Generators" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/qr-scan.js?v=20261208"></script>
+</body>
+</html>

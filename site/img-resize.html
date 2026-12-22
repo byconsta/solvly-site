@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Изменение размера фото онлайн — уменьшить или увеличить изображение | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-инструмент для изменения размера изображений. Задайте ширину и высоту в пикселях или процентах. Без регистрации, файлы не загружаются на сервер.">
+  <meta name="keywords" content="изменить размер фото онлайн, уменьшить изображение, resize image онлайн, изменить разрешение фото, масштабировать картинку">
+  <link rel="canonical" href="https://solvly.xyz/img-resize.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-resize.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-resize.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-resize.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-resize.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-resize.html">
+  <meta property="og:title" content="Изменение размера фото онлайн — Solvly">
+  <meta property="og:description" content="Измените размер фото в пикселях или процентах прямо в браузере. Без регистрации, файлы не уходят на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/img-resize.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-resize.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Изменение размера фото онлайн — уменьшить или увеличить изображение">
+  <meta name="twitter:description" content="Бесплатный онлайн-инструмент для изменения размера изображений. Задайте ширину и высоту в пикселях или процентах. Без регистрации, файлы не загружаются на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/img-resize.html#app",
+      "name": "Изменение размера фото",
+      "url": "https://solvly.xyz/img-resize.html",
+      "description": "Бесплатный онлайн-инструмент для изменения размера изображений. Задайте ширину и высоту в пикселях или процентах. Без регистрации, файлы не загружаются на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Изображения",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Изменение размера фото",
+          "item": "https://solvly.xyz/img-resize.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/img-resize.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Файлы загружаются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Изменение размера происходит через Canvas API прямо в браузере. Ваши фотографии не покидают устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли увеличить изображение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Технически да — просто введите размер больше оригинального. Но увеличение растровых изображений всегда снижает качество, так как пиксели растягиваются. Для увеличения лучше использовать специальные AI-инструменты апскейлинга."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что такое сохранение пропорций?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При изменении ширины высота пересчитывается автоматически чтобы соотношение сторон осталось прежним. Например, для фото 1920×1080 при ширине 960 высота автоматически станет 540."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой формат лучше выбрать для сохранения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG — для фотографий, WebP — для сайтов (меньше весит), PNG — если нужна прозрачность или точные цвета без потерь."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой размер указывать для экранов с высокой плотностью пикселей (Retina)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для чёткой картинки на таких экранах делайте изображение в два раза шире, чем его размер на странице: для блока шириной 600 px — картинку шириной 1200 px."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Изменение размера фото</span>
+    </nav>
+    <h1 class="tool-title">Изменение размера фото</h1>
+    <p class="tool-desc">Загрузите изображение, задайте новые размеры в пикселях или процентах — результат скачивается мгновенно. Файлы не покидают браузер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">📐</div>
+      <div class="img-dropzone-title">Перетащите изображение сюда</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP, GIF · до 30 МБ</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать файл</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div id="resize-editor" style="display:none;">
+
+      <!-- Preview + info -->
+      <div class="resize-preview-wrap">
+        <div class="resize-preview-box">
+          <img id="preview-img" src="" alt="Предпросмотр">
+        </div>
+        <div class="resize-info">
+          <div class="resize-filename" id="resize-filename"></div>
+          <div class="resize-dims-orig" id="resize-dims-orig"></div>
+          <div class="resize-filesize" id="resize-filesize"></div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="resize-controls">
+
+        <!-- Mode tabs -->
+        <div class="resize-mode-tabs">
+          <button class="resize-mode-tab active" data-mode="px">Пиксели</button>
+          <button class="resize-mode-tab" data-mode="pct">Проценты</button>
+        </div>
+
+        <!-- Px mode -->
+        <div class="resize-inputs" id="mode-px">
+          <div class="resize-field">
+            <label class="resize-label">Ширина (px)</label>
+            <input type="number" id="inp-w" min="1" max="10000" class="resize-input">
+          </div>
+          <div class="resize-lock" id="lock-btn" title="Сохранять пропорции">
+            🔒
+          </div>
+          <div class="resize-field">
+            <label class="resize-label">Высота (px)</label>
+            <input type="number" id="inp-h" min="1" max="10000" class="resize-input">
+          </div>
+        </div>
+
+        <!-- Percent mode -->
+        <div class="resize-inputs" id="mode-pct" style="display:none;">
+          <div class="resize-field">
+            <label class="resize-label">Масштаб (%)</label>
+            <input type="number" id="inp-pct" min="1" max="1000" value="50" class="resize-input" style="max-width:140px;">
+          </div>
+          <div class="resize-result-dims" id="pct-result-dims"></div>
+        </div>
+
+        <!-- Quick presets -->
+        <div class="resize-presets" id="resize-presets">
+          <span class="resize-presets-label">Быстрые размеры:</span>
+          <button class="img-format-tab" data-pw="1920" data-ph="1080">1920×1080</button>
+          <button class="img-format-tab" data-pw="1280" data-ph="720">1280×720</button>
+          <button class="img-format-tab" data-pw="800" data-ph="600">800×600</button>
+          <button class="img-format-tab" data-pw="400" data-ph="400">400×400</button>
+          <button class="img-format-tab" data-pw="200" data-ph="200">200×200</button>
+        </div>
+
+        <!-- Format output -->
+        <div class="resize-row-inline">
+          <div class="img-setting-group">
+            <label class="img-setting-label">Сохранить как</label>
+            <div class="img-format-tabs">
+              <button class="img-format-tab active" data-fmt="image/jpeg">JPG</button>
+              <button class="img-format-tab" data-fmt="image/png">PNG</button>
+              <button class="img-format-tab" data-fmt="image/webp">WebP</button>
+            </div>
+          </div>
+          <div class="img-setting-group" id="quality-group">
+            <label class="img-setting-label">Качество: <strong id="resize-q-val">90</strong>%</label>
+            <input type="range" id="resize-q" min="10" max="100" value="90" step="5" class="img-range">
+          </div>
+        </div>
+
+        <!-- New size preview -->
+        <div class="resize-new-dims" id="resize-new-dims"></div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn-action" id="btn-resize">📐 Изменить размер</button>
+          <button class="btn-action-outline" id="btn-reset">Сбросить</button>
+        </div>
+
+      </div>
+
+      <!-- Result -->
+      <div id="resize-result" style="display:none;margin-top:24px;">
+        <div class="section-header">
+          <span class="section-title">Результат</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="resize-result-wrap">
+          <div class="resize-result-preview">
+            <img id="result-img" src="" alt="Результат">
+          </div>
+          <div class="resize-result-info">
+            <div class="resize-result-stat">
+              <span class="resize-stat-label">Размер</span>
+              <span class="resize-stat-val" id="res-dims"></span>
+            </div>
+            <div class="resize-result-stat">
+              <span class="resize-stat-label">Файл</span>
+              <span class="resize-stat-val" id="res-size"></span>
+            </div>
+            <div class="resize-result-stat">
+              <span class="resize-stat-label">Экономия</span>
+              <span class="resize-stat-val" id="res-saving"></span>
+            </div>
+            <button class="btn-action" id="btn-download" style="margin-top:12px;width:100%;">⬇ Скачать</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как изменить размер фото онлайн</h2>
+    <p>Инструмент позволяет задать точные размеры в пикселях или масштабировать изображение в процентах от оригинала. Опция «Сохранять пропорции» не позволит изображению деформироваться — высота подстроится под ширину автоматически.</p>
+
+    <h3>Когда нужно изменять размер</h3>
+    <ul>
+      <li>Загрузка фото на сайт или в соцсети с ограничением по пикселям</li>
+      <li>Уменьшение аватарки или превью до нужного формата</li>
+      <li>Подготовка изображений для email-рассылки</li>
+      <li>Создание миниатюр для каталога товаров</li>
+      <li>Быстрое уменьшение фото с телефона перед отправкой</li>
+    </ul>
+
+    <h3>Популярные размеры</h3>
+    <ul>
+      <li><strong>1920×1080</strong> — Full HD, фоновые изображения для сайтов</li>
+      <li><strong>1280×720</strong> — HD, баннеры и обложки</li>
+      <li><strong>800×600</strong> — классический размер для статей</li>
+      <li><strong>400×400</strong> — аватарки в соцсетях</li>
+      <li><strong>200×200</strong> — иконки и миниатюры</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Как вычислить высоту под нужную ширину</h3>
+    <p>Новая высота = исходная высота × новая ширина ÷ исходная ширина. Например, для фото 4000×3000 при ширине 1200 высота получится 3000 × 1200 ÷ 4000 = 900 px. Нужны другие соотношения сторон, например 16:9 или 4:3? Воспользуйтесь «<a href="aspect-ratio.html">Калькулятором пропорций</a>».</p>
+
+    <h3>Размеры для печати</h3>
+    <p>Для печати важны пиксели и разрешение: размер в пикселях = размер в дюймах × DPI. При 300 DPI фото 10×15 см требует около 1181×1772 px, а лист А4 (210×297 мм) — 2480×3508 px. Если пикселей меньше, отпечаток получится мягким.</p>
+
+    <h3>Порядок действий для сайта</h3>
+    <p>Сначала измените размер, затем сожмите файл в инструменте «<a href="img-compress.html">Сжатие изображений</a>». Уменьшайте всегда с оригинала: каждое пересохранение JPG немного ухудшает качество.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файлы загружаются на сервер?</div>
+        <div class="faq-a">Нет. Изменение размера происходит через Canvas API прямо в браузере. Ваши фотографии не покидают устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли увеличить изображение?</div>
+        <div class="faq-a">Технически да — просто введите размер больше оригинального. Но увеличение растровых изображений всегда снижает качество, так как пиксели растягиваются. Для увеличения лучше использовать специальные AI-инструменты апскейлинга.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что такое сохранение пропорций?</div>
+        <div class="faq-a">При изменении ширины высота пересчитывается автоматически чтобы соотношение сторон осталось прежним. Например, для фото 1920×1080 при ширине 960 высота автоматически станет 540.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой формат лучше выбрать для сохранения?</div>
+        <div class="faq-a">JPG — для фотографий, WebP — для сайтов (меньше весит), PNG — если нужна прозрачность или точные цвета без потерь.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой размер указывать для экранов с высокой плотностью пикселей (Retina)?</div>
+        <div class="faq-a">Для чёткой картинки на таких экранах делайте изображение в два раза шире, чем его размер на странице: для блока шириной 600 px — картинку шириной 1200 px.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезка изображения (crop)</span></a>
+      <a class="rel-card" href="img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Пометки на фото</span></a>
+      <a class="rel-card" href="img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Повернуть фото</span></a>
+      <a class="rel-card" href="img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Картинка в текст (OCR)</span></a>
+      <a class="rel-card" href="img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Апскейл изображения</span></a>
+      <a class="rel-card" href="img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Изображение в вектор SVG</span></a>
+    </div>
+    <p class="related-note">Раздел «Изображения» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-resize.js?v=20261208"></script>
+</body>
+</html>

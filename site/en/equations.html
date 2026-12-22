@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Equation Solver Online — quadratics and systems with steps | Solvly</title>
+  <meta name="description" content="Quadratic equations with the discriminant, roots, factored form, and the vertex of the parabola. Systems of linear equations up to four unknowns with exact fractions and a substitution check.">
+  <meta name="keywords" content="solve quadratic equation online, discriminant calculator, solve system of linear equations, gaussian elimination online, roots of equation, math solver with steps">
+  <link rel="canonical" href="https://solvly.xyz/en/equations.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/equations.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/equations.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/equations.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/equations.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/equations.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/equations.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Equation Solver Online — quadratics and systems with steps">
+  <meta property="og:description" content="Quadratic equations with the discriminant, roots, factored form, and the vertex of the parabola. Systems of linear equations up to four unknowns with exact fractions and a substitution check.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/equations.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Equation Solver Online — quadratics and systems with steps">
+  <meta name="twitter:description" content="Quadratic equations with the discriminant, roots, factored form, and the vertex of the parabola. Systems of linear equations up to four unknowns with exact fractions and a substitution check.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/equations.html#app",
+      "name": "Equation Solver",
+      "url": "https://solvly.xyz/en/equations.html",
+      "description": "Quadratic equations with the discriminant, roots, factored form, and the vertex of the parabola. Systems of linear equations up to four unknowns with exact fractions and a substitution check.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Science",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equation Solver",
+          "item": "https://solvly.xyz/en/equations.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/equations.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens if coefficient a is zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The equation stops being quadratic and becomes linear. The tool doesn't throw an error — it solves it as a linear equation and explains why. If both a and b are zero, both cases are covered: either there are no solutions at all, or any number works."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it check the answer by substitution?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The values found are plugged back into the original equations, and the result is shown line by line. It's not decoration: it's proof the answer is actually correct, and it's convenient to copy straight into a notebook — teachers often ask for exactly this."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I enter fractional coefficients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in two forms: decimals with a comma or a period, and ordinary fractions with a slash, like 3/4. Decimals are also converted to exact fractions, so 0.1 stays exactly one tenth rather than an approximation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it solve equations of a higher degree than quadratic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet — only quadratic equations and linear systems. Cubic and higher-degree equations need different methods; if you need those, let us know and we'll add them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do x₁ + x₂ and x₁·x₂ mean in the answer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's Vieta's formulas: the sum of the roots equals −b/a, and the product equals c/a. They're handy for a quick sanity check — if the roots are correct, the sum and product will match the coefficients with no extra calculation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, everything is calculated right in your browser. The page even works offline once it's been opened once."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Equations</span>
+    </nav>
+    <h1 class="tool-title">Equation Solver</h1>
+    <p class="tool-desc">A quadratic equation — with the discriminant, roots, factored form, and the vertex of the parabola. A system of linear equations — up to four unknowns, with exact fractions in the answer and a substitution check. Shows the full solution, not just the result.</p>
+  </section>
+
+  <section class="converter">
+
+    <h2 class="mt-h2">Quadratic equation</h2>
+    <p class="mt-lead">Of the form ax² + bx + c = 0. Fractional coefficients can be written with a comma or a period.</p>
+
+    <div class="q-form">
+      <label class="q-field"><span>a</span><input type="text" id="q-a" inputmode="decimal" placeholder="1"></label>
+      <span class="q-lbl">x² +</span>
+      <label class="q-field"><span>b</span><input type="text" id="q-b" inputmode="decimal" placeholder="0"></label>
+      <span class="q-lbl">x +</span>
+      <label class="q-field"><span>c</span><input type="text" id="q-c" inputmode="decimal" placeholder="0"></label>
+      <span class="q-lbl">= 0</span>
+      <button class="btn-action" id="q-solve" type="button">Solve</button>
+    </div>
+
+    <div class="mt-examples">
+      <span class="mt-ex-label">Examples:</span>
+      <button class="q-ex" data-a="1" data-b="-5" data-c="6" type="button">x² − 5x + 6</button>
+      <button class="q-ex" data-a="1" data-b="-4" data-c="4" type="button">perfect square</button>
+      <button class="q-ex" data-a="1" data-b="2" data-c="5" type="button">no real roots</button>
+      <button class="q-ex" data-a="2" data-b="-7" data-c="3" type="button">2x² − 7x + 3</button>
+    </div>
+
+    <div class="mt-result" id="q-result"></div>
+
+    <h2 class="mt-h2 mt-h2-sep">System of linear equations</h2>
+    <p class="mt-lead">Enter the coefficients. An empty cell counts as zero; you can enter fractions like 3/4.</p>
+
+    <div class="s-controls">
+      <label class="s-size-field">
+        <span>Unknowns</span>
+        <select id="s-size">
+          <option value="2" selected>2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select>
+      </label>
+      <div class="mt-examples s-examples">
+        <span class="mt-ex-label">Examples:</span>
+        <button class="s-ex" data-m="[[1,1,10],[1,-1,2]]" type="button">simple</button>
+        <button class="s-ex" data-m="[[1,1,1,6],[0,2,5,-4],[2,5,-1,27]]" type="button">three unknowns</button>
+        <button class="s-ex" data-m="[[1,3,1],[2,1,1]]" type="button">fractional answer</button>
+        <button class="s-ex" data-m="[[1,1,2],[1,1,3]]" type="button">no solutions</button>
+      </div>
+    </div>
+
+    <div class="s-grid" id="s-grid"></div>
+
+    <div class="s-actions">
+      <button class="btn-action" id="s-solve" type="button">Solve system</button>
+      <button class="mt-btn" id="s-clear" type="button">Clear</button>
+    </div>
+
+    <div class="mt-result" id="s-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why the answers come out as fractions</h2>
+    <p>Systems of equations here are solved with exact arithmetic: instead of the decimal numbers a computer usually reaches for, it uses ordinary fractions with an integer numerator and denominator. That's why the answer looks like 2/5 rather than 0.4000000000000001, and matches exactly what you'd get solving the system on paper.</p>
+    <p>Exactness has a second, more important consequence. Numerical methods struggle to tell apart a system with no solution from one where a solution exists but the coefficients are nearly proportional: accumulated rounding error can easily mistake a degenerate case for an ordinary one and produce a meaningless answer. Exact fractions never make that mistake — zero here is always a true zero.</p>
+
+    <h3>Three possible outcomes for a system of equations</h3>
+    <p>A unique solution is the ordinary case, where the lines intersect at a single point. No solutions means the lines are parallel: after row reduction a row of the form "zero equals one" appears, meaning the conditions contradict each other. Infinitely many solutions means the lines coincide: one equation just repeats another, so there are fewer independent conditions than unknowns. The tool distinguishes all three cases and explains exactly what happened, rather than just printing "error."</p>
+
+    <h3>What the discriminant tells you</h3>
+    <p>The discriminant answers the question of how many times the parabola crosses the X axis. If it's positive — two roots; if it equals zero — one double root, where the parabola just touches the axis at its vertex. With a negative discriminant there are no real roots, but complex ones always exist, and they're shown too — useful once you get to more advanced math. The vertex of the parabola is also shown — the point where the function reaches its minimum or maximum.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What happens if coefficient a is zero?</div>
+        <div class="faq-a">The equation stops being quadratic and becomes linear. The tool doesn't throw an error — it solves it as a linear equation and explains why. If both a and b are zero, both cases are covered: either there are no solutions at all, or any number works.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does it check the answer by substitution?</div>
+        <div class="faq-a">The values found are plugged back into the original equations, and the result is shown line by line. It's not decoration: it's proof the answer is actually correct, and it's convenient to copy straight into a notebook — teachers often ask for exactly this.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I enter fractional coefficients?</div>
+        <div class="faq-a">Yes, in two forms: decimals with a comma or a period, and ordinary fractions with a slash, like 3/4. Decimals are also converted to exact fractions, so 0.1 stays exactly one tenth rather than an approximation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it solve equations of a higher degree than quadratic?</div>
+        <div class="faq-a">Not yet — only quadratic equations and linear systems. Cubic and higher-degree equations need different methods; if you need those, let us know and we'll add them.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What do x₁ + x₂ and x₁·x₂ mean in the answer?</div>
+        <div class="faq-a">That's Vieta's formulas: the sum of the roots equals −b/a, and the product equals c/a. They're handy for a quick sanity check — if the roots are correct, the sum and product will match the coefficients with no extra calculation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the data sent to a server?</div>
+        <div class="faq-a">No, everything is calculated right in your browser. The page even works offline once it's been opened once.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="dna.html"><span class="rel-icon">🧬</span><span class="rel-name">DNA & Genetic Code</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Balance a Reaction</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Molar Mass</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Physics: Formulas & Constants</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Periodic Table</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">HEX/RGB Color Converter</span></a>
+    </div>
+    <p class="related-note">The "Science" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/equations.js?v=20261208"></script>
+</body>
+</html>

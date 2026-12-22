@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Photo Annotator Online — Arrows, Boxes, Text, Blur | Solvly</title>
+  <meta name="description" content="Draw an arrow on a screenshot, circle what matters with a box, add a text label, and blur out personal data. A simple annotation editor right in your browser — no install, no sign-up.">
+  <meta name="keywords" content="draw arrow on photo online, screenshot editor, annotate image, blur data on photo, add text to photo online, image markup, paint alternative online">
+  <link rel="canonical" href="https://solvly.xyz/en/img-annotate.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-annotate.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-annotate.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-annotate.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-annotate.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-annotate.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-annotate.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Photo Annotator Online — Arrows, Boxes, Text, Blur">
+  <meta property="og:description" content="Draw an arrow on a screenshot, circle what matters with a box, add a text label, and blur out personal data. A simple annotation editor right in your browser — no install, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/img-annotate.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Photo Annotator Online — Arrows, Boxes, Text, Blur">
+  <meta name="twitter:description" content="Draw an arrow on a screenshot, circle what matters with a box, add a text label, and blur out personal data. A simple annotation editor right in your browser — no install, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-annotate.html#app",
+      "name": "Photo & Screenshot Annotator",
+      "url": "https://solvly.xyz/en/img-annotate.html",
+      "description": "Draw an arrow on a screenshot, circle what matters with a box, add a text label, and blur out personal data. A simple annotation editor right in your browser — no install, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Photo & Screenshot Annotator",
+          "item": "https://solvly.xyz/en/img-annotate.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-annotate.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the image uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The image opens and is processed right in your browser and is never sent anywhere. That matters because this tool is often used on screenshots of chats and documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I paste a screenshot from the clipboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, just press Ctrl+V on the page — the screenshot pastes instantly, no need to save it as a file first. On Mac it's Cmd+V."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I fix a bad arrow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the “Undo” button or Ctrl+Z — it undoes the last action, any number of times. “Redo” brings back what you undid, and “Clear all marks” wipes the whole drawing without touching the original image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does image quality get worse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saving as PNG doesn't change quality at all. JPG compresses with some loss but gives a lighter file — use it for photos, and PNG for screenshots with text. Very large images are scaled down to 4000 px on the long side, otherwise redrawing starts to lag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you can draw with your finger. On a small screen it's easier to hold the phone horizontally, and increase the line thickness for precise marks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the saved file keep the original photo's metadata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The image is rebuilt from scratch, so EXIF data — including GPS location and camera model — doesn't make it into the saved file. If you just want to strip metadata without drawing anything, use the dedicated EXIF tool instead."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Photo Annotator</span>
+    </nav>
+    <h1 class="tool-title">Photo & Screenshot Annotator</h1>
+    <p class="tool-desc">Show a colleague where to click, circle a typo in a document, label a detail in a photo, and blur out a card number or address at the same time. Arrows, boxes, text, pencil and marker — everything draws right on top of the image and saves as a single file. Nothing to install; the image is processed in your browser and never sent anywhere.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">✏️</div>
+      <div class="img-dropzone-title">Drop your image here</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · or paste a screenshot from the clipboard (Ctrl+V)</div>
+      <button class="btn-action" style="pointer-events:none;">Choose Image</button>
+    </div>
+
+    <div class="an-stage" id="an-stage">
+
+      <div class="an-bar">
+        <div class="an-tools" id="an-tools">
+          <button class="an-tool is-on" data-tool="arrow" type="button" title="Arrow">↗</button>
+          <button class="an-tool" data-tool="rect" type="button" title="Rectangle">▭</button>
+          <button class="an-tool" data-tool="ellipse" type="button" title="Ellipse">◯</button>
+          <button class="an-tool" data-tool="line" type="button" title="Line">╱</button>
+          <button class="an-tool" data-tool="pen" type="button" title="Pencil">✎</button>
+          <button class="an-tool" data-tool="marker" type="button" title="Marker">🖍</button>
+          <button class="an-tool" data-tool="text" type="button" title="Text">T</button>
+          <button class="an-tool" data-tool="blur" type="button" title="Blur">▩</button>
+        </div>
+
+        <div class="an-styles">
+          <div class="an-swatches">
+            <button class="an-swatch" data-color="#EF4444" style="background:#EF4444" type="button" title="Red"></button>
+            <button class="an-swatch" data-color="#F59E0B" style="background:#F59E0B" type="button" title="Orange"></button>
+            <button class="an-swatch" data-color="#22C55E" style="background:#22C55E" type="button" title="Green"></button>
+            <button class="an-swatch" data-color="#2563EB" style="background:#2563EB" type="button" title="Blue"></button>
+            <button class="an-swatch" data-color="#0F172A" style="background:#0F172A" type="button" title="Black"></button>
+            <button class="an-swatch" data-color="#FFFFFF" style="background:#FFFFFF" type="button" title="White"></button>
+          </div>
+          <input type="color" id="an-color" value="#EF4444" title="Custom color">
+          <label class="an-size">
+            <span>Thickness</span>
+            <input type="range" id="an-size" min="2" max="18" value="4">
+          </label>
+        </div>
+      </div>
+
+      <div class="an-wrap" id="an-wrap">
+        <canvas id="an-canvas"></canvas>
+        <input type="text" id="an-text" class="an-textinput" placeholder="text…">
+      </div>
+
+      <div class="an-actions">
+        <button class="an-btn" id="btn-undo" type="button">↶ Undo</button>
+        <button class="an-btn" id="btn-redo" type="button">↷ Redo</button>
+        <button class="an-btn an-btn-danger" id="btn-clear" type="button">✕ Clear all marks</button>
+        <span class="an-spacer"></span>
+        <select id="sel-format">
+          <option value="png">PNG</option>
+          <option value="jpg">JPG</option>
+        </select>
+        <button class="btn-action" id="btn-save" type="button">⬇ Save</button>
+        <button class="btn-action-outline" id="btn-new" type="button">Different image</button>
+      </div>
+
+      <p class="an-hint">Draw with your mouse or finger right on the image. Ctrl+Z undoes the last action, Ctrl+Shift+Z redoes it.</p>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What it's for</h2>
+    <p>Most often, marks on an image are added to explain something: showing a colleague which button to click, flagging an error in a design, pointing out a defect on a product photo for a return, circling a clause in a contract. An arrow and a box explain faster than three paragraphs of text, and a label nearby answers any remaining questions.</p>
+    <p>The second use case is the opposite — hiding something. Before sending a screenshot of a chat or a scanned document, you need to remove a card number, address, phone number, or someone else's data from the frame. That's what the blur tool is for.</p>
+
+    <h3>How blur differs from a normal Gaussian blur</h3>
+    <p>The tool doesn't blur the area — it breaks it into large blocks of solid color. That's deliberate: a lightly blurred text can sometimes be reconstructed programmatically, since blur is a reversible transform that partially preserves the original letter shapes. Large pixelation averages color across whole blocks and destroys the information for good. If the data is genuinely sensitive, cover the area with some margin and check the result on the saved file.</p>
+
+    <h3>How the editor works</h3>
+    <p>Every arrow, box and label is stored as a separate shape, and the image is redrawn from scratch on any change. That's why undo works to any depth without eating memory — going back ten steps costs the same as going back one. Text is drawn with a white outline so it stays readable on both dark and light backgrounds.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the image uploaded to a server?</div>
+        <div class="faq-a">No. The image opens and is processed right in your browser and is never sent anywhere. That matters because this tool is often used on screenshots of chats and documents.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I paste a screenshot from the clipboard?</div>
+        <div class="faq-a">Yes, just press Ctrl+V on the page — the screenshot pastes instantly, no need to save it as a file first. On Mac it's Cmd+V.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I fix a bad arrow?</div>
+        <div class="faq-a">Use the “Undo” button or Ctrl+Z — it undoes the last action, any number of times. “Redo” brings back what you undid, and “Clear all marks” wipes the whole drawing without touching the original image.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does image quality get worse?</div>
+        <div class="faq-a">Saving as PNG doesn't change quality at all. JPG compresses with some loss but gives a lighter file — use it for photos, and PNG for screenshots with text. Very large images are scaled down to 4000 px on the long side, otherwise redrawing starts to lag.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it work on a phone?</div>
+        <div class="faq-a">Yes, you can draw with your finger. On a small screen it's easier to hold the phone horizontally, and increase the line thickness for precise marks.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the saved file keep the original photo's metadata?</div>
+        <div class="faq-a">No. The image is rebuilt from scratch, so EXIF data — including GPS location and camera model — doesn't make it into the saved file. If you just want to strip metadata without drawing anything, use the dedicated EXIF tool instead.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Image Crop</span></a>
+      <a class="rel-card" href="/en/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate Photo</span></a>
+      <a class="rel-card" href="/en/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Image to Text (OCR)</span></a>
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="/en/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+      <a class="rel-card" href="/en/bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Background Remover</span></a>
+    </div>
+    <p class="related-note">The “Images” category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-annotate.js?v=20261208"></script>
+</body>
+</html>

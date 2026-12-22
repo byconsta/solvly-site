@@ -1,0 +1,241 @@
+/* ===== УНИВЕРСАЛЬНЫЙ ПРОСМОТРЩИК ФАЙЛОВ ===== */
+/* Общее из tool-base.css: .img-dropzone, .btn-action, .btn-action-outline, .toast */
+
+.view-stage { display: none; }
+.view-stage.show { display: block; }
+
+/* --- шапка --- */
+.view-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+}
+.view-id { min-width: 0; }
+.view-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.view-meta { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+.view-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.view-tools { display: flex; gap: 7px; flex-wrap: wrap; }
+.view-tool {
+  padding: 8px 13px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.view-tool:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+.view-new { padding: 8px 14px; font-size: 12.5px; }
+
+/* --- сообщения --- */
+.view-notice {
+  display: none;
+  padding: 11px 15px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 10px;
+}
+.view-notice.show { display: block; }
+.view-notice.is-bad {
+  color: #92400E;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+}
+
+/* --- вкладки листов --- */
+.view-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.view-tabs:empty { display: none; }
+.view-tab {
+  padding: 7px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.view-tab:hover { color: var(--accent); border-color: var(--accent); }
+.view-tab.is-active {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* --- область содержимого --- */
+.view-body {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  overflow: hidden;
+  min-height: 220px;
+}
+.view-body:empty { border-style: dashed; }
+
+/* документ Word */
+.view-doc {
+  padding: 32px 38px;
+  max-width: 820px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text);
+}
+.view-doc h1 { font-size: 25px; margin: 22px 0 12px; }
+.view-doc h2 { font-size: 20px; margin: 20px 0 10px; }
+.view-doc h3 { font-size: 17px; margin: 18px 0 8px; }
+.view-doc p { margin: 0 0 12px; }
+.view-doc ul, .view-doc ol { margin: 0 0 12px 22px; }
+.view-doc li { margin-bottom: 5px; }
+.view-doc img { max-width: 100%; height: auto; border-radius: 8px; margin: 10px 0; }
+.view-doc a { color: var(--accent); }
+.view-doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 14px;
+}
+.view-doc td, .view-doc th {
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.view-doc th { background: var(--surface); font-weight: 700; }
+
+/* таблица Excel */
+.view-sheet { overflow: auto; max-height: 70vh; }
+.view-sheet table {
+  border-collapse: collapse;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.view-sheet td, .view-sheet th {
+  padding: 6px 11px;
+  border: 1px solid var(--border);
+  text-align: left;
+  max-width: 340px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.view-sheet th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--surface);
+  font-weight: 700;
+  color: var(--text);
+}
+.view-rownum {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 11.5px;
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+.view-sheet tr:hover td { background: #FAFCFF; }
+
+/* PDF */
+.view-pdf { padding: 16px; background: var(--surface); max-height: 76vh; overflow: auto; }
+.view-pdf-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  margin-bottom: 14px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.12);
+}
+.view-pdf-page:last-child { margin-bottom: 0; }
+.view-pdf-page canvas { max-width: 100%; height: auto; display: block; border-radius: 8px; }
+.view-pdf-num { font-size: 12.5px; color: var(--muted); }
+
+/* картинка */
+.view-img {
+  display: block;
+  max-width: 100%;
+  max-height: 74vh;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* текст и код */
+.view-pre {
+  margin: 0;
+  padding: 20px 22px;
+  max-height: 74vh;
+  overflow: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre;
+  tab-size: 4;
+}
+
+.view-empty { padding: 40px; text-align: center; color: var(--muted); font-size: 14px; }
+
+/* загрузка */
+.view-loader {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.view-loader.show { display: flex; }
+.view-loader span {
+  width: 15px;
+  height: 15px;
+  border: 2.5px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: view-spin 0.7s linear infinite;
+}
+@keyframes view-spin { to { transform: rotate(360deg); } }
+
+/* печать: только документ */
+@media print {
+  .view-head, .view-notice, .view-tabs, .view-loader,
+  .tool-hero, .seo-section, header, footer, .sv-ho { display: none !important; }
+  .view-body { border: none; }
+  .view-doc { padding: 0; max-width: none; }
+}
+
+/* --- мобильные --- */
+@media (max-width: 640px) {
+  .view-head { flex-direction: column; align-items: stretch; }
+  .view-actions { justify-content: space-between; }
+  .view-doc { padding: 20px 16px; font-size: 14.5px; }
+  .view-sheet { max-height: 62vh; }
+  .view-pre { padding: 14px; font-size: 12px; }
+}

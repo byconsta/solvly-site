@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Календарь онлайн — дата, время в городах мира, события дня | Solvly</title>
+  <meta name="description" content="Онлайн-календарь с мировым временем и историческими событиями. Узнайте что произошло в любой день истории.">
+  <link rel="canonical" href="https://solvly.xyz/calendar.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/calendar.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/calendar.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/calendar.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/calendar.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/calendar.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/calendar.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Календарь онлайн — дата, время в городах мира, события дня">
+  <meta property="og:description" content="Онлайн-календарь с мировым временем и историческими событиями. Узнайте что произошло в любой день истории.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/calendar.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Календарь онлайн — дата, время в городах мира, события дня">
+  <meta name="twitter:description" content="Онлайн-календарь с мировым временем и историческими событиями. Узнайте что произошло в любой день истории.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/calendar.html#app",
+      "name": "Календарь",
+      "url": "https://solvly.xyz/calendar.html",
+      "description": "Онлайн-календарь с мировым временем и историческими событиями. Узнайте что произошло в любой день истории.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Календарь",
+          "item": "https://solvly.xyz/calendar.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/calendar.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Откуда берётся время в городах?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Из часов вашего устройства, пересчитанных в нужный часовой пояс по базе IANA. Переход на летнее время учитывается автоматически. Если время на устройстве выставлено неверно, неверным будет и время в городах."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему разница с Нью-Йорком и Парижем меняется в течение года?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Москва на летнее время не переходит, а Нью-Йорк и Париж переходят, причём в разные даты. Нью-Йорк отстаёт от Москвы на 8 часов зимой и на 7 летом, Париж — на 2 часа зимой и на 1 час летом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Откуда берутся исторические события?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Из раздела «В этот день» Википедии на языке страницы. Для одних дат список длиннее, для других короче — это зависит от самой Википедии."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:20px;">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Календарь</span>
+    </nav>
+    <h1 class="tool-title">Календарь</h1>
+  </section>
+
+  <div class="cal-page">
+
+    <!-- ВАШЕ ВРЕМЯ -->
+    <div class="cal-local-time" id="cal-local-time">
+      <div class="cal-local-left">
+        <div class="cal-local-label">🕐 Ваше время</div>
+        <div class="cal-local-clock" id="local-time"></div>
+        <div class="cal-local-date" id="local-date"></div>
+      </div>
+      <div class="cal-local-right" id="local-tz"></div>
+    </div>
+
+    <!-- МИРОВОЕ ВРЕМЯ -->
+    <div class="cal-clocks" id="cal-clocks">
+      <div class="cal-clock" data-tz="Europe/Moscow" data-city="Москва" data-emoji="🇷🇺"></div>
+      <div class="cal-clock" data-tz="Europe/Paris" data-city="Париж" data-emoji="🇫🇷"></div>
+      <div class="cal-clock" data-tz="America/New_York" data-city="Нью-Йорк" data-emoji="🇺🇸"></div>
+      <div class="cal-clock" data-tz="America/Los_Angeles" data-city="Лос-Анджелес" data-emoji="🇺🇸"></div>
+      <div class="cal-clock" data-tz="Asia/Dubai" data-city="Дубай" data-emoji="🇦🇪"></div>
+      <div class="cal-clock" data-tz="Asia/Tokyo" data-city="Токио" data-emoji="🇯🇵"></div>
+      <div class="cal-clock" data-tz="Asia/Shanghai" data-city="Пекин" data-emoji="🇨🇳"></div>
+      <div class="cal-clock" data-tz="Asia/Singapore" data-city="Сингапур" data-emoji="🇸🇬"></div>
+    </div>
+
+    <div class="cal-main">
+
+      <!-- КАЛЕНДАРЬ -->
+      <div class="cal-widget">
+
+        <div class="cal-nav">
+          <button class="cal-nav-btn" id="cal-prev">‹</button>
+          <div class="cal-nav-title" id="cal-nav-title"></div>
+          <button class="cal-nav-btn" id="cal-next">›</button>
+        </div>
+
+        <div class="cal-year-row">
+          <button class="cal-nav-btn small" id="cal-prev-year">«</button>
+          <button class="cal-today-btn" id="cal-today">Сегодня</button>
+          <button class="cal-nav-btn small" id="cal-next-year">»</button>
+        </div>
+
+        <div class="cal-grid-header">
+          <span>Пн</span><span>Вт</span><span>Ср</span>
+          <span>Чт</span><span>Пт</span>
+          <span class="weekend">Сб</span><span class="weekend">Вс</span>
+        </div>
+
+        <div class="cal-grid" id="cal-grid"></div>
+
+        <div class="cal-selected-info" id="cal-selected-info"></div>
+
+      </div>
+
+      <!-- СОБЫТИЯ ДНЯ -->
+      <div class="cal-events">
+        <div class="cal-events-header" id="cal-events-header">
+          <span class="cal-events-title">📅 Выберите день</span>
+        </div>
+        <div class="cal-events-body" id="cal-events-body">
+          <div class="cal-events-placeholder">
+            Нажмите на любой день в календаре, чтобы узнать что произошло в этот день в истории.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <!-- ENRICH-RU -->
+    <h2>Календарь, мировое время и события дня</h2>
+    <p>Страница объединяет три вещи: календарь на любой месяц и год, часы восьми городов и список исторических событий для выбранной даты. Календарь открывается на текущем месяце: стрелки ‹ › листают месяцы, « » — годы, кнопка «Сегодня» возвращает к текущей дате. Неделя начинается с понедельника, суббота и воскресенье выделены.</p>
+
+    <h3>Мировое время</h3>
+    <p>Вверху показано ваше местное время и часовой пояс, они берутся из настроек устройства. Ниже — часы Москвы, Парижа, Нью-Йорка, Лос-Анджелеса, Дубая, Токио, Пекина и Сингапура. Относительно UTC: Москва UTC+3 круглый год, Дубай UTC+4, Пекин и Сингапур UTC+8, Токио UTC+9. Париж зимой UTC+1, летом UTC+2; Нью-Йорк зимой UTC−5, летом UTC−4; Лос-Анджелес зимой UTC−8, летом UTC−7.</p>
+
+    <h3>Как согласовать время звонка между странами</h3>
+    <ul>
+      <li>Разница между Москвой и Нью-Йорком — 7 часов летом и 8 зимой, с Лос-Анджелесом — 10 или 11 часов.</li>
+      <li>США и Европа переходят на летнее время в разные даты, поэтому несколько недель в году разница с Парижем или Нью-Йорком отличается от привычной. Именно в эти недели чаще всего путают время встреч.</li>
+      <li>Москва, Дубай, Пекин, Токио и Сингапур на летнее время не переходят, у них разница с UTC постоянна.</li>
+      <li>В приглашении указывайте время вместе с городом или поясом («15:00 по Москве»), а не только число.</li>
+    </ul>
+
+    <h3>События дня в истории</h3>
+    <p>Нажмите на дату, и справа появятся события, рождения и памятные даты этого дня: это подборка из раздела «В этот день» Википедии. Данные подгружаются при выборе дня. Пригодится для школьных заданий, постов «сегодня в истории» и просто из интереса.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Откуда берётся время в городах?</div>
+        <div class="faq-a">Из часов вашего устройства, пересчитанных в нужный часовой пояс по базе IANA. Переход на летнее время учитывается автоматически. Если время на устройстве выставлено неверно, неверным будет и время в городах.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему разница с Нью-Йорком и Парижем меняется в течение года?</div>
+        <div class="faq-a">Москва на летнее время не переходит, а Нью-Йорк и Париж переходят, причём в разные даты. Нью-Йорк отстаёт от Москвы на 8 часов зимой и на 7 летом, Париж — на 2 часа зимой и на 1 час летом.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Откуда берутся исторические события?</div>
+        <div class="faq-a">Из раздела «В этот день» Википедии на языке страницы. Для одних дат список длиннее, для других короче — это зависит от самой Википедии.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Конвертор единиц измерения</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Алко-конвертер</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Размеры обуви</span></a>
+      <a class="rel-card" href="clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Размеры одежды</span></a>
+      <a class="rel-card" href="bra-size.html"><span class="rel-icon">👙</span><span class="rel-name">Размер бюстгальтера</span></a>
+      <a class="rel-card" href="aspect-ratio.html"><span class="rel-icon">📐</span><span class="rel-name">Калькулятор пропорций</span></a>
+    </div>
+    <p class="related-note">Раздел «Числа» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/calendar.js?v=20261208"></script>
+</body>
+</html>

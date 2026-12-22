@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Затерти дані в PDF — видалити текст, а не зафарбувати | Solvly</title>
+  <meta name="description" content="Приховайте паспортні дані, суми й адреси в PDF по-справжньому: текст видаляється з файлу, а не ховається під чорним прямокутником. Перевірка перед збереженням, усе в браузері.">
+  <meta name="keywords" content="затерти дані в pdf, приховати текст у pdf, зафарбувати в pdf онлайн, видалити конфіденційні дані з pdf, редагування pdf приховати паспорт">
+  <link rel="canonical" href="https://solvly.xyz/uk/pdf-redact.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-redact.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-redact.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-redact.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-redact.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-redact.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-redact.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Затерти дані в PDF — видалити текст, а не зафарбувати">
+  <meta property="og:description" content="Приховайте паспортні дані, суми й адреси в PDF по-справжньому: текст видаляється з файлу, а не ховається під чорним прямокутником. Перевірка перед збереженням, усе в браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/pdf-redact.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Затерти дані в PDF — видалити текст, а не зафарбувати">
+  <meta name="twitter:description" content="Приховайте паспортні дані, суми й адреси в PDF по-справжньому: текст видаляється з файлу, а не ховається під чорним прямокутником. Перевірка перед збереженням, усе в браузері.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/pdf-redact.html#app",
+      "name": "Затерти дані в PDF",
+      "url": "https://solvly.xyz/uk/pdf-redact.html",
+      "description": "Приховайте паспортні дані, суми й адреси в PDF по-справжньому: текст видаляється з файлу, а не ховається під чорним прямокутником. Перевірка перед збереженням, усе в браузері.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Затерти дані в PDF",
+          "item": "https://solvly.xyz/uk/pdf-redact.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/pdf-redact.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи точно не можна відновити дані?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "З готового файлу видалений текст не видобувається: його немає у вмісті сторінки. Але повної гарантії не дає жоден інструмент — дані можуть дублюватися в метаданих документа, у вкладеннях або в закладках. Для особливо чутливих документів перевірте результат: відкрийте збережений файл, спробуйте виділити зафарбоване місце й скопіювати, а також проженіть його через видобування тексту з PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому разом із номером зникнув увесь рядок?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Отже, цей рядок намальовано у файлі одним шматком, і видалити його частину не можна — лише цілком. Таке трапляється часто, тому список того, що видаляється, показується заздалегідь. Якщо втрата сусіднього тексту неприпустима, доведеться залишити рядок і закрити його лише візуально, розуміючи, що текст лишиться у файлі."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює зі сканами й фотографіями?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, але по-іншому: у скані тексту немає, є картинка, тому область просто закривається непрозорим прямокутником. Копіювати з картинки нічого, тож для сканів цього достатньо — головне, закрити потрібне місце повністю, із запасом по краях."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи завантажується документ на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Файл читається й перезбирається прямо в браузері. Для інструмента, через який проходять договори й документи з персональними даними, це принципово."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи лишиться документ придатним для друку й пошуку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Видаляється лише текст у виділених областях, решта вмісту, шрифти й розмітка не змінюються. Пошук за документом продовжує працювати — просто затертих слів у ньому більше немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна затерти дані на всіх сторінках одразу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Області виділяються на кожній сторінці окремо — так надійніше, бо колонтитули й розташування тексту зазвичай відрізняються. Перемикайтеся між сторінками кнопками, усі виділення збережуться й потраплять в підсумковий файл разом."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Затерти дані в PDF</span></nav>
+    <h1 class="tool-title">Затерти дані в PDF</h1>
+    <p class="tool-desc">Виділіть мишею те, що потрібно приховати — номер паспорта, суму, адресу, прізвище. Текст буде <b>видалено з файлу</b>, а не зафарбовано зверху: скопіювати його з готового документа вже не вийде. Перед збереженням показується, що саме зникне. Файл обробляється в браузері й нікуди не надсилається.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="rd-alert">
+      <span class="rd-alert-i">⚠️</span>
+      <div><b>Чорний прямокутник не приховує текст.</b> Більшість редакторів і онлайн-сервісів просто малюють фігуру поверх — сам текст лишається у файлі, його виділяють мишею й копіюють. Саме так витікають документи, які вважали знеособленими. Тут текст вирізається зі вмісту сторінки.</div>
+    </div>
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept=".pdf,application/pdf">
+      <div class="img-dropzone-icon">🖍️</div>
+      <div class="img-dropzone-title">Перетягніть PDF сюди</div>
+      <div class="img-dropzone-sub">Договір, довідка, виписка, скан документа</div>
+      <button class="btn-action" style="pointer-events:none;">Вибрати PDF</button>
+    </div>
+
+    <div class="rd-stage" id="rd-stage">
+      <div class="rd-grid">
+
+        <div class="rd-left">
+          <div class="rd-nav">
+            <button class="rd-navbtn" id="rd-prev" type="button">‹ Назад</button>
+            <span class="rd-pageinfo" id="rd-pageinfo"></span>
+            <button class="rd-navbtn" id="rd-next" type="button">Вперед ›</button>
+          </div>
+          <div class="rd-page" id="rd-page">
+            <canvas id="rd-canvas"></canvas>
+            <div class="rd-layer" id="rd-layer"></div>
+          </div>
+          <p class="rd-hint">Затисніть ліву кнопку миші й обведіть те, що потрібно приховати. Хрестик прибирає виділення.</p>
+        </div>
+
+        <div class="rd-right">
+          <div class="rd-block">
+            <div class="rd-block-t">Перевірка перед збереженням</div>
+            <div class="rd-preview" id="rd-preview"></div>
+          </div>
+
+          <div class="rd-count" id="rd-list"></div>
+
+          <button class="btn-action rd-save" id="rd-save" type="button" disabled>⬇ Завантажити без даних</button>
+          <button class="rd-btn" id="rd-clear" type="button">Прибрати виділення зі сторінки</button>
+          <button class="rd-btn" id="rd-new" type="button">Інший документ</button>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Чому чорний прямокутник не працює</h2>
+    <p>Документ PDF влаштований шарами: текст зберігається окремо від того, як він виглядає на екрані. Коли поверх рядка малюють чорну фігуру, змінюється лише картинка — сам рядок лишається у файлі недоторканим. Досить виділити зафарбоване місце мишею й скопіювати, щоб прочитати «приховані» дані. Відкрити файл у текстовому редакторі або прогнати через будь-яку програму видобування тексту — і дані теж видно.</p>
+    <p>На цьому регулярно попадаються організації: у відкритий доступ потрапляють документи, де під чорними смугами читаються прізвища, суми контрактів і адреси. Проблема не в неуважності, а в тому, що інструмент виглядав так, ніби він приховав дані.</p>
+
+    <h3>Як затирає цей інструмент</h3>
+    <p>Виділена область перекладається в координати сторінки, після чого зі вмісту документа видаляються оператори, які малюють текст, що потрапив у неї. Рядок зникає з файлу фізично — його не можна ні виділити, ні скопіювати, ні видобути програмою. Чорний прямокутник при цьому все одно малюється, але вже як звичайна позначка: щоб читачеві було видно, що тут щось приховано, і щоб закрити зображення, з яких вирізати текст нічого.</p>
+
+    <h3>Що важливо перевірити перед надсиланням</h3>
+    <p>Текст у PDF нерідко намальований шматками, і межі цих шматків не збігаються з тим, що бачить око. Іноді весь рядок виводиться одним оператором — тоді разом із номером паспорта зникне й прізвище поруч. Тому перед збереженням показується список того, що буде видалено: подивіться його й за потреби зменште область.</p>
+    <p>Окремо про скани. Якщо документ є фотографією сторінки, тексту в ньому немає зовсім — є лише зображення. Вирізати звідти нічого, прямокутник просто закриє частину картинки, і цього достатньо: скопіювати дані з растрової картинки не можна. Але пам’ятайте, що розпізнаванням тексту їх усе ще можна прочитати, якщо прямокутник не закрив потрібне місце повністю.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи точно не можна відновити дані?</div>
+        <div class="faq-a">З готового файлу видалений текст не видобувається: його немає у вмісті сторінки. Але повної гарантії не дає жоден інструмент — дані можуть дублюватися в метаданих документа, у вкладеннях або в закладках. Для особливо чутливих документів перевірте результат: відкрийте збережений файл, спробуйте виділити зафарбоване місце й скопіювати, а також проженіть його через видобування тексту з PDF.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому разом із номером зникнув увесь рядок?</div>
+        <div class="faq-a">Отже, цей рядок намальовано у файлі одним шматком, і видалити його частину не можна — лише цілком. Таке трапляється часто, тому список того, що видаляється, показується заздалегідь. Якщо втрата сусіднього тексту неприпустима, доведеться залишити рядок і закрити його лише візуально, розуміючи, що текст лишиться у файлі.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи працює зі сканами й фотографіями?</div>
+        <div class="faq-a">Так, але по-іншому: у скані тексту немає, є картинка, тому область просто закривається непрозорим прямокутником. Копіювати з картинки нічого, тож для сканів цього достатньо — головне, закрити потрібне місце повністю, із запасом по краях.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажується документ на сервер?</div>
+        <div class="faq-a">Ні. Файл читається й перезбирається прямо в браузері. Для інструмента, через який проходять договори й документи з персональними даними, це принципово.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи лишиться документ придатним для друку й пошуку?</div>
+        <div class="faq-a">Так. Видаляється лише текст у виділених областях, решта вмісту, шрифти й розмітка не змінюються. Пошук за документом продовжує працювати — просто затертих слів у ньому більше немає.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна затерти дані на всіх сторінках одразу?</div>
+        <div class="faq-a">Області виділяються на кожній сторінці окремо — так надійніше, бо колонтитули й розташування тексту зазвичай відрізняються. Перемикайтеся між сторінками кнопками, усі виділення збережуться й потраплять в підсумковий файл разом.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/sign-pdf.html"><span class="rel-icon">✍️</span><span class="rel-name">Підписати PDF</span></a> <a class="rel-card" href="/uk/pdf-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Повернути PDF</span></a> <a class="rel-card" href="/uk/pdf-page-numbers.html"><span class="rel-icon">🔢</span><span class="rel-name">Нумерація сторінок PDF</span></a> <a class="rel-card" href="/uk/pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Водяний знак на PDF</span></a> <a class="rel-card" href="/uk/pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF у текст</span></a> <a class="rel-card" href="/uk/viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Відкрити файл (перегляд)</span></a></div>
+    <p class="related-note">Розділ «PDF» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-redact.js?v=20261208" type="module"></script>
+</body>
+</html>

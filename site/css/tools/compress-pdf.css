@@ -1,0 +1,137 @@
+/* ===== СЖАТИЕ PDF ===== */
+/* Общее из tool-base.css (.img-dropzone, .vat-mode-tabs, .btn-action, .toast). */
+
+.cpr-stage { display: none; }
+.cpr-stage.show { display: block; }
+
+/* инфо о файле */
+.cpr-fileinfo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+.cpr-fileinfo-icon { font-size: 28px; flex-shrink: 0; }
+.cpr-fileinfo-name { font-size: 15px; font-weight: 700; color: var(--text); word-break: break-all; }
+.cpr-fileinfo-meta { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+/* режим сжатия */
+.cpr-modes { margin-bottom: 20px; }
+
+.cpr-mode-desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: var(--accent-light);
+  border-radius: 10px;
+}
+
+/* настройки качества (для режима "сильно") */
+.cpr-quality { margin-bottom: 20px; }
+.cpr-quality.hide { display: none; }
+
+.cpr-quality-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.cpr-quality-row { display: flex; align-items: center; gap: 14px; }
+
+.cpr-slider { flex: 1; accent-color: var(--accent); cursor: pointer; }
+
+.cpr-quality-val {
+  min-width: 56px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+.cpr-quality-presets { display: flex; gap: 6px; margin-top: 10px; }
+
+/* прогресс */
+.cpr-progress {
+  display: none;
+  margin: 20px 0;
+}
+.cpr-progress.show { display: block; }
+
+.cpr-progress-bar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.cpr-progress-fill {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+.cpr-progress-text {
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* результат */
+.cpr-result {
+  display: none;
+  padding: 22px 24px;
+  background: #F0FDF4;
+  border: 1.5px solid #BBF7D0;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+.cpr-result.show { display: block; }
+
+.cpr-result-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.cpr-result-icon { font-size: 32px; }
+.cpr-result-title { font-size: 18px; font-weight: 800; color: #15803D; }
+.cpr-result-sub { font-size: 13px; color: #16A34A; margin-top: 2px; }
+
+.cpr-compare {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.cpr-compare-box { text-align: center; padding: 14px; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); }
+.cpr-compare-box.new { border-color: #BBF7D0; }
+.cpr-compare-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 4px; }
+.cpr-compare-val { font-size: 20px; font-weight: 800; color: var(--text); }
+.cpr-compare-box.new .cpr-compare-val { color: #15803D; }
+.cpr-compare-arrow { font-size: 20px; color: var(--muted); }
+
+.cpr-saved {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #15803D;
+  margin-bottom: 16px;
+}
+
+.cpr-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.cpr-actions .btn-action { flex: 1 1 auto; }
+
+@media (max-width: 560px) {
+  .cpr-compare { grid-template-columns: 1fr; }
+  .cpr-compare-arrow { transform: rotate(90deg); }
+}

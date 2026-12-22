@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EXIF Viewer Online — View and Remove Photo Metadata Free | Solvly</title>
+  <meta name="description" content="View a photo's EXIF data: camera, shooting date, GPS coordinates, serial number. Remove metadata from JPG, PNG and WebP with no quality loss — right in your browser, files never leave your device.">
+  <meta name="keywords" content="exif viewer online, remove photo metadata, view exif data, remove geolocation from photo, jpg metadata, clean exif, gps in photo, exif viewer, remove png exif">
+  <link rel="canonical" href="https://solvly.xyz/en/exif.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/exif.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/exif.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/exif.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/exif.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/exif.html">
+  <meta property="og:title" content="EXIF — View and Remove Photo Metadata">
+  <meta property="og:description" content="Camera, date, GPS coordinates of a photo — and metadata cleanup with no quality loss. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/exif.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/exif.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXIF Viewer Online — View and Remove Photo Metadata Free">
+  <meta name="twitter:description" content="View a photo's EXIF data: camera, shooting date, GPS coordinates, serial number. Remove metadata from JPG, PNG and WebP with no quality loss — right in your browser, files never leave your device.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/exif.html#app",
+      "name": "EXIF: View and Remove Metadata",
+      "url": "https://solvly.xyz/en/exif.html",
+      "description": "View a photo's EXIF data: camera, shooting date, GPS coordinates, serial number. Remove metadata from JPG, PNG and WebP with no quality loss — right in your browser, files never leave your device.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "EXIF: View and Remove Metadata",
+          "item": "https://solvly.xyz/en/exif.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/exif.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are photos uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Files are read and rebuilt right in your browser, they never leave your device. This matters especially for a privacy tool: sending a photo with a location tag to someone else's server just to remove that tag would be strange."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did the photo turn sideways after removing EXIF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many cameras always shoot in one orientation and write a \"rotate on display\" flag into EXIF. When the metadata is removed, the flag disappears with it. Enable the \"Apply EXIF rotation to pixels\" checkbox — then the image will be physically rotated and stay correct everywhere. Rows this applies to are marked with a rotation-type icon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which formats are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG, PNG and WebP. In JPEG the Exif, XMP, IPTC blocks and comments are cleared; in PNG, text fields, eXIf and the timestamp; in WebP, EXIF and XMP chunks. For HEIC from an iPhone, first use the HEIC → JPG converter — metadata isn't carried over during that conversion either."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can removed metadata be recovered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not from the cleaned file — that data is fully removed from it. But your original stays untouched on your device: the tool never overwrites anything, it produces a new file with \"-clean\" added to the name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The tool says \"no metadata found\" — is that normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that's common with screenshots, images from messaging apps, and files that have already been processed by social networks. It means there's nothing to clean and the photo can be published as is."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>EXIF: View and Remove</span>
+    </nav>
+    <h1 class="tool-title">EXIF: View and Remove Metadata</h1>
+    <p class="tool-desc">See what your photo says about you: camera or phone model, shooting date, settings, serial number, and precise GPS coordinates. Remove all of it from JPG, PNG and WebP with one click — no re-encoding, image quality stays the same. Files are processed in your browser and never sent anywhere.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🕵️</div>
+      <div class="img-dropzone-title">Drop your photos here</div>
+      <div class="img-dropzone-sub">JPG, PNG or WebP · multiple at once (up to 40) · up to 50 MB each</div>
+      <button class="btn-action" style="pointer-events:none;">Choose Files</button>
+    </div>
+
+    <!-- STAGE -->
+    <div class="exif-stage" id="exif-stage">
+
+      <div class="exif-bar">
+        <div class="exif-summary" id="exif-summary"></div>
+        <div class="exif-bar-actions">
+          <button class="btn-action-outline" id="btn-add-more" type="button">＋ Add More</button>
+          <button class="btn-action-outline exif-clear" id="btn-clear-all" type="button">✕ Clear</button>
+        </div>
+      </div>
+
+      <label class="pwd-check exif-rotate-opt">
+        <input type="checkbox" id="chk-rotate">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Apply EXIF rotation to pixels <span class="exif-hint">— needed if the photo comes out sideways after cleaning. The file will be re-encoded; size and quality will change slightly.</span></span>
+      </label>
+
+      <div class="exif-list" id="exif-list"></div>
+
+      <button class="btn-action exif-zip" id="btn-zip" type="button">⬇ Download ZIP</button>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What EXIF is and why it's risky</h2>
+    <p>EXIF is service information that a camera or smartphone writes inside a photo file. It can include the device model, the date and time down to the second, shooting settings, sometimes the owner's name, the camera and lens serial numbers, and the name of the editing software. The most sensitive part is the GPS coordinates: phones save the shooting location by default, accurate to within a few meters.</p>
+    <p>Messaging apps and social networks usually strip metadata on upload, but not always and not all of them: a photo sent as a file, posted on a forum, a classifieds site, or in the cloud most often keeps the coordinates of the owner's home and their daily routine. It's worth checking a photo before publishing it.</p>
+
+    <h3>How to view and remove metadata</h3>
+    <p>Drop one or several photos into the upload area. For each one you immediately see how many fields were found and whether there's a location tag — the "Data" button expands the full list, and coordinates can be opened on a map to see exactly what the photo reveals. Then download the cleaned file individually or all together as a ZIP archive.</p>
+
+    <h3>Does photo quality degrade</h3>
+    <p>No. The tool doesn't recompress the image: the file container is rebuilt from scratch, and the metadata blocks are simply not carried over. The pixels stay byte-for-byte the same, and JPEG doesn't lose quality from being re-saved. The color ICC profile is preserved — otherwise the colors in the photo would shift. There's one exception: if you enable the "Apply EXIF rotation to pixels" checkbox, the file will be re-encoded — that's unavoidable, because the pixels are physically rotated.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are photos uploaded to a server?</div>
+        <div class="faq-a">No. Files are read and rebuilt right in your browser, they never leave your device. This matters especially for a privacy tool: sending a photo with a location tag to someone else's server just to remove that tag would be strange.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why did the photo turn sideways after removing EXIF?</div>
+        <div class="faq-a">Many cameras always shoot in one orientation and write a "rotate on display" flag into EXIF. When the metadata is removed, the flag disappears with it. Enable the "Apply EXIF rotation to pixels" checkbox — then the image will be physically rotated and stay correct everywhere. Rows this applies to are marked with a rotation-type icon.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which formats are supported?</div>
+        <div class="faq-a">JPG, PNG and WebP. In JPEG the Exif, XMP, IPTC blocks and comments are cleared; in PNG, text fields, eXIf and the timestamp; in WebP, EXIF and XMP chunks. For HEIC from an iPhone, first use the HEIC → JPG converter — metadata isn't carried over during that conversion either.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can removed metadata be recovered?</div>
+        <div class="faq-a">Not from the cleaned file — that data is fully removed from it. But your original stays untouched on your device: the tool never overwrites anything, it produces a new file with "-clean" added to the name.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">The tool says "no metadata found" — is that normal?</div>
+        <div class="faq-a">Yes, that's common with screenshots, images from messaging apps, and files that have already been processed by social networks. It means there's nothing to clean and the photo can be published as is.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="photo-id.html"><span class="rel-icon">🪪</span><span class="rel-name">ID Photo</span></a>
+      <a class="rel-card" href="base64-image.html"><span class="rel-icon">🔀</span><span class="rel-name">Base64 ↔ Image</span></a>
+      <a class="rel-card" href="favicon-generator.html"><span class="rel-icon">⭐</span><span class="rel-name">Favicon Generator</span></a>
+      <a class="rel-card" href="img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Image Compression</span></a>
+      <a class="rel-card" href="compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress Photo to Size</span></a>
+      <a class="rel-card" href="img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Photo Watermark</span></a>
+    </div>
+    <p class="related-note">The "Images" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/exif.js?v=20261208"></script>
+</body>
+</html>

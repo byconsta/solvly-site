@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TTF to WOFF Online — Batch Font Converter for the Web | Solvly</title>
+  <meta name="description" content="Convert several TTF and OTF fonts to WOFF at once, right in your browser. Live preview for each font, ready-made @font-face code, and download everything as a single ZIP. Free, nothing uploaded to a server.">
+  <meta name="keywords" content="ttf to woff, font converter, batch font conversion, ttf to woff online, web font, otf to woff, font-face converter, convert multiple fonts at once">
+  <link rel="canonical" href="https://solvly.xyz/en/ttf-to-woff.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ttf-to-woff.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ttf-to-woff.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ttf-to-woff.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ttf-to-woff.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ttf-to-woff.html">
+  <meta property="og:title" content="TTF to WOFF — Batch Font Converter for the Web">
+  <meta property="og:description" content="Convert several TTF/OTF fonts to WOFF at once. Preview, ready-made @font-face, and a ZIP with every file. Right in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/ttf-to-woff.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ttf-to-woff.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TTF to WOFF Online — Batch Font Converter for the Web">
+  <meta name="twitter:description" content="Convert several TTF and OTF fonts to WOFF at once, right in your browser. Live preview for each font, ready-made @font-face code, and download everything as a single ZIP. Free, nothing uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/ttf-to-woff.html#app",
+      "name": "TTF to WOFF",
+      "url": "https://solvly.xyz/en/ttf-to-woff.html",
+      "description": "Convert several TTF and OTF fonts to WOFF at once, right in your browser. Live preview for each font, ready-made @font-face code, and download everything as a single ZIP. Free, nothing uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TTF to WOFF",
+          "item": "https://solvly.xyz/en/ttf-to-woff.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/ttf-to-woff.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many fonts can I upload at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to 40 files at a time, each up to 30 MB. That's enough even for a large family with every weight and italic. You can add files in batches — the \"Add more\" button appends to the list instead of replacing it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between WOFF and WOFF2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WOFF2 is a newer version using Brotli compression, producing even smaller files, but the algorithm needs a separate library. WOFF is supported by absolutely every browser, including old ones, and is a solid, universal choice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the fonts uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All conversion happens in your browser, and the files never leave your device. That makes it safe for licensed and commercial fonts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert OTF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. OTF fonts are also packaged into WOFF format and work correctly on a site via @font-face. The only thing not supported is TTC collections — that kind of file needs to be split into individual fonts first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does one of my fonts show an error?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means the file isn't a valid single TTF/OTF: it's corrupted, was renamed from a different format, or it's a TTC collection. The rest of the fonts in the list still convert normally — just remove the failing row with the × button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this violate my font's license?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Converting the format doesn't change the license. Make sure your font's license allows web embedding — that depends on the specific font, not on the file format."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>TTF to WOFF</span>
+    </nav>
+    <h1 class="tool-title">TTF to WOFF</h1>
+    <p class="tool-desc">Upload several TTF or OTF fonts at once — they'll all turn into the WOFF web format right in your browser. Each font gets a live preview, a ready-made @font-face snippet next to it, and every file can be downloaded as a single ZIP. Fonts are never uploaded to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept=".ttf,.otf,font/ttf,font/otf" multiple>
+      <div class="img-dropzone-icon">🔤</div>
+      <div class="img-dropzone-title">Drag fonts here</div>
+      <div class="img-dropzone-sub">TTF or OTF · several at once (up to 40) · up to 30 MB each · processed in your browser</div>
+      <button class="btn-action" style="pointer-events:none;">Choose fonts</button>
+    </div>
+
+    <!-- STAGE -->
+    <div class="font-stage" id="font-stage">
+
+      <div class="font-bar">
+        <div class="font-summary" id="font-summary"></div>
+        <div class="font-bar-actions">
+          <button class="btn-action-outline" id="btn-add-more" type="button">＋ Add more</button>
+          <button class="btn-action-outline font-clear" id="btn-clear-all" type="button">✕ Clear</button>
+        </div>
+      </div>
+
+      <input type="text" id="preview-input" class="font-preview-input" placeholder="Custom text for previewing all fonts…">
+
+      <div class="font-list" id="font-list"></div>
+
+      <button class="btn-action font-zip" id="btn-zip" type="button">⬇ Download ZIP</button>
+
+      <!-- готовый CSS -->
+      <div class="font-css-block">
+        <div class="font-css-head">
+          <span class="font-css-title">Ready-made CSS</span>
+          <button class="format-copy" id="btn-copy-css" type="button">Copy</button>
+        </div>
+        <div class="font-css-hint" id="css-hint"></div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to convert several TTF fonts to WOFF</h2>
+    <p>Drag one or several TTF and OTF files into the upload area — you can select an entire folder of a family's weights. Each font converts automatically as soon as it's added. The list shows the original and resulting size, and below each row is a live preview rendered with the already-converted WOFF: if the text shows up, the file works.</p>
+    <p>From there, just download the result: a per-font button for a single file, or all of them at once as a ZIP archive. The archive also includes an <code>fonts.css</code> file with ready @font-face rules for every uploaded font — the paths in it point to a <code>/fonts/</code> folder, so adjust them to match your own site's structure.</p>
+    <p>All conversion happens right in your browser: the fonts are never sent to a server. That makes it fast and safe even for commercial and licensed fonts.</p>
+
+    <h3>Why WOFF</h3>
+    <p>WOFF (Web Open Font Format) is the standard font format for the web. It's supported by every browser and was designed specifically for use with @font-face. Inside a WOFF file, the font tables are compressed with the zlib algorithm, so the file ends up noticeably lighter than the original TTF — usually by 30–50% — and the page loads faster.</p>
+
+    <h3>How to use the fonts on your site</h3>
+    <p>Put the downloaded WOFF files into your site's folder (for example, <code>/fonts/</code>), copy the CSS shown by the tool, and paste it into your stylesheet — adjust the path in <code>url()</code> if needed. Then set the font name in the font-family property of the elements you want. The <code>font-display: swap</code> property is already included in the generated code: text will be visible right away, even before the font finishes loading.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many fonts can I upload at once?</div>
+        <div class="faq-a">Up to 40 files at a time, each up to 30 MB. That's enough even for a large family with every weight and italic. You can add files in batches — the "Add more" button appends to the list instead of replacing it.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the difference between WOFF and WOFF2?</div>
+        <div class="faq-a">WOFF2 is a newer version using Brotli compression, producing even smaller files, but the algorithm needs a separate library. WOFF is supported by absolutely every browser, including old ones, and is a solid, universal choice.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are the fonts uploaded to a server?</div>
+        <div class="faq-a">No. All conversion happens in your browser, and the files never leave your device. That makes it safe for licensed and commercial fonts.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I convert OTF?</div>
+        <div class="faq-a">Yes. OTF fonts are also packaged into WOFF format and work correctly on a site via @font-face. The only thing not supported is TTC collections — that kind of file needs to be split into individual fonts first.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does one of my fonts show an error?</div>
+        <div class="faq-a">It means the file isn't a valid single TTF/OTF: it's corrupted, was renamed from a different format, or it's a TTC collection. The rest of the fonts in the list still convert normally — just remove the failing row with the × button.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does this violate my font's license?</div>
+        <div class="faq-a">Converting the format doesn't change the license. Make sure your font's license allows web embedding — that depends on the specific font, not on the file format.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS to CSS</span></a>
+      <a class="rel-card" href="timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Unix Timestamp Converter</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Number Base Converter</span></a>
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT Decoder</span></a>
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Regex Tester</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Data Visualization</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on <a href="/en/">Solvly's homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ttf-to-woff.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online Color Palette Generator — From One Color | Solvly</title>
+  <meta name="description" content="Free color palette generator. Enter one color — get a harmonious palette: complementary, analogous, triadic, monochromatic colors.">
+  <meta name="keywords" content="color palette generator, color palette online, color scheme picker, complementary colors, color palette generator">
+  <link rel="canonical" href="https://solvly.xyz/en/color-palette.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/color-palette.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/color-palette.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/color-palette.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/color-palette.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/color-palette.html">
+  <meta property="og:title" content="Color Palette Generator — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/color-palette.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free color palette generator. Enter one color — get a harmonious palette: complementary, analogous, triadic, monochromatic colors.">
+  <meta property="og:url" content="https://solvly.xyz/en/color-palette.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Color Palette Generator — From One Color">
+  <meta name="twitter:description" content="Free color palette generator. Enter one color — get a harmonious palette: complementary, analogous, triadic, monochromatic colors.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/color-palette.html#app",
+      "name": "Color Palette Generator",
+      "url": "https://solvly.xyz/en/color-palette.html",
+      "description": "Free color palette generator. Enter one color — get a harmonious palette: complementary, analogous, triadic, monochromatic colors.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Design",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Color Palette Generator",
+          "item": "https://solvly.xyz/en/color-palette.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/color-palette.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I copy a color?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click any color block — its HEX code is copied to the clipboard automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which scheme should I choose for a website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Analogous or monochromatic schemes work well for most websites — they look calm and professional. Use complementary colors for accents and calls to action."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do HEX, RGB, and HSL mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HEX is a hexadecimal color code (#FF0000). RGB stands for red, green, blue (0-255). HSL stands for hue, saturation, lightness. HEX or RGB is usually used for the web."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Palette Generator</span>
+    </nav>
+    <h1 class="tool-title">Color Palette Generator</h1>
+    <p class="tool-desc">Pick a base color — get harmonious palettes based on color-wheel rules. Click any color to copy its HEX code.</p>
+  </section>
+
+  <section class="converter">
+    <div class="palette-wrap">
+
+      <!-- Color picker -->
+      <div class="palette-picker-row">
+        <div class="palette-picker-wrap">
+          <input type="color" id="base-color" value="#2563EB">
+          <div class="palette-picker-info">
+            <div class="palette-base-hex" id="base-hex">#2563EB</div>
+            <div class="palette-base-label">Base color</div>
+          </div>
+        </div>
+
+        <div class="palette-random-btn-wrap">
+          <button class="btn-action-outline" id="btn-random">🎲 Random color</button>
+        </div>
+
+        <div class="img-format-tabs" style="flex-wrap:wrap;gap:6px;">
+          <button class="img-format-tab active" data-scheme="complementary">Complementary</button>
+          <button class="img-format-tab" data-scheme="analogous">Analogous</button>
+          <button class="img-format-tab" data-scheme="triadic">Triadic</button>
+          <button class="img-format-tab" data-scheme="tetradic">Tetradic</button>
+          <button class="img-format-tab" data-scheme="monochromatic">Monochromatic</button>
+          <button class="img-format-tab" data-scheme="split">Split-Compl.</button>
+        </div>
+      </div>
+
+      <!-- Scheme -->
+      <div class="palette-scheme-desc" id="scheme-desc"></div>
+
+      <!-- Palette -->
+      <div class="palette-colors" id="palette-colors"></div>
+
+      <!-- All schemes at once -->
+      <div class="section-header" style="margin-top:40px;">
+        <span class="section-title">All schemes</span>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="palette-all" id="palette-all"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Color theory: how to pick harmonious palettes</h2>
+    <p>The color wheel is a designer's main tool for choosing colors that work well together. Every scheme below is based on angular relationships between colors on the wheel.</p>
+
+    <h3>Color combination schemes</h3>
+    <ul>
+      <li><strong>Complementary</strong> — colors opposite each other on the wheel (180°). Create maximum contrast and energy.</li>
+      <li><strong>Analogous</strong> — neighboring colors (30°). Create calm, harmonious combinations.</li>
+      <li><strong>Triadic</strong> — three colors evenly spaced on the wheel (120°). Vibrant, balanced palettes.</li>
+      <li><strong>Tetradic</strong> — four colors forming a rectangle (90°). Rich palettes that require balance.</li>
+      <li><strong>Monochromatic</strong> — shades of one color at different lightness levels. Elegant and easy to use.</li>
+      <li><strong>Split-complementary</strong> — a base color plus two neighbors of its complement. Softer than complementary.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I copy a color?</div>
+        <div class="faq-a">Click any color block — its HEX code is copied to the clipboard automatically.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which scheme should I choose for a website?</div>
+        <div class="faq-a">Analogous or monochromatic schemes work well for most websites — they look calm and professional. Use complementary colors for accents and calls to action.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What do HEX, RGB, and HSL mean?</div>
+        <div class="faq-a">HEX is a hexadecimal color code (#FF0000). RGB stands for red, green, blue (0-255). HSL stands for hue, saturation, lightness. HEX or RGB is usually used for the web.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Contrast Checker</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">HEX RGB Color Converter</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Camera & Mic Test</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">System Info</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Equation Solver</span></a>
+    </div>
+    <p class="related-note">The "Design" section and other categories are on the <a href="/en/">Solvly home page</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/color-palette.js?v=20261208"></script>
+</body>
+</html>

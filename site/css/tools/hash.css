@@ -1,0 +1,117 @@
+/* ===== HASH / BASE64 ===== */
+.hash-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 20px 0 16px;
+}
+
+.hash-tab {
+  padding: 8px 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.hash-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.hash-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.hash-result-wrap {
+  margin-top: 4px;
+}
+
+.hash-result-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.hash-result-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s;
+}
+
+.hash-result-row:has(.hash-result-text:not(.empty)) {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.hash-result-text {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  word-break: break-all;
+  line-height: 1.6;
+  min-height: 24px;
+}
+
+.hash-result-text.empty {
+  color: var(--muted);
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+.hash-result-meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.hash-all-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hash-all-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.hash-all-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  width: 60px;
+  flex-shrink: 0;
+  letter-spacing: 0.05em;
+}
+
+.hash-all-value {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: var(--text);
+  word-break: break-all;
+  min-width: 0;
+}

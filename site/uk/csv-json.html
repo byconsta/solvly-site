@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSV у JSON і назад — конвертор онлайн безкоштовно | Solvly</title>
+  <meta name="description" content="Конвертуйте CSV у JSON і JSON у CSV онлайн. Автовизначення роздільника, завантаження файлу, завантаження результату. Усе в браузері, без надсилання на сервер.">
+  <meta name="keywords" content="csv у json онлайн, json у csv конвертор, перетворити csv, конвертер csv json безкоштовно">
+  <link rel="canonical" href="https://solvly.xyz/uk/csv-json.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/csv-json.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/csv-json.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/csv-json.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/csv-json.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/csv-json.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/csv-json.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="CSV у JSON і назад — конвертор онлайн безкоштовно">
+  <meta property="og:description" content="Конвертуйте CSV у JSON і JSON у CSV онлайн. Автовизначення роздільника, завантаження файлу, завантаження результату. Усе в браузері, без надсилання на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/csv-json.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSV у JSON і назад — конвертор онлайн безкоштовно">
+  <meta name="twitter:description" content="Конвертуйте CSV у JSON і JSON у CSV онлайн. Автовизначення роздільника, завантаження файлу, завантаження результату. Усе в браузері, без надсилання на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/csv-json.html#app",
+      "name": "CSV ↔ JSON конвертор",
+      "url": "https://solvly.xyz/uk/csv-json.html",
+      "description": "Конвертуйте CSV у JSON і JSON у CSV онлайн. Автовизначення роздільника, завантаження файлу, завантаження результату. Усе в браузері, без надсилання на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Розробникам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CSV ↔ JSON конвертор",
+          "item": "https://solvly.xyz/uk/csv-json.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/csv-json.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи надсилаються дані на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Конвертація виконується повністю в браузері засобами JavaScript. Файли й текст не залишають ваш пристрій."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Який JSON потрібен для конвертації в CSV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Масив об’єктів, наприклад: [{\"name\": \"Іван\", \"age\": 30}, {\"name\": \"Марія\", \"age\": 25}]. Ключі першого об’єкта стануть заголовками стовпців. Одиночний об’єкт теж приймається."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що, якщо у значенні є кома?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Під час експорту в CSV такі значення автоматично беруться у подвійні лапки. Під час імпорту лапки коректно розпізнаються, зокрема екрановані лапки всередині значення."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>CSV ↔ JSON</span></nav>
+    <h1 class="tool-title">CSV ↔ JSON конвертор</h1>
+    <p class="tool-desc">Перетворюйте таблицю CSV на JSON або навпаки. Усе обчислюється в браузері — дані не надсилаються на сервер.</p>
+  </section>
+
+  <section class="converter">
+    <div class="cj-wrap">
+
+      <!-- Направление -->
+      <div class="cj-direction">
+        <button class="cj-dir-btn active" data-dir="csv2json">CSV → JSON</button>
+        <button class="cj-dir-btn" data-dir="json2csv">JSON → CSV</button>
+      </div>
+
+      <!-- Настройки -->
+      <div class="cj-settings">
+        <div class="cj-setting" id="set-delim">
+          <label class="cj-setting-label">Роздільник</label>
+          <select id="cj-delim" class="cj-select">
+            <option value="auto">Визначити автоматично</option>
+            <option value=",">Кома ,</option>
+            <option value=";">Крапка з комою ;</option>
+            <option value="\t">Табуляція</option>
+            <option value="|">Вертикальна риска |</option>
+          </select>
+        </div>
+
+        <div class="cj-setting" id="set-header">
+          <label class="pwd-check"><input type="checkbox" id="cj-header" checked> <span class="pwd-check-box"></span> <span class="pwd-check-label">Перший рядок — заголовки</span></label>
+        </div>
+
+        <div class="cj-setting" id="set-types">
+          <label class="pwd-check"><input type="checkbox" id="cj-types" checked> <span class="pwd-check-box"></span> <span class="pwd-check-label">Розпізнавати числа та true/false</span></label>
+        </div>
+
+        <div class="cj-setting" id="set-pretty">
+          <label class="pwd-check"><input type="checkbox" id="cj-pretty" checked> <span class="pwd-check-box"></span> <span class="pwd-check-label">Форматувати JSON</span></label>
+        </div>
+      </div>
+
+      <!-- Панели -->
+      <div class="cj-panes">
+
+        <div class="cj-pane">
+          <div class="cj-pane-head">
+            <span class="cj-pane-title" id="in-title">CSV</span>
+            <div class="cj-pane-actions">
+              <label class="btn-copy cj-file-btn">📁 Файл <input type="file" id="cj-file" accept=".csv,.tsv,.txt,.json" hidden></label>
+              <button class="btn-copy" id="btn-sample">Приклад</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="cj-input" class="cj-textarea" spellcheck="false" placeholder="Вставте дані або завантажте файл..."></textarea>
+          <div class="cj-pane-foot"><span id="in-stats">0 рядків</span></div>
+        </div>
+
+        <div class="cj-pane">
+          <div class="cj-pane-head">
+            <span class="cj-pane-title" id="out-title">JSON</span>
+            <div class="cj-pane-actions">
+              <button class="btn-copy" id="btn-copy-out">Копіювати</button>
+              <button class="btn-copy" id="btn-download">⬇ Завантажити</button>
+            </div>
+          </div>
+          <textarea id="cj-output" class="cj-textarea cj-out" spellcheck="false" readonly placeholder="Результат з’явиться тут..."></textarea>
+          <div class="cj-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+
+      </div>
+
+      <div class="cj-error" id="cj-error" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Навіщо конвертувати CSV і JSON</h2>
+    <p>CSV — простий табличний формат, який відкривається в Excel і Google Таблицях. JSON — структурований формат, який використовують API та вебзастосунки. Конвертація потрібна, коли дані з таблиці треба передати в код або навпаки — вивантажити відповідь API в таблицю.</p>
+
+    <h3>Що вміє інструмент</h3>
+    <ul>
+      <li><strong>Автовизначення роздільника</strong> — кома, крапка з комою, табуляція або вертикальна риска</li>
+      <li><strong>Лапки та переноси</strong> — коректно обробляє значення в лапках, навіть із комами всередині</li>
+      <li><strong>Типи даних</strong> — числа та true/false розпізнаються автоматично, а не залишаються рядками</li>
+      <li><strong>Завантаження файлу</strong> — можна перетягнути .csv або .json замість копіювання</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи надсилаються дані на сервер?</div>
+        <div class="faq-a">Ні. Конвертація виконується повністю в браузері засобами JavaScript. Файли й текст не залишають ваш пристрій.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Який JSON потрібен для конвертації в CSV?</div>
+        <div class="faq-a">Масив об’єктів, наприклад: [{"name": "Іван", "age": 30}, {"name": "Марія", "age": 25}]. Ключі першого об’єкта стануть заголовками стовпців. Одиночний об’єкт теж приймається.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що, якщо у значенні є кома?</div>
+        <div class="faq-a">Під час експорту в CSV такі значення автоматично беруться у подвійні лапки. Під час імпорту лапки коректно розпізнаються, зокрема екрановані лапки всередині значення.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a> <a class="rel-card" href="/uk/case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a> <a class="rel-card" href="/uk/cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron-вирази</span></a> <a class="rel-card" href="/uk/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a> <a class="rel-card" href="/uk/archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Архіватор ZIP та 7z</span></a> <a class="rel-card" href="/uk/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF у WOFF (шрифти)</span></a></div>
+    <p class="related-note">Розділ «Розробникам» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/csv-json.js?v=20261208"></script>
+</body>
+</html>

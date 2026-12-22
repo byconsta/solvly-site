@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Generador de sitemap.xml Online — Crea un Mapa del Sitio | Solvly</title>
+  <meta name="description" content="Generador gratuito de sitemap.xml. Pega una lista de páginas, define prioridad y frecuencia de actualización — obtén un archivo XML listo. Todo en el navegador.">
+  <meta name="keywords" content="generador de sitemap, crear sitemap xml, mapa del sitio online, generador sitemap xml, sitemap gratis para un sitio">
+  <link rel="canonical" href="https://solvly.xyz/es/sitemap-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sitemap-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sitemap-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sitemap-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sitemap-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sitemap-generator.html">
+  <meta property="og:title" content="Generador de sitemap.xml Online — Solvly">
+  <meta property="og:description" content="Crea un mapa del sitio a partir de una lista de páginas: prioridad, frecuencia de actualización, fecha. Todo en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/sitemap-generator.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sitemap-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de sitemap.xml Online — Crea un Mapa del Sitio">
+  <meta name="twitter:description" content="Generador gratuito de sitemap.xml. Pega una lista de páginas, define prioridad y frecuencia de actualización — obtén un archivo XML listo. Todo en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/sitemap-generator.html#app",
+      "name": "Generador de sitemap.xml",
+      "url": "https://solvly.xyz/es/sitemap-generator.html",
+      "description": "Generador gratuito de sitemap.xml. Pega una lista de páginas, define prioridad y frecuencia de actualización — obtén un archivo XML listo. Todo en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Generador de sitemap.xml",
+          "item": "https://solvly.xyz/es/sitemap-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/sitemap-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es obligatorio un sitemap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Un sitio pequeño con una estructura clara y enlaces internos será rastreado por los buscadores sin necesidad de uno. Un sitemap es útil cuando hay muchas páginas, están poco enlazadas entre sí, o el sitio es nuevo y todavía tiene pocos enlaces externos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La priority afecta al posicionamiento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La prioridad solo indica la importancia relativa de las páginas dentro de tu propio sitio y puede influir en el orden de rastreo. No afecta al posicionamiento, y Google declara abiertamente que la ignora en gran medida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué páginas debo incluir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo las que deban aparecer en las búsquedas: con respuesta 200, sin redirecciones, no bloqueadas en robots.txt y sin etiqueta meta noindex. Las páginas técnicas, duplicados y resultados de filtros no deben añadirse — confunden al rastreador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay que actualizar el archivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, cada vez que aparecen páginas nuevas. En sitios pequeños se hace a mano, en los grandes se genera automáticamente al publicar. Un mapa desactualizado con direcciones que ya no existen suele perjudicar más que ayudar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían datos a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La lista de direcciones se procesa directamente en el navegador, el XML se genera en tu dispositivo y no se envía a ningún sitio."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Generador de sitemap.xml</span>
+    </nav>
+    <h1 class="tool-title">Generador de sitemap.xml</h1>
+    <p class="tool-desc">Crea un mapa del sitio a partir de una lista de páginas: define prioridad, frecuencia de actualización y fecha, y descarga un XML listo. Todo se genera en el navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DOMINIO -->
+    <div class="sm-group">
+      <label class="sm-label" for="host-input">Dirección del sitio</label>
+      <input type="text" id="host-input" class="sm-input" placeholder="example.com o https://example.com">
+      <div class="sm-hint">Se antepone a las rutas que empiezan con barra. Los enlaces completos se dejan tal cual.</div>
+    </div>
+
+    <!-- LISTA DE PÁGINAS -->
+    <div class="sm-group">
+      <label class="sm-label" for="urls-input">Páginas del sitio</label>
+      <textarea id="urls-input" class="sm-textarea" spellcheck="false" placeholder="/&#10;/about.html&#10;/contacts.html&#10;https://example.com/blog/"></textarea>
+      <div class="sm-urls-foot">
+        <span class="sm-hint" id="urls-count">Líneas: 0</span>
+        <div class="sm-urls-actions">
+          <button class="format-copy" id="btn-dedupe">Eliminar duplicados</button>
+          <button class="format-copy" id="btn-clear-urls">Vaciar</button>
+        </div>
+      </div>
+      <div class="sm-hint">Una dirección por línea. Puedes pegar rutas (/page.html) o enlaces completos.</div>
+    </div>
+
+    <!-- PARÁMETROS -->
+    <div class="sm-group">
+      <span class="textarea-label">Parámetros por defecto</span>
+
+      <div class="sm-params">
+        <div class="sm-param">
+          <label class="sm-label" for="changefreq">Frecuencia de actualización</label>
+          <div class="select-wrap">
+            <select id="changefreq">
+              <option value="">sin especificar</option>
+              <option value="always">always</option>
+              <option value="hourly">hourly</option>
+              <option value="daily">daily</option>
+              <option value="weekly" selected>weekly</option>
+              <option value="monthly">monthly</option>
+              <option value="yearly">yearly</option>
+              <option value="never">never</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sm-param">
+          <label class="sm-label" for="priority">Prioridad</label>
+          <div class="select-wrap">
+            <select id="priority">
+              <option value="">sin especificar</option>
+              <option value="1.0">1.0 — máxima</option>
+              <option value="0.8" selected>0.8 — alta</option>
+              <option value="0.5">0.5 — normal</option>
+              <option value="0.3">0.3 — baja</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sm-param">
+          <label class="sm-label" for="lastmod">Fecha de modificación</label>
+          <input type="date" id="lastmod" class="sm-input sm-input--date">
+        </div>
+      </div>
+
+      <label class="pwd-check sm-check">
+        <input type="checkbox" id="home-priority" checked>
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Dar a la página principal prioridad 1.0</span>
+      </label>
+
+      <label class="pwd-check sm-check">
+        <input type="checkbox" id="no-lastmod">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">No incluir fecha en absoluto</span>
+      </label>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="sm-result">
+      <div class="sm-result-head">
+        <span class="textarea-label">sitemap.xml generado</span>
+        <div class="sm-result-actions">
+          <span class="sm-stat" id="sm-stat"></span>
+          <button class="format-copy" id="btn-copy">Copiar</button>
+          <button class="format-copy" id="btn-download">Descargar archivo</button>
+        </div>
+      </div>
+      <pre class="sm-output" id="output"></pre>
+      <div class="sm-note">Coloca el archivo en la raíz del sitio e indícalo en robots.txt: <span id="sitemap-url">example.com/sitemap.xml</span></div>
+      <div class="sm-warn" id="limit-warn" style="display:none;"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es un mapa del sitio</h2>
+    <p>Sitemap.xml es un archivo con la lista de páginas de un sitio que ayuda a los rastreadores a encontrar y procesar el contenido más rápido. Es especialmente útil cuando el sitio es grande, algunas páginas están poco enlazadas internamente, o el proyecto es nuevo y todavía tiene pocos enlaces externos. Un sitemap no garantiza la indexación, pero acelera notablemente el descubrimiento de páginas nuevas.</p>
+
+    <h3>De qué se compone una entrada</h3>
+    <ul>
+      <li><strong>loc</strong> — la dirección completa de la página. Obligatorio.</li>
+      <li><strong>lastmod</strong> — la fecha de la última modificación. Ayuda al rastreador a saber qué merece la pena volver a rastrear.</li>
+      <li><strong>changefreq</strong> — la frecuencia de actualización prevista. Es una sugerencia, no una orden — los buscadores se apoyan en ella de forma limitada.</li>
+      <li><strong>priority</strong> — la importancia relativa de una página dentro de tu propio sitio, de 0 a 1. No afecta a las posiciones en los resultados, solo al orden de rastreo.</li>
+    </ul>
+
+    <h3>Límites del formato</h3>
+    <ul>
+      <li>Un solo archivo no puede tener más de <strong>50.000 direcciones</strong> ni pesar más de <strong>50 MB</strong> sin comprimir.</li>
+      <li>Si hay más páginas, divide el archivo en varias partes y combínalas con un índice de sitemaps.</li>
+      <li>Todas las direcciones deben ser del mismo dominio y empezar con un protocolo.</li>
+    </ul>
+
+    <h3>Qué hacer con el archivo generado</h3>
+    <ul>
+      <li>Colócalo en la raíz del sitio: tu-sitio.com/sitemap.xml</li>
+      <li>Añade una línea Sitemap en el <a href="https://solvly.xyz/es/robots-generator.html">robots.txt</a> — así lo encontrarán todos los buscadores.</li>
+      <li>Envía el mapa a Google Search Console y a otras herramientas para webmasters para acelerar el rastreo.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es obligatorio un sitemap?</div>
+        <div class="faq-a">No. Un sitio pequeño con una estructura clara y enlaces internos será rastreado por los buscadores sin necesidad de uno. Un sitemap es útil cuando hay muchas páginas, están poco enlazadas entre sí, o el sitio es nuevo y todavía tiene pocos enlaces externos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La priority afecta al posicionamiento?</div>
+        <div class="faq-a">No. La prioridad solo indica la importancia relativa de las páginas dentro de tu propio sitio y puede influir en el orden de rastreo. No afecta al posicionamiento, y Google declara abiertamente que la ignora en gran medida.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué páginas debo incluir?</div>
+        <div class="faq-a">Solo las que deban aparecer en las búsquedas: con respuesta 200, sin redirecciones, no bloqueadas en robots.txt y sin etiqueta meta noindex. Las páginas técnicas, duplicados y resultados de filtros no deben añadirse — confunden al rastreador.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Hay que actualizar el archivo?</div>
+        <div class="faq-a">Sí, cada vez que aparecen páginas nuevas. En sitios pequeños se hace a mano, en los grandes se genera automáticamente al publicar. Un mapa desactualizado con direcciones que ya no existen suele perjudicar más que ayudar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían datos a un servidor?</div>
+        <div class="faq-a">No. La lista de direcciones se procesa directamente en el navegador, el XML se genera en tu dispositivo y no se envía a ningún sitio.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Conversor de Punycode</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Descargar de Yandex Disk</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Comprobación de Open Graph</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Generador de Meta Tags</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Comprobación de Certificado SSL</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sitemap-generator.js?v=20261208"></script>
+</body>
+</html>

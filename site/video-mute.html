@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Убрать звук из видео онлайн — удалить аудиодорожку | Solvly</title>
+  <meta name="description" content="Уберите звук из видео прямо в браузере — быстро и без потери качества. Видео не перекодируется, файл не загружается на сервер.">
+  <meta name="keywords" content="убрать звук из видео, удалить аудиодорожку, видео без звука онлайн, mute video, отключить звук в видео">
+  <link rel="canonical" href="https://solvly.xyz/video-mute.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-mute.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-mute.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-mute.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-mute.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-mute.html">
+  <meta property="og:title" content="Убрать звук из видео — Solvly">
+  <meta property="og:description" content="Удалите аудиодорожку из видео за секунды, без потери качества. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/video-mute.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-mute.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Убрать звук из видео онлайн — удалить аудиодорожку">
+  <meta name="twitter:description" content="Уберите звук из видео прямо в браузере — быстро и без потери качества. Видео не перекодируется, файл не загружается на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/video-mute.html#app",
+      "name": "Убрать звук из видео",
+      "url": "https://solvly.xyz/video-mute.html",
+      "description": "Уберите звук из видео прямо в браузере — быстро и без потери качества. Видео не перекодируется, файл не загружается на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Видео и аудио",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Убрать звук из видео",
+          "item": "https://solvly.xyz/video-mute.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/video-mute.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Видео загружается на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Обработка идёт через FFmpeg.wasm прямо в браузере — файл остаётся на вашем устройстве и никуда не передаётся."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ухудшится ли качество видео?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Видеопоток копируется как есть, без перекодирования — картинка остаётся точно такой же, как в оригинале. Меняется только то, что в файле больше нет звуковой дорожки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему первый запуск долгий?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При первом использовании браузер скачивает ядро FFmpeg — около 30 мегабайт. Дальше оно берётся из кеша, и обработка занимает считанные секунды. Если вы уже пользовались другими видеоинструментами на сайте, ядро загрузится мгновенно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли вернуть звук обратно?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В обработанном файле звука больше нет — вернуть его из него невозможно. Исходное видео остаётся у вас нетронутым, так что сохраните оригинал, если он ещё может понадобиться."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "А если нужно сохранить звук отдельно?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сначала извлеките аудиодорожку в инструменте Извлечь звук из видео — она сохранится в MP3 или WAV. После этого можно убрать звук из видео здесь."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Убрать звук из видео</span>
+    </nav>
+    <h1 class="tool-title">Убрать звук из видео</h1>
+    <p class="tool-desc">Удалите аудиодорожку из видеофайла — видео останется в исходном качестве, потому что не перекодируется. Всё происходит в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🔇</div>
+      <div class="img-dropzone-title">Перетащите видео сюда</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI, MKV · обработка на вашем устройстве</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать видео</button>
+    </div>
+
+    <!-- НАСТРОЙКИ -->
+    <div class="vm-panel" id="panel" style="display:none;">
+
+      <div class="vm-file" id="file-meta"></div>
+
+      <div class="vm-video-wrap">
+        <video id="preview" playsinline controls></video>
+      </div>
+
+      <div class="vm-note" id="audio-note"></div>
+
+      <div class="vm-actions">
+        <button class="btn-action" id="btn-mute">Убрать звук</button>
+        <button class="btn-action-outline" id="btn-clear">Загрузить другое видео</button>
+      </div>
+
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div class="vm-progress" id="progress" style="display:none;">
+      <div class="vm-progress-bar"><div class="vm-progress-fill" id="progress-fill"></div></div>
+      <div class="vm-progress-text" id="progress-text">Загружаем FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Отмена</button>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="vm-result" id="result" style="display:none;">
+      <div class="vm-result-info" id="result-info"></div>
+      <div class="vm-video-wrap">
+        <video id="result-preview" playsinline controls></video>
+      </div>
+      <div class="vm-actions">
+        <button class="btn-action" id="btn-download">Скачать видео</button>
+        <button class="btn-action-outline" id="btn-again">Обработать другое</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как убрать звук из видео</h2>
+    <p>Инструмент удаляет аудиодорожку из видеофайла с помощью FFmpeg, скомпилированного под WebAssembly. Видеопоток при этом копируется без изменений — не перекодируется, не пережимается, не теряет качество. Поэтому обработка занимает секунды даже для больших файлов: программа просто не переносит звук в новый файл. Всё происходит на вашем устройстве, ничего не загружается на сервер.</p>
+
+    <h3>Зачем убирать звук</h3>
+    <ul>
+      <li><strong>Посторонний шум на записи</strong> — ветер, разговоры за кадром, гул техники. Проще убрать дорожку целиком, чем чистить.</li>
+      <li><strong>Замена звука музыкой</strong> — если поверх видео пойдёт свой саундтрек, исходный звук только мешает.</li>
+      <li><strong>Авторские права</strong> — музыка на фоне может привести к блокировке ролика на видеоплощадках.</li>
+      <li><strong>Вес файла</strong> — без аудио видео становится немного легче.</li>
+      <li><strong>Фоновые видео на сайте</strong> — они всё равно проигрываются без звука, дорожка в них лишняя.</li>
+    </ul>
+
+    <h3>Почему это быстро</h3>
+    <p>Обычная конвертация видео требует раскодировать каждый кадр и закодировать заново — это долгая работа для процессора. Здесь ничего подобного не происходит: видеопоток переносится в новый файл байт в байт, а звуковой просто игнорируется. Формат остаётся тем же, качество не меняется ни на процент.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Видео загружается на сервер?</div>
+        <div class="faq-a">Нет. Обработка идёт через FFmpeg.wasm прямо в браузере — файл остаётся на вашем устройстве и никуда не передаётся.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Ухудшится ли качество видео?</div>
+        <div class="faq-a">Нет. Видеопоток копируется как есть, без перекодирования — картинка остаётся точно такой же, как в оригинале. Меняется только то, что в файле больше нет звуковой дорожки.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему первый запуск долгий?</div>
+        <div class="faq-a">При первом использовании браузер скачивает ядро FFmpeg — около 30 мегабайт. Дальше оно берётся из кеша, и обработка занимает считанные секунды. Если вы уже пользовались другими видеоинструментами на сайте, ядро загрузится мгновенно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли вернуть звук обратно?</div>
+        <div class="faq-a">В обработанном файле звука больше нет — вернуть его из него невозможно. Исходное видео остаётся у вас нетронутым, так что сохраните оригинал, если он ещё может понадобиться.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">А если нужно сохранить звук отдельно?</div>
+        <div class="faq-a">Сначала извлеките аудиодорожку в инструменте <a href="https://solvly.xyz/video-to-audio.html">Извлечь звук из видео</a> — она сохранится в MP3 или WAV. После этого можно убрать звук из видео здесь.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Видео в GIF</span></a>
+      <a class="rel-card" href="screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запись экрана</span></a>
+      <a class="rel-card" href="video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Конвертор видео</span></a>
+      <a class="rel-card" href="video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезать видео</span></a>
+      <a class="rel-card" href="video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Извлечь звук из видео</span></a>
+      <a class="rel-card" href="transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Речь в текст (расшифровка)</span></a>
+    </div>
+    <p class="related-note">Раздел «Видео и аудио» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-mute.js?v=20261208"></script>
+</body>
+</html>

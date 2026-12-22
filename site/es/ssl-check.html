@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de Certificado SSL Online — Vigencia, Emisor | Solvly</title>
+  <meta name="description" content="Verificación gratuita del certificado SSL de un dominio online. Consulta la fecha de caducidad, el emisor y para qué dominios es válido. Sin registro.">
+  <meta name="keywords" content="verificar certificado ssl, ssl checker online, caducidad ssl, comprobar certificado ssl de dominio">
+  <link rel="canonical" href="https://solvly.xyz/es/ssl-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ssl-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ssl-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ssl-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ssl-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ssl-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ssl-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Verificación de Certificado SSL Online — Vigencia, Emisor">
+  <meta property="og:description" content="Verificación gratuita del certificado SSL de un dominio online. Consulta la fecha de caducidad, el emisor y para qué dominios es válido. Sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/ssl-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificación de Certificado SSL Online — Vigencia, Emisor">
+  <meta name="twitter:description" content="Verificación gratuita del certificado SSL de un dominio online. Consulta la fecha de caducidad, el emisor y para qué dominios es válido. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/ssl-check.html#app",
+      "name": "Verificación de Certificado SSL",
+      "url": "https://solvly.xyz/es/ssl-check.html",
+      "description": "Verificación gratuita del certificado SSL de un dominio online. Consulta la fecha de caducidad, el emisor y para qué dominios es válido. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificación de Certificado SSL",
+          "item": "https://solvly.xyz/es/ssl-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/ssl-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se envía el dominio a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Obtener los datos del certificado SSL directamente desde el navegador no es técnicamente posible, así que el dominio que verificas se envía a nuestro servidor, que se conecta a él mediante una conexión segura y lee el certificado. No guardamos ni registramos los dominios verificados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Con cuántos días de antelación conviene renovar el certificado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se recomienda renovar el certificado al menos 7-14 días antes de que caduque. Muchos servicios (como Let's Encrypt) lo renuevan automáticamente 30 días antes de la fecha de caducidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significa \"emitido para\" con un asterisco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una entrada como *.example.com indica un certificado wildcard, válido para todos los subdominios del dominio (mail.example.com, shop.example.com, etc.)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Verificación SSL</span>
+    </nav>
+    <h1 class="tool-title">Verificación de Certificado SSL</h1>
+    <p class="tool-desc">Introduce un dominio — consulta la fecha de caducidad del certificado SSL, quién lo emitió y para qué dominios es válido.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ssl-wrap">
+
+      <!-- Aviso de transferencia de datos -->
+      <div class="ssl-notice">
+        <span class="ssl-notice-icon">ℹ️</span>
+        <div class="ssl-notice-text">
+          <strong>Cómo funciona:</strong> a diferencia de la mayoría de nuestras herramientas, la verificación SSL se ejecuta en nuestro servidor — el dominio que introduces se envía al servidor de Solvly, que se conecta a él para obtener el certificado. No guardamos ni registramos los dominios verificados.
+        </div>
+      </div>
+
+      <!-- Entrada -->
+      <div class="ssl-input-row">
+        <input type="text" id="ssl-domain" class="ssl-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Comprobar</button>
+      </div>
+
+      <!-- Carga -->
+      <div id="ssl-loading" class="ssl-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Conectando con el dominio...</span>
+      </div>
+
+      <!-- Error -->
+      <div id="ssl-error" class="ssl-error" style="display:none;"></div>
+
+      <!-- Resultado -->
+      <div id="ssl-result" style="display:none;">
+
+        <!-- Estado -->
+        <div class="ssl-status-card" id="ssl-status-card">
+          <div class="ssl-status-icon" id="ssl-status-icon"></div>
+          <div class="ssl-status-info">
+            <div class="ssl-status-title" id="ssl-status-title"></div>
+            <div class="ssl-status-sub" id="ssl-status-sub"></div>
+          </div>
+        </div>
+
+        <!-- Detalles -->
+        <div class="ssl-details">
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Emitido para</span>
+            <span class="ssl-detail-value" id="ssl-subject">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Emisor</span>
+            <span class="ssl-detail-value" id="ssl-issuer">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Válido desde</span>
+            <span class="ssl-detail-value" id="ssl-from">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Válido hasta</span>
+            <span class="ssl-detail-value" id="ssl-to">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Días restantes</span>
+            <span class="ssl-detail-value" id="ssl-days">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Algoritmo de firma</span>
+            <span class="ssl-detail-value" id="ssl-sig">—</span>
+          </div>
+        </div>
+
+        <!-- Dominios SAN -->
+        <div id="ssl-sans-block" style="display:none;">
+          <div class="section-header" style="margin-top:24px;">
+            <span class="section-title">Válido para estos dominios</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="ssl-sans" id="ssl-sans"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es un certificado SSL</h2>
+    <p>Un certificado SSL/TLS confirma la autenticidad de un sitio web y cifra los datos entre el navegador y el servidor. Que exista un certificado válido es la razón por la que la barra de direcciones muestra "https" y el icono de candado.</p>
+
+    <h3>Qué muestra la verificación</h3>
+    <ul>
+      <li><strong>Periodo de validez</strong> — cuándo se emitió el certificado y cuándo caduca</li>
+      <li><strong>Emisor</strong> — la autoridad de certificación que emitió el certificado (Let's Encrypt, DigiCert, etc.)</li>
+      <li><strong>Dominios (SAN)</strong> — para qué dominios y subdominios es válido el certificado</li>
+      <li><strong>Algoritmo de firma</strong> — el método de protección criptográfica</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía el dominio a un servidor?</div>
+        <div class="faq-a">Sí. Obtener los datos del certificado SSL directamente desde el navegador no es técnicamente posible, así que el dominio que verificas se envía a nuestro servidor, que se conecta a él mediante una conexión segura y lee el certificado. No guardamos ni registramos los dominios verificados.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Con cuántos días de antelación conviene renovar el certificado?</div>
+        <div class="faq-a">Se recomienda renovar el certificado al menos 7-14 días antes de que caduque. Muchos servicios (como Let's Encrypt) lo renuevan automáticamente 30 días antes de la fecha de caducidad.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significa "emitido para" con un asterisco?</div>
+        <div class="faq-a">Una entrada como *.example.com indica un certificado wildcard, válido para todos los subdominios del dominio (mail.example.com, shop.example.com, etc.).</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Verificación de Código y Enlaces</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">Cabeceras HTTP y Redirecciones</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detectar CMS del Sitio</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ssl-check.js?v=20261208"></script>
+</body>
+</html>

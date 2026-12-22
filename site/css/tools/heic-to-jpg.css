@@ -1,0 +1,67 @@
+/* ===== HEIC → JPG ===== */
+/* Общие компоненты берём из tool-base.css (.img-dropzone, .img-settings,
+   .img-format-tabs, .img-range, .btn-action, .toast) и из img-convert.css
+   (.img-files-list, .img-file-item, .img-status-*). Здесь — только специфичное. */
+
+/* Зелёная плашка приватности: конвертация в браузере, синий баннер
+   передачи данных на сервер (как у PHP-инструментов) здесь НЕ нужен. */
+.heic-privacy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+  background: #F0FDF4;
+  border: 1.5px solid #BBF7D0;
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: #15803D;
+  line-height: 1.5;
+}
+
+.heic-privacy-icon { font-size: 18px; flex-shrink: 0; }
+
+/* Индикатор первичной загрузки библиотеки heic2any (лёгкая, ~1–2 с) */
+.heic-lib-loading {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  margin-bottom: 16px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.heic-lib-loading.show { display: flex; }
+
+/* Бейдж формата (JPG / PNG) рядом с именем готового файла */
+.heic-fmt-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-radius: 6px;
+  padding: 1px 7px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* Мини-спиннер статуса конвертации в карточке и в плашке загрузки */
+.heic-spin {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: heic-spin 0.7s linear infinite;
+  vertical-align: -2px;
+  margin-right: 5px;
+}
+
+@keyframes heic-spin { to { transform: rotate(360deg); } }

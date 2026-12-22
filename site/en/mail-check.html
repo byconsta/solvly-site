@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check a Domain's SPF, DKIM and DMARC Records Online | Solvly</title>
+  <meta name="description" content="Check a domain's mail records: SPF, DKIM, DMARC and MX. We count SPF's DNS lookup limit and break down the DMARC policy. Free, no registration.">
+  <meta name="keywords" content="check spf record, check dmarc, check dkim, domain spf record, dmarc online check, domain mail records, emails going to spam">
+  <link rel="canonical" href="https://solvly.xyz/en/mail-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/mail-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/mail-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/mail-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/mail-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/mail-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/mail-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Check a Domain's SPF, DKIM and DMARC Records Online">
+  <meta property="og:description" content="Check a domain's mail records: SPF, DKIM, DMARC and MX. We count SPF's DNS lookup limit and break down the DMARC policy. Free, no registration.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/mail-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Check a Domain's SPF, DKIM and DMARC Records Online">
+  <meta name="twitter:description" content="Check a domain's mail records: SPF, DKIM, DMARC and MX. We count SPF's DNS lookup limit and break down the DMARC policy. Free, no registration.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/mail-check.html#app",
+      "name": "Mail Record Check",
+      "url": "https://solvly.xyz/en/mail-check.html",
+      "description": "Check a domain's mail records: SPF, DKIM, DMARC and MX. We count SPF's DNS lookup limit and break down the DMARC policy. Free, no registration.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mail Record Check",
+          "item": "https://solvly.xyz/en/mail-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/mail-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is DKIM not found even though it's set up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The DKIM selector is an arbitrary word chosen by the mail service, and there's no way to get a list of selectors from DNS. We try the most common ones, but that list isn't enough for a non-standard setup. The exact selector is in the header of any of your messages: open the raw source of an email and find the s= parameter in the DKIM-Signature line — enter that in the \"custom selector\" field."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the 10 DNS lookup limit for SPF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The standard allows no more than ten DNS lookups when checking SPF. Each mechanism — include, a, mx, ptr, exists, and redirect — costs one lookup, and the entire chain counts, including records from third-party mailing services. On the eleventh lookup the recipient stops the check with an error. The record still looks correct, but SPF doesn't work — which is why we expand the whole chain and show the count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is one SPF record enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. SPF only checks the address of the sending server and breaks when mail is forwarded. DKIM signs the message itself and survives forwarding. DMARC ties them together and tells the recipient what to do with mail that fails the check, plus sends reports of spoofing attempts. Full protection only comes from all three together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The check runs from your browser via Google's public DNS-over-HTTPS. Our server never sees the request and stores nothing, but the domain you check is visible to Google — as with any public DNS lookup. All the records checked are already public anyway: that's the open part of DNS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I start if nothing is set up yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with SPF using a soft fail (~all), listing every service that sends mail on your behalf. Then enable DKIM in your mail provider's dashboard. Then add DMARC with policy p=none and a report address: for a couple of weeks you just watch who's sending mail from your domain. Once you're sure your own mail passes, move the policy to quarantine, then to reject. Order matters: start with a strict policy and your own mailings will end up in spam."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Mail Record Check</span>
+    </nav>
+    <h1 class="tool-title">Mail Record Check: SPF, DKIM, DMARC</h1>
+    <p class="tool-desc">Enter a domain — we'll show who's allowed to send mail on its behalf, whether messages are signed, and what happens with forgeries. The check runs from your browser, over secure DNS.</p>
+  </section>
+
+  <section class="converter">
+    <div class="mc-wrap">
+
+      <div class="mc-input-row">
+        <input type="text" id="mc-domain" class="mc-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Check</button>
+      </div>
+
+      <div class="mc-sel-row">
+        <label class="mc-sel-label" for="mc-selector">Custom DKIM selector (optional)</label>
+        <input type="text" id="mc-selector" class="mc-input mc-input-sm" placeholder="e.g. google or selector1" autocomplete="off" spellcheck="false">
+        <span class="mc-sel-hint">The selector can't be discovered from DNS. Without it we try common options, and that doesn't always work — find the exact one in the message header, the <code>s=</code> parameter in the <code>DKIM-Signature</code> line.</span>
+      </div>
+
+      <div id="mc-loading" class="mc-loading" style="display:none;">
+        <div class="mc-spinner"></div>
+        <span id="mc-loading-text">Querying DNS…</span>
+      </div>
+
+      <div id="mc-error" class="mc-error" style="display:none;"></div>
+
+      <div id="mc-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Why SPF, DKIM and DMARC matter</h2>
+    <p>Email is built on trust: the sender fills in the "From" field themselves, and without extra records nothing stops anyone from putting someone else's address there. Three DNS records close that gap from different angles — and they only work together.</p>
+
+    <h3>What each record does</h3>
+    <ul>
+      <li><strong>SPF</strong> — a list of servers allowed to send mail on the domain's behalf. The recipient checks the sending server's address against the list. Weak point: forwarding a message changes the address, so the check stops passing.</li>
+      <li><strong>DKIM</strong> — a digital signature of the message itself made with a private key; the public key lives in DNS. The signature survives forwarding because it's tied to the content, not the server.</li>
+      <li><strong>DMARC</strong> — a rule for what to do with mail that fails the check: let it through, mark it as spam, or reject it. Plus an address to send spoofing reports to. Without DMARC, the other two records remain a recommendation the recipient can ignore.</li>
+      <li><strong>MX</strong> — the servers that receive mail for the domain. Not related to protection, but shown here for completeness.</li>
+    </ul>
+
+    <h3>What we check</h3>
+    <ul>
+      <li>SPF: whether a record exists, whether there are duplicates, how strict the <code>all</code> mode is, whether the deprecated <code>ptr</code> mechanism is used</li>
+      <li>SPF: we expand the entire <code>include</code> chain and count DNS lookups — going over ten breaks the check on the recipient's end even though the record looks fine</li>
+      <li>DKIM: we try common selectors, check the key length, and whether it's been revoked</li>
+      <li>DMARC: policy, reporting, coverage percentage, subdomain rule</li>
+    </ul>
+
+    <h3>What this tool doesn't do</h3>
+    <p>It only reads what's published in DNS. It doesn't send test messages, so it can't confirm that mail actually arrives or that DKIM signing works correctly — publishing a key and actually using it are two different things. A missing DKIM record doesn't prove anything either: the selector can be any word. For a real test, send a message and check the <code>Authentication-Results</code> header at the recipient's end.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is DKIM not found even though it's set up?</div>
+        <div class="faq-a">The DKIM selector is an arbitrary word chosen by the mail service, and there's no way to get a list of selectors from DNS. We try the most common ones, but that list isn't enough for a non-standard setup. The exact selector is in the header of any of your messages: open the raw source of an email and find the s= parameter in the DKIM-Signature line — enter that in the "custom selector" field.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the 10 DNS lookup limit for SPF?</div>
+        <div class="faq-a">The standard allows no more than ten DNS lookups when checking SPF. Each mechanism — include, a, mx, ptr, exists, and redirect — costs one lookup, and the entire chain counts, including records from third-party mailing services. On the eleventh lookup the recipient stops the check with an error. The record still looks correct, but SPF doesn't work — which is why we expand the whole chain and show the count.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is one SPF record enough?</div>
+        <div class="faq-a">No. SPF only checks the address of the sending server and breaks when mail is forwarded. DKIM signs the message itself and survives forwarding. DMARC ties them together and tells the recipient what to do with mail that fails the check, plus sends reports of spoofing attempts. Full protection only comes from all three together.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is my data sent anywhere?</div>
+        <div class="faq-a">The check runs from your browser via Google's public DNS-over-HTTPS. Our server never sees the request and stores nothing, but the domain you check is visible to Google — as with any public DNS lookup. All the records checked are already public anyway: that's the open part of DNS.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Where do I start if nothing is set up yet?</div>
+        <div class="faq-a">Start with SPF using a soft fail (~all), listing every service that sends mail on your behalf. Then enable DKIM in your mail provider's dashboard. Then add DMARC with policy p=none and a report address: for a couple of weeks you just watch who's sending mail from your domain. Once you're sure your own mail passes, move the policy to quarantine, then to reject. Order matters: start with a strict policy and your own mailings will end up in spam.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">SSL Certificate Check</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP Headers & Redirects</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Site Uptime</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Code & Link Security Check</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/mail-check.js?v=20261208"></script>
+</body>
+</html>

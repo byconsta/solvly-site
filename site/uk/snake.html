@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Змійка грати онлайн — класична гра в браузері | Solvly</title>
+  <meta name="description" content="Класична Змійка прямо в браузері: три рівні швидкості, режим зі скрізними стінами, керування стрілками та свайпами. Без встановлення та реєстрації, рекорд зберігається.">
+  <meta name="keywords" content="змійка грати онлайн, гра змійка безкоштовно, snake game браузер, класична змійка, пограти в змійку без реєстрації">
+  <link rel="canonical" href="https://solvly.xyz/uk/snake.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/snake.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/snake.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/snake.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/snake.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/snake.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/snake.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Змійка грати онлайн — класична гра в браузері">
+  <meta property="og:description" content="Класична Змійка прямо в браузері: три рівні швидкості, режим зі скрізними стінами, керування стрілками та свайпами. Без встановлення та реєстрації, рекорд зберігається.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/snake.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Змійка грати онлайн — класична гра в браузері">
+  <meta name="twitter:description" content="Класична Змійка прямо в браузері: три рівні швидкості, режим зі скрізними стінами, керування стрілками та свайпами. Без встановлення та реєстрації, рекорд зберігається.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/snake.html#app",
+      "name": "Змійка",
+      "url": "https://solvly.xyz/uk/snake.html",
+      "description": "Классическая Змійка прямо в браузере: три уровня скорости, режим со сквозными стенами, управление стрелками и свайпами. Без установки и регистрации, рекорд сохраняется.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Ігри",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Змійка",
+          "item": "https://solvly.xyz/uk/snake.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/snake.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи зберігається рекорд?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, найкращий рахунок зберігається у вашому браузері й лишається після закриття сторінки. На іншому пристрої чи в режимі інкогніто він буде власний — дані нікуди не надсилаються."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому змійка іноді не повертає?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Розвернутися на 180 градусів не можна — такий поворот гра пропускає. Якщо натиснули дві стрілки дуже швидко, вони виконаються по черзі: спочатку перша, на наступному ході друга. Це зроблено навмисно, інакше за швидкої в’язки «вгору, праворуч» перший поворот губився б."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи йде гра з однаковою швидкістю на всіх комп’ютерах?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Ходи відлічуються за часом, а не за кадрами, тому на моніторі зі 144 герцами змійка рухається так само, як на звичайному 60-герцовому. Інакше на швидкому екрані гра йшла б удвічі швидше."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що буде, якщо заповнити все поле?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Це перемога — у полі 400 клітинок, і зайняти їх усі вкрай складно. Гра розпізнає такий результат і покаже окреме повідомлення замість звичайного завершення."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна грати з телефона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, двома способами: проводьте пальцем по полю в потрібний бік або натискайте екранні кнопки під ним. Прокручування сторінки при цьому не спрацьовує, тож грати зручно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює гра без інтернету?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Після того як сторінка один раз завантажилась — так, усе рахується в браузері. Нічого завантажувати й встановлювати не потрібно."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Змійка</span></nav>
+    <h1 class="tool-title">Змійка</h1>
+    <p class="tool-desc">Та сама гра з кнопкових телефонів. Збирайте їжу, ростіть у довжину й не врізайтеся — ні в стіну, ні в себе. Три швидкості, режим зі скрізними стінами, керування стрілками, WASD або свайпами на телефоні. Рекорд зберігається в браузері.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sn-bar">
+      <div class="sn-score-box">
+        <div class="sn-score"><b id="sn-score">0</b><span>рахунок</span></div>
+        <div class="sn-score"><b id="sn-best">0</b><span>рекорд</span></div>
+      </div>
+      <div class="sn-opts">
+        <label class="sn-field">
+          <span>Швидкість</span>
+          <select id="sn-speed">
+            <option value="easy">Спокійна</option>
+            <option value="normal" selected>Звичайна</option>
+            <option value="hard">Швидка</option>
+          </select>
+        </label>
+        <label class="pwd-check sn-check"><input type="checkbox" id="sn-walls"> <span class="pwd-check-box"></span> <span class="pwd-check-label">Крізь стіни</span></label>
+        <button class="sn-btn" id="sn-restart" type="button">↻ Заново</button>
+      </div>
+    </div>
+
+    <div class="sn-wrap">
+      <div class="sn-board">
+        <canvas id="sn-canvas"></canvas>
+        <div class="sn-overlay" id="sn-overlay"></div>
+      </div>
+
+      <div class="sn-pad" id="sn-pad">
+        <button class="sn-dir sn-up" data-d="up" type="button">↑</button>
+        <button class="sn-dir sn-left" data-d="left" type="button">←</button>
+        <button class="sn-dir sn-down" data-d="down" type="button">↓</button>
+        <button class="sn-dir sn-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як грати</h2>
+    <p>Керування стрілками або клавішами WASD, пропуск ставить на паузу. На телефоні проводьте пальцем по полю в потрібний бік або користуйтеся кнопками під полем. Кожна з’їдена їжа подовжує змійку на одну клітинку й додає очко, а кожні п’ять — трохи прискорюють гру.</p>
+    <p>Розвернутися на місці не можна: змійка не може піти в бік, протилежний руху, інакше вона миттєво врізалася б у власну шию. Зате можна спокійно йти в клітинку, де зараз кінчик хвоста, — на момент прибуття він уже піде вперед. Саме цей прийом дає змогу вижити, коли поле майже заповнене.</p>
+
+    <h3>Режим зі скрізними стінами</h3>
+    <p>Якщо ввімкнути це налаштування, змійка перестає розбиватися об краї: пішовши за правий край, вона з’явиться ліворуч, а згори виїде знизу. Грати стає легше на початку, але складніше наприкінці — на довгій змійці стіни більше не допомагають орієнтуватися, і заплутатися у власному тілі простіше.</p>
+
+    <h3>Кілька прийомів для великого рахунку</h3>
+    <p>Тримайтеся країв і ходіть уздовж стін, залишаючи середину поля вільною — так у вас завжди лишається шлях відступу. Не женіться за їжею по прямій, якщо вона з’явилася в кутку за вашим тілом: обійдіть по колу. І найважливіше — думайте не про те, куди повернути зараз, а про те, куди підете після наступної їжі. Програють зазвичай не тому, що не помітили стіну, а тому, що загнали себе в глухий кут трьома ходами раніше.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи зберігається рекорд?</div>
+        <div class="faq-a">Так, найкращий рахунок зберігається у вашому браузері й лишається після закриття сторінки. На іншому пристрої чи в режимі інкогніто він буде власний — дані нікуди не надсилаються.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому змійка іноді не повертає?</div>
+        <div class="faq-a">Розвернутися на 180 градусів не можна — такий поворот гра пропускає. Якщо натиснули дві стрілки дуже швидко, вони виконаються по черзі: спочатку перша, на наступному ході друга. Це зроблено навмисно, інакше за швидкої в’язки «вгору, праворуч» перший поворот губився б.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи йде гра з однаковою швидкістю на всіх комп’ютерах?</div>
+        <div class="faq-a">Так. Ходи відлічуються за часом, а не за кадрами, тому на моніторі зі 144 герцами змійка рухається так само, як на звичайному 60-герцовому. Інакше на швидкому екрані гра йшла б удвічі швидше.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що буде, якщо заповнити все поле?</div>
+        <div class="faq-a">Це перемога — у полі 400 клітинок, і зайняти їх усі вкрай складно. Гра розпізнає такий результат і покаже окреме повідомлення замість звичайного завершення.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна грати з телефона?</div>
+        <div class="faq-a">Так, двома способами: проводьте пальцем по полю в потрібний бік або натискайте екранні кнопки під ним. Прокручування сторінки при цьому не спрацьовує, тож грати зручно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи працює гра без інтернету?</div>
+        <div class="faq-a">Після того як сторінка один раз завантажилась — так, усе рахується в браузері. Нічого завантажувати й встановлювати не потрібно.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Перевірка контрасту</span></a> <a class="rel-card" href="/uk/css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Генератор CSS-градієнтів</span></a> <a class="rel-card" href="/uk/balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Зрівняти реакцію</span></a> <a class="rel-card" href="/uk/color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Конвертер кольорів HEX RGB</span></a> <a class="rel-card" href="/uk/color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Генератор колірних палітр</span></a> <a class="rel-card" href="/uk/device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Тест камери та мікрофона</span></a></div>
+    <p class="related-note">Розділ «Ігри» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/snake.js?v=20261208"></script>
+</body>
+</html>

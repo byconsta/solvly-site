@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>UTM Tag Generator Online — Build a Free UTM Link | Solvly</title>
+  <meta name="description" content="Free online UTM tag generator. Build a UTM link to track traffic in Google Analytics and other analytics tools. No sign-up required.">
+  <meta name="keywords" content="utm tag generator, utm link online, utm builder, create utm tag, utm parameters">
+  <link rel="canonical" href="https://solvly.xyz/en/utm.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/utm.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/utm.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/utm.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/utm.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/utm.html">
+  <meta property="og:title" content="UTM Tag Generator Online — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/utm.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/utm.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online UTM tag generator. Build a UTM link to track traffic in Google Analytics and other analytics tools. No sign-up required.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UTM Tag Generator Online — Build a Free UTM Link">
+  <meta name="twitter:description" content="Free online UTM tag generator. Build a UTM link to track traffic in Google Analytics and other analytics tools. No sign-up required.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/utm.html#app",
+      "name": "UTM Tag Generator",
+      "url": "https://solvly.xyz/en/utm.html",
+      "description": "Free online UTM tag generator. Build a UTM link to track traffic in Google Analytics and other analytics tools. No sign-up required.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "UTM Tag Generator",
+          "item": "https://solvly.xyz/en/utm.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/utm.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why encode UTM tags?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some characters (spaces, non-Latin letters, &, = and others) can break a URL. Encoding replaces them with safe equivalents — for example, a space becomes %20. It's recommended to always encode your tags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do UTM tags affect SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, as long as the canonical link is set up correctly. UTM parameters are ignored by search engines when a canonical tag is present. But don't use UTM tags on internal site links — that can create duplicate pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What case should I use in UTM tags?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Analytics is case-sensitive — \"Google\" and \"google\" are counted as different sources. It's recommended to always use lowercase for consistency in your reports."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>UTM Tag Generator</span>
+    </nav>
+    <h1 class="tool-title">UTM Tag Generator</h1>
+    <p class="tool-desc">Fill in the parameters — a ready-made link with UTM tags appears instantly. Works with Google Analytics and other analytics tools.</p>
+  </section>
+
+  <section class="converter">
+    <div class="utm-wrap">
+
+      <!-- FORM -->
+      <div class="utm-form">
+
+        <div class="utm-field required">
+          <label class="utm-label">
+            Page URL <span class="utm-required">*</span>
+          </label>
+          <input type="url" id="utm-url" class="utm-input" placeholder="https://example.com/landing">
+          <span class="utm-desc">The address of the page the link points to</span>
+        </div>
+
+        <div class="utm-divider">
+          <span>UTM parameters</span>
+        </div>
+
+        <div class="utm-grid">
+
+          <div class="utm-field required">
+            <label class="utm-label">utm_source <span class="utm-required">*</span></label>
+            <div class="utm-input-wrap">
+              <input type="text" id="utm-source" class="utm-input" placeholder="google">
+              <div class="utm-presets" id="presets-source">
+                <button data-val="google">google</button>
+                <button data-val="yandex">yandex</button>
+                <button data-val="vk">vk</button>
+                <button data-val="telegram">telegram</button>
+                <button data-val="email">email</button>
+                <button data-val="facebook">facebook</button>
+              </div>
+            </div>
+            <span class="utm-desc">Traffic source (an ad platform or website)</span>
+          </div>
+
+          <div class="utm-field required">
+            <label class="utm-label">utm_medium <span class="utm-required">*</span></label>
+            <div class="utm-input-wrap">
+              <input type="text" id="utm-medium" class="utm-input" placeholder="cpc">
+              <div class="utm-presets" id="presets-medium">
+                <button data-val="cpc">cpc</button>
+                <button data-val="cpm">cpm</button>
+                <button data-val="email">email</button>
+                <button data-val="social">social</button>
+                <button data-val="banner">banner</button>
+                <button data-val="organic">organic</button>
+              </div>
+            </div>
+            <span class="utm-desc">Type of traffic (cpc — paid, organic — free)</span>
+          </div>
+
+          <div class="utm-field required">
+            <label class="utm-label">utm_campaign <span class="utm-required">*</span></label>
+            <input type="text" id="utm-campaign" class="utm-input" placeholder="summer_sale_2025">
+            <span class="utm-desc">Campaign or promotion name</span>
+          </div>
+
+          <div class="utm-field">
+            <label class="utm-label">utm_content <span class="utm-optional">optional</span></label>
+            <input type="text" id="utm-content" class="utm-input" placeholder="banner_top">
+            <span class="utm-desc">Ad content (for A/B testing)</span>
+          </div>
+
+          <div class="utm-field">
+            <label class="utm-label">utm_term <span class="utm-optional">optional</span></label>
+            <input type="text" id="utm-term" class="utm-input" placeholder="buy+sneakers">
+            <span class="utm-desc">Keyword (for paid search ads)</span>
+          </div>
+
+        </div>
+
+        <!-- Options -->
+        <div class="utm-options">
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-encode" checked>
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Encode special characters (recommended)</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-lowercase" checked>
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Convert to lowercase</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-spaces">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Replace spaces with underscore _</span>
+          </label>
+        </div>
+
+      </div>
+
+      <!-- RESULT -->
+      <div class="utm-result" id="utm-result">
+        <div class="utm-result-header">
+          <span class="utm-result-label">Generated link</span>
+          <div style="display:flex;gap:8px;">
+            <button class="format-copy" id="btn-copy">Copy</button>
+            <button class="btn-copy" id="btn-clear">✕ Reset</button>
+          </div>
+        </div>
+        <div class="utm-result-url" id="utm-result-url">Fill in the fields above...</div>
+
+        <!-- Parameter breakdown -->
+        <div class="utm-breakdown" id="utm-breakdown"></div>
+
+        <!-- History -->
+        <div class="utm-history-wrap" id="utm-history-wrap" style="display:none;">
+          <div class="utm-history-header">
+            <span class="utm-result-label">History</span>
+            <button class="btn-copy" id="btn-clear-history">Clear</button>
+          </div>
+          <div class="utm-history-list" id="utm-history-list"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What UTM tags are</h2>
+    <p>UTM tags (Urchin Tracking Module) are parameters added to a URL that let you track traffic sources in analytics tools. When a user follows a link with UTM tags, Google Analytics and other tools record all the parameters and show them in reports.</p>
+
+    <h3>UTM parameters</h3>
+    <ul>
+      <li><strong>utm_source</strong> — traffic source. Where the user came from: google, yandex, vk, telegram, email.</li>
+      <li><strong>utm_medium</strong> — traffic type. How they arrived: cpc (paid click), organic, email, social, banner.</li>
+      <li><strong>utm_campaign</strong> — campaign name. A custom name used to group results in reports.</li>
+      <li><strong>utm_content</strong> — ad content. For A/B testing different banners or copy.</li>
+      <li><strong>utm_term</strong> — keyword. For paid search — the query that triggered the ad.</li>
+    </ul>
+
+    <h3>Rules for good UTM tags</h3>
+    <ul>
+      <li>Use only Latin letters, digits, hyphens and underscores</li>
+      <li>Keep a consistent naming convention across your whole team</li>
+      <li>Don't use UTM tags on internal site links — it will skew your data</li>
+      <li>utm_source and utm_medium are required parameters</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why encode UTM tags?</div>
+        <div class="faq-a">Some characters (spaces, non-Latin letters, &, = and others) can break a URL. Encoding replaces them with safe equivalents — for example, a space becomes %20. It's recommended to always encode your tags.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Do UTM tags affect SEO?</div>
+        <div class="faq-a">No, as long as the canonical link is set up correctly. UTM parameters are ignored by search engines when a canonical tag is present. But don't use UTM tags on internal site links — that can create duplicate pages.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What case should I use in UTM tags?</div>
+        <div class="faq-a">Google Analytics is case-sensitive — "Google" and "google" are counted as different sources. It's recommended to always use lowercase for consistency in your reports.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">robots.txt Generator</span></a>
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">sitemap.xml Generator</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode Converter</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Yandex Disk Downloader</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Open Graph Preview Check</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Meta Tag Generator</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/utm.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jugar 2048 Online — Puzle de Fichas en el Navegador | Solvly</title>
+  <meta name="description" content="2048 clásico: combina fichas iguales y llega a la ansiada ficha. Controles con flechas y deslizamientos, tu mejor marca se guarda en el navegador. Sin instalar, sin registro.">
+  <meta name="keywords" content="jugar 2048 online, juego 2048 gratis, puzle de fichas, 2048 en el navegador, jugar 2048 sin registro">
+  <link rel="canonical" href="https://solvly.xyz/es/2048.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/2048.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/2048.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/2048.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/2048.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/2048.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/game2048.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Jugar 2048 Online — Puzle de Fichas en el Navegador">
+  <meta property="og:description" content="2048 clásico: combina fichas iguales y llega a la ansiada ficha. Controles con flechas y deslizamientos, tu mejor marca se guarda en el navegador. Sin instalar, sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/2048.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jugar 2048 Online — Puzle de Fichas en el Navegador">
+  <meta name="twitter:description" content="2048 clásico: combina fichas iguales y llega a la ansiada ficha. Controles con flechas y deslizamientos, tu mejor marca se guarda en el navegador. Sin instalar, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/2048.html#app",
+      "name": "2048",
+      "url": "https://solvly.xyz/es/2048.html",
+      "description": "2048 clásico: combina fichas iguales y llega a la ansiada ficha. Controles con flechas y deslizamientos, tu mejor marca se guarda en el navegador. Sin instalar, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Juegos",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2048",
+          "item": "https://solvly.xyz/es/2048.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/2048.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué «2 2 4» se convierte en «4 4» y no en «8»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una regla del juego original: una ficha solo se puede combinar una vez por turno. Los dos «2» se combinan en un «4», pero ese nuevo «4» ya no puede combinarse de inmediato con el de al lado — lo hará en el siguiente turno. Sin esta regla, el juego sería mucho más fácil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El movimiento no funcionó, nada se mueve",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Significa que en esa dirección no hay nada que mover: todas las fichas ya están pegadas al borde y no hay nada que combinar. Ese movimiento no cuenta, y no aparece ninguna ficha nueva — es una protección contra perder la posición por accidente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se calculan los puntos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada combinación suma el valor de la ficha resultante: combinar dos «2» suma cuatro puntos, dos «4» suma ocho. Solo mover fichas sin combinarlas no da puntos, así que la puntuación refleja cuánto has avanzado realmente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se guarda mi mejor marca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, tu mejor puntuación se guarda en tu navegador y no desaparece al cerrar la página. En modo incógnito o en otro dispositivo empezará de cero — no se envía ningún dato a ningún sitio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es cómodo jugar desde el móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, desliza el dedo por el tablero en la dirección que quieras — la página no se desplazará mientras lo haces. Debajo del tablero también hay botones en pantalla, por si los deslizamientos te resultan poco precisos."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>2048</span>
+    </nav>
+    <h1 class="tool-title">2048</h1>
+    <p class="tool-desc">Mueve las fichas — las iguales se combinan en una que vale el doble. El objetivo es conseguir la ficha 2048, pero el juego no termina ahí. Controles: flechas, WASD o deslizamientos. Tu mejor marca se guarda en el navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="g-bar">
+      <div class="g-scores">
+        <div class="g-score">
+          <b id="g-score">0</b><span>puntos</span>
+          <div class="g-add" id="g-add"></div>
+        </div>
+        <div class="g-score"><b id="g-best">0</b><span>mejor marca</span></div>
+      </div>
+      <div class="g-btns">
+        <button class="g-btn g-btn-main" id="g-new" type="button">Nueva partida</button>
+      </div>
+    </div>
+
+    <div class="g-wrap">
+      <div class="g-board" id="g-board">
+        <div class="g-cells" id="g-cells"></div>
+        <div class="g-tiles" id="g-tiles"></div>
+        <div class="g-overlay" id="g-overlay"></div>
+      </div>
+
+      <div class="g-pad" id="g-pad">
+        <button class="g-dir g-up" data-d="up" type="button">↑</button>
+        <button class="g-dir g-left" data-d="left" type="button">←</button>
+        <button class="g-dir g-down" data-d="down" type="button">↓</button>
+        <button class="g-dir g-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Reglas</h2>
+    <p>Cada movimiento desliza todas las fichas hacia el lado elegido hasta el tope. Dos fichas iguales que quedan una junto a otra se combinan en una — dos «2» dan un «4», dos «4» dan un «8», y así sucesivamente. Después de cada movimiento aparece una ficha nueva en un hueco libre: normalmente un «2», de vez en cuando un «4». Un movimiento que no cambia nada en el tablero no cuenta y no añade una ficha nueva.</p>
+    <p>Un detalle importante: en un mismo movimiento, cada ficha solo participa en una combinación. Si una fila tiene «2 2 4», después del movimiento queda «4 4», no un «8». Precisamente esta regla es la que hace difícil el juego — si no, todo se combinaría demasiado fácil.</p>
+
+    <h3>Cómo jugar mejor</h3>
+    <p>El truco principal es mantener la ficha más grande en una esquina y no dejar que se mueva de ahí. Elige dos direcciones principales, por ejemplo izquierda y abajo, e intenta moverte solo con esas. Es peligroso el movimiento que saca la ficha grande de la esquina: después suele ser imposible recuperar el orden.</p>
+    <p>Coloca las fichas en orden descendente a lo largo de un borde — así los valores vecinos siempre quedan uno junto al otro y se combinan en cadena. Y vigila el espacio libre: cuando quedan una o dos celdas vacías, cualquier movimiento descuidado puede acabar la partida.</p>
+
+    <h3>Qué viene después del 2048</h3>
+    <p>Al conseguir la ansiada ficha verás un mensaje de felicitación y podrás seguir jugando. Después vienen el 4096, el 8192 y el límite teórico de 131072 — para llegar hasta ahí hace falta llenar todo el tablero con una secuencia perfectamente ordenada, algo que solo consiguen unos pocos. La mayoría de jugadores considera el 4096 el objetivo real.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué «2 2 4» se convierte en «4 4» y no en «8»?</div>
+        <div class="faq-a">Es una regla del juego original: una ficha solo se puede combinar una vez por turno. Los dos «2» se combinan en un «4», pero ese nuevo «4» ya no puede combinarse de inmediato con el de al lado — lo hará en el siguiente turno. Sin esta regla, el juego sería mucho más fácil.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El movimiento no funcionó, nada se mueve</div>
+        <div class="faq-a">Significa que en esa dirección no hay nada que mover: todas las fichas ya están pegadas al borde y no hay nada que combinar. Ese movimiento no cuenta, y no aparece ninguna ficha nueva — es una protección contra perder la posición por accidente.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo se calculan los puntos?</div>
+        <div class="faq-a">Cada combinación suma el valor de la ficha resultante: combinar dos «2» suma cuatro puntos, dos «4» suma ocho. Solo mover fichas sin combinarlas no da puntos, así que la puntuación refleja cuánto has avanzado realmente.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se guarda mi mejor marca?</div>
+        <div class="faq-a">Sí, tu mejor puntuación se guarda en tu navegador y no desaparece al cerrar la página. En modo incógnito o en otro dispositivo empezará de cero — no se envía ningún dato a ningún sitio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es cómodo jugar desde el móvil?</div>
+        <div class="faq-a">Sí, desliza el dedo por el tablero en la dirección que quieras — la página no se desplazará mientras lo haces. Debajo del tablero también hay botones en pantalla, por si los deslizamientos te resultan poco precisos.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="snake.html"><span class="rel-icon">🐍</span><span class="rel-name">Snake</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Comprobador de Contraste</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Generador de Degradados CSS</span></a>
+      <a class="rel-card" href="keyboard-test.html"><span class="rel-icon">⌨️</span><span class="rel-name">Probador de Teclado</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Información del Sistema</span></a>
+      <a class="rel-card" href="typing-test.html"><span class="rel-icon">⏱️</span><span class="rel-name">Test de Velocidad de Escritura</span></a>
+    </div>
+    <p class="related-note">La sección "Juegos" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/game2048.js?v=20261208"></script>
+</body>
+</html>

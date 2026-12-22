@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTP Headers & Redirects Check Online | Solvly</title>
+  <meta name="description" content="See the server's response headers, status code, and redirect chain for any URL. Check caching, compression, and security headers.">
+  <meta name="keywords" content="http headers online, redirect checker, server response code, response headers checker, redirect chain">
+  <link rel="canonical" href="https://solvly.xyz/en/http-headers.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/http-headers.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/http-headers.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/http-headers.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/http-headers.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/http-headers.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/http-headers.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="HTTP Headers & Redirects Check Online">
+  <meta property="og:description" content="See the server's response headers, status code, and redirect chain for any URL. Check caching, compression, and security headers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/http-headers.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTTP Headers & Redirects Check Online">
+  <meta name="twitter:description" content="See the server's response headers, status code, and redirect chain for any URL. Check caching, compression, and security headers.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/http-headers.html#app",
+      "name": "HTTP Headers Check",
+      "url": "https://solvly.xyz/en/http-headers.html",
+      "description": "See the server's response headers, status code, and redirect chain for any URL. Check caching, compression, and security headers.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HTTP Headers Check",
+          "item": "https://solvly.xyz/en/http-headers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/http-headers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does HEAD differ from GET?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HEAD only requests the headers, without the page body — it's faster and doesn't load the server as much. GET fetches the whole page, so it sometimes returns extra headers. Some sites block HEAD requests, in which case try GET."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many redirects is acceptable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ideally zero or one. Each redirect adds a full network round trip. A typical unnecessary chain is http → https → www → page: it can be collapsed into a single hop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the address sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The browser can't retrieve a third-party site's headers due to CORS policy, so the request goes through our server. We don't store or log the addresses checked."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>HTTP Headers</span>
+    </nav>
+    <h1 class="tool-title">HTTP Headers Check</h1>
+    <p class="tool-desc">Enter an address — see the status code, all the server's headers, and the full redirect chain.</p>
+  </section>
+
+  <section class="converter">
+    <div class="hh-wrap">
+
+      <!-- Notice -->
+      <div class="hh-notice">
+        <span class="hh-notice-icon">ℹ️</span>
+        <div class="hh-notice-text">
+          <strong>How this works:</strong> the browser can't read another site's headers due to CORS policy, so the request runs on our server — the address you enter is sent to the Solvly server. We don't store the URLs checked.
+        </div>
+      </div>
+
+      <!-- Input -->
+      <div class="hh-input-row">
+        <input type="text" id="hh-url" class="hh-input" placeholder="example.com or https://example.com/page" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Check</button>
+      </div>
+
+      <div class="hh-method">
+        <span class="hh-method-label">Method:</span>
+        <div class="vat-mode-tabs">
+          <button class="vat-mode-tab active" data-method="HEAD">HEAD</button>
+          <button class="vat-mode-tab" data-method="GET">GET</button>
+        </div>
+        <span class="hh-method-hint">HEAD is faster, GET shows more headers</span>
+      </div>
+
+      <!-- Loading -->
+      <div id="hh-loading" class="hh-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Querying the server...</span>
+      </div>
+
+      <!-- Error -->
+      <div id="hh-error" class="hh-error" style="display:none;"></div>
+
+      <!-- Result -->
+      <div id="hh-result" style="display:none;">
+
+        <!-- Summary -->
+        <div class="hh-summary" id="hh-summary"></div>
+
+        <!-- Redirect chain -->
+        <div id="hh-chain-block" style="display:none;">
+          <div class="section-header" style="margin-top:24px;">
+            <span class="section-title">Redirect chain</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="hh-chain" id="hh-chain"></div>
+        </div>
+
+        <!-- Headers -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Response headers</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="hh-headers" id="hh-headers"></div>
+
+        <!-- Analysis -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">What matters</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="hh-analysis" id="hh-analysis"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Why check HTTP headers</h2>
+    <p>Every server response contains service headers: they control caching, compression, security, and where the browser redirects the user. Checking them helps find unnecessary redirects, missing compression, or open security gaps.</p>
+
+    <h3>What to look at</h3>
+    <ul>
+      <li><strong>Status code</strong> — 200 is good, 301/302 is a redirect, 404 is not found, 5xx is a server error</li>
+      <li><strong>Content-Encoding</strong> — whether gzip or brotli compression is enabled</li>
+      <li><strong>Cache-Control</strong> — how long the browser caches the page</li>
+      <li><strong>Strict-Transport-Security</strong> — enforced HTTPS</li>
+      <li><strong>Redirect chain</strong> — every extra hop slows down loading</li>
+    </ul>
+
+    <h3>HTTP headers reference</h3>
+    <p>A full breakdown of the headers most commonly seen in server responses, with an explanation of what each one is for.</p>
+
+    <h4>Caching</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Cache-Control</code></td><td>The main caching header: how long and where to store the response (max-age, no-cache, private, public).</td></tr>
+      <tr><td><code>ETag</code></td><td>A fingerprint of the file's version. The browser uses it to check whether the resource changed, saving bandwidth.</td></tr>
+      <tr><td><code>Last-Modified</code></td><td>The date of the last change. Used for conditional requests.</td></tr>
+      <tr><td><code>Expires</code></td><td>The date the response remains fresh until. A legacy method, superseded by Cache-Control.</td></tr>
+      <tr><td><code>Vary</code></td><td>Which request headers the response depends on. Critical for correct CDN caching.</td></tr>
+      <tr><td><code>Age</code></td><td>How many seconds the response has sat in a proxy or CDN cache.</td></tr>
+    </table>
+
+    <h4>Compression and content</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Content-Encoding</code></td><td>The compression method: gzip, br (brotli), deflate. Shrinks size and speeds up loading.</td></tr>
+      <tr><td><code>Content-Type</code></td><td>The content type and encoding, e.g. text/html; charset=utf-8.</td></tr>
+      <tr><td><code>Content-Length</code></td><td>The size of the response body in bytes.</td></tr>
+      <tr><td><code>Transfer-Encoding</code></td><td>The transfer method: chunked means sending in parts with no size known upfront.</td></tr>
+      <tr><td><code>Content-Disposition</code></td><td>Display the content in the browser (inline) or download it as a file (attachment).</td></tr>
+    </table>
+
+    <h4>Security</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Strict-Transport-Security</code></td><td>HSTS — forces the browser to always use HTTPS. Protection against connection tampering.</td></tr>
+      <tr><td><code>Content-Security-Policy</code></td><td>CSP — an allowlist of sources for scripts and styles. The main defense against XSS attacks.</td></tr>
+      <tr><td><code>X-Content-Type-Options</code></td><td>The nosniff value stops the browser from guessing a file's type — protection against MIME sniffing.</td></tr>
+      <tr><td><code>X-Frame-Options</code></td><td>Allows or blocks embedding the site in an iframe. Protection against clickjacking.</td></tr>
+      <tr><td><code>Referrer-Policy</code></td><td>What referrer information is sent to other sites.</td></tr>
+      <tr><td><code>Permissions-Policy</code></td><td>The page's access to the camera, microphone, geolocation, and other features.</td></tr>
+    </table>
+
+    <h4>CORS (cross-origin requests)</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Access-Control-Allow-Origin</code></td><td>Which domains are allowed to request this resource through the browser.</td></tr>
+      <tr><td><code>Access-Control-Allow-Methods</code></td><td>Which HTTP methods are allowed for cross-origin requests.</td></tr>
+      <tr><td><code>Access-Control-Allow-Credentials</code></td><td>Whether cookies may be sent with cross-origin requests.</td></tr>
+    </table>
+
+    <h4>Server and infrastructure</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Server</code></td><td>The server software: nginx, Apache, etc. Often hidden for security reasons.</td></tr>
+      <tr><td><code>X-Powered-By</code></td><td>The backend technology: PHP, Express. Usually disabled to avoid revealing the stack.</td></tr>
+      <tr><td><code>X-Cache</code></td><td>CDN cache status: HIT — served from cache, MISS — requested from the origin.</td></tr>
+      <tr><td><code>CF-Cache-Status</code></td><td>Cloudflare caching status. The presence of CF-Ray indicates the site is behind Cloudflare.</td></tr>
+      <tr><td><code>Set-Cookie</code></td><td>Sets a cookie in the browser. May appear more than once.</td></tr>
+      <tr><td><code>Location</code></td><td>The redirect target address (3xx status codes).</td></tr>
+    </table>
+
+    <h3>HTTP status codes reference</h3>
+    <p>The status code is a three-digit number the server returns for every request. The first digit defines the group: 2xx — success, 3xx — redirect, 4xx — client-side error, 5xx — server-side error.</p>
+
+    <h4>2xx — success</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>200</code></td><td>OK</td><td>The request succeeded, the server returned content.</td></tr>
+      <tr><td><code>201</code></td><td>Created</td><td>The request succeeded, a new resource was created. Usually a response to POST.</td></tr>
+      <tr><td><code>202</code></td><td>Accepted</td><td>The request was accepted for processing but not yet completed.</td></tr>
+      <tr><td><code>204</code></td><td>No Content</td><td>The request succeeded, but there's no response body.</td></tr>
+      <tr><td><code>206</code></td><td>Partial Content</td><td>Part of a file is returned. Used for resumed downloads and streaming.</td></tr>
+    </table>
+
+    <h4>3xx — redirects</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>301</code></td><td>Moved Permanently</td><td>The resource has moved permanently. Search engines transfer ranking to the new address.</td></tr>
+      <tr><td><code>302</code></td><td>Found</td><td>A temporary redirect. The original address remains the primary one.</td></tr>
+      <tr><td><code>303</code></td><td>See Other</td><td>Look at a different resource, usually via a GET request.</td></tr>
+      <tr><td><code>304</code></td><td>Not Modified</td><td>The resource hasn't changed since the last request — the browser uses the cached version.</td></tr>
+      <tr><td><code>307</code></td><td>Temporary Redirect</td><td>A temporary redirect that preserves the request method.</td></tr>
+      <tr><td><code>308</code></td><td>Permanent Redirect</td><td>A permanent redirect that preserves the request method.</td></tr>
+    </table>
+
+    <h4>4xx — client errors</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>400</code></td><td>Bad Request</td><td>The server couldn't understand the request due to invalid syntax.</td></tr>
+      <tr><td><code>401</code></td><td>Unauthorized</td><td>Authorization is required. The user isn't logged in.</td></tr>
+      <tr><td><code>403</code></td><td>Forbidden</td><td>Access is denied, even with authorization.</td></tr>
+      <tr><td><code>404</code></td><td>Not Found</td><td>The page or resource wasn't found.</td></tr>
+      <tr><td><code>405</code></td><td>Method Not Allowed</td><td>The HTTP method isn't supported for this address.</td></tr>
+      <tr><td><code>408</code></td><td>Request Timeout</td><td>The server didn't receive the request from the client in time.</td></tr>
+      <tr><td><code>410</code></td><td>Gone</td><td>The resource was permanently removed, with no new address.</td></tr>
+      <tr><td><code>418</code></td><td>I'm a teapot</td><td>A joke code from an April Fools' spec: "I'm a teapot."</td></tr>
+      <tr><td><code>429</code></td><td>Too Many Requests</td><td>Too many requests in a short time. A rate limit kicked in.</td></tr>
+    </table>
+
+    <h4>5xx — server errors</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>500</code></td><td>Internal Server Error</td><td>A generic internal server error.</td></tr>
+      <tr><td><code>501</code></td><td>Not Implemented</td><td>The server doesn't support the functionality needed to fulfill the request.</td></tr>
+      <tr><td><code>502</code></td><td>Bad Gateway</td><td>An intermediate server received an invalid response from an upstream server.</td></tr>
+      <tr><td><code>503</code></td><td>Service Unavailable</td><td>The server is temporarily unavailable: overload or maintenance.</td></tr>
+      <tr><td><code>504</code></td><td>Gateway Timeout</td><td>An intermediate server didn't get a response from an upstream server in time.</td></tr>
+    </table>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How does HEAD differ from GET?</div>
+        <div class="faq-a">HEAD only requests the headers, without the page body — it's faster and doesn't load the server as much. GET fetches the whole page, so it sometimes returns extra headers. Some sites block HEAD requests, in which case try GET.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many redirects is acceptable?</div>
+        <div class="faq-a">Ideally zero or one. Each redirect adds a full network round trip. A typical unnecessary chain is http → https → www → page: it can be collapsed into a single hop.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the address sent to a server?</div>
+        <div class="faq-a">Yes. The browser can't retrieve a third-party site's headers due to CORS policy, so the request goes through our server. We don't store or log the addresses checked.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detect Site CMS</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Site Uptime</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Port Check</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">My IP & Geolocation</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Subnet Calculator</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/http-headers.js?v=20261208"></script>
+</body>
+</html>

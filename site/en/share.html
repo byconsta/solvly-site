@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Send a File Directly Between Browsers — No Cloud | Solvly</title>
+  <meta name="description" content="Send a file straight to another person: browser to browser, no cloud involved. The file is never uploaded to a server or stored anywhere. No sign-up, no size limits.">
+  <meta name="keywords" content="send file directly, transfer file without uploading to server, p2p file transfer, online file sharing, webrtc file transfer">
+  <link rel="canonical" href="https://solvly.xyz/en/share.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/share.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/share.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/share.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/share.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/share.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <!-- SEO-OG:start -->
+  <meta property="og:title" content="Send a File Directly Between Browsers — No Cloud | Solvly">
+  <meta property="og:description" content="Send a file straight to another person: browser to browser, no cloud involved. The file is never uploaded to a server or stored anywhere. No sign-up, no size limits.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/share.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Send a File Directly Between Browsers — No Cloud | Solvly">
+  <meta name="twitter:description" content="Send a file straight to another person: browser to browser, no cloud involved. The file is never uploaded to a server or stored anywhere. No sign-up, no size limits.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+  <!-- SEO-OG:end -->
+  <!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/share.html#app",
+      "name": "Send a File Directly",
+      "url": "https://solvly.xyz/en/share.html",
+      "description": "Send a file straight to another person: browser to browser, no cloud involved. The file is never uploaded to a server or stored anywhere. No sign-up, no size limits.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "File Transfer",
+          "item": "https://solvly.xyz/en/share.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/share.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a file size limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technically no — the file isn't uploaded to a server, so our limits don't apply. In practice, connection speed and patience set the limit: a multi-gigabyte file will transfer, just not quickly, and both tabs need to stay open the whole time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the internet connection drops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The transfer pauses and you'll see a message about trying to reconnect. Once the internet is back, the connection is re-established and the transfer resumes right where it left off — the recipient confirms every chunk received, so only what's missing gets resent. Just don't close the tabs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the file stored anywhere on your end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only the service data needed to set up the connection passes through our server — a few kilobytes, deleted after ten minutes. The file itself travels directly between browsers and never physically reaches us."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send a file to a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in either direction. The easiest way is to show the QR code: point the phone's camera at it and it opens the page with the code already filled in. Keep in mind mobile carriers sometimes block direct connections — if it won't connect, switch to Wi-Fi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is the code valid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ten minutes from creation. That's enough time to pass it to the other person and start the transfer — the transfer itself can take longer, the limit only applies to connecting. If the code has expired, pick the file again to get a new one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send to several people at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the connection is always between two browsers: one code, one recipient. To send to a second person, start a new transfer. If you need to distribute a file to many people, a regular cloud service works better."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- SEO-LD:end -->
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/share.css?v=20261208">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>File Transfer</span>
+    </nav>
+    <h1 class="tool-title">Send a File Directly</h1>
+    <p class="tool-desc">Send a file to another person from browser to browser, no cloud involved. The file is never uploaded to a server and isn't stored anywhere — it goes straight to the recipient's computer. No size limits, no sign-up needed.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sh-warn">
+      <span class="sh-warn-i">⚠️</span>
+      <div>
+        <b>Both tabs must stay open until the transfer finishes.</b>
+        The file isn't stored anywhere — it travels directly, so it only exists while
+        both pages are open. If the connection drops, the transfer will resume on its own.
+        But if you close the tab, you'll have to send it again from scratch.
+      </div>
+    </div>
+
+    <div id="sh-start">
+      <div class="sh-modes">
+        <button class="sh-mode is-on" id="sh-mode-send" type="button">📤 Send a file</button>
+        <button class="sh-mode" id="sh-mode-recv" type="button">📥 Receive a file</button>
+      </div>
+
+      <!-- SEND -->
+      <div class="sh-pane show" id="sh-send">
+        <div class="img-dropzone" id="dropzone">
+          <input type="file" id="file-input">
+          <div class="img-dropzone-icon">📤</div>
+          <div class="img-dropzone-title">Drag a file here</div>
+          <div class="img-dropzone-sub">Any file, any size — nothing gets uploaded anywhere</div>
+          <button class="btn-action" style="pointer-events:none;">Choose a file</button>
+        </div>
+
+        <div class="sh-filebox" id="sh-filebox">
+          <div class="sh-file">
+            <span class="sh-file-i">📄</span>
+            <div class="sh-file-t">
+              <b id="sh-filename"></b>
+              <span id="sh-filemeta"></span>
+            </div>
+            <button class="sh-newbtn" id="sh-newfile" type="button">Different file</button>
+          </div>
+
+          <div class="sh-codebox" id="sh-codebox">
+            <div class="sh-code-left">
+              <div class="sh-code-label">Code for the recipient</div>
+              <div class="sh-code" id="sh-code">— — —</div>
+              <button class="sh-btn" id="sh-copycode" type="button">Copy code</button>
+
+              <div class="sh-code-label sh-mt">Or send the link</div>
+              <input type="text" id="sh-link" class="sh-link" readonly>
+              <button class="sh-btn" id="sh-copylink" type="button">Copy link</button>
+            </div>
+            <div class="sh-code-right">
+              <div class="sh-qr" id="sh-qr"></div>
+              <div class="sh-qr-l">Point the phone's camera at it</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECEIVE -->
+      <div class="sh-pane" id="sh-recv">
+        <div class="sh-join">
+          <div class="sh-join-t">Enter the code the sender gave you</div>
+          <div class="sh-join-row">
+            <input type="text" id="sh-input-code" class="sh-input" inputmode="numeric"
+                   maxlength="7" placeholder="000000" autocomplete="off">
+            <button class="btn-action" id="sh-join" type="button">Connect</button>
+          </div>
+        </div>
+      </div>
+
+      <a class="sh-back" id="sh-back" href="share.html">Need it the other way — send a file?</a>
+
+      <div class="sh-msg" id="sh-status"></div>
+
+      <div class="sh-progress" id="sh-progress">
+        <div class="sh-bar-wrap"><div class="sh-bar" id="sh-bar"></div></div>
+        <div class="sh-progtext" id="sh-progtext"></div>
+      </div>
+
+      <label class="sh-again" id="sh-again">
+        <input type="file" id="sh-again-input">
+        <span>📤 Send another file — the connection is already open</span>
+      </label>
+
+      <div class="sh-reshead" id="sh-reshead"></div>
+      <div class="sh-result" id="sh-result"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How it works</h2>
+    <p>The sender picks a file and gets a six-digit code. The recipient opens the same page, switches to "Receive a file" and enters the code — or simply follows the link, which can be sent through a messaging app or shown as a QR code. The browsers then connect directly, and the file travels from one computer to the other.</p>
+    <p>Only the introduction goes through our server: the browsers exchange a few kilobytes of service data to find each other. The file itself never appears there, not even for a moment — it isn't uploaded, isn't stored, and can't be read by anyone else. That's why there's no size limit: we don't store anything.</p>
+
+    <h3>Why you can't close the tabs</h3>
+    <p>Ordinary file-sharing services first take the file in, then hand it to the recipient — which lets the sender leave. This works differently: the file is never stored anywhere, it's read straight from the sender's disk and goes right to the recipient. As long as both pages are open, the connection stays alive. If the internet drops and comes back, the transfer resumes where it stopped. But a closed tab means there's nowhere left to read the data from — you'll have to start over.</p>
+
+    <h3>When a direct connection can't be established</h3>
+    <p>Roughly one time in five, the browsers can't reach each other directly — this is usually blocked by corporate networks with strict rules and by some mobile carriers. The tool will tell you honestly instead of waiting forever. Switching networks usually helps: for example, both sides connecting from home Wi-Fi, or the other way around, from mobile data.</p>
+
+    <h3>How secure is this</h3>
+    <p>The connection between browsers is encrypted — that's built into the technology itself and can't be turned off. The file doesn't pass through any intermediate servers, so there's nowhere for anyone to intercept or store it. The code is valid for ten minutes and works only once: after the transfer, the room closes. Keep in mind that it's the transfer itself that's protected, not whatever happens afterward — keeping the file safe on your own computer is up to the recipient.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I send several files in a row?</div>
+        <div class="faq-a">Yes. After the first file, the connection stays open — the sender gets a "Send another file" button, and no new code is needed. The recipient doesn't have to do anything; files will keep arriving one after another and pile up in a list. Just keep both tabs open.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a file size limit?</div>
+        <div class="faq-a">Technically no — the file isn't uploaded to a server, so our limits don't apply. In practice, connection speed and patience set the limit: a multi-gigabyte file will transfer, just not quickly, and both tabs need to stay open the whole time.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What happens if the internet connection drops?</div>
+        <div class="faq-a">The transfer pauses and you'll see a message about trying to reconnect. Once the internet is back, the connection is re-established and the transfer resumes right where it left off — the recipient confirms every chunk received, so only what's missing gets resent. Just don't close the tabs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file stored anywhere on your end?</div>
+        <div class="faq-a">No. Only the service data needed to set up the connection passes through our server — a few kilobytes, deleted after ten minutes. The file itself travels directly between browsers and never physically reaches us.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I send a file to a phone?</div>
+        <div class="faq-a">Yes, in either direction. The easiest way is to show the QR code: point the phone's camera at it and it opens the page with the code already filled in. Keep in mind mobile carriers sometimes block direct connections — if it won't connect, switch to Wi-Fi.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How long is the code valid?</div>
+        <div class="faq-a">Ten minutes from creation. That's enough time to pass it to the other person and start the transfer — the transfer itself can take longer, the limit only applies to connecting. If the code has expired, pick the file again to get a new one.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I send to several people at once?</div>
+        <div class="faq-a">No, the connection is always between two browsers: one code, one recipient. To send to a second person, start a new transfer. If you need to distribute a file to many people, a regular cloud service works better.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/share.js?v=20261208"></script>
+</body>
+</html>

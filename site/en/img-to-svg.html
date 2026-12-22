@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image to SVG Vector Converter Online | Solvly</title>
+  <meta name="description" content="Free online raster-to-vector SVG converter. Upload PNG or JPG — get an SVG right in your browser, no server upload needed.">
+  <meta name="keywords" content="image to svg converter online, image to vector, png to svg, jpg to svg, free online vectorization">
+  <link rel="canonical" href="https://solvly.xyz/en/img-to-svg.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-to-svg.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-to-svg.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-to-svg.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-to-svg.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-to-svg.html">
+  <meta property="og:title" content="Image to SVG Vector — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-to-svg.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online raster-to-vector SVG converter. Upload PNG or JPG — get an SVG right in your browser, no server upload needed.">
+  <meta property="og:url" content="https://solvly.xyz/en/img-to-svg.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Image to SVG Vector Converter Online">
+  <meta name="twitter:description" content="Free online raster-to-vector SVG converter. Upload PNG or JPG — get an SVG right in your browser, no server upload needed.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-to-svg.html#app",
+      "name": "Image to SVG Vector",
+      "url": "https://solvly.xyz/en/img-to-svg.html",
+      "description": "Free online raster-to-vector SVG converter. Upload PNG or JPG — get an SVG right in your browser, no server upload needed.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Image to SVG Vector",
+          "item": "https://solvly.xyz/en/img-to-svg.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-to-svg.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Vectorization happens entirely in your browser via JavaScript. Your images never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the quality worse than Vector Magic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vector Magic uses paid AI algorithms with machine learning. Our tool uses the open-source Potrace algorithm — it works great for logos and icons, but doesn't analyze complex photos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the brightness threshold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The algorithm converts the image to black and white before tracing. The threshold determines which pixels count as black (outline) and which as white (background). Adjust it for the best result."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Image to Vector</span>
+    </nav>
+    <h1 class="tool-title">Image to SVG Vector</h1>
+    <p class="tool-desc">Upload a PNG or JPG — get a scalable SVG right in your browser. Works best with logos, icons, and images with clean outlines.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/gif,image/bmp,image/webp">
+      <div class="img-dropzone-icon">✏️</div>
+      <div class="img-dropzone-title">Drop your image here</div>
+      <div class="img-dropzone-sub">PNG, JPG, GIF, BMP, WebP · up to 10 MB · works best with logos and icons</div>
+      <button class="btn-action" style="pointer-events:none;">Choose File</button>
+    </div>
+
+    <!-- SETTINGS -->
+    <div id="svg-settings" style="display:none;">
+      <div class="svg-settings-wrap">
+
+        <div class="img-setting-group">
+          <label class="img-setting-label">Brightness threshold: <strong id="threshold-val">128</strong></label>
+          <input type="range" id="threshold" min="1" max="255" value="128" class="img-range">
+          <div style="font-size:11px;color:var(--muted);margin-top:4px;">Lower — darker outlines, higher — lighter</div>
+        </div>
+
+        <div class="img-setting-group">
+          <label class="img-setting-label">Smoothing: <strong id="smooth-val">1</strong></label>
+          <input type="range" id="smooth" min="0" max="5" value="1" step="0.5" class="img-range">
+        </div>
+
+        <div class="img-setting-group">
+          <label class="img-setting-label">Curve optimization: <strong id="optcurve-val">0.2</strong></label>
+          <input type="range" id="optcurve" min="0" max="1" value="0.2" step="0.05" class="img-range">
+        </div>
+
+        <div class="img-setting-group">
+          <label class="img-setting-label">Fill color</label>
+          <div class="qr-color-wrap">
+            <input type="color" id="fill-color" value="#000000" class="qr-color-input">
+            <span id="fill-color-val" class="qr-color-val">#000000</span>
+          </div>
+        </div>
+
+        <button class="btn-action" id="btn-vectorize">⚡ Vectorize</button>
+        <button class="btn-action-outline" id="btn-reset">✕ Upload Another Photo</button>
+
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="svg-result" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title">Result</span>
+        <div class="section-line"></div>
+        <div style="display:flex;gap:8px;">
+          <button class="format-copy" id="btn-copy-svg">Copy SVG</button>
+          <button class="btn-action" id="btn-dl-svg">⬇ Download SVG</button>
+        </div>
+      </div>
+
+      <!-- Comparison -->
+      <div class="svg-compare">
+        <div class="svg-compare-box">
+          <div class="svg-compare-label">Original</div>
+          <img id="original-preview" src="" alt="Original">
+          <div class="svg-compare-meta" id="original-meta"></div>
+        </div>
+        <div class="svg-compare-arrow">→</div>
+        <div class="svg-compare-box">
+          <div class="svg-compare-label">SVG Vector</div>
+          <div id="svg-preview" class="svg-preview-box"></div>
+          <div class="svg-compare-meta" id="svg-meta"></div>
+        </div>
+      </div>
+
+      <!-- SVG code -->
+      <div class="svg-code-wrap">
+        <div class="svg-code-header">
+          <span class="textarea-label">SVG code</span>
+        </div>
+        <pre class="json-output" id="svg-code" style="font-size:11px;max-height:200px;"></pre>
+      </div>
+    </div>
+
+    <!-- LOADING -->
+    <div id="svg-loading" style="display:none;" class="spell-loading">
+      <div class="spell-spinner"></div>
+      <span>Vectorizing image...</span>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How image vectorization works</h2>
+    <p>The tool uses the <strong>Potrace</strong> algorithm — an open-source standard for tracing raster images. It analyzes pixels, finds object boundaries, and builds mathematical Bézier curves.</p>
+
+    <h3>Which images work best</h3>
+    <ul>
+      <li>✅ Logos with clean outlines</li>
+      <li>✅ Icons and pictograms</li>
+      <li>✅ Black-and-white drawings and sketches</li>
+      <li>✅ Barcodes and QR codes</li>
+      <li>⚠️ Photos — the result will be a simplified silhouette</li>
+      <li>❌ Complex photos with gradients — not suitable</li>
+    </ul>
+
+    <h3>Advantages of SVG</h3>
+    <ul>
+      <li>Scales to any size with no loss of quality</li>
+      <li>Small file size for simple images</li>
+      <li>Editable in Figma, Illustrator, Inkscape</li>
+      <li>Supported in all browsers and CSS</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file sent to a server?</div>
+        <div class="faq-a">No. Vectorization happens entirely in your browser via JavaScript. Your images never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is the quality worse than Vector Magic?</div>
+        <div class="faq-a">Vector Magic uses paid AI algorithms with machine learning. Our tool uses the open-source Potrace algorithm — it works great for logos and icons, but doesn't analyze complex photos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is the brightness threshold?</div>
+        <div class="faq-a">The algorithm converts the image to black and white before tracing. The threshold determines which pixels count as black (outline) and which as white (background). Adjust it for the best result.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Background Removal</span></a>
+      <a class="rel-card" href="img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Image Converter</span></a>
+      <a class="rel-card" href="heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+      <a class="rel-card" href="exif.html"><span class="rel-icon">🕵️</span><span class="rel-name">EXIF: View and Remove</span></a>
+      <a class="rel-card" href="photo-id.html"><span class="rel-icon">🪪</span><span class="rel-name">ID Photo</span></a>
+    </div>
+    <p class="related-note">The "Images" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <!-- Potrace JS -->
+  <script src="https://cdn.jsdelivr.net/npm/potrace@2.1.8/potrace.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-to-svg.js?v=20261208"></script>
+</body>
+</html>

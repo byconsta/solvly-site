@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Timer & Stopwatch — Countdown and Pomodoro | Solvly</title>
+  <meta name="description" content="Free countdown timer, stopwatch with laps and Pomodoro timer on one page. Sound alert, time in the tab title, no sign-up.">
+  <meta name="keywords" content="online timer, online stopwatch, countdown timer, pomodoro timer, 5 minute timer, 10 minute timer, stopwatch with laps">
+  <link rel="canonical" href="https://solvly.xyz/en/timer.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/timer.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/timer.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/timer.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/timer.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/timer.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/timer.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Online Timer &amp; Stopwatch — Countdown and Pomodoro">
+  <meta property="og:description" content="Free countdown timer, stopwatch with laps and Pomodoro timer on one page. Sound alert, time in the tab title, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/timer.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Timer &amp; Stopwatch — Countdown and Pomodoro">
+  <meta name="twitter:description" content="Free countdown timer, stopwatch with laps and Pomodoro timer on one page. Sound alert, time in the tab title, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/timer.html#app",
+      "name": "Timer & Stopwatch",
+      "url": "https://solvly.xyz/en/timer.html",
+      "description": "Free countdown timer, stopwatch with laps and Pomodoro timer on one page. Sound alert, time in the tab title, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Timer & Stopwatch",
+          "item": "https://solvly.xyz/en/timer.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/timer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the timer work when the tab is in the background?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The remaining time is calculated from the system clock, so it does not drift. When time runs out a sound plays and the tab title shows that the timer is done. If you close the tab, the countdown stops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I turn the sound off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uncheck \"Sound\" below the timer. The alert will not play, but the completion message still appears."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I set a timer longer than an hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, enter hours, minutes and seconds: the maximum is 99 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are stopwatch laps saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laps are kept while the page is open, and you can record as many as you like. The list is cleared when the page is reloaded."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Timer & Stopwatch</span>
+    </nav>
+    <h1 class="tool-title">Timer & Stopwatch</h1>
+    <p class="tool-desc">A countdown timer, a stopwatch with laps and a Pomodoro timer on one page. A sound plays when time is up, and the remaining time shows in the tab title.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="tm-wrap" data-lang="en">
+      <div class="tm-tabs" role="tablist">
+        <button class="tm-tab active" data-tab="timer">Timer</button>
+        <button class="tm-tab" data-tab="stopwatch">Stopwatch</button>
+        <button class="tm-tab" data-tab="pomodoro">Pomodoro</button>
+      </div>
+
+      <div class="tm-panel active" id="tab-timer">
+        <div class="tm-display" id="tm-display">00:05:00</div>
+        <div class="tm-inputs" id="tm-inputs">
+          <label class="tm-field"><input type="number" id="tm-h" min="0" max="99" value="0" inputmode="numeric"><span>h</span></label>
+          <label class="tm-field"><input type="number" id="tm-m" min="0" max="999" value="5" inputmode="numeric"><span>min</span></label>
+          <label class="tm-field"><input type="number" id="tm-s" min="0" max="59" value="0" inputmode="numeric"><span>sec</span></label>
+        </div>
+        <div class="tm-presets" id="tm-presets" aria-label="Quick presets"><button class="tm-preset" data-sec="60">1 min</button><button class="tm-preset" data-sec="300">5 min</button><button class="tm-preset" data-sec="600">10 min</button><button class="tm-preset" data-sec="900">15 min</button><button class="tm-preset" data-sec="1800">30 min</button><button class="tm-preset" data-sec="3600">60 min</button></div>
+        <div class="tm-actions">
+          <button class="btn-action tm-main" id="tm-start">Start</button>
+          <button class="tm-secondary" id="tm-reset">Reset</button>
+        </div>
+        <div class="tm-msg" id="tm-msg" aria-live="assertive"></div>
+      </div>
+
+      <div class="tm-panel" id="tab-stopwatch">
+        <div class="tm-display" id="sw-display">00:00:00.00</div>
+        <div class="tm-actions">
+          <button class="btn-action tm-main" id="sw-start">Start</button>
+          <button class="tm-secondary" id="sw-lap" disabled>Lap</button>
+          <button class="tm-secondary" id="sw-reset">Reset</button>
+        </div>
+        <ol class="tm-laps" id="sw-laps" aria-label="Laps"></ol>
+      </div>
+
+      <div class="tm-panel" id="tab-pomodoro">
+        <div class="tm-phase" id="pm-phase">Focus</div>
+        <div class="tm-display" id="pm-display">25:00</div>
+        <div class="tm-actions">
+          <button class="btn-action tm-main" id="pm-start">Start</button>
+          <button class="tm-secondary" id="pm-skip">Skip</button>
+          <button class="tm-secondary" id="pm-reset">Reset</button>
+        </div>
+        <div class="tm-count">Pomodoros completed: <b id="pm-count">0</b></div>
+        <div class="tm-settings">
+          <div class="tm-set-title">Settings</div>
+          <label class="tm-set"><span>Focus</span><input type="number" id="pm-w" min="1" max="120" value="25"> min</label>
+          <label class="tm-set"><span>Short break</span><input type="number" id="pm-s" min="1" max="60" value="5"> min</label>
+          <label class="tm-set"><span>Long break</span><input type="number" id="pm-l" min="1" max="90" value="15"> min</label>
+          <label class="tm-set"><span>Long break after</span><input type="number" id="pm-n" min="2" max="10" value="4"> rounds</label>
+        </div>
+      </div>
+
+      <label class="tm-sound"><input type="checkbox" id="tm-sound" checked> <span>Sound</span></label>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Online timer, stopwatch and Pomodoro</h2>
+    <p>Three time tools that need no installation: pick a tab, set the time and press Start. The clock keeps running even when you switch to another browser tab — the remaining time is shown in the tab title, and a sound plays at the end.</p>
+
+    <h3>The Pomodoro technique</h3>
+    <p>Working in short bursts with breaks helps prevent burnout. The classic scheme is 25 minutes of focused work, a 5-minute rest, and after four rounds a longer break of 15–30 minutes. You can change the durations on the Pomodoro tab, and the counter shows how many rounds you have completed.</p>
+
+    <h3>How the time is measured</h3>
+    <p>The timer and stopwatch rely on the system clock rather than interval ticks, so they do not drift when the tab is in the background and the browser throttles its scripts. The stopwatch shows hundredths of a second, and laps are recorded with each lap time and the total.</p>
+
+    <h3>Handy for</h3>
+    <ul>
+      <li>Cooking: a 5, 10 or 15 minute timer in one click.</li>
+      <li>Workouts: a stopwatch with laps for sets and intervals.</li>
+      <li>Study and work: Pomodoro rounds without a separate app.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the timer work when the tab is in the background?</div>
+        <div class="faq-a">Yes. The remaining time is calculated from the system clock, so it does not drift. When time runs out a sound plays and the tab title shows that the timer is done. If you close the tab, the countdown stops.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I turn the sound off?</div>
+        <div class="faq-a">Uncheck &quot;Sound&quot; below the timer. The alert will not play, but the completion message still appears.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I set a timer longer than an hour?</div>
+        <div class="faq-a">Yes, enter hours, minutes and seconds: the maximum is 99 hours.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are stopwatch laps saved?</div>
+        <div class="faq-a">Laps are kept while the page is open, and you can record as many as you like. The list is cleared when the page is reloaded.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Percentage Calculator</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference &amp; Age</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendar &amp; World Time</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Roll a Dice</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/timer.js?v=20261208"></script>
+</body>
+</html>

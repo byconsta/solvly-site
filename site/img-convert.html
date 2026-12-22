@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Конвертор изображений онлайн — JPG PNG WebP AVIF | Solvly</title>
+  <meta name="description" content="Конвертор изображений в браузере: JPG, PNG, WebP, AVIF, GIF. Файлы не уходят на сервер, без регистрации.">
+  <meta name="keywords" content="конвертор изображений онлайн, jpg в png, png в webp, конвертер фото онлайн, перевести картинку в другой формат">
+  <link rel="canonical" href="https://solvly.xyz/img-convert.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-convert.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-convert.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-convert.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-convert.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-convert.html">
+  <meta property="og:title" content="Конвертор изображений онлайн — Solvly">
+  <meta property="og:description" content="Конвертируйте JPG, PNG, WebP, AVIF и GIF прямо в браузере. Бесплатно, без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/img-convert.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-convert.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Конвертор изображений онлайн — JPG PNG WebP AVIF">
+  <meta name="twitter:description" content="Конвертор изображений в браузере: JPG, PNG, WebP, AVIF, GIF. Файлы не уходят на сервер, без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/img-convert.html#app",
+      "name": "Конвертор изображений",
+      "url": "https://solvly.xyz/img-convert.html",
+      "description": "Конвертор изображений в браузере: JPG, PNG, WebP, AVIF, GIF. Файлы не уходят на сервер, без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Изображения",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Конвертор изображений",
+          "item": "https://solvly.xyz/img-convert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/img-convert.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Файлы загружаются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Конвертация полностью происходит в браузере через Canvas API. Ваши файлы не покидают устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему PNG больше JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG использует сжатие без потерь — каждый пиксель сохраняется точно. JPG жертвует частью данных ради меньшего размера. Для фотографий это незаметно, поэтому JPG выигрывает в весе."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно конвертировать сразу несколько файлов?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да — выберите несколько файлов сразу или перетащите их группой. Каждый файл конвертируется отдельно, можно скачать их по одному или все сразу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что значит параметр «Качество»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Применяется к JPG, WebP и AVIF. 100% — максимальное качество, максимальный размер файла. 80–90% — оптимальный баланс для большинства задач. Для PNG параметр не используется, так как PNG всегда без потерь."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему вкладка AVIF недоступна?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Значит, в вашем браузере нет кодировщика AVIF. Открывать такие файлы умеют все современные браузеры, а сохранять в них — пока только Chrome и Edge. Мы проверяем это при открытии страницы и отключаем вкладку, чтобы не отдать файл с расширением .avif, внутри которого на самом деле PNG."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как открыть файл AVIF, если программа его не понимает?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Загрузите его сюда и конвертируйте в JPG или PNG — их понимает любой редактор. Открыть AVIF браузер сможет в любом случае, даже если сохранять в этот формат не умеет."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Конвертор изображений</span>
+    </nav>
+    <h1 class="tool-title">Конвертор изображений</h1>
+    <p class="tool-desc">Загрузите фото и выберите формат — конвертация происходит прямо в браузере. Файлы не отправляются на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*,.avif" multiple>
+      <div class="img-dropzone-icon">🖼️</div>
+      <div class="img-dropzone-title">Перетащите изображения сюда</div>
+      <div class="img-dropzone-sub">или нажмите для выбора · JPG, PNG, WebP, AVIF, GIF, BMP · до 20 МБ каждый</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать файлы</button>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Конвертировать в</label>
+          <div class="img-format-tabs" id="format-tabs">
+            <button class="img-format-tab active" data-fmt="image/jpeg">JPG</button>
+            <button class="img-format-tab" data-fmt="image/png">PNG</button>
+            <button class="img-format-tab" data-fmt="image/webp">WebP</button>
+            <button class="img-format-tab" data-fmt="image/avif">AVIF</button>
+          </div>
+          <div class="img-fmt-note" id="avif-note" style="display:none;">
+            Ваш браузер умеет <strong>открывать</strong> AVIF, но не умеет в него сохранять —
+            встроенного кодировщика в нём нет. Сохранение в AVIF сегодня есть только в Chrome и Edge.
+            Ближайшая замена по весу — WebP.
+          </div>
+        </div>
+
+        <div class="img-setting-group" id="quality-wrap">
+          <label class="img-setting-label">Качество: <strong id="quality-val">90</strong>%</label>
+          <input type="range" id="quality-range" min="10" max="100" value="90" step="5" class="img-range">
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-convert-all">⚡ Конвертировать все</button>
+
+    </div>
+
+    <!-- FILES LIST -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title">Файлы</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Очистить всё</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как работает конвертор изображений</h2>
+    <p>Конвертация происходит через браузерный Canvas API — изображение рисуется на холсте и экспортируется в нужный формат. Ни один файл не загружается на сервер, всё обрабатывается локально на вашем устройстве.</p>
+
+    <h3>Поддерживаемые форматы</h3>
+    <ul>
+      <li><strong>JPG (JPEG)</strong> — сжатие с потерями, лучший выбор для фотографий. Не поддерживает прозрачность.</li>
+      <li><strong>PNG</strong> — сжатие без потерь, поддерживает прозрачность. Подходит для логотипов, скриншотов, графики.</li>
+      <li><strong>WebP</strong> — современный формат Google. Меньше весит чем JPG при том же качестве. Поддерживается всеми современными браузерами.</li>
+      <li><strong>AVIF</strong> — самый экономный из перечисленных, при том же качестве обычно на 20–50% легче JPG. Открывается во всех современных браузерах. Но <strong>сохранять</strong> в AVIF умеют не все: браузерный кодировщик есть только в Chrome и Edge, поэтому в Firefox и Safari эта вкладка будет недоступна. Кодирование AVIF заметно медленнее остальных форматов — на большой фотографии это несколько секунд.</li>
+    </ul>
+
+    <h3>Когда что использовать</h3>
+    <ul>
+      <li>Для сайта — <strong>AVIF</strong> даёт самый малый вес, <strong>WebP</strong> — почти столько же и работает везде</li>
+      <li>Для фотографий — <strong>JPG</strong> с качеством 80–90%</li>
+      <li>Для логотипов и иконок с прозрачностью — <strong>PNG</strong></li>
+      <li>Для печати — <strong>PNG</strong> без потерь</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файлы загружаются на сервер?</div>
+        <div class="faq-a">Нет. Конвертация полностью происходит в браузере через Canvas API. Ваши файлы не покидают устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему PNG больше JPG?</div>
+        <div class="faq-a">PNG использует сжатие без потерь — каждый пиксель сохраняется точно. JPG жертвует частью данных ради меньшего размера. Для фотографий это незаметно, поэтому JPG выигрывает в весе.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно конвертировать сразу несколько файлов?</div>
+        <div class="faq-a">Да — выберите несколько файлов сразу или перетащите их группой. Каждый файл конвертируется отдельно, можно скачать их по одному или все сразу.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что значит параметр «Качество»?</div>
+        <div class="faq-a">Применяется к JPG, WebP и AVIF. 100% — максимальное качество, максимальный размер файла. 80–90% — оптимальный баланс для большинства задач. Для PNG параметр не используется, так как PNG всегда без потерь.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему вкладка AVIF недоступна?</div>
+        <div class="faq-a">Значит, в вашем браузере нет кодировщика AVIF. Открывать такие файлы умеют все современные браузеры, а сохранять в них — пока только Chrome и Edge. Мы проверяем это при открытии страницы и отключаем вкладку, чтобы не отдать вам файл с расширением .avif, внутри которого на самом деле PNG.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как открыть файл AVIF, если программа его не понимает?</div>
+        <div class="faq-a">Загрузите его сюда и конвертируйте в JPG или PNG — их понимает любой редактор. Открыть AVIF браузер сможет в любом случае, даже если сохранять в этот формат не умеет.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+      <a class="rel-card" href="exif.html"><span class="rel-icon">🕵️</span><span class="rel-name">EXIF: просмотр и удаление</span></a>
+      <a class="rel-card" href="photo-id.html"><span class="rel-icon">🪪</span><span class="rel-name">Фото на документы</span></a>
+      <a class="rel-card" href="base64-image.html"><span class="rel-icon">🔀</span><span class="rel-name">Base64 ↔ картинка</span></a>
+      <a class="rel-card" href="favicon-generator.html"><span class="rel-icon">⭐</span><span class="rel-name">Генератор favicon</span></a>
+      <a class="rel-card" href="img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Сжатие изображений</span></a>
+    </div>
+    <p class="related-note">Раздел «Изображения» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-convert.js?v=20261208"></script>
+</body>
+</html>

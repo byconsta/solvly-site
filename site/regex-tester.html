@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тестер регулярных выражений онлайн — regex tester | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-тестер регулярных выражений. Проверяйте regex в реальном времени с подсветкой совпадений и группами захвата.">
+  <meta name="keywords" content="тестер регулярных выражений, regex tester онлайн, проверка regex, regex 101 на русском">
+  <link rel="canonical" href="https://solvly.xyz/regex-tester.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/regex-tester.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/regex-tester.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/regex-tester.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/regex-tester.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/regex-tester.html">
+  <meta property="og:title" content="Тестер регулярных выражений — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/regex-tester.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн-тестер регулярных выражений. Проверяйте regex в реальном времени с подсветкой совпадений и группами захвата.">
+  <meta property="og:url" content="https://solvly.xyz/regex-tester.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Тестер регулярных выражений онлайн — regex tester">
+  <meta name="twitter:description" content="Бесплатный онлайн-тестер регулярных выражений. Проверяйте regex в реальном времени с подсветкой совпадений и группами захвата.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/regex-tester.html#app",
+      "name": "Тестер регулярных выражений",
+      "url": "https://solvly.xyz/regex-tester.html",
+      "description": "Бесплатный онлайн-тестер регулярных выражений. Проверяйте regex в реальном времени с подсветкой совпадений и группами захвата.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Тестер регулярных выражений",
+          "item": "https://solvly.xyz/regex-tester.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/regex-tester.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем отличаются флаги g, i, m?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "g (global) — находит все совпадения, не только первое. i (ignore case) — не учитывает регистр букв. m (multiline) — ^ и $ работают для каждой строки отдельно, а не только для всего текста."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что такое группы захвата?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Части паттерна в круглых скобках (...) которые «запоминаются» отдельно. Например, в /(\\d{3})-(\\d{4})/ первая группа захватит код, вторая — номер."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему \\w не находит русские буквы?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В JavaScript \\w означает только латинские буквы, цифры и подчёркивание. Для кириллицы используйте [а-яё] или \\p{L} с включённым флагом u."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Одинаковы ли регулярные выражения в JavaScript, PHP и Python?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Основные конструкции совпадают, но есть различия: синтаксис именованных групп, поддержка просмотра назад, флаги и работа с юникодом. Тестер использует движок JavaScript, поэтому для другого языка результат стоит перепроверить в нём."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Тестер regex</span>
+    </nav>
+    <h1 class="tool-title">Тестер регулярных выражений</h1>
+    <p class="tool-desc">Введите regex и тестовый текст — совпадения подсветятся мгновенно. Поддерживает группы захвата и все флаги JavaScript.</p>
+  </section>
+
+  <section class="converter">
+    <div class="regex-wrap">
+
+      <!-- ПАТТЕРН -->
+      <div class="regex-pattern-row">
+        <div class="regex-pattern-wrap">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-pattern" class="regex-pattern-input" placeholder="введите паттерн..." spellcheck="false">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-flags" class="regex-flags-input" placeholder="gi" maxlength="6" spellcheck="false">
+        </div>
+        <div class="regex-error" id="regex-error"></div>
+      </div>
+
+      <!-- ФЛАГИ -->
+      <div class="regex-flags-checks">
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="g" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">g — глобальный</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="i" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">i — без регистра</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="m">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">m — многострочный</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="s">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">s — точка = любой символ</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="u">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">u — юникод</span>
+        </label>
+      </div>
+
+      <!-- ТЕКСТ -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">Тестовый текст</label>
+        <div class="regex-highlight-wrap">
+          <div id="regex-highlight" class="regex-highlight"></div>
+          <textarea id="regex-test-text" class="regex-textarea" spellcheck="false" placeholder="Вставьте текст для проверки regex..."></textarea>
+        </div>
+      </div>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div class="regex-result-info" id="regex-result-info"></div>
+
+      <!-- ГРУППЫ -->
+      <div id="regex-groups-wrap" style="display:none;">
+        <div class="section-header" style="margin-top:20px;">
+          <span class="section-title">Совпадения и группы</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="regex-matches-list" id="regex-matches-list"></div>
+      </div>
+
+      <!-- ШПАРГАЛКА -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Шпаргалка по regex</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="regex-cheatsheet">
+        <div class="regex-cheat-item"><code>.</code><span>любой символ</span></div>
+        <div class="regex-cheat-item"><code>\d</code><span>цифра [0-9]</span></div>
+        <div class="regex-cheat-item"><code>\w</code><span>буква, цифра, _</span></div>
+        <div class="regex-cheat-item"><code>\s</code><span>пробельный символ</span></div>
+        <div class="regex-cheat-item"><code>^</code><span>начало строки</span></div>
+        <div class="regex-cheat-item"><code>$</code><span>конец строки</span></div>
+        <div class="regex-cheat-item"><code>*</code><span>0 или больше раз</span></div>
+        <div class="regex-cheat-item"><code>+</code><span>1 или больше раз</span></div>
+        <div class="regex-cheat-item"><code>?</code><span>0 или 1 раз</span></div>
+        <div class="regex-cheat-item"><code>{n,m}</code><span>от n до m раз</span></div>
+        <div class="regex-cheat-item"><code>[abc]</code><span>один из символов</span></div>
+        <div class="regex-cheat-item"><code>(...)</code><span>группа захвата</span></div>
+        <div class="regex-cheat-item"><code>(?:...)</code><span>группа без захвата</span></div>
+        <div class="regex-cheat-item"><code>a|b</code><span>а или b</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Тестер регулярных выражений онлайн</h2>
+    <p>Инструмент позволяет проверять regex-паттерны в реальном времени, видеть подсвеченные совпадения прямо в тексте и анализировать группы захвата. Использует движок регулярных выражений JavaScript.</p>
+
+    <!-- ENRICH-RU -->
+    <h3>Готовые шаблоны</h3>
+    <ul>
+      <li><strong>Дата ДД.ММ.ГГГГ</strong> — <code>\b\d{2}\.\d{2}\.\d{4}\b</code></li>
+      <li><strong>Число с десятичной частью</strong> — <code>-?\d+(?:[.,]\d+)?</code></li>
+      <li><strong>Цвет HEX</strong> — <code>#(?:[0-9a-fA-F]{3}){1,2}\b</code></li>
+      <li><strong>Адрес сайта</strong> — <code>https?:\/\/[^\s]+</code></li>
+      <li><strong>Email (упрощённо)</strong> — <code>^[^\s@]+@[^\s@]+\.[^\s@]+$</code></li>
+      <li><strong>IPv4 (без проверки диапазона)</strong> — <code>\b(?:\d{1,3}\.){3}\d{1,3}\b</code></li>
+    </ul>
+    <p>Эти шаблоны удобны для поиска и извлечения данных. Для строгой проверки (например, адреса электронной почты) одной регулярки обычно недостаточно.</p>
+
+    <h3>Жадные и ленивые квантификаторы</h3>
+    <p>Квантификаторы <code>*</code> и <code>+</code> по умолчанию «жадные»: они захватывают как можно больше. В тексте <code>&lt;b&gt;один&lt;/b&gt; и &lt;b&gt;два&lt;/b&gt;</code> шаблон <code>&lt;b&gt;.*&lt;/b&gt;</code> захватит всё от первого тега до последнего, а ленивый <code>&lt;b&gt;.*?&lt;/b&gt;</code> найдёт два отдельных совпадения.</p>
+
+    <h3>Кириллица в регулярных выражениях</h3>
+    <p>В JavaScript <code>\w</code> и <code>\b</code> работают только с латиницей, цифрами и подчёркиванием, русские буквы они не считают. Используйте диапазон <code>[а-яё]</code> или, при включённом флаге <code>u</code>, класс <code>\p{L}</code>, который подходит для букв любого алфавита.</p>
+
+    <h3>Полезные конструкции</h3>
+    <ul>
+      <li><code>(?&lt;год&gt;\d{4})</code> — именованная группа захвата.</li>
+      <li><code>(?=...)</code> и <code>(?!...)</code> — проверка того, что дальше есть (или нет) нужный текст, без захвата.</li>
+      <li><code>(?&lt;=...)</code> — проверка того, что стоит перед совпадением (поддерживается в современных браузерах).</li>
+      <li>Символы <code>. * + ? ( ) [ ] { } \ ^ $ |</code> нужно экранировать обратной косой чертой, если вы ищете их как обычные символы.</li>
+    </ul>
+
+    <h3>Медленные регулярные выражения</h3>
+    <p>Вложенные квантификаторы вида <code>(a+)+</code> на длинном тексте могут вызвать катастрофический откат: проверка начнёт занимать секунды и дольше. Если тестер «зависает» на вашем тексте, упростите шаблон и избегайте вложенных повторов.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем отличаются флаги g, i, m?</div>
+        <div class="faq-a">g (global) — находит все совпадения, не только первое. i (ignore case) — не учитывает регистр букв. m (multiline) — ^ и $ работают для каждой строки отдельно, а не только для всего текста.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что такое группы захвата?</div>
+        <div class="faq-a">Части паттерна в круглых скобках (...) которые «запоминаются» отдельно. Например, в /(\d{3})-(\d{4})/ первая группа захватит код, вторая — номер.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему \w не находит русские буквы?</div>
+        <div class="faq-a">В JavaScript \w означает только латинские буквы, цифры и подчёркивание. Для кириллицы используйте [а-яё] или \p{L} с включённым флагом u.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Одинаковы ли регулярные выражения в JavaScript, PHP и Python?</div>
+        <div class="faq-a">Основные конструкции совпадают, но есть различия: синтаксис именованных групп, поддержка просмотра назад, флаги и работа с юникодом. Тестер использует движок JavaScript, поэтому для другого языка результат стоит перепроверить в нём.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Визуализация данных</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS и JS минификатор</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON инструменты</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON конвертор</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/regex-tester.js?v=20261208"></script>
+</body>
+</html>

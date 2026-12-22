@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roll a Dice Online — D6 Dice Roller | Solvly</title>
+  <meta name="description" content="Roll dice online for free. 1 to 6 dice with a roll animation. Perfect for board games.">
+  <meta name="keywords" content="roll a dice online, dice roller online, online dice, dice roller, d6 dice">
+  <link rel="canonical" href="https://solvly.xyz/en/dice.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dice.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dice.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dice.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dice.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dice.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dice.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Roll a Dice Online — D6 Dice Roller">
+  <meta property="og:description" content="Roll dice online for free. 1 to 6 dice with a roll animation. Perfect for board games.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/dice.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roll a Dice Online — D6 Dice Roller">
+  <meta name="twitter:description" content="Roll dice online for free. 1 to 6 dice with a roll animation. Perfect for board games.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/dice.html#app",
+      "name": "Dice Roller",
+      "url": "https://solvly.xyz/en/dice.html",
+      "description": "Roll dice online for free. 1 to 6 dice with a roll animation. Perfect for board games.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generators",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dice Roller",
+          "item": "https://solvly.xyz/en/dice.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/dice.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are the rolls really random?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The tool uses the Web Crypto API — the same random number generator used in cryptography. Results are fully unpredictable and equally likely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I roll several dice at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, choose from 1 to 6 dice — they all roll at the same time, and the total is calculated automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the probability of rolling a six?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On one die it is 1 in 6, about 16.7%. The chance of at least one six on two dice is 11 in 36, about 30.6%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is an online die different from a real one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The odds are the same as for a fair physical die. The difference is convenience: you don't have to find dice or stop them falling off the table, and your roll history stays on screen."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Dice Roller</span>
+    </nav>
+    <h1 class="tool-title">Dice Roller</h1>
+    <p class="tool-desc">Choose the number of dice and click "Roll". Perfect for board games when you don't have real dice on hand.</p>
+  </section>
+
+  <section class="converter">
+    <div class="dice-wrap">
+
+      <!-- Count selection -->
+      <div class="dice-count-row">
+        <span class="dice-count-label">Dice:</span>
+        <div class="dice-count-btns">
+          <button class="dice-count-btn active" data-count="1">1</button>
+          <button class="dice-count-btn" data-count="2">2</button>
+          <button class="dice-count-btn" data-count="3">3</button>
+          <button class="dice-count-btn" data-count="4">4</button>
+          <button class="dice-count-btn" data-count="5">5</button>
+          <button class="dice-count-btn" data-count="6">6</button>
+        </div>
+      </div>
+
+      <!-- Dice field -->
+      <div class="dice-arena" id="dice-arena"></div>
+
+      <!-- Row: total + button -->
+      <div class="dice-action-row">
+        <div class="dice-total" id="dice-total">
+          <span class="dice-total-label">Total:</span>
+          <span class="dice-total-value" id="dice-total-value">—</span>
+        </div>
+        <button class="btn-action dice-roll-btn" id="btn-roll">🎲 Roll</button>
+      </div>
+
+      <!-- History -->
+      <div class="dice-history" id="dice-history" style="display:none;">
+        <div class="dice-history-title">Roll history</div>
+        <div class="dice-history-list" id="dice-history-list"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Virtual dice</h2>
+    <p>An online dice roller replaces real dice when you don't have them on hand. Results are generated with the browser's cryptographically strong random number generator — rolls are fair and unpredictable.</p>
+
+    <!-- ENRICH-EN -->
+    <h3>Odds when you roll two dice</h3>
+    <p>The sum of two dice is not evenly distributed: each total can be made in a different number of the 36 possible combinations.</p>
+    <ul>
+      <li>2 and 12 — 1 in 36 (≈ 2.8%);</li>
+      <li>3 and 11 — 2 in 36 (≈ 5.6%);</li>
+      <li>4 and 10 — 3 in 36 (≈ 8.3%);</li>
+      <li>5 and 9 — 4 in 36 (≈ 11.1%);</li>
+      <li>6 and 8 — 5 in 36 (≈ 13.9%);</li>
+      <li>7 — 6 in 36 (≈ 16.7%), the most common total.</li>
+    </ul>
+
+    <h3>What an online die is good for</h3>
+    <ul>
+      <li>Board games when the dice are lost or left at home.</li>
+      <li>Deciding who goes first, or settling a small draw between friends.</li>
+      <li>Probability exercises: you can quickly roll a long series and check the history.</li>
+    </ul>
+
+    <h3>The die has no memory</h3>
+    <p>Every roll is independent of the previous ones: three sixes in a row make a fourth six neither less nor more likely, the chance is still 1 in 6. The generator takes random bytes from the browser and discards values that would favor certain faces, so every face comes up with equal probability.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are the rolls really random?</div>
+        <div class="faq-a">Yes. The tool uses the Web Crypto API — the same random number generator used in cryptography. Results are fully unpredictable and equally likely.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I roll several dice at once?</div>
+        <div class="faq-a">Yes, choose from 1 to 6 dice — they all roll at the same time, and the total is calculated automatically.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is the probability of rolling a six?</div>
+        <div class="faq-a">On one die it is 1 in 6, about 16.7%. The chance of at least one six on two dice is 11 in 36, about 30.6%.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How is an online die different from a real one?</div>
+        <div class="faq-a">The odds are the same as for a fair physical die. The difference is convenience: you don't have to find dice or stop them falling off the table, and your roll history stays on screen.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">UUID/GUID Generator</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">QR Code Generator</span></a>
+      <a class="rel-card" href="qr-scan.html"><span class="rel-icon">🔍</span><span class="rel-name">QR Code Scanner</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Password Generator</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Password Strength Check</span></a>
+    </div>
+    <p class="related-note">The "Generators" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dice.js?v=20261208"></script>
+</body>
+</html>

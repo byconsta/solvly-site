@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Transcribir Audio y Video a Texto Online — Gratis | Solvly</title>
+  <meta name="description" content="Convierte el habla de una grabación en texto directamente en tu navegador: notas de voz, entrevista, clase, video. Whisper funciona en tu dispositivo, la grabación nunca se envía a un servidor. Subtítulos SRT y texto listos.">
+  <meta name="keywords" content="transcribir audio a texto, transcripción online gratis, convertir voz a texto, whisper online, subtítulos automáticos de video, audio a texto sin registro">
+  <link rel="canonical" href="https://solvly.xyz/es/transcribe.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/transcribe.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/transcribe.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/transcribe.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/transcribe.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/transcribe.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/transcribe.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Transcribir Audio y Video a Texto Online — Gratis">
+  <meta property="og:description" content="Convierte el habla de una grabación en texto directamente en tu navegador: notas de voz, entrevista, clase, video. Whisper funciona en tu dispositivo, la grabación nunca se envía a un servidor. Subtítulos SRT y texto listos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/transcribe.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Transcribir Audio y Video a Texto Online — Gratis">
+  <meta name="twitter:description" content="Convierte el habla de una grabación en texto directamente en tu navegador: notas de voz, entrevista, clase, video. Whisper funciona en tu dispositivo, la grabación nunca se envía a un servidor. Subtítulos SRT y texto listos.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/transcribe.html#app",
+      "name": "Transcribir Audio y Video a Texto",
+      "url": "https://solvly.xyz/es/transcribe.html",
+      "description": "Convierte el habla de una grabación en texto directamente en tu navegador: notas de voz, entrevista, clase, video. Whisper funciona en tu dispositivo, la grabación nunca se envía a un servidor. Subtítulos SRT y texto listos.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Transcribir Audio y Video a Texto",
+          "item": "https://solvly.xyz/es/transcribe.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/transcribe.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se envía la grabación a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, y esa es la principal diferencia de esta herramienta. El archivo se lee y reconoce en el navegador — la única solicitud que sale es para el propio modelo, que se descarga de un almacenamiento público y queda en caché. Ni el audio ni el texto se transmiten a ningún lugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué tarda tanto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque los cálculos se hacen en tu dispositivo, no en un servidor con una GPU potente. Hay tres formas de acelerarlo: abrir la página en Chrome o Edge en un ordenador, elegir un modelo más ligero y dividir una grabación larga en partes. La primera vez siempre es más lenta — incluye la descarga del modelo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo cerrar la pestaña mientras trabaja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, la transcripción se interrumpirá: todo se calcula directamente en esa pestaña. Puedes minimizar la ventana o cambiar a otra pestaña — el proceso continúa, aunque en segundo plano el navegador a veces ralentiza los cálculos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La herramienta distingue entre hablantes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, aquí no hay etiquetado por hablante — es una tarea aparte que requiere otro modelo. El habla de todos los participantes va al mismo texto. Para una entrevista entre dos personas el resultado sigue siendo útil, pero tendrás que separar las intervenciones manualmente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es el archivo SRT y qué hago con él?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es un formato estándar de subtítulos con marcas de tiempo. Ponlo junto al video con el mismo nombre — la mayoría de los reproductores detectarán los subtítulos automáticamente. También lo aceptan YouTube y los editores de video, donde puedes corregir el texto antes de publicar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "No se reconoció nada, o el texto no tiene sentido",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La causa más frecuente es el idioma: si la grabación tiene habla en español pero se seleccionó inglés, el modelo intentará forzar los sonidos a palabras en inglés y producirá algo sin sentido. Revisa la selección de idioma. El modelo también tiende a \"inventar\" frases en tramos de silencio o música — es mejor recortarlos de antemano."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Voz a Texto</span>
+    </nav>
+    <h1 class="tool-title">Transcribir Audio y Video a Texto</h1>
+    <p class="tool-desc">Una nota de voz, una entrevista, una clase, un mensaje de voz de una app de mensajería, un video — el habla se convierte en texto con marcas de tiempo, que se transforman al instante en subtítulos. El reconocimiento con Whisper funciona directamente en tu dispositivo: la grabación nunca se envía a ningún lugar. A cambio, hay que descargar el modelo una vez y esperar más que en un servidor — de eso hablamos con honestidad más abajo.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="tr-device" id="tr-device"></div>
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="audio/*,video/*,.mp3,.wav,.m4a,.ogg,.opus,.mp4,.webm,.mov,.mkv">
+      <div class="img-dropzone-icon">🎙️</div>
+      <div class="img-dropzone-title">Suelta tu grabación aquí</div>
+      <div class="img-dropzone-sub">MP3, WAV, M4A, OGG, y video MP4, WebM, MOV · hasta 300 MB</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir Archivo</button>
+    </div>
+
+    <div class="tr-stage" id="tr-stage">
+
+      <div class="tr-file">
+        <span class="tr-file-i">🎧</span>
+        <div class="tr-file-info">
+          <div class="tr-filename" id="tr-filename"></div>
+          <div class="tr-filemeta" id="tr-filemeta"></div>
+        </div>
+        <button class="tr-newbtn" id="tr-new" type="button">Otro Archivo</button>
+      </div>
+
+      <div class="tr-opts">
+        <label class="tr-field">
+          <span class="tr-label">Modelo</span>
+          <select id="tr-model">
+            <option value="tiny">Ligero</option>
+            <option value="base" selected>Estándar</option>
+            <option value="small">Preciso</option>
+          </select>
+        </label>
+        <label class="tr-field">
+          <span class="tr-label">Idioma de la grabación</span>
+          <select id="tr-lang">
+            <option value="ru">Ruso</option>
+            <option value="en">Inglés</option>
+            <option value="auto">Detectar automáticamente</option>
+            <option value="uk">Ucraniano</option>
+            <option value="de">Alemán</option>
+            <option value="fr">Francés</option>
+            <option value="es" selected>Español</option>
+            <option value="it">Italiano</option>
+            <option value="tr">Turco</option>
+            <option value="zh">Chino</option>
+          </select>
+        </label>
+        <div class="tr-modelnote" id="tr-modelnote"></div>
+      </div>
+
+      <button class="btn-action tr-run" id="tr-run" type="button" disabled>▶ Transcribir</button>
+
+      <div class="tr-progress" id="tr-progress">
+        <div class="tr-bar-wrap"><div class="tr-bar" id="tr-bar"></div></div>
+        <div class="tr-progtext" id="tr-progtext"></div>
+        <div class="tr-progtip">Puedes minimizar la pestaña, pero no cerrarla. La primera vez es más lenta que las demás — el modelo se descarga una vez y después se toma de la memoria del navegador.</div>
+      </div>
+
+      <div class="tr-result" id="tr-result">
+        <div class="tr-result-head">
+          <span class="tr-result-t">Transcripción</span>
+          <div class="tr-result-btns">
+            <button class="tr-btn" id="tr-copy" type="button">Copiar</button>
+            <button class="tr-btn" id="tr-txt" type="button">Descargar TXT</button>
+            <button class="tr-btn" id="tr-srt" type="button">Subtítulos SRT</button>
+          </div>
+        </div>
+        <div class="tr-warn" id="tr-warn"></div>
+        <textarea id="tr-text" class="tr-text" spellcheck="false"></textarea>
+        <div class="tr-chunks-t">Por tiempo</div>
+        <div class="tr-chunks" id="tr-chunks"></div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo funciona</h2>
+    <p>Sube una grabación, elige el idioma y pulsa "Transcribir". La pista de audio se extrae automáticamente de un video, no hace falta convertirlo aparte. El resultado aparece de dos formas: texto continuo que puedes corregir directamente en la página y copiar, y un desglose por tiempo — con el que se generan subtítulos en formato SRT, comprensible para cualquier reproductor o editor de video.</p>
+    <p>El reconocimiento lo hace el modelo Whisper de OpenAI, pero no en un servidor ajeno, sino en tu propio navegador. La grabación no sale de tu dispositivo ni un segundo — para entrevistas, consultas médicas, grabaciones de reuniones y notas de voz personales, esa es la gran diferencia frente a los servicios online a los que hay que subir el archivo.</p>
+
+    <h3>Qué cuesta a cambio</h3>
+    <p>Honestamente, sobre las desventajas. El modelo hay que descargarlo una vez: desde cuarenta megabytes para la versión ligera hasta doscientos cincuenta para la más precisa. Después se guarda en el navegador, y las siguientes veces empiezan de inmediato. La velocidad depende del dispositivo: si el navegador puede calcular con la GPU, diez minutos de grabación se transcriben en unos dos o tres minutos, mientras que solo con la CPU la misma grabación puede tardar media hora. En Chrome y Edge en un ordenador casi siempre hay aceleración disponible; en otros navegadores y en móviles, no tanto.</p>
+    <p>La calidad tampoco es perfecta. El habla clara de una sola persona se reconoce bien, mientras que el ruido de la calle, varias personas hablando a la vez, un acento marcado, términos técnicos y nombres propios provocan errores. Casi siempre hay que revisar la transcripción — ahorra la mayor parte del tiempo de escritura, pero no sustituye a un corrector.</p>
+
+    <h3>Qué modelo elegir</h3>
+    <p>El estándar es un buen punto de partida: calidad aceptable con un tamaño moderado. El ligero es útil cuando solo necesitas entender rápido el contenido de una grabación larga, o tu dispositivo es limitado. El preciso tiene sentido para audio complicado y documentos importantes, pero tarda más en descargarse y funciona aproximadamente al doble de lento que el estándar.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía la grabación a un servidor?</div>
+        <div class="faq-a">No, y esa es la principal diferencia de esta herramienta. El archivo se lee y reconoce en el navegador — la única solicitud que sale es para el propio modelo, que se descarga de un almacenamiento público y queda en caché. Ni el audio ni el texto se transmiten a ningún lugar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué tarda tanto?</div>
+        <div class="faq-a">Porque los cálculos se hacen en tu dispositivo, no en un servidor con una GPU potente. Hay tres formas de acelerarlo: abrir la página en Chrome o Edge en un ordenador, elegir un modelo más ligero y dividir una grabación larga en partes. La primera vez siempre es más lenta — incluye la descarga del modelo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo cerrar la pestaña mientras trabaja?</div>
+        <div class="faq-a">No, la transcripción se interrumpirá: todo se calcula directamente en esa pestaña. Puedes minimizar la ventana o cambiar a otra pestaña — el proceso continúa, aunque en segundo plano el navegador a veces ralentiza los cálculos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La herramienta distingue entre hablantes?</div>
+        <div class="faq-a">No, aquí no hay etiquetado por hablante — es una tarea aparte que requiere otro modelo. El habla de todos los participantes va al mismo texto. Para una entrevista entre dos personas el resultado sigue siendo útil, pero tendrás que separar las intervenciones manualmente.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es el archivo SRT y qué hago con él?</div>
+        <div class="faq-a">Es un formato estándar de subtítulos con marcas de tiempo. Ponlo junto al video con el mismo nombre — la mayoría de los reproductores detectarán los subtítulos automáticamente. También lo aceptan YouTube y los editores de video, donde puedes corregir el texto antes de publicar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">No se reconoció nada, o el texto no tiene sentido</div>
+        <div class="faq-a">La causa más frecuente es el idioma: si la grabación tiene habla en español pero se seleccionó inglés, el modelo intentará forzar los sonidos a palabras en inglés y producirá algo sin sentido. Revisa la selección de idioma. El modelo también tiende a "inventar" frases en tramos de silencio o música — es mejor recortarlos de antemano.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Quitar Audio de Video</span></a>
+      <a class="rel-card" href="/es/video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Video a GIF</span></a>
+      <a class="rel-card" href="/es/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Grabadora de Pantalla</span></a>
+      <a class="rel-card" href="/es/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Convertidor de Video</span></a>
+      <a class="rel-card" href="/es/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar Video</span></a>
+      <a class="rel-card" href="/es/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extraer Audio de Video</span></a>
+    </div>
+    <p class="related-note">La categoría "Video y Audio" y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/transcribe.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+/* ===== VIDEO MUTE ===== */
+
+/* Панель */
+.vm-panel {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.vm-file {
+  font-size: 13px;
+  color: var(--muted);
+  word-break: break-all;
+  margin-bottom: 18px;
+}
+.vm-file strong { color: var(--text); }
+
+/* Превью видео */
+.vm-video-wrap {
+  width: 100%;
+  background: #0F172A;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.vm-video-wrap video {
+  width: 100%;
+  max-height: 400px;
+  display: block;
+}
+
+/* Заметка о звуке */
+.vm-note {
+  font-size: 13px;
+  line-height: 1.6;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 24px;
+}
+.vm-note--ok {
+  color: var(--text);
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+}
+.vm-note--warn {
+  color: #B45309;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+}
+
+/* Действия */
+.vm-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.vm-actions .btn-action,
+.vm-actions .btn-action-outline {
+  justify-content: center;
+  line-height: 1;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+
+/* Прогресс */
+.vm-progress {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+.vm-progress-bar {
+  height: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.vm-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+.vm-progress-text {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Результат */
+.vm-result {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.vm-result-stats {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.vm-result-stat {
+  flex: 1 1 130px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  text-align: center;
+}
+.vm-result-stat.accent {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.vm-result-stat-val {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+.vm-result-stat.accent .vm-result-stat-val { color: var(--accent); }
+
+.vm-result-stat-label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.vm-result-arrow {
+  font-size: 18px;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .vm-result-arrow { display: none; }
+}

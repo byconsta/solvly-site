@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Онлайн редактор тексту — WYSIWYG з копіюванням HTML | Solvly</title>
+  <meta name="description" content="Безкоштовний онлайн WYSIWYG редактор тексту. Форматуйте текст як у Word — жирний, курсив, списки, вирівнювання. Копіюйте готовий HTML для вставки на сайт.">
+  <meta name="keywords" content="онлайн редактор тексту, wysiwyg редактор, текстовий редактор онлайн, html редактор, форматування тексту онлайн">
+  <link rel="canonical" href="https://solvly.xyz/uk/editor.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/editor.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/editor.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/editor.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/editor.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/editor.html">
+  <meta property="og:title" content="Онлайн редактор тексту — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/editor.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/editor.css?v=20261208">
+
+  <!-- Quill -->
+  <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Безкоштовний онлайн WYSIWYG редактор тексту. Форматуйте текст як у Word — жирний, курсив, списки, вирівнювання. Копіюйте готовий HTML для вставки на сайт.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Онлайн редактор тексту — WYSIWYG з копіюванням HTML">
+  <meta name="twitter:description" content="Безкоштовний онлайн WYSIWYG редактор тексту. Форматуйте текст як у Word — жирний, курсив, списки, вирівнювання. Копіюйте готовий HTML для вставки на сайт.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/editor.html#app",
+      "name": "Онлайн редактор тексту",
+      "url": "https://solvly.xyz/uk/editor.html",
+      "description": "Безкоштовний онлайн WYSIWYG редактор тексту. Форматуйте текст як у Word — жирний, курсив, списки, вирівнювання. Копіюйте готовий HTML для вставки на сайт.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Онлайн редактор тексту",
+          "item": "https://solvly.xyz/uk/editor.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/editor.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Як вставити відформатований текст на сайт?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Натисніть «Копіювати HTML» — у буфері опиниться HTML-код із форматуванням. Вставте його в HTML-редактор вашої CMS (у WordPress це режим «Текст», у Tilda — блок HTML)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна вставити текст із Word?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Скопіюйте текст із Word і вставте в редактор — базове форматування (жирний, курсив, списки) збережеться автоматично."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи зберігається текст після закриття сторінки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Текст автоматично зберігається в браузері (localStorage) і відновлюється під час наступного відкриття сторінки."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:20px;">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Редактор тексту</span></nav>
+    <h1 class="tool-title">Онлайн редактор тексту</h1>
+    <p class="tool-desc">Форматуйте текст як у Word — жирний, курсив, списки, вирівнювання, заголовки. Скопіюйте готовий HTML для вставки на будь-який сайт.</p>
+  </section>
+
+  <div class="editor-wrap">
+
+    <!-- Кнопки действий -->
+    <div class="editor-actions">
+      <button class="btn-action" id="btn-copy-html">⎘ Копіювати HTML</button>
+      <button class="btn-action-outline" id="btn-copy-text">Копіювати текст</button>
+      <button class="btn-action-outline" id="btn-strip">✕ Скинути форматування</button>
+      <button class="btn-action-outline" id="btn-clear">🗑 Очистити все</button>
+      <div class="editor-stats" id="editor-stats">0 слів · 0 символів</div>
+    </div>
+
+    <!-- Редактор -->
+    <div id="quill-editor"></div>
+
+    <!-- HTML вывод -->
+    <div class="editor-html-wrap" id="html-wrap" style="display:none;">
+      <div class="editor-html-header">
+        <span class="textarea-label">HTML код</span>
+        <button class="format-copy" id="btn-copy-html2">Копіювати</button>
+      </div>
+      <pre class="json-output" id="html-output" style="max-height:300px;font-size:12px;"></pre>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>Онлайн редактор тексту з форматуванням</h2>
+    <p>WYSIWYG (What You See Is What You Get) редактор дає змогу форматувати текст візуально, без знання HTML. Результат можна скопіювати як готовий HTML-код і вставити в будь-яку CMS — WordPress, Tilda, Wix чи власний сайт.</p>
+
+    <h3>Можливості редактора</h3>
+    <ul>
+      <li>Жирний, курсив, підкреслений, закреслений текст</li>
+      <li>Заголовки H1, H2, H3</li>
+      <li>Марковані й нумеровані списки</li>
+      <li>Вирівнювання тексту — по лівому краю, центру, правому краю, по ширині</li>
+      <li>Вставка посилань і блоків коду</li>
+      <li>Колір тексту й тла</li>
+      <li>Відступи та цитати</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як вставити відформатований текст на сайт?</div>
+        <div class="faq-a">Натисніть «Копіювати HTML» — у буфері опиниться HTML-код із форматуванням. Вставте його в HTML-редактор вашої CMS (у WordPress це режим «Текст», у Tilda — блок HTML).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна вставити текст із Word?</div>
+        <div class="faq-a">Так. Скопіюйте текст із Word і вставте в редактор — базове форматування (жирний, курсив, списки) збережеться автоматично.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи зберігається текст після закриття сторінки?</div>
+        <div class="faq-a">Текст автоматично зберігається в браузері (localStorage) і відновлюється під час наступного відкриття сторінки.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Перевірка правопису</span></a> <a class="rel-card" href="/uk/counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Підрахунок знаків і слів</span></a> <a class="rel-card" href="/uk/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Порівняння текстів (diff)</span></a> <a class="rel-card" href="/uk/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Перекладач тексту</span></a> <a class="rel-card" href="/uk/sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Сортування рядків</span></a> <a class="rel-card" href="/uk/perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Виправлення розкладки</span></a></div>
+    <p class="related-note">Розділ «Текст» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/editor.js?v=20261208"></script>
+</body>
+</html>

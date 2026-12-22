@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>camelCase, snake_case, kebab-case Converter Online | Solvly</title>
+  <meta name="description" content="Convert variable names between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Instantly, right in your browser.">
+  <meta name="keywords" content="camelcase converter, snake case online, kebab case, pascalcase, convert variable name">
+  <link rel="canonical" href="https://solvly.xyz/en/case-convert.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/case-convert.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/case-convert.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/case-convert.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/case-convert.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/case-convert.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/case-convert.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="camelCase, snake_case, kebab-case Converter Online">
+  <meta property="og:description" content="Convert variable names between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Instantly, right in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/case-convert.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="camelCase, snake_case, kebab-case Converter Online">
+  <meta name="twitter:description" content="Convert variable names between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Instantly, right in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/case-convert.html#app",
+      "name": "camelCase · snake_case · kebab-case",
+      "url": "https://solvly.xyz/en/case-convert.html",
+      "description": "Convert variable names between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE. Instantly, right in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "camelCase · snake_case · kebab-case",
+          "item": "https://solvly.xyz/en/case-convert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/case-convert.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I process several lines at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each line is processed independently — paste a list of names and get the converted list in the same order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are word boundaries detected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool understands separators (space, hyphen, underscore, dot) and case transitions. For example, \"getHTTPResponse\" is split into get + HTTP + Response, not into each capital letter separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All conversion happens in your browser. The text never leaves your device."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Case Converter</span>
+    </nav>
+    <h1 class="tool-title">camelCase · snake_case · kebab-case</h1>
+    <p class="tool-desc">Enter a variable name in any format — get all the other variants. Supports lists: each line is processed separately.</p>
+  </section>
+
+  <section class="converter">
+    <div class="cc-wrap">
+
+      <!-- Ввод -->
+      <div class="cc-input-block">
+        <div class="cc-input-head">
+          <span class="cc-input-label">Source text</span>
+          <div class="cc-input-actions">
+            <button class="btn-copy" id="btn-sample">Example</button>
+            <button class="btn-copy" id="btn-paste">📋</button>
+            <button class="btn-copy" id="btn-clear">✕</button>
+          </div>
+        </div>
+        <textarea id="cc-input" class="cc-textarea" spellcheck="false" placeholder="userName&#10;user_first_name&#10;API-response-data"></textarea>
+        <div class="cc-input-foot"><span id="cc-stats">0 lines</span></div>
+      </div>
+
+      <!-- Результаты -->
+      <div class="cc-results" id="cc-results"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Naming conventions in programming</h2>
+    <p>Different languages and teams use different styles for naming variables, functions, and files. When porting code between projects or languages, you often need to convert names from one format to another.</p>
+
+    <h3>Main formats</h3>
+    <ul>
+      <li><strong>camelCase</strong> — first word lowercase, the rest capitalized. JavaScript, Java</li>
+      <li><strong>PascalCase</strong> — all words capitalized. Class names, C#, TypeScript types</li>
+      <li><strong>snake_case</strong> — words separated by underscores, lowercase. Python, Ruby, SQL</li>
+      <li><strong>SCREAMING_SNAKE_CASE</strong> — uppercase with underscores. Constants</li>
+      <li><strong>kebab-case</strong> — words separated by hyphens. CSS classes, URLs, file names</li>
+      <li><strong>dot.case</strong> — separated by dots. Configuration keys</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I process several lines at once?</div>
+        <div class="faq-a">Yes. Each line is processed independently — paste a list of names and get the converted list in the same order.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How are word boundaries detected?</div>
+        <div class="faq-a">The tool understands separators (space, hyphen, underscore, dot) and case transitions. For example, "getHTTPResponse" is split into get + HTTP + Response, not into each capital letter separately.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data sent to a server?</div>
+        <div class="faq-a">No. All conversion happens in your browser. The text never leaves your device.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron expressions</span></a>
+      <a class="rel-card" href="/en/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">ZIP and 7z Archiver</span></a>
+      <a class="rel-card" href="/en/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF to WOFF (fonts)</span></a>
+      <a class="rel-card" href="/en/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS to CSS</span></a>
+      <a class="rel-card" href="/en/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Unix Timestamp Converter</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on <a href="/en/">Solvly's homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/case-convert.js?v=20261208"></script>
+</body>
+</html>

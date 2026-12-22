@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Сжатие изображений онлайн — уменьшить размер фото | Solvly</title>
+  <meta name="description" content="Бесплатное онлайн-сжатие изображений. Уменьшите размер JPG, PNG, WebP без потери качества прямо в браузере. Без регистрации, файлы не загружаются на сервер.">
+  <meta name="keywords" content="сжатие изображений онлайн, уменьшить размер фото, сжать jpg онлайн, оптимизация изображений, compress image online">
+  <link rel="canonical" href="https://solvly.xyz/img-compress.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-compress.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-compress.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-compress.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-compress.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-compress.html">
+  <meta property="og:title" content="Сжатие изображений онлайн — Solvly">
+  <meta property="og:description" content="Сожмите JPG, PNG, WebP прямо в браузере. Сравнение до/после, настройка качества, пакетная обработка.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/img-compress.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-compress.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Сжатие изображений онлайн — уменьшить размер фото">
+  <meta name="twitter:description" content="Бесплатное онлайн-сжатие изображений. Уменьшите размер JPG, PNG, WebP без потери качества прямо в браузере. Без регистрации, файлы не загружаются на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/img-compress.html#app",
+      "name": "Сжатие изображений",
+      "url": "https://solvly.xyz/img-compress.html",
+      "description": "Бесплатное онлайн-сжатие изображений. Уменьшите размер JPG, PNG, WebP без потери качества прямо в браузере. Без регистрации, файлы не загружаются на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Изображения",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Сжатие изображений",
+          "item": "https://solvly.xyz/img-compress.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/img-compress.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Файлы загружаются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Всё сжатие происходит через Canvas API прямо в браузере. Ваши фотографии не покидают устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему PNG сжимается хуже JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG использует сжатие без потерь — каждый пиксель сохраняется точно, поэтому алгоритм не может агрессивно уменьшать файл. JPG жертвует незначительными деталями ради гораздо меньшего размера."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли сжать уже сжатый JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Технически да, но каждое последующее сжатие с потерями ухудшает качество. Если файл уже сжат с качеством 80%, повторное сжатие до 80% даст артефакты. Лучше работать с оригиналом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какое качество выбрать для сайта?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для фотографий обычно хватает 75–85%: разницу на глаз почти не видно, а вес заметно меньше, чем при качестве 95–100%. Проверьте результат в окне сравнения до и после."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Сжатие изображений</span>
+    </nav>
+    <h1 class="tool-title">Сжатие изображений</h1>
+    <p class="tool-desc">Загрузите фотографии — они сожмутся прямо в браузере. Сравните результат до и после, настройте качество под себя.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🗜️</div>
+      <div class="img-dropzone-title">Перетащите изображения сюда</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · до 20 МБ каждый</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать файлы</button>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Качество: <strong id="quality-val">82</strong>%</label>
+          <input type="range" id="quality-range" min="10" max="100" value="82" step="1" class="img-range">
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label">Пресеты</label>
+          <div style="display:flex;gap:6px;">
+            <button class="img-format-tab" data-q="60">Максимум</button>
+            <button class="img-format-tab active" data-q="82">Баланс</button>
+            <button class="img-format-tab" data-q="95">Качество</button>
+          </div>
+        </div>
+      </div>
+      <button class="btn-action" id="btn-compress-all">⚡ Сжать все</button>
+    </div>
+
+    <!-- FILES -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title">Файлы</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Очистить всё</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем сжимать изображения</h2>
+    <p>Тяжёлые изображения — одна из главных причин медленной загрузки сайтов. Поисковые системы учитывают скорость загрузки при ранжировании, а пользователи уходят если страница не открывается за 3 секунды. Правильно сжатые изображения уменьшают вес на 40–80% при практически незаметной потере качества.</p>
+
+    <h3>Какое качество выбрать</h3>
+    <ul>
+      <li><strong>Максимум (~60%)</strong> — агрессивное сжатие. Файл уменьшается на 70–80%. Подходит для превью и миниатюр.</li>
+      <li><strong>Баланс (~82%)</strong> — оптимально для большинства задач. Экономия 50–65%, качество практически неотличимо от оригинала.</li>
+      <li><strong>Качество (~95%)</strong> — минимальная потеря. Подходит для портфолио и печатных материалов.</li>
+    </ul>
+
+    <h3>Советы по оптимизации</h3>
+    <ul>
+      <li>Для сайтов используйте WebP — он на 25–35% легче JPG при том же качестве</li>
+      <li>Сжимайте до загрузки на хостинг — это быстрее чем обработка на сервере</li>
+      <li>PNG с прозрачностью сжать сложнее — рассмотрите перевод в WebP</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Сначала размер в пикселях, потом качество</h3>
+    <p>Вес файла сильнее всего зависит от числа пикселей. Фото с телефона 4000×3000 для сайта почти всегда избыточно: сначала уменьшите его до нужной ширины в инструменте «<a href="img-resize.html">Изменение размера фото</a>», а потом сожмите. Так файл станет в разы меньше, чем при одном лишь снижении качества.</p>
+
+    <h3>Какой формат выбрать</h3>
+    <ul>
+      <li><strong>JPG</strong> — фотографии.</li>
+      <li><strong>WebP</strong> — для сайтов: весит меньше JPG и поддерживается всеми современными браузерами.</li>
+      <li><strong>PNG</strong> — скриншоты, логотипы и рисунки с чёткими краями и прозрачностью. Фотографии в PNG обычно получаются в разы тяжелее, чем в JPG.</li>
+    </ul>
+
+    <h3>Ориентиры по весу для сайта</h3>
+    <p>Универсального лимита нет, но как отправная точка подойдут такие значения: крупное фоновое изображение — до 200–300 КБ, картинки в тексте статьи — до 100–150 КБ, превью и миниатюры — до 30–50 КБ. Нужен точный размер файла, например «не больше 200 КБ» для формы на сайте? Используйте «<a href="compress-to-size.html">Сжать фото до размера</a>».</p>
+
+    <h3>Метаданные при пересохранении</h3>
+    <p>При пересохранении через Canvas метаданные EXIF (геолокация, модель камеры) обычно не сохраняются. Если нужно просмотреть или удалить их, не меняя картинку, есть «<a href="exif.html">EXIF: просмотр и удаление</a>».</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файлы загружаются на сервер?</div>
+        <div class="faq-a">Нет. Всё сжатие происходит через Canvas API прямо в браузере. Ваши фотографии не покидают устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему PNG сжимается хуже JPG?</div>
+        <div class="faq-a">PNG использует сжатие без потерь — каждый пиксель сохраняется точно, поэтому алгоритм не может агрессивно уменьшать файл. JPG жертвует незначительными деталями ради гораздо меньшего размера.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли сжать уже сжатый JPG?</div>
+        <div class="faq-a">Технически да, но каждое последующее сжатие с потерями ухудшает качество. Если файл уже сжат с качеством 80%, повторное сжатие до 80% даст артефакты. Лучше работать с оригиналом.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какое качество выбрать для сайта?</div>
+        <div class="faq-a">Для фотографий обычно хватает 75–85%: разницу на глаз почти не видно, а вес заметно меньше, чем при качестве 95–100%. Проверьте результат в окне сравнения до и после.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Сжать фото до размера</span></a>
+      <a class="rel-card" href="img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Водяной знак на фото</span></a>
+      <a class="rel-card" href="img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Изменение размера фото</span></a>
+      <a class="rel-card" href="img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезка изображения (crop)</span></a>
+      <a class="rel-card" href="img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Пометки на фото</span></a>
+      <a class="rel-card" href="img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Повернуть фото</span></a>
+    </div>
+    <p class="related-note">Раздел «Изображения» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/browser-image-compression@2.0.2/dist/browser-image-compression.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-compress.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Снять пароль с PDF онлайн — убрать защиту и ограничения | Solvly</title>
+  <meta name="description" content="Снимите пароль и ограничения с вашего PDF прямо в браузере. Уберите запрет на печать, копирование и редактирование. Файл не загружается на сервер.">
+  <meta name="keywords" content="снять пароль с pdf, убрать защиту pdf, разблокировать pdf онлайн, unlock pdf, снять ограничения pdf, разрешить печать pdf">
+  <link rel="canonical" href="https://solvly.xyz/pdf-unlock.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-unlock.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-unlock.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-unlock.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-unlock.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-unlock.html">
+  <meta property="og:title" content="Снять пароль с PDF онлайн — Solvly">
+  <meta property="og:description" content="Уберите пароль и ограничения на печать, копирование и редактирование. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/pdf-unlock.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-unlock.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Снять пароль с PDF онлайн — убрать защиту и ограничения">
+  <meta name="twitter:description" content="Снимите пароль и ограничения с вашего PDF прямо в браузере. Уберите запрет на печать, копирование и редактирование. Файл не загружается на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/pdf-unlock.html#app",
+      "name": "Снять пароль с PDF",
+      "url": "https://solvly.xyz/pdf-unlock.html",
+      "description": "Снимите пароль и ограничения с вашего PDF прямо в браузере. Уберите запрет на печать, копирование и редактирование. Файл не загружается на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Снять пароль с PDF",
+          "item": "https://solvly.xyz/pdf-unlock.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/pdf-unlock.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли снять любой пароль?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Пароль на открытие документа нужно знать — инструмент не занимается подбором. А вот ограничения владельца (печать, копирование, редактирование) снимаются без пароля, потому что они не шифруют содержимое, а лишь просят программы просмотра их соблюдать."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Файл загружается на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Документ и пароль обрабатываются через pdf-lib прямо в браузере. Ничего не отправляется и не сохраняется — файл остаётся на вашем устройстве."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему не удалось снять защиту?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Чаще всего причины две: указан неверный пароль или в файле использован алгоритм шифрования, который не поддерживается в браузере (например, некоторые варианты AES-256). Также защита может стоять на уровне корпоративной политики (DRM) — такие файлы не обрабатываются в принципе."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Изменится ли содержимое документа?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Страницы копируются как есть, без пересжатия: текст остаётся текстом, изображения сохраняют качество. Результат — тот же документ, но без пароля и ограничений."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Снять пароль с PDF</span>
+    </nav>
+    <h1 class="tool-title">Снять пароль с PDF</h1>
+    <p class="tool-desc">Уберите пароль и ограничения со своего PDF: разрешите печать, копирование текста и редактирование. Документ пересобирается прямо в браузере и не уходит на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ПРЕДУПРЕЖДЕНИЕ О ЗАКОННОСТИ -->
+    <div class="pdfu-legal">
+      <span class="pdfu-legal-icon">ℹ️</span>
+      <span>Используйте инструмент только для документов, которые принадлежат вам или которые вам разрешено изменять. Подбор чужих паролей невозможен — нужен пароль, который вы знаете.</span>
+    </div>
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">🔓</div>
+      <div class="img-dropzone-title">Перетащите PDF сюда</div>
+      <div class="img-dropzone-sub">Если файл под паролем — понадобится сам пароль</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="pdfu-notice" id="notice" style="display:none;"></div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="pdfu-panel" id="panel" style="display:none;">
+
+      <div class="pdfu-file" id="file-meta"></div>
+
+      <!-- Статус защиты -->
+      <div class="pdfu-status" id="status"></div>
+
+      <!-- Ввод пароля (если нужен) -->
+      <div class="pdfu-pass-box" id="pass-box" style="display:none;">
+        <label class="pdfu-label" for="pass-input">Пароль для открытия документа</label>
+        <div class="pdfu-pass-row">
+          <input type="password" id="pass-input" class="pdfu-input" placeholder="Введите пароль" autocomplete="off">
+          <button class="btn-action-outline" id="btn-toggle-pass" type="button">Показать</button>
+        </div>
+        <div class="pdfu-hint">Пароль используется только в вашем браузере и никуда не передаётся.</div>
+      </div>
+
+      <div class="pdfu-actions">
+        <button class="btn-action" id="btn-unlock">Снять защиту и скачать</button>
+        <button class="btn-action-outline" id="btn-clear">Загрузить другой PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как снять защиту с PDF</h2>
+    <p>PDF-документы бывают защищены двумя разными способами, и это важно различать. Первый — пароль на открытие: без него файл вообще не показать. Второй — ограничения владельца: документ открывается свободно, но запрещены печать, копирование текста или редактирование. Инструмент снимает и то, и другое, пересобирая документ заново без защиты — прямо в вашем браузере, без отправки файла на сервер.</p>
+
+    <h3>Что нужно знать</h3>
+    <ul>
+      <li><strong>Пароль от открытия нужно знать.</strong> Инструмент не подбирает и не взламывает пароли — он снимает защиту с файла, который вы можете открыть.</li>
+      <li><strong>Ограничения владельца</strong> (запрет печати, копирования, правки) снимаются без пароля — такая защита в PDF носит договорной характер и убирается при пересборке документа.</li>
+      <li><strong>Работает не с любым файлом.</strong> Формат PDF допускает разные алгоритмы шифрования, и некоторые из них в браузере не поддерживаются. В таком случае инструмент честно сообщит об этом.</li>
+    </ul>
+
+    <h3>Когда это законно</h3>
+    <p>Снимать защиту допустимо только с документов, которые принадлежат вам или которые вам разрешено изменять правообладателем. Типичный законный случай — банковская выписка или счёт, присланные под паролем, которые нужно переслать без пароля, или собственный документ, где вы забыли снять запрет на печать. Обход защиты чужих документов без разрешения недопустим.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли снять любой пароль?</div>
+        <div class="faq-a">Нет. Пароль на открытие документа нужно знать — инструмент не занимается подбором. А вот ограничения владельца (печать, копирование, редактирование) снимаются без пароля, потому что они не шифруют содержимое, а лишь просят программы просмотра их соблюдать.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файл загружается на сервер?</div>
+        <div class="faq-a">Нет. Документ и пароль обрабатываются через pdf-lib прямо в браузере. Ничего не отправляется и не сохраняется — файл остаётся на вашем устройстве.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему не удалось снять защиту?</div>
+        <div class="faq-a">Чаще всего причины две: указан неверный пароль или в файле использован алгоритм шифрования, который не поддерживается в браузере (например, некоторые варианты AES-256). Также защита может стоять на уровне корпоративной политики (DRM) — такие файлы не обрабатываются в принципе.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Изменится ли содержимое документа?</div>
+        <div class="faq-a">Страницы копируются как есть, без пересжатия: текст остаётся текстом, изображения сохраняют качество. Результат — тот же документ, но без пароля и ограничений.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="sign-pdf.html"><span class="rel-icon">✍️</span><span class="rel-name">Подписать PDF</span></a>
+      <a class="rel-card" href="pdf-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Повернуть PDF</span></a>
+      <a class="rel-card" href="pdf-page-numbers.html"><span class="rel-icon">🔢</span><span class="rel-name">Нумерация страниц PDF</span></a>
+      <a class="rel-card" href="pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Водяной знак на PDF</span></a>
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF в текст</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Открыть файл (просмотр)</span></a>
+    </div>
+    <p class="related-note">Раздел «PDF» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-unlock.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Перевірка порту онлайн — чи відкритий порт на сервері | Solvly</title>
+  <meta name="description" content="Перевірте, чи відкритий порт на вашому сервері. Перевірка одного порту з нашого сервера плюс довідник портів: що таке 22, 443, 3306 і навіщо вони потрібні.">
+  <meta name="keywords" content="перевірка порту онлайн, чи відкритий порт, перевірити порт сервера, порт 443 перевірка, довідник портів, які порти використовуються">
+  <link rel="canonical" href="https://solvly.xyz/uk/port-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/port-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/port-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/port-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/port-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/port-check.html">
+  <meta property="og:title" content="Перевірка порту онлайн — Solvly">
+  <meta property="og:description" content="Перевірте доступність порту на своєму сервері та розберіться, який порт за що відповідає.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/port-check.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/port-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Перевірка порту онлайн — чи відкритий порт на сервері">
+  <meta name="twitter:description" content="Перевірте, чи відкритий порт на вашому сервері. Перевірка одного порту з нашого сервера плюс довідник портів: що таке 22, 443, 3306 і навіщо вони потрібні.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/port-check.html#app",
+      "name": "Перевірка порту",
+      "url": "https://solvly.xyz/uk/port-check.html",
+      "description": "Перевірте, чи відкритий порт на вашому сервері. Перевірка одного порту з нашого сервера плюс довідник портів: що таке 22, 443, 3306 і навіщо вони потрібні.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмайстер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Перевірка порту",
+          "item": "https://solvly.xyz/uk/port-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/port-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Порт відкритий, але сервіс не працює — чому?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Открытый порт означает только то, что соединение принимается. Дальше проблема может быть на уровне самой службы: неверная конфигурация, ошибка авторизации, истёкший сертификат. Перевірка порту отвечает лишь на вопрос «дозвонились ли мы вообще»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому мій порт «не відповідає», хоча службу запущено?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Зазвичай винен фаєрвол — він відкидає пакети мовчки, тому замість відмови виходить таймаут. Перевірте правила на сервері та в панелі хостингу чи хмари. Друга часта причина — служба слухає лише localhost, а не зовнішню адресу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна перевірити свій домашній комп’ютер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, якщо у вас зовнішній IP і налаштовано проброс портів на роутері. Саме так перевіряють, чи видно з інтернету домашній сервер чи ігровий хост. Локальні адреси виду 192.168.x.x перевірити неможливо — вони не існують за межами вашої мережі."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Які порти можна перевірити?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Будь-які від 1024 і вище — це порти користувацьких застосунків: dev-сервери, бази даних, панелі керування, ігрові сервери. Із системних портів (1–1023) доступні лише загальновідомі на кшталт 22, 25, 80 і 443. Таке обмеження залишено свідомо: інструмент допомагає діагностувати власні сервіси, але не повинен перетворюватися на засіб вивчення чужої інфраструктури."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що за рядок зʼявляється поруч із результатом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Деякі служби під час підключення одразу представляються — надсилають так званий банер із назвою та версією. Якщо він є, інструмент його показує: це допомагає переконатися, що на порту справді та служба, яку ви очікуєте."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Перевірка порту</span></nav>
+    <h1 class="tool-title">Перевірка порту</h1>
+    <p class="tool-desc">Дізнайтеся, чи відкритий порт на вашому сервері — перевірка йде ззовні, з нашого сервера. Нижче довідник: який порт за що відповідає.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- Баннер о передаче данных -->
+    <div class="pc-notice-server"><span class="pc-notice-icon">ℹ️</span> <span>Перевірка виконується з нашого сервера — введена адреса передається на нього. Перевіряйте лише ті сервери, які належать вам або які вам дозволено перевіряти.</span></div>
+
+    <!-- ФОРМА -->
+    <div class="pc-form">
+      <div class="pc-field pc-field--host">
+        <label class="pc-label" for="host-input">Хост або IP</label>
+        <input type="text" id="host-input" class="pc-input" placeholder="example.com або 93.184.216.34" autocomplete="off">
+      </div>
+      <div class="pc-field pc-field--port">
+        <label class="pc-label" for="port-input">Порт</label>
+        <input type="text" id="port-input" class="pc-input pc-input--port" placeholder="443" inputmode="numeric" autocomplete="off">
+      </div>
+      <button class="btn-action" id="btn-check">Перевірити</button>
+    </div>
+
+    <div class="pc-port-note">Доступні будь-які порти від 1024 і вище, а з системних — загальновідомі (22, 25, 80, 443 та ін.).</div>
+
+    <!-- Быстрый выбор -->
+    <div class="pc-quick"><span class="pc-quick-label">Часті порти:</span> <button class="format-copy pc-quick-btn" data-port="80">80 HTTP</button> <button class="format-copy pc-quick-btn" data-port="443">443 HTTPS</button> <button class="format-copy pc-quick-btn" data-port="22">22 SSH</button> <button class="format-copy pc-quick-btn" data-port="21">21 FTP</button> <button class="format-copy pc-quick-btn" data-port="3306">3306 MySQL</button> <button class="format-copy pc-quick-btn" data-port="25">25 SMTP</button></div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="pc-result" id="result" style="display:none;"></div>
+
+    <!-- СПРАВОЧНИК -->
+    <div class="pc-ref">
+      <div class="pc-ref-head"><span class="textarea-label">Довідник портів</span> <input type="text" id="ref-search" class="pc-input pc-ref-search" placeholder="Пошук: порт, сервіс…" autocomplete="off"></div>
+
+      <div class="pc-ref-tabs" id="ref-tabs">
+        <button class="vat-mode-tab active" data-group="all">Усі</button>
+        <button class="vat-mode-tab" data-group="web">Веб</button>
+        <button class="vat-mode-tab" data-group="mail">Пошта</button>
+        <button class="vat-mode-tab" data-group="db">Бази даних</button>
+        <button class="vat-mode-tab" data-group="remote">Віддалений доступ</button>
+        <button class="vat-mode-tab" data-group="other">Інше</button>
+      </div>
+
+      <div class="pc-table-wrap">
+        <table class="pc-table">
+          <thead>
+            <tr>
+              <th class="pc-th-port">Порт</th>
+              <th class="pc-th-name">Сервіс</th>
+              <th class="pc-th-desc">Для чого використовується</th>
+              <th class="pc-th-act"></th>
+            </tr>
+          </thead>
+          <tbody id="ref-body"></tbody>
+        </table>
+      </div>
+      <div class="pc-ref-empty" id="ref-empty" style="display:none;">Нічого не знайдено</div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке порт і навіщо його перевіряти</h2>
+    <p>Порт — це номер, за яким сервер розуміє, якій програмі адресовано вхідний запит. Один і той самий сервер може одночасно віддавати сайт на порту 443, приймати пошту на 25 і дозволяти підключатися по SSH на 22 — адреса в них спільна, а порти різні. Перевірка показує, чи приймає сервер зʼєднання на конкретному порту ззовні: це перше, що потрібно з’ясувати, коли сервіс «ніби запущено, але не працює».</p>
+
+    <h3>Що означає результат</h3>
+    <ul>
+      <li><strong>Порт відкритий</strong> — зʼєднання встановилося, служба слухає й доступна з інтернету.</li>
+      <li><strong>Зʼєднання відхилено</strong> — сервер відповів, але на цьому порту ніхто не слухає. Зазвичай означає, що службу не запущено або вона слухає лише локальну адресу.</li>
+      <li><strong>Таймаут</strong> — відповіді немає взагалі. Найчастіше пакети мовчки відкидає фаєрвол, або сервер недоступний.</li>
+    </ul>
+
+    <h3>Чому перевірка йде із сервера, а не з браузера</h3>
+    <p>Браузер не вміє відкривати довільні TCP-зʼєднання — це свідоме обмеження безпеки, інакше будь-який сайт міг би вивчати вашу домашню мережу. Тому перевірка виконується з нашого сервера: він пробує підключитися до вказаної адреси й повідомляє результат. Це ж означає, що перевірка показує доступність порту саме з інтернету, а не з вашої локальної мережі.</p>
+
+    <h3>Обмеження інструмента</h3>
+    <ul>
+      <li>Перевіряється <strong>один порт за раз</strong> — це не сканер, масовий перебір не підтримується.</li>
+      <li>Доступні <strong>будь-які порти від 1024 і вище</strong> — там працюють застосунки, dev-сервери та бази даних.</li>
+      <li>Із <strong>системних портів</strong> (1–1023) відкриті лише загальновідомі: 22, 25, 80, 443 та подібні з довідника.</li>
+      <li>Перевіряти чужі сервери без дозволу власника недопустимо і в багатьох країнах незаконно.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Порт відкритий, але сервіс не працює — чому?</div>
+        <div class="faq-a">Відкритий порт означає лише те, що зʼєднання приймається. Далі проблема може бути на рівні самої служби: неправильна конфігурація, помилка авторизації, сертифікат, що сплив. Перевірка порту відповідає лише на запитання «додзвонилися чи ні».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому мій порт «не відповідає», хоча службу запущено?</div>
+        <div class="faq-a">Зазвичай винен фаєрвол — він відкидає пакети мовчки, тому замість відмови виходить таймаут. Перевірте правила на сервері та в панелі хостингу чи хмари. Друга часта причина — служба слухає лише localhost, а не зовнішню адресу.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна перевірити свій домашній комп’ютер?</div>
+        <div class="faq-a">Так, якщо у вас зовнішній IP і налаштовано проброс портів на роутері. Саме так перевіряють, чи видно з інтернету домашній сервер чи ігровий хост. Локальні адреси виду 192.168.x.x перевірити неможливо — вони не існують за межами вашої мережі.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Які порти можна перевірити?</div>
+        <div class="faq-a">Будь-які від 1024 і вище — це порти користувацьких застосунків: dev-сервери, бази даних, панелі керування, ігрові сервери. Із системних портів (1–1023) доступні лише загальновідомі на кшталт 22, 25, 80 і 443. Таке обмеження залишено свідомо: інструмент допомагає діагностувати власні сервіси, але не повинен перетворюватися на засіб вивчення чужої інфраструктури.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що за рядок зʼявляється поруч із результатом?</div>
+        <div class="faq-a">Деякі служби під час підключення одразу представляються — надсилають так званий банер із назвою та версією. Якщо він є, інструмент його показує: це допомагає переконатися, що на порту справді та служба, яку ви очікуєте.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois домену</span></a> <a class="rel-card" href="/uk/ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Мій IP і геолокація</span></a> <a class="rel-card" href="/uk/subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Калькулятор підмереж</span></a> <a class="rel-card" href="/uk/slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Генератор URL-слагів</span></a> <a class="rel-card" href="/uk/utm.html"><span class="rel-icon">📊</span><span class="rel-name">Генератор UTM-міток</span></a> <a class="rel-card" href="/uk/robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">Генератор robots.txt</span></a></div>
+    <p class="related-note">Розділ «Вебмайстер» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/port-check.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Marca de Agua en PDF Online — Añadir un Sello al Documento | Solvly</title>
+  <meta name="description" content="Añade una marca de agua a las páginas de un PDF: texto, ángulo, opacidad, color. El archivo nunca se sube a un servidor.">
+  <meta name="keywords" content="marca de agua pdf, añadir sello a pdf, watermark pdf online, marcar documento como copia, proteger pdf con un sello">
+  <link rel="canonical" href="https://solvly.xyz/es/pdf-watermark.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-watermark.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-watermark.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-watermark.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-watermark.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-watermark.html">
+  <meta property="og:title" content="Marca de Agua en PDF — Solvly">
+  <meta property="og:description" content="Añade un sello a las páginas de un PDF: ángulo, opacidad, color. Todo en tu navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/pdf-watermark.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-watermark.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Marca de Agua en PDF Online — Añadir un Sello al Documento">
+  <meta name="twitter:description" content="Añade una marca de agua a las páginas de un PDF: texto, ángulo, opacidad, color. El archivo nunca se sube a un servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/pdf-watermark.html#app",
+      "name": "Marca de agua en PDF",
+      "url": "https://solvly.xyz/es/pdf-watermark.html",
+      "description": "Añade una marca de agua a las páginas de un PDF: texto, ángulo, opacidad, color. El archivo nunca se sube a un servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Marca de agua en PDF",
+          "item": "https://solvly.xyz/es/pdf-watermark.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/pdf-watermark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se sube el archivo a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El sello se aplica directamente en tu navegador con pdf-lib — el contenido del documento nunca sale de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona con caracteres especiales del español?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, sin problema: letras como ñ o vocales con tilde están incluidas en las fuentes estándar de PDF. Solo hace falta incrustar una fuente aparte (con el consiguiente aumento de peso del archivo) cuando el texto incluye caracteres cirílicos, como el ruso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede quitar la marca después?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El sello pasa a formar parte del contenido de la página, como si se hubiera impreso junto con el documento. Guarda el original si es posible que lo necesites más adelante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La marca protege el documento contra falsificaciones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es una marca visual, no una protección: técnicamente nada impide superponer otra marca encima o editar las páginas gráficamente. Una marca de agua resuelve el problema de que «se note a simple vista que es una copia», pero no sustituye a una firma ni a mecanismos legales."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Marca de agua en PDF</span>
+    </nav>
+    <h1 class="tool-title">Marca de agua en PDF</h1>
+    <p class="tool-desc">Añade un sello a las páginas del documento: texto, inclinación, opacidad y color. La vista previa muestra el resultado antes de guardar.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">💧</div>
+      <div class="img-dropzone-title">Suelta un PDF aquí</div>
+      <div class="img-dropzone-sub">El sello se colocará sobre las páginas, el contenido no cambia</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="wm-notice" id="notice" style="display:none;"></div>
+
+    <!-- ЗАГРУЗКА -->
+    <div class="wm-loading" id="loading" style="display:none;">
+      <div class="wm-loading-text" id="loading-text">Leyendo el documento…</div>
+    </div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="wm-panel" id="panel" style="display:none;">
+
+      <div class="wm-file" id="file-meta"></div>
+
+      <div class="wm-layout">
+
+        <!-- Превью -->
+        <div class="wm-preview-col">
+          <span class="wm-col-label">Vista previa</span>
+          <div class="wm-preview-box">
+            <div class="wm-preview" id="preview">
+              <div class="wm-mark" id="mark">COPIA</div>
+            </div>
+          </div>
+          <div class="wm-preview-nav">
+            <button class="format-copy" id="btn-prev">← Atrás</button>
+            <span class="wm-preview-page" id="preview-page">Página 1</span>
+            <button class="format-copy" id="btn-next">Siguiente →</button>
+          </div>
+        </div>
+
+        <!-- Настройки -->
+        <div class="wm-settings-col">
+
+          <div class="wm-group">
+            <label class="wm-label" for="f-text">Texto del sello</label>
+            <input type="text" id="f-text" class="wm-input" value="COPIA" maxlength="40" spellcheck="false">
+            <div class="wm-presets">
+              <button class="format-copy" data-text="COPIA">COPIA</button>
+              <button class="format-copy" data-text="MUESTRA">MUESTRA</button>
+              <button class="format-copy" data-text="BORRADOR">BORRADOR</button>
+              <button class="format-copy" data-text="CONFIDENCIAL">CONFIDENCIAL</button>
+            </div>
+          </div>
+
+          <div class="wm-group">
+            <span class="wm-label">Colocación</span>
+            <div class="vat-mode-tabs" id="mode-tabs">
+              <button class="vat-mode-tab active" data-mode="center">Centrada</button>
+              <button class="vat-mode-tab" data-mode="tile">En mosaico</button>
+            </div>
+            <div class="wm-hint" id="mode-hint">Una marca grande atravesando el centro de la página.</div>
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label">Inclinación: <strong id="angle-val">45</strong>°</label>
+            <input type="range" id="f-angle" class="img-range wm-range" min="0" max="90" step="5" value="45">
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label">Tamaño: <strong id="size-val">60</strong> pt</label>
+            <input type="range" id="f-size" class="img-range wm-range" min="16" max="120" step="2" value="60">
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label">Opacidad: <strong id="opacity-val">20</strong>%</label>
+            <input type="range" id="f-opacity" class="img-range wm-range" min="5" max="100" step="5" value="20">
+          </div>
+
+          <div class="wm-group">
+            <label class="wm-label" for="f-color">Color</label>
+            <div class="wm-color-row">
+              <input type="color" id="f-color" class="wm-color" value="#FF0000">
+              <button class="format-copy" data-color="#FF0000">Rojo</button>
+              <button class="format-copy" data-color="#888888">Gris</button>
+              <button class="format-copy" data-color="#2563EB">Azul</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="wm-actions">
+        <button class="btn-action" id="btn-save">Aplicar el sello y descargar</button>
+        <button class="btn-action-outline" id="btn-clear">Subir otro PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué sirve una marca de agua</h2>
+    <p>Una marca de agua es un sello semitransparente sobre las páginas de un documento. No protege el archivo técnicamente, pero resuelve un problema práctico: se ve de inmediato que lo que tienes delante es una copia, un borrador o una muestra, no el original. Un contrato marcado como «Copia» no se hará pasar por el original, y una muestra con esa marca no se firmará por error. La herramienta aplica el sello directamente en tu navegador — el documento no se sube a ningún servidor.</p>
+
+    <h3>Dos formas de colocarla</h3>
+    <ul>
+      <li><strong>Centrada</strong> — una marca grande en diagonal que atraviesa toda la página. Se nota, pero no estorba para leer el texto de debajo.</li>
+      <li><strong>En mosaico</strong> — el texto se repite en una cuadrícula por toda la página. Más difícil de recortar o tapar, pero el texto se lee peor.</li>
+    </ul>
+
+    <h3>Cómo elegir la opacidad</h3>
+    <p>No hay un valor universal, pero sí una referencia: 15–25% para documentos que todavía se necesitan leer, y 30–40% cuando lo importante es la propia marca. Con demasiada opacidad la marca se pierde, sobre todo con texto denso o escaneos oscuros. Con muy poca, el documento se vuelve ilegible. Mira la vista previa: muestra exactamente lo que quedará en el archivo.</p>
+
+    <h3>Lo que una marca de agua no hace</h3>
+    <p>No protege contra la copia ni impide extraer el texto: debajo de la marca sigue habiendo un documento normal, cuyo contenido se copia sin problema. La marca pasa a formar parte de la página y no se puede quitar por medios normales, pero tampoco es un obstáculo serio — es una marca, no una protección. Si necesitas ocultar datos, hay que eliminarlos, no solo taparlos.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se sube el archivo a un servidor?</div>
+        <div class="faq-a">No. El sello se aplica directamente en tu navegador con pdf-lib — el contenido del documento nunca sale de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Funciona con caracteres especiales del español?</div>
+        <div class="faq-a">Sí, sin problema: letras como ñ o vocales con tilde están incluidas en las fuentes estándar de PDF. Solo hace falta incrustar una fuente aparte (con el consiguiente aumento de peso del archivo) cuando el texto incluye caracteres cirílicos, como el ruso.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede quitar la marca después?</div>
+        <div class="faq-a">No. El sello pasa a formar parte del contenido de la página, como si se hubiera impreso junto con el documento. Guarda el original si es posible que lo necesites más adelante.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La marca protege el documento contra falsificaciones?</div>
+        <div class="faq-a">No. Es una marca visual, no una protección: técnicamente nada impide superponer otra marca encima o editar las páginas gráficamente. Una marca de agua resuelve el problema de que «se note a simple vista que es una copia», pero no sustituye a una firma ni a mecanismos legales.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF a texto</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Abrir archivo (visor)</span></a>
+      <a class="rel-card" href="compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Comprimir PDF</span></a>
+      <a class="rel-card" href="pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Unir PDF</span></a>
+      <a class="rel-card" href="img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Imágenes a PDF</span></a>
+      <a class="rel-card" href="/es/pdf-split.html"><span class="rel-icon">✂️</span><span class="rel-name">Dividir PDF</span></a>
+    </div>
+    <p class="related-note">La categoría «PDF» y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-watermark.js?v=20261208" type="module"></script>
+</body>
+</html>

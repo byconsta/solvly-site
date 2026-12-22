@@ -1,0 +1,138 @@
+/* ===== PDF UNLOCK ===== */
+
+/* Баннер о законности */
+.pdfu-legal {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+.pdfu-legal-icon { flex-shrink: 0; font-size: 16px; }
+
+/* Уведомление */
+.pdfu-notice {
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #B45309;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+.pdfu-notice--ok {
+  color: #15803D;
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+}
+
+/* Панель */
+.pdfu-panel {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.pdfu-file {
+  font-size: 13px;
+  color: var(--muted);
+  word-break: break-all;
+  margin-bottom: 20px;
+}
+.pdfu-file strong { color: var(--text); }
+
+/* Статус защиты */
+.pdfu-status {
+  font-size: 14px;
+  line-height: 1.7;
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+.pdfu-status--lock {
+  background: #FEF2F2;
+  border-color: #FECACA;
+}
+.pdfu-status--warn {
+  background: #FFFBEB;
+  border-color: #FDE68A;
+}
+.pdfu-status--ok {
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+}
+
+/* Ввод пароля */
+.pdfu-pass-box {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.pdfu-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.pdfu-pass-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pdfu-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.pdfu-input:focus { border-color: var(--accent); }
+
+.pdfu-hint {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Действия */
+.pdfu-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+/* Кнопки: текст строго по центру (эмодзи-стрелка сбивает baseline) */
+.pdfu-actions .btn-action,
+.pdfu-actions .btn-action-outline {
+  justify-content: center;
+  line-height: 1;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}

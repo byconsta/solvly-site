@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online Archiver — create and extract ZIP and 7z in your browser | Solvly</title>
+  <meta name="description" content="Free online archiver. Create and extract ZIP and 7z archives right in your browser, with password and AES-256 encryption, no need to install WinRAR or 7-Zip. Files never leave your device.">
+  <meta name="keywords" content="online archiver, create zip, create 7z, extract 7z, 7z with password online, extract zip, archive online, compress files in browser, winrar online">
+  <link rel="canonical" href="https://solvly.xyz/en/archiver.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/archiver.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/archiver.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/archiver.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/archiver.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/archiver.html">
+  <meta property="og:title" content="Online Archiver — ZIP in your browser — Solvly">
+  <meta property="og:description" content="Create and extract ZIP archives right in your browser. Free, no software to install.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/archiver.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-convert.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/archiver.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Archiver — create and extract ZIP and 7z in your browser">
+  <meta name="twitter:description" content="Free online archiver. Create and extract ZIP and 7z archives right in your browser, with password and AES-256 encryption, no need to install WinRAR or 7-Zip. Files never leave your device.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/archiver.html#app",
+      "name": "Archiver",
+      "url": "https://solvly.xyz/en/archiver.html",
+      "description": "Free online archiver. Create and extract ZIP and 7z archives right in your browser, with password and AES-256 encryption, no need to install WinRAR or 7-Zip. Files never leave your device.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Archiver",
+          "item": "https://solvly.xyz/en/archiver.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/archiver.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are files uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Archiving and extraction happen entirely in your browser. Your files never leave your device and are never transmitted anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I create a RAR archive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. RAR is a proprietary format — only the paid WinRAR program can create .rar files, and third-party tools (including browser-based ones) aren't licensed to. Use ZIP for universal compression."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a size limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no hard limit, but it depends on your device's RAM — the whole archive is assembled in the browser's memory. For large sets of files, use a computer rather than a phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are folders preserved inside the archive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When creating a ZIP, files are placed at the root of the archive. When extracting, the folder structure from the archive is preserved in the file names, so you see each item's full path."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I set a password?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — choose the 7z format and set a password when creating the archive. It uses strong AES-256 encryption, and the option to hide file names also hides both the contents and the file list. ZIP archives are created without a password: browser-based ZIP encryption isn't reliable, so we don't offer it."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Archiver</span>
+    </nav>
+    <h1 class="tool-title">Archiver</h1>
+    <p class="tool-desc">Create ZIP archives from files and extract them right in your browser — no need to install WinRAR, 7-Zip, or other software. Everything runs locally; files are never sent to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="arc-privacy">
+      <span class="arc-privacy-icon">🔒</span>
+      <span>Archiving and extraction happen right in your browser. Files are never uploaded to a server or transmitted anywhere.</span>
+    </div>
+
+    <!-- РЕЖИМ -->
+    <div class="vat-mode-tabs" style="margin-bottom:16px;">
+      <button class="vat-mode-tab active" data-mode="pack">📦 Create archive</button>
+      <button class="vat-mode-tab" data-mode="unpack">📂 Extract</button>
+    </div>
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" multiple>
+      <div class="img-dropzone-icon">🗜️</div>
+      <div class="img-dropzone-title" id="dz-title">Drop files here to archive</div>
+      <div class="img-dropzone-sub" id="dz-sub">or click to choose · any files, multiple allowed</div>
+      <button class="btn-action" style="pointer-events:none;">Choose files</button>
+    </div>
+
+    <!-- LIB LOADING (для будущего 7z) -->
+    <div class="arc-lib-loading" id="lib-loading">
+      <span class="arc-spin"></span>
+      <span>Loading the 7z engine…</span>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Format</label>
+          <div class="img-format-tabs" id="format-tabs">
+            <button class="img-format-tab active" data-fmt="zip">ZIP</button>
+            <button class="img-format-tab" data-fmt="7z">7z</button>
+          </div>
+        </div>
+
+        <div class="img-setting-group" id="name-row">
+          <label class="img-setting-label">Archive name</label>
+          <input type="text" id="arc-name" class="arc-name-input" placeholder="archive" spellcheck="false">
+        </div>
+
+        <div class="img-setting-group arc-pass-wrap" id="pass-row" style="display:none;">
+          <label class="img-setting-label">Password (for 7z)</label>
+          <input type="password" id="arc-pass" class="arc-pass-input" placeholder="optional" spellcheck="false">
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-go">⚡ Create archive</button>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div class="arc-result" id="arc-result">
+        <div class="arc-result-title" id="result-title"></div>
+        <div class="arc-result-meta" id="result-meta"></div>
+        <div id="result-actions"></div>
+      </div>
+
+    </div>
+
+    <!-- FILES LIST -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title" id="files-title">Files</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Clear all</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How the online archiver works</h2>
+    <p>The tool packs the files you select into a single ZIP archive, or extracts an existing archive — all using the JSZip library right in your browser. No file is ever uploaded to a server: processing happens locally on your device, so it's fine even for personal documents.</p>
+    <p>To create an archive, choose "Create archive" mode, add files by dragging or via the button, set a name, and click "Create archive". To extract, switch to "Extract" mode, choose a ZIP file — then download the contents one file at a time or all at once.</p>
+
+    <h3>Why use a browser-based archiver</h3>
+    <ul>
+      <li>No need to install WinRAR, 7-Zip, or other software — handy on someone else's or a work computer.</li>
+      <li>Works on any system: Windows, macOS, Linux, and even on a phone.</li>
+      <li>Files never leave your device — important for confidential data.</li>
+      <li>Quickly bundle several files into one archive to send by email or messenger.</li>
+    </ul>
+
+    <h3>Which formats are supported</h3>
+    <ul>
+      <li><strong>ZIP</strong> — create and extract. The most universal format, opens on any system without extra software.</li>
+      <li><strong>7z</strong> — create and extract with stronger compression and password protection (AES-256 encryption, including hiding file names).</li>
+      <li><strong>RAR</strong> — can't be created: it's a proprietary format, only the paid WinRAR can pack it. Only extraction is possible in the browser.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are files uploaded to a server?</div>
+        <div class="faq-a">No. Archiving and extraction happen entirely in your browser. Your files never leave your device and are never transmitted anywhere.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I create a RAR archive?</div>
+        <div class="faq-a">No. RAR is a proprietary format — only the paid WinRAR program can create .rar files, and third-party tools (including browser-based ones) aren't licensed to. Use ZIP for universal compression.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a size limit?</div>
+        <div class="faq-a">There's no hard limit, but it depends on your device's RAM — the whole archive is assembled in the browser's memory. For large sets of files, use a computer rather than a phone.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are folders preserved inside the archive?</div>
+        <div class="faq-a">When creating a ZIP, files are placed at the root of the archive. When extracting, the folder structure from the archive is preserved in the file names, so you see each item's full path.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I set a password?</div>
+        <div class="faq-a">Yes — choose the 7z format and set a password when creating the archive. It uses strong AES-256 encryption, and the option to hide file names also hides both the contents and the file list. ZIP archives are created without a password: browser-based ZIP encryption isn't reliable, so we don't offer it.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF to WOFF (fonts)</span></a>
+      <a class="rel-card" href="/en/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS to CSS</span></a>
+      <a class="rel-card" href="/en/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Unix Timestamp Converter</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Number Base Converter</span></a>
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT Decoder</span></a>
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Regex Tester</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on <a href="/en/">Solvly's homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/archiver.js?v=20261208"></script>
+</body>
+</html>

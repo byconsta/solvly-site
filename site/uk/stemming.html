@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Стемінг тексту онлайн — частота слів і статистика | Solvly</title>
+  <meta name="description" content="Безкоштовний онлайн-інструмент для аналізу тексту: стемінг на основі суфіксальних правил, частота вживання слів, кількість символів, слів і речень. Без реєстрації.">
+  <meta name="keywords" content="стемінг тексту онлайн, стемер, частота слів у тексті, аналіз тексту, кількість символів, seo аналіз тексту, підрахунок слів українською">
+  <link rel="canonical" href="https://solvly.xyz/uk/stemming.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/stemming.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/stemming.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/stemming.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/stemming.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/stemming.html">
+
+  <meta property="og:title" content="Стемінг тексту онлайн — Solvly">
+  <meta property="og:description" content="Аналіз тексту: частота слів зі стемінгом, статистика символів, слів і речень.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/stemming.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Стемінг тексту онлайн — частота слів і статистика">
+  <meta name="twitter:description" content="Безкоштовний онлайн-інструмент для аналізу тексту: стемінг на основі суфіксальних правил, частота вживання слів, кількість символів, слів і речень. Без реєстрації.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/stemming.html#app",
+      "name": "Стемінг тексту",
+      "url": "https://solvly.xyz/uk/stemming.html",
+      "description": "Безкоштовний онлайн-інструмент для аналізу тексту: стемінг на основі суфіксальних правил, частота вживання слів, кількість символів, слів і речень. Без реєстрації.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Стемінг тексту",
+          "item": "https://solvly.xyz/uk/stemming.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/stemming.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чому основа слова виглядає «неправильно»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стемер — алгоритм без словника, він працює за правилами відсікання закінчень. Через це іноді припускається помилок у визначенні основи, але працює дуже швидко й не потребує зовнішніх ресурсів. Для точної лематизації потрібен словниковий підхід, а українська з її чергуваннями приголосних і голосних (ніч — ночі, кінь — коня) особливо складна для правил."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи враховуються англійські слова?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, до частотного аналізу включаються лише українські слова довжиною від 3 символів. Англійські та цифри до статистики частот не входять, але враховуються в загальному підрахунку символів і слів."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи надсилаються дані кудись?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Увесь аналіз відбувається у вашому браузері. Текст не залишає ваш пристрій."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Стемінг тексту</span></nav>
+    <h1 class="tool-title">Стемінг тексту</h1>
+    <p class="tool-desc">Аналіз частоти слів з урахуванням словоформ за суфіксальним алгоритмом. Статистика символів, слів і речень — для SEO та роботи з контентом.</p>
+  </section>
+
+  <section class="converter">
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="input-text">📄 Початковий текст</label>
+      <textarea
+        id="input-text"
+        placeholder="Вставте або введіть текст для аналізу..."
+        spellcheck="true"
+        style="height: 220px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span></span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+          <button class="btn-copy" id="btn-clear">✕ Очистити</button>
+          <button class="btn-action" id="btn-analyze">Аналізувати</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" style="display:none;">
+    <div class="stats-grid-wrap">
+      <div class="stats-cards">
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-with-spaces">0</div>
+          <div class="stat-card-label">символів з пробілами</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-no-spaces">0</div>
+          <div class="stat-card-label">символів без пробілів</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-words">0</div>
+          <div class="stat-card-label">слів</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-sentences">0</div>
+          <div class="stat-card-label">речень</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="freq-section">
+      <div class="section-header" style="max-width:860px;margin:0 auto;padding:0 24px 16px;"><span class="section-title">Частота слів (стемінг)</span> <div class="section-line"></div> <span style="font-size:13px;color:var(--muted);">топ 50</span></div>
+      <div id="freq-block" class="freq-list"></div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке стемінг тексту</h2>
+    <p>Стемінг — це виділення основи слова шляхом відсікання закінчень і суфіксів. Підхід у дусі алгоритму Портера дає змогу групувати різні словоформи («текст», «тексті», «текстів») під одним коренем і точніше оцінювати реальну частоту вживання понять у тексті. Для української застосовано спрощений правилоорієнтований стемер без словника.</p>
+
+    <h3>Показники статистики</h3>
+    <ul>
+      <li><strong>Символи з пробілами</strong> — повна довжина тексту, разом із пробілами та розділовими знаками.</li>
+      <li><strong>Символи без пробілів</strong> — саме це значення зазвичай указують у ТЗ копірайтеру.</li>
+      <li><strong>Слова</strong> — кількість токенів, розділених пробілами.</li>
+      <li><strong>Речення</strong> — кількість завершених речень (за крапками, знаками оклику й питання).</li>
+    </ul>
+
+    <h3>Для чого потрібен аналіз частоти слів</h3>
+    <p>Інструмент допомагає SEO-фахівцям і копірайтерам оцінити щільність ключових слів у тексті, виявити переспам або, навпаки, недостатнє використання потрібних понять. Також корисний під час аналізу текстів конкурентів.</p>
+
+    <h3>Довжина тексту для SEO</h3>
+    <p>У ТЗ копірайтерам зазвичай указують кількість символів без пробілів. Оптимальний обсяг залежить від тематики й конкурентів — універсального числа немає. Практичне правило: тексту має бути рівно стільки, щоб повністю відповісти на запитання користувача.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q">Чому основа слова виглядає «неправильно»?</div>
+        <div class="faq-a">Стемер — алгоритм без словника, він працює за правилами відсікання закінчень. Через це іноді припускається помилок у визначенні основи, але працює дуже швидко й не потребує зовнішніх ресурсів. Для точної лематизації потрібен словниковий підхід, а українська з її чергуваннями приголосних і голосних (ніч — ночі, кінь — коня) особливо складна для правил.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Чи враховуються англійські слова?</div>
+        <div class="faq-a">Ні, до частотного аналізу включаються лише українські слова довжиною від 3 символів. Англійські та цифри до статистики частот не входять, але враховуються в загальному підрахунку символів і слів.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Чи надсилаються дані кудись?</div>
+        <div class="faq-a">Ні. Увесь аналіз відбувається у вашому браузері. Текст не залишає ваш пристрій.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Зміна регістру тексту</span></a> <a class="rel-card" href="/uk/text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Очищення тексту</span></a> <a class="rel-card" href="/uk/typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Типограф</span></a> <a class="rel-card" href="/uk/editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Редактор тексту</span></a> <a class="rel-card" href="/uk/spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Перевірка правопису</span></a> <a class="rel-card" href="/uk/counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Підрахунок знаків і слів</span></a></div>
+    <p class="related-note">Розділ «Текст» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/stemming.js?v=20261208"></script>
+</body>
+</html>

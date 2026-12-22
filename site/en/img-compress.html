@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Image Compressor Online — Reduce Photo File Size | Solvly</title>
+  <meta name="description" content="Free online image compression. Shrink JPG, PNG, WebP files with no visible quality loss, right in your browser. No sign-up, files never uploaded to a server.">
+  <meta name="keywords" content="image compressor online, reduce photo file size, compress jpg online, image optimization, compress image online">
+  <link rel="canonical" href="https://solvly.xyz/en/img-compress.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-compress.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-compress.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-compress.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-compress.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-compress.html">
+  <meta property="og:title" content="Image Compressor Online — Solvly">
+  <meta property="og:description" content="Compress JPG, PNG, WebP right in your browser. Before/after comparison, quality control, batch processing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/img-compress.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-compress.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Image Compressor Online — Reduce Photo File Size">
+  <meta name="twitter:description" content="Free online image compression. Shrink JPG, PNG, WebP files with no visible quality loss, right in your browser. No sign-up, files never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-compress.html#app",
+      "name": "Image Compressor",
+      "url": "https://solvly.xyz/en/img-compress.html",
+      "description": "Free online image compression. Shrink JPG, PNG, WebP files with no visible quality loss, right in your browser. No sign-up, files never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Image Compressor",
+          "item": "https://solvly.xyz/en/img-compress.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-compress.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are files uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All compression happens through the Canvas API right in your browser. Your photos never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does PNG compress worse than JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG uses lossless compression — every pixel is preserved exactly, so the algorithm can't aggressively shrink the file. JPG sacrifices minor detail for a much smaller size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I compress a JPG that's already compressed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technically yes, but each additional lossy compression pass degrades quality further. If a file is already compressed at 80% quality, compressing it again to 80% will introduce artifacts. It's better to work from the original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What quality should I pick for a website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For photos, 75–85% is usually enough: the difference is hard to see, and the file is noticeably smaller than at 95–100%. Check the result in the before-and-after view."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Image Compressor</span>
+    </nav>
+    <h1 class="tool-title">Image Compressor</h1>
+    <p class="tool-desc">Upload photos — they get compressed right in your browser. Compare the result before and after, and dial in the quality yourself.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🗜️</div>
+      <div class="img-dropzone-title">Drop images here</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · up to 20 MB each</div>
+      <button class="btn-action" style="pointer-events:none;">Choose files</button>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="img-settings" id="img-settings" style="display:none;">
+      <div class="img-settings-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label">Quality: <strong id="quality-val">82</strong>%</label>
+          <input type="range" id="quality-range" min="10" max="100" value="82" step="1" class="img-range">
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label">Presets</label>
+          <div style="display:flex;gap:6px;">
+            <button class="img-format-tab" data-q="60">Maximum</button>
+            <button class="img-format-tab active" data-q="82">Balanced</button>
+            <button class="img-format-tab" data-q="95">Quality</button>
+          </div>
+        </div>
+      </div>
+      <button class="btn-action" id="btn-compress-all">⚡ Compress all</button>
+    </div>
+
+    <!-- FILES -->
+    <div class="img-files-list" id="files-list" style="display:none;">
+      <div class="section-header" style="margin-top:24px;">
+        <span class="section-title">Files</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Clear all</button>
+      </div>
+      <div id="files-items"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why compress images</h2>
+    <p>Heavy images are one of the main reasons sites load slowly. Search engines factor loading speed into ranking, and users leave if a page doesn't open within 3 seconds. Properly compressed images cut file size by 40–80% with virtually no visible quality loss.</p>
+
+    <h3>Which quality to choose</h3>
+    <ul>
+      <li><strong>Maximum (~60%)</strong> — aggressive compression. The file shrinks by 70–80%. Good for previews and thumbnails.</li>
+      <li><strong>Balanced (~82%)</strong> — the best fit for most tasks. Saves 50–65% with quality that's practically indistinguishable from the original.</li>
+      <li><strong>Quality (~95%)</strong> — minimal loss. Good for portfolios and print materials.</li>
+    </ul>
+
+    <h3>Optimization tips</h3>
+    <ul>
+      <li>For websites, use WebP — it's 25–35% lighter than JPG at the same quality</li>
+      <li>Compress before uploading to your host — it's faster than processing on the server</li>
+      <li>PNG with transparency is harder to compress — consider converting to WebP</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Resize first, then compress</h3>
+    <p>File size depends most of all on the number of pixels. A 4000×3000 phone photo is almost always more than a website needs: first reduce it to the width you need with <a href="img-resize.html">Resize Photo</a>, then compress it. You'll end up with a file several times smaller than by lowering quality alone.</p>
+
+    <h3>Which format to choose</h3>
+    <ul>
+      <li><strong>JPG</strong> — photographs.</li>
+      <li><strong>WebP</strong> — for websites: smaller than JPG and supported by all modern browsers.</li>
+      <li><strong>PNG</strong> — screenshots, logos and drawings with sharp edges and transparency. Photos saved as PNG are usually several times larger than JPG.</li>
+    </ul>
+
+    <h3>File size guidelines for websites</h3>
+    <p>There is no universal limit, but as a starting point: a large background image up to 200–300 KB, images inside an article up to 100–150 KB, previews and thumbnails up to 30–50 KB. Need an exact file size, for example "no more than 200 KB" for an upload form? Use <a href="compress-to-size.html">Compress Photo to Target Size</a>.</p>
+
+    <h3>Metadata when you re-save</h3>
+    <p>Re-saving through the Canvas usually drops EXIF metadata (location, camera model). If you want to view or remove it without changing the image, there is <a href="exif.html">EXIF: View &amp; Remove</a>.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are files uploaded to a server?</div>
+        <div class="faq-a">No. All compression happens through the Canvas API right in your browser. Your photos never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does PNG compress worse than JPG?</div>
+        <div class="faq-a">PNG uses lossless compression — every pixel is preserved exactly, so the algorithm can't aggressively shrink the file. JPG sacrifices minor detail for a much smaller size.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I compress a JPG that's already compressed?</div>
+        <div class="faq-a">Technically yes, but each additional lossy compression pass degrades quality further. If a file is already compressed at 80% quality, compressing it again to 80% will introduce artifacts. It's better to work from the original.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What quality should I pick for a website?</div>
+        <div class="faq-a">For photos, 75–85% is usually enough: the difference is hard to see, and the file is noticeably smaller than at 95–100%. Check the result in the before-and-after view.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress Photo to Size</span></a>
+      <a class="rel-card" href="/en/img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Photo Watermark</span></a>
+      <a class="rel-card" href="/en/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Resize Photo</span></a>
+      <a class="rel-card" href="/en/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Crop Image</span></a>
+      <a class="rel-card" href="/en/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Annotate Photo</span></a>
+      <a class="rel-card" href="/en/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate Photo</span></a>
+    </div>
+    <p class="related-note">The "Images" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/browser-image-compression@2.0.2/dist/browser-image-compression.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-compress.js?v=20261208"></script>
+</body>
+</html>

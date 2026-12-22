@@ -1,0 +1,18 @@
+User-agent: *
+Disallow: /bot_data/
+Disallow: /bot.php
+Disallow: /csp-report.php
+Disallow: /json-proxy.php
+Disallow: /ssl-check.php
+Disallow: /whois.php
+Disallow: /headers.php
+Disallow: /uptime.php
+Disallow: /spell-proxy.php
+Allow: /css/
+Allow: /js/
+Allow: /img/
+Allow: /fonts/
+
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid&fbclid
+
+Sitemap: https://solvly.xyz/sitemap-main.xml

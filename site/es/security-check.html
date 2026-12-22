@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Verificación de Código y Enlaces Maliciosos Online | Solvly</title>
+  <meta name="description" content="Verifica código JavaScript o un enlace en busca de señales de malicia directamente en tu navegador. Detecta ofuscación, URLs ocultas en base64, inyección de iframe, rastreo y redirecciones.">
+  <meta name="keywords" content="verificar código contra virus, análisis de javascript, código malicioso, verificar seguridad de enlace, ofuscación, desofuscar base64, verificar sitio contra virus">
+  <link rel="canonical" href="https://solvly.xyz/es/security-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/security-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/security-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/security-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/security-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/security-check.html">
+  <meta property="og:title" content="Verificación de Código y Enlaces Maliciosos">
+  <meta property="og:description" content="Encuentra señales de código malicioso: ofuscación, enlaces ocultos, iframes, rastreo. Directamente en tu navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/security-check.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/security-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificación de Código y Enlaces Maliciosos Online">
+  <meta name="twitter:description" content="Verifica código JavaScript o un enlace en busca de señales de malicia directamente en tu navegador. Detecta ofuscación, URLs ocultas en base64, inyección de iframe, rastreo y redirecciones.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/security-check.html#app",
+      "name": "Verificación de Código y Enlaces",
+      "url": "https://solvly.xyz/es/security-check.html",
+      "description": "Verifica código JavaScript o un enlace en busca de señales de malicia directamente en tu navegador. Detecta ofuscación, URLs ocultas en base64, inyección de iframe, rastreo y redirecciones.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificación de Código y Enlaces",
+          "item": "https://solvly.xyz/es/security-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/security-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se envía mi código a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todo el análisis se ejecuta en tu navegador. El código y los enlaces nunca se envían a ningún sitio, lo cual importa al verificar datos sensibles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La herramienta ofrece una garantía del 100%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es un analizador heurístico: detecta técnicas comunes de código malicioso, pero las amenazas nuevas o bien disfrazadas pueden pasar desapercibidas. Úsalo como una primera verificación, no como tu única línea de defensa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué se considera sospechosa la ofuscación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las librerías comprimidas (minificadas) se ven compactas pero siguen siendo legibles. La ofuscación, en cambio, enreda el código deliberadamente — variables tipo _0x, arrays de cadenas base64. El código honesto no tiene motivo para ocultarse así, por eso es una señal de alerta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede verificar un enlace en bases de datos de virus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Directamente en el navegador — solo la estructura del enlace. Para comprobarlo en bases de amenazas conocidas, la herramienta ofrece enlaces rápidos a VirusTotal y Google Safe Browsing, donde el dominio se verifica contra listas negras actuales."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Verificación de Seguridad</span>
+    </nav>
+    <h1 class="tool-title">Verificación de Código y Enlaces</h1>
+    <p class="tool-desc">Verifica código JavaScript sospechoso o un enlace en busca de señales de actividad maliciosa. La herramienta detecta ofuscación, direcciones ocultas en base64, inyección de iframe, envío oculto de datos y redirecciones — directamente en tu navegador, sin enviar nada a un servidor.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="vat-mode-tabs" style="margin-bottom:16px;">
+      <button class="vat-mode-tab active" data-mode="code">📜 Verificar código</button>
+      <button class="vat-mode-tab" data-mode="url">🔗 Verificar enlace</button>
+    </div>
+
+    <!-- MODO: CÓDIGO -->
+    <div class="sec-box" id="code-box">
+      <textarea id="sec-code" class="sec-textarea" placeholder="Pega aquí el código JavaScript sospechoso&#10;&#10;Por ejemplo, el contenido de un archivo .js, un fragmento de una plantilla de sitio o un script recibido por correo."></textarea>
+      <div class="sec-actions">
+        <button class="btn-copy" id="btn-example">Ejemplo</button>
+        <button class="btn-copy" id="btn-clear">✕ Limpiar</button>
+        <button class="btn-action" id="btn-scan">🔍 Verificar</button>
+      </div>
+    </div>
+
+    <!-- MODO: URL -->
+    <div class="sec-box" id="url-box" style="display:none;">
+      <input type="text" id="sec-url" class="sec-url-input" placeholder="https://example.com/enlace-sospechoso" spellcheck="false">
+      <div class="sec-actions">
+        <button class="btn-action" id="btn-scan-url">🔍 Verificar</button>
+      </div>
+    </div>
+
+    <!-- VEREDICTO -->
+    <div class="sec-verdict" id="sec-verdict">
+      <span class="sec-verdict-icon" id="verdict-icon"></span>
+      <div>
+        <div class="sec-verdict-title" id="verdict-title"></div>
+        <div class="sec-verdict-sub" id="verdict-sub"></div>
+      </div>
+    </div>
+
+    <!-- HALLAZGOS -->
+    <div class="sec-findings" id="sec-findings"></div>
+
+    <!-- DECODIFICACIÓN BASE64 -->
+    <div class="sec-decoded" id="sec-decoded">
+      <div class="sec-decoded-title">🔓 Cadenas base64 decodificadas</div>
+      <div id="decoded-list"></div>
+    </div>
+
+    <div class="sec-note">
+      <span class="sec-note-icon">ℹ️</span>
+      <span>Este es un analizador heurístico: busca señales comunes de código malicioso, pero no sustituye a un antivirus ni ofrece una garantía del 100%. Que no haya hallazgos no significa que sea totalmente seguro, y los hallazgos no siempre implican daño — a veces las mismas técnicas aparecen en scripts legítimos. Para casos importantes, usa servicios especializados y verificaciones en bases de datos de amenazas.</span>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo verificar código en busca de malicia</h2>
+    <p>Pega el JavaScript sospechoso en el campo de verificación — por ejemplo, el contenido de un archivo del sitio, un fragmento de una plantilla o un script que te enviaron. La herramienta analiza el código y muestra si contiene señales típicas de inserciones maliciosas: ofuscación, direcciones de servidores ocultas en base64, creación de iframes ocultos, envío de datos de los visitantes y redirecciones a otros sitios.</p>
+    <p>Además, la herramienta decodifica las cadenas base64 que encuentra — así es como el código malicioso suele ocultar las direcciones de sus servidores para que no se vean a simple vista. Si aparecen enlaces dentro de las cadenas codificadas, los verás de inmediato.</p>
+
+    <h3>Qué señales de código malicioso detecta la herramienta</h3>
+    <ul>
+      <li><strong>Ofuscación</strong> — variables tipo <code>_0x1a2b</code>, arrays de cadenas codificadas, ejecución dinámica mediante eval.</li>
+      <li><strong>Enlaces ocultos</strong> — direcciones de servidores ocultas en base64 y decodificadas en tiempo de ejecución.</li>
+      <li><strong>Inyección de iframe</strong> — inserción de una ventana ajena sobre el sitio para mostrar estafas o phishing.</li>
+      <li><strong>Rastreo y envío de datos</strong> — sendBeacon y solicitudes en segundo plano que transmiten datos de los visitantes sin que se note.</li>
+      <li><strong>Redirecciones</strong> — envío de usuarios a sitios externos.</li>
+      <li><strong>Camuflaje</strong> — manejo de cookies y comprobación del sistema operativo para mostrar contenido malicioso de forma selectiva.</li>
+    </ul>
+
+    <h3>Qué hacer si encuentras código malicioso</h3>
+    <p>Si la herramienta señaló indicios peligrosos en código de tu propio sitio — elimina la inserción, revisa todos los scripts incluidos (especialmente librerías de terceros, donde suele añadirse malware al final del archivo) y cambia las contraseñas de acceso al hosting y al panel de administración del sitio. También ayuda comparar los archivos con una copia de seguridad limpia.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía mi código a un servidor?</div>
+        <div class="faq-a">No. Todo el análisis se ejecuta en tu navegador. El código y los enlaces nunca se envían a ningún sitio, lo cual importa al verificar datos sensibles.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La herramienta ofrece una garantía del 100%?</div>
+        <div class="faq-a">No. Es un analizador heurístico: detecta técnicas comunes de código malicioso, pero las amenazas nuevas o bien disfrazadas pueden pasar desapercibidas. Úsalo como una primera verificación, no como tu única línea de defensa.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué se considera sospechosa la ofuscación?</div>
+        <div class="faq-a">Las librerías comprimidas (minificadas) se ven compactas pero siguen siendo legibles. La ofuscación, en cambio, enreda el código deliberadamente — variables tipo _0x, arrays de cadenas base64. El código honesto no tiene motivo para ocultarse así, por eso es una señal de alerta.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede verificar un enlace en bases de datos de virus?</div>
+        <div class="faq-a">Directamente en el navegador — solo la estructura del enlace. Para comprobarlo en bases de amenazas conocidas, la herramienta ofrece enlaces rápidos a VirusTotal y Google Safe Browsing, donde el dominio se verifica contra listas negras actuales.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">Cabeceras HTTP y Redirecciones</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detectar CMS del Sitio</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Mi IP y Geolocalización</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/security-check.js?v=20261208"></script>
+</body>
+</html>

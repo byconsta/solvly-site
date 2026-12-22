@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculadora de IVA Online — Sumar o Extraer IVA | Solvly</title>
+  <meta name="description" content="Calculadora de IVA online gratuita. Extrae o suma el IVA al 21%, 10% o cualquier otra tasa. Cálculo instantáneo sin registro.">
+  <meta name="keywords" content="calculadora de iva online, extraer iva, sumar iva, iva 21 por ciento, calculadora iva gratis">
+  <link rel="canonical" href="https://solvly.xyz/es/vat.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/vat.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/vat.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/vat.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/vat.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/vat.html">
+  <meta property="og:title" content="Calculadora de IVA Online — Solvly">
+  <meta property="og:description" content="Extrae o suma el IVA a cualquier tasa. Cálculo instantáneo con desglose del importe.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/vat.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/vat.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de IVA Online — Sumar o Extraer IVA">
+  <meta name="twitter:description" content="Calculadora de IVA online gratuita. Extrae o suma el IVA al 21%, 10% o cualquier otra tasa. Cálculo instantáneo sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/vat.html#app",
+      "name": "Calculadora de IVA",
+      "url": "https://solvly.xyz/es/vat.html",
+      "description": "Calculadora de IVA online gratuita. Extrae o suma el IVA al 21%, 10% o cualquier otra tasa. Cálculo instantáneo sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de IVA",
+          "item": "https://solvly.xyz/es/vat.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/vat.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencian «sumar» y «extraer» el IVA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "«Sumar» significa añadir el IVA a un importe que no lo incluye. Por ejemplo, un producto cuesta 1000 € sin IVA, con el 21% de IVA son 1210 €. «Extraer» significa hallar el IVA ya incluido en un importe. Por ejemplo, en una factura de 1210 € (con IVA), el IVA es 210 € y el importe sin IVA es 1000 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo indicar una tasa personalizada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí — introduce cualquier valor en el campo de la tasa. La calculadora admite valores decimales, como 5% o 7,5%."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calculadora de IVA</span>
+    </nav>
+    <h1 class="tool-title">Calculadora de IVA</h1>
+    <p class="tool-desc">Introduce un importe y una tasa — la calculadora determina al instante el IVA, y el importe con y sin impuesto.</p>
+  </section>
+
+  <section class="converter">
+    <div class="vat-wrap">
+
+      <!-- MODO -->
+      <div class="vat-mode-tabs">
+        <button class="vat-mode-tab active" data-mode="add">Sumar IVA</button>
+        <button class="vat-mode-tab" data-mode="extract">Extraer IVA</button>
+      </div>
+      <div class="vat-mode-desc" id="mode-desc">Importe sin IVA → calculamos el IVA y el importe total</div>
+
+      <!-- ENTRADA -->
+      <div class="vat-inputs">
+
+        <div class="vat-field-group">
+          <label class="vat-label">Importe</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="vat-amount" class="vat-input" placeholder="0" min="0" step="any">
+            <span class="vat-input-suffix">€</span>
+          </div>
+        </div>
+
+        <div class="vat-field-group">
+          <label class="vat-label">Tasa de IVA</label>
+          <div class="vat-rate-row">
+            <div class="vat-rate-presets">
+              <button class="img-format-tab" data-rate="10">10%</button>
+              <button class="img-format-tab active" data-rate="20">20%</button>
+            </div>
+            <div class="vat-input-wrap" style="max-width:140px;">
+              <input type="number" id="vat-rate" class="vat-input" value="20" min="0" max="100" step="0.1">
+              <span class="vat-input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RESULTADO -->
+      <div class="vat-result" id="vat-result" style="display:none;">
+
+        <div class="vat-result-cards">
+          <div class="vat-card">
+            <div class="vat-card-label" id="card1-label">Importe sin IVA</div>
+            <div class="vat-card-value" id="card1-value">0,00 €</div>
+            <button class="vat-copy-btn" data-target="card1-value">⎘</button>
+          </div>
+          <div class="vat-card accent">
+            <div class="vat-card-label">Importe del IVA</div>
+            <div class="vat-card-value" id="vat-value">0,00 €</div>
+            <button class="vat-copy-btn" data-target="vat-value">⎘</button>
+          </div>
+          <div class="vat-card">
+            <div class="vat-card-label" id="card3-label">Importe con IVA</div>
+            <div class="vat-card-value" id="card3-value">0,00 €</div>
+            <button class="vat-copy-btn" data-target="card3-value">⎘</button>
+          </div>
+        </div>
+
+        <!-- Fórmula -->
+        <div class="vat-formula" id="vat-formula"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo calcular el IVA</h2>
+    <p>El IVA (impuesto sobre el valor añadido) es un impuesto indirecto incluido en el precio de bienes y servicios. Las tasas estándar varían según el país — habitualmente en torno al 21%, con una tasa reducida (a menudo cerca del 10%) para alimentos, productos infantiles y libros.</p>
+
+    <h3>Fórmulas de cálculo</h3>
+    <ul>
+      <li><strong>Sumar IVA del 20%</strong> — multiplica el importe sin IVA por 1,20. IVA = importe × 0,20</li>
+      <li><strong>Extraer IVA del 20%</strong> — divide el importe con IVA entre 1,20. IVA = importe × 20 / 120</li>
+      <li><strong>Sumar IVA del 10%</strong> — multiplica el importe sin IVA por 1,10. IVA = importe × 0,10</li>
+      <li><strong>Extraer IVA del 10%</strong> — divide el importe con IVA entre 1,10. IVA = importe × 10 / 110</li>
+    </ul>
+
+    <h3>Cuándo usar cada opción</h3>
+    <ul>
+      <li><strong>Sumar IVA</strong> — cuando tienes un precio sin impuesto y necesitas calcular el importe final para el comprador</li>
+      <li><strong>Extraer IVA</strong> — cuando tienes un precio que ya incluye el impuesto y necesitas saber cuánto de él es IVA</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencian «sumar» y «extraer» el IVA?</div>
+        <div class="faq-a">«Sumar» significa añadir el IVA a un importe que no lo incluye. Por ejemplo, un producto cuesta 1000 € sin IVA, con el 21% de IVA son 1210 €. «Extraer» significa hallar el IVA ya incluido en un importe. Por ejemplo, en una factura de 1210 € (con IVA), el IVA es 210 € y el importe sin IVA es 1000 €.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo indicar una tasa personalizada?</div>
+        <div class="faq-a">Sí — introduce cualquier valor en el campo de la tasa. La calculadora admite valores decimales, como 5% o 7,5%.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Número a Palabras</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculadora</span></a>
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">Calculadora de IMC</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Calculadora de Préstamos</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Diferencia de Fechas y Edad</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendario y Hora Mundial</span></a>
+    </div>
+    <p class="related-note">La sección "Números" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/vat.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Стемминг текста онлайн — частота слов и статистика | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-инструмент для анализа текста: стемминг по алгоритму Портера, частота употребления слов, количество символов, слов и предложений. Без регистрации.">
+  <meta name="keywords" content="стемминг текста онлайн, стеммер Портера, частота слов в тексте, анализ текста, количество символов, seo анализ текста">
+  <link rel="canonical" href="https://solvly.xyz/stemming.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/stemming.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/stemming.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/stemming.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/stemming.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/stemming.html">
+
+  <meta property="og:title" content="Стемминг текста онлайн — Solvly">
+  <meta property="og:description" content="Анализ текста: частота слов со стеммингом Портера, статистика символов, слов и предложений.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/stemming.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Стемминг текста онлайн — частота слов и статистика">
+  <meta name="twitter:description" content="Бесплатный онлайн-инструмент для анализа текста: стемминг по алгоритму Портера, частота употребления слов, количество символов, слов и предложений. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/stemming.html#app",
+      "name": "Стемминг текста",
+      "url": "https://solvly.xyz/stemming.html",
+      "description": "Бесплатный онлайн-инструмент для анализа текста: стемминг по алгоритму Портера, частота употребления слов, количество символов, слов и предложений. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Стемминг текста",
+          "item": "https://solvly.xyz/stemming.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/stemming.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему основа слова выглядит «неправильно»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стеммер Портера — алгоритм без словаря, он работает по правилам удаления окончаний. Из-за этого иногда допускает ошибки в определении основы, но работает очень быстро и не требует внешних ресурсов. Для точной лемматизации нужен словарный подход."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Английские слова учитываются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, в частотный анализ включаются только русские слова длиной от 3 символов. Английские и цифры в статистику частот не входят, но учитываются в общем подсчёте символов и слов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные куда-то отправляются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Весь анализ происходит в вашем браузере. Текст не покидает ваше устройство."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Стемминг текста</span>
+    </nav>
+    <h1 class="tool-title">Стемминг текста</h1>
+    <p class="tool-desc">Анализ частоты слов с учётом словоформ по алгоритму Портера. Статистика символов, слов и предложений — для SEO и работы с контентом.</p>
+  </section>
+
+  <section class="converter">
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="input-text">📄 Исходный текст</label>
+      <textarea
+        id="input-text"
+        placeholder="Вставьте или введите текст для анализа..."
+        spellcheck="true"
+        style="height: 220px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span></span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+          <button class="btn-copy" id="btn-clear">✕ Очистить</button>
+          <button class="btn-action" id="btn-analyze">Анализировать</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" style="display:none;">
+    <div class="stats-grid-wrap">
+      <div class="stats-cards">
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-with-spaces">0</div>
+          <div class="stat-card-label">символов с пробелами</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-no-spaces">0</div>
+          <div class="stat-card-label">символов без пробелов</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-words">0</div>
+          <div class="stat-card-label">слов</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-sentences">0</div>
+          <div class="stat-card-label">предложений</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="freq-section">
+      <div class="section-header" style="max-width:860px;margin:0 auto;padding:0 24px 16px;">
+        <span class="section-title">Частота слов (стемминг Портера)</span>
+        <div class="section-line"></div>
+        <span style="font-size:13px;color:var(--muted);">топ 50</span>
+      </div>
+      <div id="freq-block" class="freq-list"></div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое стемминг текста</h2>
+    <p>Стемминг — это выделение основы слова путём удаления окончаний и суффиксов. Алгоритм Портера позволяет группировать разные словоформы («текст», «тексте», «текстов») под одним корнем и точнее оценивать реальную частоту употребления понятий в тексте.</p>
+
+    <h3>Показатели статистики</h3>
+    <ul>
+      <li><strong>Символы с пробелами</strong> — полная длина текста, включая пробелы и знаки препинания.</li>
+      <li><strong>Символы без пробелов</strong> — именно это значение обычно указывают в ТЗ копирайтеру.</li>
+      <li><strong>Слова</strong> — количество токенов, разделённых пробелами.</li>
+      <li><strong>Предложения</strong> — количество завершённых предложений (по точкам, восклицательным и вопросительным знакам).</li>
+    </ul>
+
+    <h3>Для чего нужен анализ частоты слов</h3>
+    <p>Инструмент помогает SEO-специалистам и копирайтерам оценить плотность ключевых слов в тексте, выявить переспам или, наоборот, недостаточное использование нужных понятий. Также полезен при анализе текстов конкурентов.</p>
+
+    <h3>Длина текста для SEO</h3>
+    <p>В ТЗ копирайтерам обычно указывают количество символов без пробелов. Оптимальный объём зависит от тематики и конкурентов — универсального числа нет. Практическое правило: текста должно быть ровно столько, чтобы полностью ответить на вопрос пользователя.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q">Почему основа слова выглядит «неправильно»?</div>
+        <div class="faq-a">Стеммер Портера — алгоритм без словаря, он работает по правилам удаления окончаний. Из-за этого иногда допускает ошибки в определении основы, но работает очень быстро и не требует внешних ресурсов. Для точной лемматизации нужен словарный подход.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Английские слова учитываются?</div>
+        <div class="faq-a">Нет, в частотный анализ включаются только русские слова длиной от 3 символов. Английские и цифры в статистику частот не входят, но учитываются в общем подсчёте символов и слов.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Данные куда-то отправляются?</div>
+        <div class="faq-a">Нет. Весь анализ происходит в вашем браузере. Текст не покидает ваше устройство.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Перевод регистра текста</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Очистка текста</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Типограф</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Редактор текста</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Проверка правописания</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Подсчёт знаков и слов</span></a>
+    </div>
+    <p class="related-note">Раздел «Текст» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/stemming.js?v=20261208"></script>
+</body>
+</html>

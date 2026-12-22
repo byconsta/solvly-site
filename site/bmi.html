@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор ИМТ онлайн — индекс массы тела бесплатно | Solvly</title>
+  <meta name="description" content="Бесплатный калькулятор ИМТ (индекс массы тела). Узнайте свой вес категории и рекомендуемый диапазон веса. Без регистрации.">
+  <meta name="keywords" content="калькулятор имт онлайн, индекс массы тела, bmi calculator, рассчитать имт бесплатно">
+  <link rel="canonical" href="https://solvly.xyz/bmi.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/bmi.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/bmi.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/bmi.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/bmi.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/bmi.html">
+  <meta property="og:title" content="Калькулятор ИМТ — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/bmi.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный калькулятор ИМТ (индекс массы тела). Узнайте свой вес категории и рекомендуемый диапазон веса. Без регистрации.">
+  <meta property="og:url" content="https://solvly.xyz/bmi.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор ИМТ онлайн — индекс массы тела бесплатно">
+  <meta name="twitter:description" content="Бесплатный калькулятор ИМТ (индекс массы тела). Узнайте свой вес категории и рекомендуемый диапазон веса. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/bmi.html#app",
+      "name": "Калькулятор ИМТ",
+      "url": "https://solvly.xyz/bmi.html",
+      "description": "Бесплатный калькулятор ИМТ (индекс массы тела). Узнайте свой вес категории и рекомендуемый диапазон веса. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькулятор ИМТ",
+          "item": "https://solvly.xyz/bmi.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/bmi.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Насколько точен ИМТ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ИМТ — приблизительный показатель, не учитывающий соотношение мышечной и жировой массы. У спортсменов с развитой мускулатурой ИМТ может показывать избыточный вес при низком проценте жира. Для точной оценки лучше консультироваться с врачом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Одинаковы ли нормы ИМТ для мужчин и женщин?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стандартная шкала ИМТ одинакова для взрослых мужчин и женщин. Однако у женщин в среднем выше процент жировой массы при том же ИМТ из-за физиологических особенностей."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как рассчитать ИМТ, если рост в футах и дюймах?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Переведите рост в дюймы (1 фут = 12 дюймов) и используйте формулу 703 × вес в фунтах ÷ рост в дюймах в квадрате. Калькулятор делает это сам, если выбрать футы и дюймы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли по ИМТ поставить диагноз?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. ИМТ — скрининговый показатель: он помогает заметить возможный риск, но диагноз и выводы о здоровье делает врач с учётом состава тела, анализов и истории болезни."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Калькулятор ИМТ</span>
+    </nav>
+    <h1 class="tool-title">Калькулятор ИМТ</h1>
+    <p class="tool-desc">Введите рост и вес — узнайте индекс массы тела и рекомендуемый диапазон веса.</p>
+  </section>
+
+  <section class="converter">
+    <div class="bmi-wrap">
+
+      <!-- ЕДИНИЦЫ -->
+      <div class="img-format-tabs">
+        <button class="img-format-tab active" data-units="metric">См / Кг</button>
+        <button class="img-format-tab" data-units="imperial">Футы / Фунты</button>
+      </div>
+
+      <!-- ВВОД -->
+      <div class="bmi-inputs">
+
+        <div class="bmi-field-group">
+          <label class="vat-label">Рост</label>
+          <div class="vat-input-wrap" id="height-metric-wrap">
+            <input type="number" id="height-cm" class="vat-input" placeholder="170" min="50" max="250">
+            <span class="vat-input-suffix">см</span>
+          </div>
+          <div class="bmi-imperial-row" id="height-imperial-wrap" style="display:none;">
+            <div class="vat-input-wrap">
+              <input type="number" id="height-ft" class="vat-input" placeholder="5" min="1" max="8">
+              <span class="vat-input-suffix">фт</span>
+            </div>
+            <div class="vat-input-wrap">
+              <input type="number" id="height-in" class="vat-input" placeholder="7" min="0" max="11">
+              <span class="vat-input-suffix">дюйм</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bmi-field-group">
+          <label class="vat-label">Вес</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="weight" class="vat-input" placeholder="70" min="20" max="300" step="0.1">
+            <span class="vat-input-suffix" id="weight-unit">кг</span>
+          </div>
+        </div>
+
+        <div class="bmi-field-group">
+          <label class="vat-label">Возраст (необязательно)</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="age" class="vat-input" placeholder="30" min="2" max="120">
+            <span class="vat-input-suffix">лет</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div id="bmi-result" style="display:none;">
+
+        <div class="bmi-result-card">
+          <div class="bmi-result-value" id="bmi-value">0.0</div>
+          <div class="bmi-result-category" id="bmi-category">—</div>
+        </div>
+
+        <!-- Шкала -->
+        <div class="bmi-scale-wrap">
+          <div class="bmi-scale">
+            <div class="bmi-scale-segment under">Недостаток</div>
+            <div class="bmi-scale-segment normal">Норма</div>
+            <div class="bmi-scale-segment over">Избыток</div>
+            <div class="bmi-scale-segment obese">Ожирение</div>
+            <div class="bmi-scale-marker" id="bmi-marker"></div>
+          </div>
+          <div class="bmi-scale-labels">
+            <span>16</span><span>18.5</span><span>25</span><span>30</span><span>40+</span>
+          </div>
+        </div>
+
+        <!-- Рекомендуемый вес -->
+        <div class="bmi-range-info" id="bmi-range-info"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое индекс массы тела</h2>
+    <p>ИМТ (индекс массы тела, BMI) — показатель соотношения веса и роста человека, используемый для приблизительной оценки соответствия массы тела и роста. Рассчитывается по формуле: вес (кг) / рост² (м).</p>
+
+    <h3>Категории ИМТ</h3>
+    <ul>
+      <li><strong>Менее 18.5</strong> — недостаточный вес</li>
+      <li><strong>18.5–24.9</strong> — нормальный вес</li>
+      <li><strong>25–29.9</strong> — избыточный вес</li>
+      <li><strong>30 и более</strong> — ожирение</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Как рассчитать ИМТ вручную</h3>
+    <p>Разделите вес в килограммах на квадрат роста в метрах. Например, при весе 70 кг и росте 175 см: 70 ÷ (1,75 × 1,75) = 70 ÷ 3,0625 ≈ 22,9, это нормальный вес. Если вес в фунтах, а рост в дюймах, формула такая: 703 × вес (фунты) ÷ рост² (дюймы).</p>
+
+    <h3>Какой вес считается нормой для вашего роста</h3>
+    <p>Диапазон нормы (ИМТ 18,5–24,9) зависит от роста. Для ориентира:</p>
+    <ul>
+      <li>160 см — 47,4–63,7 кг</li>
+      <li>170 см — 53,5–72,0 кг</li>
+      <li>180 см — 59,9–80,7 кг</li>
+    </ul>
+
+    <h3>Подробная шкала ВОЗ</h3>
+    <ul>
+      <li>меньше 16 — выраженный дефицит массы тела;</li>
+      <li>16–16,9 — умеренный дефицит;</li>
+      <li>17–18,4 — лёгкий дефицит;</li>
+      <li>30–34,9 — ожирение I степени;</li>
+      <li>35–39,9 — ожирение II степени;</li>
+      <li>40 и более — ожирение III степени.</li>
+    </ul>
+
+    <h3>Когда ИМТ не подходит</h3>
+    <ul>
+      <li><strong>Дети и подростки до 18 лет</strong> — их оценивают по перцентилям роста и возраста, а не по шкале для взрослых.</li>
+      <li><strong>Беременность</strong> — вес меняется по другим нормам.</li>
+      <li><strong>Спортсмены с большой мышечной массой</strong> — мышцы тяжелее жира, и ИМТ завышает «лишний» вес.</li>
+      <li><strong>Жители Азии</strong> — для них ВОЗ использует более низкие пороги риска (23 и 27,5).</li>
+    </ul>
+
+    <h3>Что учитывать вместе с ИМТ</h3>
+    <p>ИМТ ничего не говорит о том, где отложен жир. Поэтому дополнительно измеряют окружность талии: распространённый ориентир — талия меньше половины роста. Важна и динамика: резкий набор или потеря веса за короткое время значат больше, чем одно число. Выводы о здоровье и решение о диете делает врач.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Насколько точен ИМТ?</div>
+        <div class="faq-a">ИМТ — приблизительный показатель, не учитывающий соотношение мышечной и жировой массы. У спортсменов с развитой мускулатурой ИМТ может показывать избыточный вес при низком проценте жира. Для точной оценки лучше консультироваться с врачом.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Одинаковы ли нормы ИМТ для мужчин и женщин?</div>
+        <div class="faq-a">Стандартная шкала ИМТ одинакова для взрослых мужчин и женщин. Однако у женщин в среднем выше процент жировой массы при том же ИМТ из-за физиологических особенностей.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как рассчитать ИМТ, если рост в футах и дюймах?</div>
+        <div class="faq-a">Переведите рост в дюймы (1 фут = 12 дюймов) и используйте формулу 703 × вес в фунтах ÷ рост в дюймах в квадрате. Калькулятор делает это сам, если выбрать футы и дюймы.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли по ИМТ поставить диагноз?</div>
+        <div class="faq-a">Нет. ИМТ — скрининговый показатель: он помогает заметить возможный риск, но диагноз и выводы о здоровье делает врач с учётом состава тела, анализов и истории болезни.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Кредитный калькулятор</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Разница дат и возраст</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Календарь и мировое время</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Конвертор единиц измерения</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Алко-конвертер</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Размеры обуви</span></a>
+    </div>
+    <p class="related-note">Раздел «Числа» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/bmi.js?v=20261208"></script>
+</body>
+</html>

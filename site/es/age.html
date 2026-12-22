@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de edad online — edad exacta en años, meses y días | Solvly</title>
+  <meta name="description" content="Calcula tu edad exacta en años, meses y días, cuántos días has vivido y cuánto falta para tu próximo cumpleaños.">
+  <meta name="keywords" content="calculadora de edad, cuántos años tengo, edad exacta, días vividos, días para mi cumpleaños">
+  <link rel="canonical" href="https://solvly.xyz/es/age.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/age.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/age.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/age.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/age.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/age.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/age.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Calculadora de edad online — edad exacta en años, meses y días">
+  <meta property="og:description" content="Calcula tu edad exacta en años, meses y días, cuántos días has vivido y cuánto falta para tu próximo cumpleaños.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/age.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de edad online — edad exacta en años, meses y días">
+  <meta name="twitter:description" content="Calcula tu edad exacta en años, meses y días, cuántos días has vivido y cuánto falta para tu próximo cumpleaños.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/age.html#app",
+      "name": "Calculadora de edad",
+      "url": "https://solvly.xyz/es/age.html",
+      "description": "Calcula tu edad exacta en años, meses y días, cuántos días has vivido y cuánto falta para tu próximo cumpleaños.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de edad",
+          "item": "https://solvly.xyz/es/age.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/age.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo se cuenta la edad de quien nació el 29 de febrero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En años no bisiestos el cumpleaños se considera el 1 de marzo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo saber la edad en una fecha futura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, indica la fecha en «Calcular a fecha»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían mis datos a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, el cálculo se hace en tu navegador."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calculadora de edad</span>
+    </nav>
+    <h1 class="tool-title">Calculadora de edad</h1>
+    <p class="tool-desc">Indica la fecha de nacimiento y obtén la edad exacta, los días vividos y la cuenta atrás hasta el cumpleaños.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="ag-wrap">
+      <div class="ag-form">
+        <label class="ag-field"><span>Fecha de nacimiento</span><input type="date" id="ag-birth" value="1990-01-01"></label>
+        <label class="ag-field"><span>Calcular a fecha</span><input type="date" id="ag-on"></label>
+      </div>
+      <div class="ag-main"><span>Edad</span><b id="ag-ymd">—</b></div>
+      <div class="ag-cards">
+        <div class="ag-card"><span>Días vividos</span><b id="ag-days">—</b></div>
+        <div class="ag-card"><span>Semanas</span><b id="ag-weeks">—</b></div>
+        <div class="ag-card"><span>Meses</span><b id="ag-months">—</b></div>
+        <div class="ag-card"><span>Hasta el próximo cumpleaños</span><b id="ag-next">—</b></div>
+        <div class="ag-card"><span>Día de la semana de nacimiento</span><b id="ag-wd">—</b></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo se calcula la edad</h2>
+    <p>La edad es el número de años completos entre la fecha de nacimiento y la fecha elegida. El resto se cuenta en meses y días completos. Si el cumpleaños aún no ha llegado este año, ese año no cuenta.</p>
+
+    <h3>Para qué sirve</h3>
+    <p>Formularios y documentos, antigüedad, aniversarios y curiosidad. Puedes cambiar «Calcular a fecha» para ver una edad en el pasado o en el futuro.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo se cuenta la edad de quien nació el 29 de febrero?</div>
+        <div class="faq-a">En años no bisiestos el cumpleaños se considera el 1 de marzo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo saber la edad en una fecha futura?</div>
+        <div class="faq-a">Sí, indica la fecha en «Calcular a fecha».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían mis datos a algún sitio?</div>
+        <div class="faq-a">No, el cálculo se hace en tu navegador.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Diferencia de fechas y edad</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendario y hora mundial</span></a>
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">Calculadora de IMC</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Temporizador y cronómetro</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Calculadora de porcentajes</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculadora</span></a>
+    </div>
+    <p class="related-note">La sección «Números» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/age.js?v=20261208"></script>
+</body>
+</html>

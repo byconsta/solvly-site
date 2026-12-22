@@ -1,0 +1,11 @@
+/* ===== MORSE ===== */
+.mo-wrap { display: flex; flex-direction: column; gap: 14px; max-width: 700px; margin: 0 auto; }
+.mo-field { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.mo-field textarea { width: 100%; box-sizing: border-box; min-height: 110px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 17px; line-height: 1.5; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 12px; outline: none; resize: vertical; }
+.mo-field textarea:focus { border-color: var(--accent); }
+.mo-hint { font-size: 13px; color: var(--muted); }
+.mo-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.mo-sel { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.mo-sel select { padding: 8px 10px; font-family: 'Inter', sans-serif; font-size: 14px; border: 1.5px solid var(--border); border-radius: 10px; background: #fff; color: var(--text); }
+.mo-btn { padding: 10px 18px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; color: #fff; background: var(--accent); border: none; border-radius: 10px; cursor: pointer; }
+.mo-ghost { background: var(--surface); color: var(--text); border: 1.5px solid var(--border); }

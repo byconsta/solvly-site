@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Generador de Slugs de URL Online — SEO-Friendly | Solvly</title>
+  <meta name="description" content="Generador gratuito de slugs de URL. Convierte el título de un artículo o página en un slug limpio y compatible con SEO. Sin registro.">
+  <meta name="keywords" content="generador de slugs url, slug url online, generador url seo, slugify online, slug url desde título">
+  <link rel="canonical" href="https://solvly.xyz/es/slug.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/slug.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/slug.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/slug.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/slug.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/slug.html">
+
+  <meta property="og:title" content="Generador de Slugs de URL — Solvly">
+  <meta property="og:description" content="Convierte el título de una página en un slug de URL limpio y compatible con SEO. Eliminación de stop words, resultado limpio.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/slug.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+
+  <style>
+    .slug-main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+    }
+
+    .slug-input-wrap {
+      margin-bottom: 20px;
+    }
+
+    .slug-input {
+      width: 100%;
+      padding: 16px 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      resize: none;
+      min-height: 56px;
+    }
+
+    .slug-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+      background: #fff;
+    }
+
+    .slug-input::placeholder { color: var(--muted); }
+
+    .slug-options {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .slug-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 500;
+      user-select: none;
+    }
+
+    .slug-option input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .slug-result-wrap {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    .slug-result-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .slug-result {
+      width: 100%;
+      padding: 16px 56px 16px 18px;
+      font-family: 'Inter', monospace;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1.5px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--accent-light);
+      color: var(--accent);
+      outline: none;
+      cursor: text;
+      word-break: break-all;
+      min-height: 56px;
+      line-height: 1.5;
+    }
+
+    .slug-result.empty {
+      border-color: var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+    }
+
+    .slug-copy-btn {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+
+    .slug-copy-btn:hover { background: #1D4ED8; }
+
+    /* EXAMPLES TABLE */
+    .examples-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .examples-table th {
+      text-align: left;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .examples-table th:first-child { border-radius: 10px 0 0 0; }
+    .examples-table th:last-child { border-radius: 0 10px 0 0; }
+
+    .examples-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .examples-table tr:last-child td { border-bottom: none; }
+
+    .examples-table tr:hover td { background: var(--surface); }
+
+    .examples-table td:last-child {
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .examples-table td:first-child {
+      color: var(--text);
+      max-width: 300px;
+    }
+
+    .examples-table-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    /* SLUG PREVIEW */
+    .slug-url-preview {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+      word-break: break-all;
+    }
+
+    .slug-url-preview span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+  </style>
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de Slugs de URL Online — SEO-Friendly">
+  <meta name="twitter:description" content="Generador gratuito de slugs de URL. Convierte el título de un artículo o página en un slug limpio y compatible con SEO. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/slug.html#app",
+      "name": "Generador de Slugs de URL",
+      "url": "https://solvly.xyz/es/slug.html",
+      "description": "Generador gratuito de slugs de URL. Convierte el título de un artículo o página en un slug limpio y compatible con SEO. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Generador de Slugs de URL",
+          "item": "https://solvly.xyz/es/slug.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/slug.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué un slug debe usar solo letras latinas en minúscula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las letras latinas, los números y los guiones son el estándar seguro para las URL en cualquier lugar — sin problemas de codificación, fáciles de copiar, pegar y leer en cualquier sistema o navegador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué stop words se eliminan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Palabras funcionales frecuentes del español: el, la, los, las, un, una, y, o, pero, de, en, a, del, con, por, para, sin, sobre, entre, como, que, y similares. No aportan significado para los buscadores."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El slug afecta al SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, aunque de forma moderada. Tener palabras clave en la URL es uno de tantos factores de posicionamiento. Lo más importante es que el slug sea corto, legible y contenga la palabra clave principal de la página."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Generador de Slugs de URL</span>
+    </nav>
+    <h1 class="tool-title">Generador de Slugs de URL</h1>
+    <p class="tool-desc">Introduce el título de un artículo o página — obtén un slug de URL listo y compatible con SEO.</p>
+  </section>
+
+  <div class="slug-main">
+
+    <!-- ENTRADA -->
+    <div class="slug-input-wrap">
+      <div class="slug-result-label">Título de la página o el artículo</div>
+      <input
+        type="text"
+        class="slug-input"
+        id="slug-input"
+        placeholder="Por ejemplo: Cómo Elegir un Portátil para Trabajar en 2025"
+        autocomplete="off"
+        spellcheck="true"
+      >
+    </div>
+
+    <!-- OPCIONES -->
+    <div class="slug-options">
+      <label class="slug-option">
+        <input type="checkbox" id="opt-stopwords" checked>
+        Eliminar stop words
+      </label>
+      <label class="slug-option">
+        <input type="checkbox" id="opt-numbers">
+        Eliminar números
+      </label>
+      <label class="slug-option">
+        <input type="checkbox" id="opt-lowercase" checked disabled>
+        Minúsculas
+      </label>
+    </div>
+
+    <!-- SALIDA -->
+    <div class="slug-result-label">Slug de URL generado</div>
+    <div class="slug-result-wrap">
+      <div class="slug-result empty" id="slug-result">Introduce un título arriba...</div>
+      <button class="slug-copy-btn" id="slug-copy">Copiar</button>
+    </div>
+    <div class="slug-url-preview" id="slug-preview"></div>
+
+    <!-- EJEMPLOS -->
+    <div class="section-header" style="margin-top: 48px;">
+      <span class="section-title">Ejemplos</span>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="examples-table-wrap">
+      <table class="examples-table">
+        <thead>
+          <tr>
+            <th>Título de la página</th>
+            <th>Slug de URL</th>
+          </tr>
+        </thead>
+        <tbody id="examples-body"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>Qué es un slug de URL y para qué sirve</h2>
+    <p>Un slug de URL es la parte de la dirección de una página que va después de la última barra. Por ejemplo, en la dirección <code style="background:var(--surface);padding:2px 6px;border-radius:4px;font-size:13px;">https://example.com/como-elegir-un-portatil</code> el slug es <code style="background:var(--surface);padding:2px 6px;border-radius:4px;font-size:13px;">como-elegir-un-portatil</code>. Un slug bien construido influye en el SEO y ayuda a los usuarios a entender el contenido de la página con solo mirar la dirección.</p>
+
+    <h3>Reglas de un buen slug</h3>
+    <ul>
+      <li>Solo letras latinas en minúscula, números y guiones — sin espacios ni caracteres especiales</li>
+      <li>Minúsculas — para uniformidad y compatibilidad con los servidores</li>
+      <li>Las palabras se separan con guion, no con guion bajo</li>
+      <li>Corto e informativo — idealmente 3–5 palabras clave</li>
+      <li>Sin stop words (artículos, conjunciones, preposiciones) — no aportan significado para la búsqueda</li>
+    </ul>
+
+    <h3>Cómo usar el generador</h3>
+    <ul>
+      <li>Introduce el título de un artículo o página en el campo de entrada</li>
+      <li>El slug se genera automáticamente</li>
+      <li>Activa "Eliminar stop words" para un resultado más limpio</li>
+      <li>Pulsa "Copiar" y pega el slug en tu CMS</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué un slug debe usar solo letras latinas en minúscula?</div>
+        <div class="faq-a">Las letras latinas, los números y los guiones son el estándar seguro para las URL en cualquier lugar — sin problemas de codificación, fáciles de copiar, pegar y leer en cualquier sistema o navegador.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué stop words se eliminan?</div>
+        <div class="faq-a">Palabras funcionales frecuentes del español: el, la, los, las, un, una, y, o, pero, de, en, a, del, con, por, para, sin, sobre, entre, como, que, y similares. No aportan significado para los buscadores.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El slug afecta al SEO?</div>
+        <div class="faq-a">Sí, aunque de forma moderada. Tener palabras clave en la URL es uno de tantos factores de posicionamiento. Lo más importante es que el slug sea corto, legible y contenga la palabra clave principal de la página.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">Generador de Etiquetas UTM</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">Generador de robots.txt</span></a>
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">Generador de sitemap.xml</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Conversor de Punycode</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Descargar de Yandex Disk</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Comprobación de Open Graph</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/slug.js?v=20261208"></script>
+</body>
+</html>

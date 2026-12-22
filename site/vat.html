@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Калькулятор НДС онлайн — выделить и начислить НДС | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-калькулятор НДС. Выделите или начислите НДС 20%, 10% или любой другой ставки. Мгновенный расчёт без регистрации.">
+  <meta name="keywords" content="калькулятор ндс онлайн, выделить ндс, начислить ндс, ндс 20 процентов, ндс калькулятор бесплатно">
+  <link rel="canonical" href="https://solvly.xyz/vat.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/vat.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/vat.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/vat.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/vat.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/vat.html">
+  <meta property="og:title" content="Калькулятор НДС онлайн — Solvly">
+  <meta property="og:description" content="Выделите или начислите НДС любой ставки. Мгновенный расчёт с разбивкой суммы.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/vat.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/vat.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор НДС онлайн — выделить и начислить НДС">
+  <meta name="twitter:description" content="Бесплатный онлайн-калькулятор НДС. Выделите или начислите НДС 20%, 10% или любой другой ставки. Мгновенный расчёт без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/vat.html#app",
+      "name": "Калькулятор НДС",
+      "url": "https://solvly.xyz/vat.html",
+      "description": "Бесплатный онлайн-калькулятор НДС. Выделите или начислите НДС 20%, 10% или любой другой ставки. Мгновенный расчёт без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькулятор НДС",
+          "item": "https://solvly.xyz/vat.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/vat.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем отличается «начислить» от «выделить» НДС?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "«Начислить» — прибавить НДС к сумме без налога. Например, товар стоит 1000 ₽ без НДС, с НДС 20% = 1200 ₽. «Выделить» — найти НДС в уже включённой сумме. Например, в счёте на 1200 ₽ (с НДС) выделяем НДС = 200 ₽, сумма без НДС = 1000 ₽."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли указать произвольную ставку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да — введите любое значение в поле ставки. Калькулятор поддерживает дробные значения, например 5% или 7,5%."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Калькулятор НДС</span>
+    </nav>
+    <h1 class="tool-title">Калькулятор НДС</h1>
+    <p class="tool-desc">Введите сумму и ставку — калькулятор мгновенно посчитает НДС, сумму с налогом и без.</p>
+  </section>
+
+  <section class="converter">
+    <div class="vat-wrap">
+
+      <!-- РЕЖИМ -->
+      <div class="vat-mode-tabs">
+        <button class="vat-mode-tab active" data-mode="add">Начислить НДС</button>
+        <button class="vat-mode-tab" data-mode="extract">Выделить НДС</button>
+      </div>
+      <div class="vat-mode-desc" id="mode-desc">Сумма без НДС → считаем НДС и итоговую сумму</div>
+
+      <!-- ВВОД -->
+      <div class="vat-inputs">
+
+        <div class="vat-field-group">
+          <label class="vat-label">Сумма</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="vat-amount" class="vat-input" placeholder="0" min="0" step="any">
+            <span class="vat-input-suffix">₽</span>
+          </div>
+        </div>
+
+        <div class="vat-field-group">
+          <label class="vat-label">Ставка НДС</label>
+          <div class="vat-rate-row">
+            <div class="vat-rate-presets">
+              <button class="img-format-tab" data-rate="10">10%</button>
+              <button class="img-format-tab active" data-rate="20">20%</button>
+            </div>
+            <div class="vat-input-wrap" style="max-width:140px;">
+              <input type="number" id="vat-rate" class="vat-input" value="20" min="0" max="100" step="0.1">
+              <span class="vat-input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- РЕЗУЛЬТАТ -->
+      <div class="vat-result" id="vat-result" style="display:none;">
+
+        <div class="vat-result-cards">
+          <div class="vat-card">
+            <div class="vat-card-label" id="card1-label">Сумма без НДС</div>
+            <div class="vat-card-value" id="card1-value">0,00 ₽</div>
+            <button class="vat-copy-btn" data-target="card1-value">⎘</button>
+          </div>
+          <div class="vat-card accent">
+            <div class="vat-card-label">Сумма НДС</div>
+            <div class="vat-card-value" id="vat-value">0,00 ₽</div>
+            <button class="vat-copy-btn" data-target="vat-value">⎘</button>
+          </div>
+          <div class="vat-card">
+            <div class="vat-card-label" id="card3-label">Сумма с НДС</div>
+            <div class="vat-card-value" id="card3-value">0,00 ₽</div>
+            <button class="vat-copy-btn" data-target="card3-value">⎘</button>
+          </div>
+        </div>
+
+        <!-- Формула -->
+        <div class="vat-formula" id="vat-formula"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Как рассчитать НДС</h2>
+    <p>НДС (налог на добавленную стоимость) — косвенный налог, включаемый в цену товара или услуги. В России основная ставка составляет 20%, льготная — 10% (продукты питания, детские товары, книги).</p>
+
+    <h3>Формулы расчёта</h3>
+    <ul>
+      <li><strong>Начислить НДС 20%</strong> — умножьте сумму без НДС на 1,20. НДС = сумма × 0,20</li>
+      <li><strong>Выделить НДС 20%</strong> — разделите сумму с НДС на 1,20. НДС = сумма × 20 / 120</li>
+      <li><strong>Начислить НДС 10%</strong> — умножьте сумму без НДС на 1,10. НДС = сумма × 0,10</li>
+      <li><strong>Выделить НДС 10%</strong> — разделите сумму с НДС на 1,10. НДС = сумма × 10 / 110</li>
+    </ul>
+
+    <h3>Когда что использовать</h3>
+    <ul>
+      <li><strong>Начислить НДС</strong> — когда у вас цена без налога и нужно посчитать итоговую сумму для покупателя</li>
+      <li><strong>Выделить НДС</strong> — когда у вас цена с уже включённым налогом и нужно узнать сколько из неё составляет НДС</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем отличается «начислить» от «выделить» НДС?</div>
+        <div class="faq-a">«Начислить» — прибавить НДС к сумме без налога. Например, товар стоит 1000 ₽ без НДС, с НДС 20% = 1200 ₽. «Выделить» — найти НДС в уже включённой сумме. Например, в счёте на 1200 ₽ (с НДС) выделяем НДС = 200 ₽, сумма без НДС = 1000 ₽.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли указать произвольную ставку?</div>
+        <div class="faq-a">Да — введите любое значение в поле ставки. Калькулятор поддерживает дробные значения, например 5% или 7,5%.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Число прописью</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Калькулятор</span></a>
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">Калькулятор ИМТ</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Кредитный калькулятор</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Разница дат и возраст</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Календарь и мировое время</span></a>
+    </div>
+    <p class="related-note">Раздел «Числа» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/vat.js?v=20261208"></script>
+</body>
+</html>

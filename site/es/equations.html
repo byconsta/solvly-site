@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Resolver ecuaciones online — cuadráticas y sistemas con desarrollo | Solvly</title>
+  <meta name="description" content="Ecuación cuadrática con discriminante, raíces, factorización y vértice de la parábola. Sistemas de ecuaciones lineales de hasta cuatro incógnitas con fracciones exactas y comprobación por sustitución.">
+  <meta name="keywords" content="resolver ecuación cuadrática online, calculadora de discriminante, resolver sistema de ecuaciones lineales, eliminación gaussiana online, raíces de una ecuación, resolver matemáticas con explicación">
+  <link rel="canonical" href="https://solvly.xyz/es/equations.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/equations.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/equations.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/equations.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/equations.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/equations.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/equations.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Resolver ecuaciones online — cuadráticas y sistemas con desarrollo">
+  <meta property="og:description" content="Ecuación cuadrática con discriminante, raíces, factorización y vértice de la parábola. Sistemas de ecuaciones lineales de hasta cuatro incógnitas con fracciones exactas y comprobación por sustitución.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/equations.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Resolver ecuaciones online — cuadráticas y sistemas con desarrollo">
+  <meta name="twitter:description" content="Ecuación cuadrática con discriminante, raíces, factorización y vértice de la parábola. Sistemas de ecuaciones lineales de hasta cuatro incógnitas con fracciones exactas y comprobación por sustitución.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/equations.html#app",
+      "name": "Resolver ecuaciones",
+      "url": "https://solvly.xyz/es/equations.html",
+      "description": "Ecuación cuadrática con discriminante, raíces, factorización y vértice de la parábola. Sistemas de ecuaciones lineales de hasta cuatro incógnitas con fracciones exactas y comprobación por sustitución.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Ciencias",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resolver ecuaciones",
+          "item": "https://solvly.xyz/es/equations.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/equations.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si el coeficiente a es cero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La ecuación deja de ser cuadrática y se convierte en lineal. La herramienta no da un error, la resuelve como lineal y explica por qué. Si a y b son cero, se analizan ambos casos: o no hay ninguna solución, o sirve cualquier número."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Para qué sirve la comprobación por sustitución?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los valores encontrados se sustituyen de nuevo en las ecuaciones originales, y el resultado se muestra línea por línea. No es un adorno: así se ve que la respuesta es realmente correcta, y es cómodo copiarla en el cuaderno — muchos profesores piden justo eso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden introducir coeficientes con fracciones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, de dos formas: decimales con coma o con punto, y fracciones ordinarias con una barra, por ejemplo 3/4. Los decimales también se convierten en fracciones exactas, así que 0,1 se queda como exactamente un décimo y no como un valor aproximado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Resuelve ecuaciones de grado mayor que dos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todavía no, solo ecuaciones cuadráticas y sistemas lineales. Las ecuaciones cúbicas y de grado superior necesitan otros métodos — si las necesitas, escríbenos y las añadimos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significan x₁ + x₂ y x₁·x₂ en la respuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son las fórmulas de Vieta: la suma de las raíces es igual a −b/a, y el producto es igual a c/a. Son útiles para una comprobación rápida: si las raíces son correctas, la suma y el producto coincidirán con los coeficientes sin ningún cálculo adicional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los datos se envían a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, todo se calcula directamente en el navegador. La página funciona incluso sin conexión una vez que se ha abierto alguna vez."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Ecuaciones</span>
+    </nav>
+    <h1 class="tool-title">Resolver ecuaciones</h1>
+    <p class="tool-desc">Ecuación cuadrática — con discriminante, raíces, factorización y vértice de la parábola. Sistema de ecuaciones lineales — de hasta cuatro incógnitas, con fracciones exactas en la respuesta y comprobación por sustitución. Se muestra el desarrollo completo, no solo el resultado.</p>
+  </section>
+
+  <section class="converter">
+
+    <h2 class="mt-h2">Ecuación cuadrática</h2>
+    <p class="mt-lead">De la forma ax² + bx + c = 0. Los coeficientes con decimales se pueden escribir con coma o con punto.</p>
+
+    <div class="q-form">
+      <label class="q-field"><span>a</span><input type="text" id="q-a" inputmode="decimal" placeholder="1"></label>
+      <span class="q-lbl">x² +</span>
+      <label class="q-field"><span>b</span><input type="text" id="q-b" inputmode="decimal" placeholder="0"></label>
+      <span class="q-lbl">x +</span>
+      <label class="q-field"><span>c</span><input type="text" id="q-c" inputmode="decimal" placeholder="0"></label>
+      <span class="q-lbl">= 0</span>
+      <button class="btn-action" id="q-solve" type="button">Resolver</button>
+    </div>
+
+    <div class="mt-examples">
+      <span class="mt-ex-label">Ejemplos:</span>
+      <button class="q-ex" data-a="1" data-b="-5" data-c="6" type="button">x² − 5x + 6</button>
+      <button class="q-ex" data-a="1" data-b="-4" data-c="4" type="button">cuadrado perfecto</button>
+      <button class="q-ex" data-a="1" data-b="2" data-c="5" type="button">sin raíces reales</button>
+      <button class="q-ex" data-a="2" data-b="-7" data-c="3" type="button">2x² − 7x + 3</button>
+    </div>
+
+    <div class="mt-result" id="q-result"></div>
+
+    <h2 class="mt-h2 mt-h2-sep">Sistema de ecuaciones lineales</h2>
+    <p class="mt-lead">Introduce los coeficientes. Una celda vacía se toma como cero; puedes introducir fracciones como 3/4.</p>
+
+    <div class="s-controls">
+      <label class="s-size-field">
+        <span>Incógnitas</span>
+        <select id="s-size">
+          <option value="2" selected>2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select>
+      </label>
+      <div class="mt-examples s-examples">
+        <span class="mt-ex-label">Ejemplos:</span>
+        <button class="s-ex" data-m="[[1,1,10],[1,-1,2]]" type="button">simple</button>
+        <button class="s-ex" data-m="[[1,1,1,6],[0,2,5,-4],[2,5,-1,27]]" type="button">tres incógnitas</button>
+        <button class="s-ex" data-m="[[1,3,1],[2,1,1]]" type="button">respuesta fraccionaria</button>
+        <button class="s-ex" data-m="[[1,1,2],[1,1,3]]" type="button">sin solución</button>
+      </div>
+    </div>
+
+    <div class="s-grid" id="s-grid"></div>
+
+    <div class="s-actions">
+      <button class="btn-action" id="s-solve" type="button">Resolver sistema</button>
+      <button class="mt-btn" id="s-clear" type="button">Limpiar</button>
+    </div>
+
+    <div class="mt-result" id="s-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Por qué las respuestas se muestran como fracciones</h2>
+    <p>Los sistemas de ecuaciones aquí se resuelven con aritmética exacta: en vez de los números decimales habituales en un ordenador, se usan fracciones ordinarias con numerador y denominador enteros. Por eso la respuesta se ve como 2/5 y no como 0,4000000000000001, y coincide exactamente con lo que obtendrías resolviendo el sistema a mano.</p>
+    <p>La exactitud tiene una segunda consecuencia, más importante todavía. Los métodos numéricos distinguen mal un sistema sin solución de uno que sí tiene solución pero cuyos coeficientes son casi proporcionales: por el error de redondeo acumulado, es fácil confundir un caso degenerado con uno normal y dar una respuesta sin sentido. Las fracciones exactas no cometen ese error nunca — aquí el cero siempre es un cero de verdad.</p>
+
+    <h3>Tres resultados posibles para un sistema de ecuaciones</h3>
+    <p>Solución única es el caso habitual, cuando las rectas se cruzan en un solo punto. Sin solución significa que las rectas son paralelas: tras la reducción aparece una fila del tipo «cero es igual a uno», es decir, las condiciones se contradicen. Infinitas soluciones significa que las rectas coinciden: una de las ecuaciones repite a otra, y hay menos condiciones independientes que incógnitas. La herramienta distingue los tres casos y explica exactamente qué ha pasado, en vez de mostrar solo «error».</p>
+
+    <h3>Qué indica el discriminante</h3>
+    <p>El discriminante responde a cuántas veces la parábola cruza el eje X. Si es positivo, hay dos raíces; si es cero, hay una raíz doble y la parábola toca el eje justo en el vértice. Con discriminante negativo no hay raíces reales, pero las complejas siempre existen y también se muestran — útiles más adelante en matemáticas avanzadas. También se calcula el vértice de la parábola: el punto donde la función alcanza su mínimo o su máximo.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué pasa si el coeficiente a es cero?</div>
+        <div class="faq-a">La ecuación deja de ser cuadrática y se convierte en lineal. La herramienta no da un error, la resuelve como lineal y explica por qué. Si a y b son cero, se analizan ambos casos: o no hay ninguna solución, o sirve cualquier número.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Para qué sirve la comprobación por sustitución?</div>
+        <div class="faq-a">Los valores encontrados se sustituyen de nuevo en las ecuaciones originales, y el resultado se muestra línea por línea. No es un adorno: así se ve que la respuesta es realmente correcta, y es cómodo copiarla en el cuaderno — muchos profesores piden justo eso.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se pueden introducir coeficientes con fracciones?</div>
+        <div class="faq-a">Sí, de dos formas: decimales con coma o con punto, y fracciones ordinarias con una barra, por ejemplo 3/4. Los decimales también se convierten en fracciones exactas, así que 0,1 se queda como exactamente un décimo y no como un valor aproximado.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Resuelve ecuaciones de grado mayor que dos?</div>
+        <div class="faq-a">Todavía no, solo ecuaciones cuadráticas y sistemas lineales. Las ecuaciones cúbicas y de grado superior necesitan otros métodos — si las necesitas, escríbenos y las añadimos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significan x₁ + x₂ y x₁·x₂ en la respuesta?</div>
+        <div class="faq-a">Son las fórmulas de Vieta: la suma de las raíces es igual a −b/a, y el producto es igual a c/a. Son útiles para una comprobación rápida: si las raíces son correctas, la suma y el producto coincidirán con los coeficientes sin ningún cálculo adicional.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Los datos se envían a un servidor?</div>
+        <div class="faq-a">No, todo se calcula directamente en el navegador. La página funciona incluso sin conexión una vez que se ha abierto alguna vez.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="dna.html"><span class="rel-icon">🧬</span><span class="rel-name">ADN y código genético</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Igualar una reacción</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Masa molar</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Física: fórmulas y constantes</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Tabla periódica</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Conversor de color HEX/RGB</span></a>
+    </div>
+    <p class="related-note">La sección «Ciencias» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/equations.js?v=20261208"></script>
+</body>
+</html>

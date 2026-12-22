@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Picker Online — Number, Name from a List, Heads or Tails | Solvly</title>
+  <meta name="description" content="Free random number generator, random picker from a list for draws and giveaways, and a coin flip. Fair cryptographic randomness, no sign-up.">
+  <meta name="keywords" content="random number generator, random number 1 to 100, pick random from list, random name picker, heads or tails, coin flip, randomizer">
+  <link rel="canonical" href="https://solvly.xyz/en/random.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/random.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/random.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/random.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/random.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/random.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/random.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Random Picker Online — Number, Name from a List, Heads or Tails">
+  <meta property="og:description" content="Free random number generator, random picker from a list for draws and giveaways, and a coin flip. Fair cryptographic randomness, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/random.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Random Picker Online — Number, Name from a List, Heads or Tails">
+  <meta name="twitter:description" content="Free random number generator, random picker from a list for draws and giveaways, and a coin flip. Fair cryptographic randomness, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/random.html#app",
+      "name": "Random Picker",
+      "url": "https://solvly.xyz/en/random.html",
+      "description": "Free random number generator, random picker from a list for draws and giveaways, and a coin flip. Fair cryptographic randomness, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generators",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Random Picker",
+          "item": "https://solvly.xyz/en/random.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/random.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are the results truly random?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It uses the browser cryptographic random number generator (Web Crypto API) with bias removal. Earlier results do not influence later ones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I pick several winners without repeats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On the \"From a list\" tab choose how many options to pick and leave \"No repeats\" on, so the same option never comes up twice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my list saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The list is processed only in your browser and is never sent anywhere. It is cleared when you reload the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are heads and tails equally likely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each flip is independent and gives each side a 50% chance. Streaks of the same result are perfectly normal."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Random Picker</span>
+    </nav>
+    <h1 class="tool-title">Random Picker</h1>
+    <p class="tool-desc">A random number in any range, a random choice from your own list, and a coin flip. For draws, giveaways and settling arguments.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="rp-wrap">
+      <div class="rp-tabs" role="tablist">
+        <button class="rp-tab active" data-tab="num">Number</button>
+        <button class="rp-tab" data-tab="list">From a list</button>
+        <button class="rp-tab" data-tab="coin">Coin</button>
+      </div>
+
+      <div class="rp-panel active" id="tab-num">
+        <div class="rp-row">
+          <label class="rp-field"><span>From</span><input type="number" id="n-min" value="1" inputmode="numeric"></label>
+          <label class="rp-field"><span>To</span><input type="number" id="n-max" value="100" inputmode="numeric"></label>
+          <label class="rp-field"><span>How many numbers</span><input type="number" id="n-count" value="1" min="1" max="1000" inputmode="numeric"></label>
+        </div>
+        <label class="rp-check"><input type="checkbox" id="n-uniq"> <span>No repeats</span></label>
+        <button class="btn-action rp-main" id="n-go">Generate</button>
+        <div class="rp-result" id="n-res" aria-live="polite"></div>
+        <button class="rp-copy" id="n-copy" hidden>Copy</button>
+      </div>
+
+      <div class="rp-panel" id="tab-list">
+        <textarea id="l-in" class="rp-textarea" rows="7" placeholder="One option per line
+Anna
+Ben
+Clara" spellcheck="false"></textarea>
+        <div class="rp-row">
+          <label class="rp-field"><span>How many to pick</span><input type="number" id="l-n" value="1" min="1" max="1000" inputmode="numeric"></label>
+        </div>
+        <label class="rp-check"><input type="checkbox" id="l-norep" checked> <span>No repeats</span></label>
+        <div class="rp-actions">
+          <button class="btn-action rp-main" id="l-go">Pick</button>
+          <button class="rp-secondary" id="l-shuffle">Shuffle</button>
+        </div>
+        <ol class="rp-picked" id="l-res" aria-live="polite"></ol>
+        <button class="rp-copy" id="l-copy" hidden>Copy</button>
+      </div>
+
+      <div class="rp-panel" id="tab-coin">
+        <button class="rp-coin" id="c-coin" aria-label="Flip the coin"><span id="c-face">?</span></button>
+        <button class="btn-action rp-main" id="c-go">Flip the coin</button>
+        <div class="rp-stats"><span>Heads: <b id="c-h">0</b></span><span>Tails: <b id="c-t">0</b></span><span>Total flips: <b id="c-all">0</b></span></div>
+        <button class="rp-secondary" id="c-rst">Reset count</button>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>A fair online randomizer</h2>
+    <p>This tool handles three common tasks: generating one or several random numbers, choosing a winner or an order from a list of names, and flipping a coin. It uses the browser's cryptographic generator rather than the simple Math.random function, so the outcome cannot be predicted.</p>
+
+    <h3>No hidden bias</h3>
+    <p>If you simply take the remainder of a large random number divided by the range size, some values come up slightly more often than others. Here those extra values are discarded and the draw is repeated, so every number or option is equally likely.</p>
+
+    <h3>No repeats and shuffling a list</h3>
+    <p>The "No repeats" checkbox turns the draw into a lottery: each number or option can come up only once. The Shuffle button puts the whole list in random order — handy for deciding who presents first or forming pairs.</p>
+
+    <h3>Where it helps</h3>
+    <ul>
+      <li>Giveaways: paste the names and pick the winners.</li>
+      <li>Lotteries: numbers from 1 to 49 without repeats.</li>
+      <li>Close calls: heads or tails with a flip counter.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are the results truly random?</div>
+        <div class="faq-a">Yes. It uses the browser cryptographic random number generator (Web Crypto API) with bias removal. Earlier results do not influence later ones.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I pick several winners without repeats?</div>
+        <div class="faq-a">Yes. On the &quot;From a list&quot; tab choose how many options to pick and leave &quot;No repeats&quot; on, so the same option never comes up twice.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is my list saved?</div>
+        <div class="faq-a">No. The list is processed only in your browser and is never sent anywhere. It is cleared when you reload the page.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are heads and tails equally likely?</div>
+        <div class="faq-a">Yes. Each flip is independent and gives each side a 50% chance. Streaks of the same result are perfectly normal.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Roll a Dice</span></a>
+      <a class="rel-card" href="name-generator.html"><span class="rel-icon">👤</span><span class="rel-name">Random Name Generator</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Password Generator</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">UUID/GUID Generator</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum Generator</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Timer &amp; Stopwatch</span></a>
+    </div>
+    <p class="related-note">The "Generators" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/random.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traductor de código Morse online — texto a Morse y viceversa | Solvly</title>
+  <meta name="description" content="Traduce texto a código Morse y descífralo de vuelta. Alfabeto latino, cirílico, números y puntuación. Reproduce la señal con sonido.">
+  <meta name="keywords" content="traductor morse, código morse, texto a morse, morse a texto, código morse online">
+  <link rel="canonical" href="https://solvly.xyz/es/morse.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/morse.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/morse.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/morse.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/morse.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/morse.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/morse.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Traductor de código Morse online — texto a Morse y viceversa">
+  <meta property="og:description" content="Traduce texto a código Morse y descífralo de vuelta. Alfabeto latino, cirílico, números y puntuación. Reproduce la señal con sonido.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/morse.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Traductor de código Morse online — texto a Morse y viceversa">
+  <meta name="twitter:description" content="Traduce texto a código Morse y descífralo de vuelta. Alfabeto latino, cirílico, números y puntuación. Reproduce la señal con sonido.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/morse.html#app",
+      "name": "Traductor de código Morse",
+      "url": "https://solvly.xyz/es/morse.html",
+      "description": "Traduce texto a código Morse y descífralo de vuelta. Alfabeto latino, cirílico, números y puntuación. Reproduce la señal con sonido.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Texto",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Traductor de código Morse",
+          "item": "https://solvly.xyz/es/morse.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/morse.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo se escribe SOS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tres puntos, tres rayas, tres puntos: ··· −−− ···."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué caracteres se admiten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alfabeto latino, cirílico (incluidas І, Ї, Є), números y signos de puntuación comunes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo separo las palabras en el código?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Separa las letras con un espacio y las palabras con «/»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El sonido no se reproduce, ¿qué hago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comprueba el volumen y permite que el navegador reproduzca audio tras pulsar el botón."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Traductor de código Morse</span>
+    </nav>
+    <h1 class="tool-title">Traductor de código Morse</h1>
+    <p class="tool-desc">Escribe texto o puntos y rayas y el otro campo se actualiza solo. Puedes escuchar el código.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="mo-wrap">
+      <label class="mo-field"><span>Texto</span><textarea id="mo-text" rows="4" spellcheck="false">SOS HOLA</textarea></label>
+      <label class="mo-field"><span>Código Morse</span><textarea id="mo-code" rows="4" spellcheck="false"></textarea></label>
+      <div class="mo-hint">Las letras se separan con un espacio y las palabras con «/».</div>
+      <div class="mo-bar">
+        <label class="mo-sel">Alfabeto para descifrar <select id="mo-alpha"><option value="lat" selected>Latino</option><option value="cyr">Cirílico</option></select></label>
+        <button type="button" class="mo-btn" id="mo-play">Reproducir</button>
+        <button type="button" class="mo-btn mo-ghost" id="mo-copy">Copiar código</button>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es el código Morse</h2>
+    <p>El código Morse codifica letras y números como secuencias de señales cortas (punto) y largas (raya). Se desarrolló en las décadas de 1830–40 para el telégrafo y la señal de socorro SOS (··· −−− ···) es conocida en todo el mundo.</p>
+
+    <h3>Cómo usar el traductor</h3>
+    <ul>
+      <li>Escribe el texto arriba y el código aparece abajo. O introduce código en el segundo campo.</li>
+      <li>Las letras del código se separan con un espacio y las palabras con una barra «/».</li>
+      <li>Para descifrar, elige el alfabeto: latino o cirílico.</li>
+      <li>El botón Reproducir emite el código como pitidos.</li>
+    </ul>
+
+    <h3>Temporización</h3>
+    <p>Una raya dura tres veces más que un punto, la pausa entre letras equivale a tres puntos y entre palabras a siete.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo se escribe SOS?</div>
+        <div class="faq-a">Tres puntos, tres rayas, tres puntos: ··· −−− ···.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué caracteres se admiten?</div>
+        <div class="faq-a">Alfabeto latino, cirílico (incluidas І, Ї, Є), números y signos de puntuación comunes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo separo las palabras en el código?</div>
+        <div class="faq-a">Separa las letras con un espacio y las palabras con «/».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El sonido no se reproduce, ¿qué hago?</div>
+        <div class="faq-a">Comprueba el volumen y permite que el navegador reproduzca audio tras pulsar el botón.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Contador de caracteres y palabras</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Convertidor de sistemas numéricos</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">Codificar / decodificar URL</span></a>
+      <a class="rel-card" href="markdown.html"><span class="rel-icon">📝</span><span class="rel-name">Editor Markdown con vista previa</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Temporizador y cronómetro</span></a>
+    </div>
+    <p class="related-note">La sección «Texto» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/morse.js?v=20261208"></script>
+</body>
+</html>

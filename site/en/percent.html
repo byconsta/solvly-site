@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Percentage Calculator Online — Find a Percent of a Number | Solvly</title>
+  <meta name="description" content="Free percentage calculator: what X% of a number is, what percent one number is of another, percentage change, and adding or subtracting a percent.">
+  <meta name="keywords" content="percentage calculator, percent of a number, how to calculate percentage, percent change, add percentage, subtract percentage, percentage difference">
+  <link rel="canonical" href="https://solvly.xyz/en/percent.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/percent.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/percent.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/percent.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/percent.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/percent.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/percent.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Percentage Calculator Online — Find a Percent of a Number">
+  <meta property="og:description" content="Free percentage calculator: what X% of a number is, what percent one number is of another, percentage change, and adding or subtracting a percent.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/percent.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Percentage Calculator Online — Find a Percent of a Number">
+  <meta name="twitter:description" content="Free percentage calculator: what X% of a number is, what percent one number is of another, percentage change, and adding or subtracting a percent.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/percent.html#app",
+      "name": "Percentage Calculator",
+      "url": "https://solvly.xyz/en/percent.html",
+      "description": "Free percentage calculator: what X% of a number is, what percent one number is of another, percentage change, and adding or subtracting a percent.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Percentage Calculator",
+          "item": "https://solvly.xyz/en/percent.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/percent.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate a percent of a number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the number by the percent and divide by 100. For example, 8% of 250 is 250 × 8 / 100 = 20."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find the percentage increase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Subtract the old value from the new one, divide by the old value and multiply by 100. Going from 80 to 100 is (100 − 80) / 80 × 100 = 25%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do I not get the original number after a 20% decrease and a 20% increase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the second percent is applied to the new value. For example, 100 − 20% = 80, and 80 + 20% = 96."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I enter decimals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you can use either a dot or a comma as the decimal separator."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Percentage Calculator</span>
+    </nav>
+    <h1 class="tool-title">Percentage Calculator</h1>
+    <p class="tool-desc">The five most common percentage problems in one place. Type the numbers and the result appears instantly, no buttons needed.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+      <div class="pc-card">
+        <h2 class="pc-card-title">What is X% of Y</h2>
+        <div class="pc-row"><label class="pc-field"><span>Percent (X)</span><input type="text" inputmode="decimal" id="a-x" class="pc-input" placeholder="0" autocomplete="off"></label><label class="pc-field"><span>Number (Y)</span><input type="text" inputmode="decimal" id="a-y" class="pc-input" placeholder="0" autocomplete="off"></label></div>
+        <div class="pc-result" id="r-a" aria-live="polite">—</div>
+      </div>
+      <div class="pc-card">
+        <h2 class="pc-card-title">X is what percent of Y</h2>
+        <div class="pc-row"><label class="pc-field"><span>X</span><input type="text" inputmode="decimal" id="b-x" class="pc-input" placeholder="0" autocomplete="off"></label><label class="pc-field"><span>Y</span><input type="text" inputmode="decimal" id="b-y" class="pc-input" placeholder="0" autocomplete="off"></label></div>
+        <div class="pc-result" id="r-b" aria-live="polite">—</div>
+      </div>
+      <div class="pc-card">
+        <h2 class="pc-card-title">Percentage change</h2>
+        <div class="pc-row"><label class="pc-field"><span>Old value</span><input type="text" inputmode="decimal" id="c-x" class="pc-input" placeholder="0" autocomplete="off"></label><label class="pc-field"><span>New value</span><input type="text" inputmode="decimal" id="c-y" class="pc-input" placeholder="0" autocomplete="off"></label></div>
+        <div class="pc-result" id="r-c" aria-live="polite">—</div>
+      </div>
+      <div class="pc-card">
+        <h2 class="pc-card-title">Add or subtract a percent</h2>
+        <div class="pc-row"><label class="pc-field"><span>Number</span><input type="text" inputmode="decimal" id="d-x" class="pc-input" placeholder="0" autocomplete="off"></label><label class="pc-field"><span>Percent %</span><input type="text" inputmode="decimal" id="d-y" class="pc-input" placeholder="0" autocomplete="off"></label></div>
+        <div class="pc-result" id="r-d" aria-live="polite">—</div>
+      </div>
+      <div class="pc-card">
+        <h2 class="pc-card-title">Find the whole from a part</h2>
+        <div class="pc-row"><label class="pc-field"><span>Part</span><input type="text" inputmode="decimal" id="e-x" class="pc-input" placeholder="0" autocomplete="off"></label><label class="pc-field"><span>Is (in %)</span><input type="text" inputmode="decimal" id="e-y" class="pc-input" placeholder="0" autocomplete="off"></label></div>
+        <div class="pc-result" id="r-e" aria-live="polite">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How to calculate percentages</h2>
+    <p>A percent is one hundredth of a number. To find 15% of 200, multiply 200 by 15 and divide by 100, which gives 30. The calculator does this for you and covers five typical tasks: a percent of a number, what share one number is of another, how much a value rose or fell in percent, how to add or subtract a percent, and how to find the whole from a known part.</p>
+
+    <h3>Formulas</h3>
+    <ul>
+      <li>Percent of a number: Y × X / 100.</li>
+      <li>Share of Y that X represents: X / Y × 100.</li>
+      <li>Percentage change: (New − Old) / Old × 100.</li>
+      <li>Add a percent: number × (1 + p/100); subtract: number × (1 − p/100).</li>
+      <li>Whole from a part: Part / Percent × 100.</li>
+    </ul>
+
+    <h3>A common mistake: percent vs. percentage points</h3>
+    <p>If a rate rises from 10% to 12%, it went up by 2 percentage points, but by 20% relative to the old value. These are different quantities: the &quot;Percentage change&quot; mode shows the relative change.</p>
+
+    <h3>A discount and a markup are not inverses</h3>
+    <p>Raise a price by 25% and then cut it by 25%, and you do not get the original back: 100 → 125 → 93.75. To undo a 25% markup you need a 20% discount. That is why adding and subtracting a percent are calculated independently from the same number here.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I calculate a percent of a number?</div>
+        <div class="faq-a">Multiply the number by the percent and divide by 100. For example, 8% of 250 is 250 × 8 / 100 = 20.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I find the percentage increase?</div>
+        <div class="faq-a">Subtract the old value from the new one, divide by the old value and multiply by 100. Going from 80 to 100 is (100 − 80) / 80 × 100 = 25%.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why do I not get the original number after a 20% decrease and a 20% increase?</div>
+        <div class="faq-a">Because the second percent is applied to the new value. For example, 100 − 20% = 80, and 80 + 20% = 96.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I enter decimals?</div>
+        <div class="faq-a">Yes, you can use either a dot or a comma as the decimal separator.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="vat.html"><span class="rel-icon">🧾</span><span class="rel-name">VAT Calculator</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Loan Calculator</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">BMI Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference &amp; Age</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/percent.js?v=20261208"></script>
+</body>
+</html>

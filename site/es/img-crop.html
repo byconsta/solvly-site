@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recortar imagen online gratis — Cropear fotos | Solvly</title>
+  <meta name="description" content="Herramienta online gratuita para recortar imágenes. Recorta tus fotos con la proporción que necesites — Instagram, YouTube, avatar. Sin registro.">
+  <meta name="keywords" content="recortar imagen online, crop foto gratis, recortar foto, cortar imagen online">
+  <link rel="canonical" href="https://solvly.xyz/es/img-crop.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-crop.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-crop.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-crop.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-crop.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-crop.html">
+  <meta property="og:title" content="Recortar imagen online gratis — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-crop.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Herramienta online gratuita para recortar imágenes. Recorta tus fotos con la proporción que necesites — Instagram, YouTube, avatar. Sin registro.">
+  <meta property="og:url" content="https://solvly.xyz/es/img-crop.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recortar imagen online gratis — Cropear fotos">
+  <meta name="twitter:description" content="Herramienta online gratuita para recortar imágenes. Recorta tus fotos con la proporción que necesites — Instagram, YouTube, avatar. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/img-crop.html#app",
+      "name": "Recortar imagen",
+      "url": "https://solvly.xyz/es/img-crop.html",
+      "description": "Herramienta online gratuita para recortar imágenes. Recorta tus fotos con la proporción que necesites — Instagram, YouTube, avatar. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Imágenes",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Recortar imagen",
+          "item": "https://solvly.xyz/es/img-crop.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/img-crop.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se envía el archivo a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El recorte ocurre completamente en tu navegador mediante la API Canvas. Tu imagen nunca sale de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo elegir el área libremente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, el modo «Libre» te permite estirar el marco de recorte en cualquier dirección sin una proporción fija."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Pierde calidad la imagen al recortarla?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El recorte en sí no modifica los píxeles dentro del marco. La calidad solo puede bajar al guardar en JPG o WebP, que usan compresión con pérdida. PNG conserva los píxeles tal cual."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Recortar imagen</span>
+    </nav>
+    <h1 class="tool-title">Recortar imagen</h1>
+    <p class="tool-desc">Sube una foto y elige el área de recorte manualmente o con proporciones predefinidas para redes sociales.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp">
+      <div class="img-dropzone-icon">✂️</div>
+      <div class="img-dropzone-title">Arrastra tu imagen aquí</div>
+      <div class="img-dropzone-sub">PNG, JPG, WebP · hasta 20 MB</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir archivo</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div id="crop-editor" style="display:none;">
+
+      <!-- Proporciones -->
+      <div class="crop-ratios">
+        <button class="img-format-tab active" data-ratio="free">Libre</button>
+        <button class="img-format-tab" data-ratio="1:1">1:1 Cuadrado</button>
+        <button class="img-format-tab" data-ratio="4:5">4:5 Instagram</button>
+        <button class="img-format-tab" data-ratio="16:9">16:9 YouTube</button>
+        <button class="img-format-tab" data-ratio="9:16">9:16 Stories</button>
+        <button class="img-format-tab" data-ratio="3:2">3:2 Foto</button>
+        <button class="img-format-tab" data-ratio="2:3">2:3 Retrato</button>
+      </div>
+
+      <!-- Área Canvas -->
+      <div class="crop-stage-wrap">
+        <div class="crop-stage" id="crop-stage">
+          <img id="crop-img" src="" alt="">
+          <div class="crop-box" id="crop-box">
+            <div class="crop-handle tl" data-handle="tl"></div>
+            <div class="crop-handle tr" data-handle="tr"></div>
+            <div class="crop-handle bl" data-handle="bl"></div>
+            <div class="crop-handle br" data-handle="br"></div>
+            <div class="crop-handle t" data-handle="t"></div>
+            <div class="crop-handle b" data-handle="b"></div>
+            <div class="crop-handle l" data-handle="l"></div>
+            <div class="crop-handle r" data-handle="r"></div>
+            <div class="crop-grid">
+              <div class="crop-grid-line v1"></div>
+              <div class="crop-grid-line v2"></div>
+              <div class="crop-grid-line h1"></div>
+              <div class="crop-grid-line h2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="crop-info" id="crop-info"></div>
+      </div>
+
+      <!-- Acciones -->
+      <div class="crop-actions">
+        <select id="crop-format" class="select-wrap" style="padding:8px 14px;border:1.5px solid var(--border);border-radius:10px;font-family:Inter,sans-serif;font-size:13px;outline:none;">
+          <option value="png">PNG</option>
+          <option value="jpeg" selected>JPG</option>
+          <option value="webp">WebP</option>
+        </select>
+        <button class="btn-action-outline" id="btn-reset">↺ Restablecer área</button>
+        <button class="btn-action-outline" id="btn-new-image">✕ Otra foto</button>
+        <button class="btn-action" id="btn-crop">✂️ Recortar y descargar</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo recortar una imagen online</h2>
+    <p>Arrastra tu foto al área de carga, elige una proporción o ajusta el área de recorte manualmente moviendo las esquinas y los bordes del marco. El resultado se descarga al instante, sin enviarse a ningún servidor.</p>
+
+    <h3>Proporciones predefinidas</h3>
+    <ul>
+      <li><strong>1:1</strong> — cuadrado, ideal para publicaciones de Instagram y avatares</li>
+      <li><strong>4:5</strong> — publicación vertical de Instagram</li>
+      <li><strong>16:9</strong> — video panorámico, miniaturas de YouTube</li>
+      <li><strong>9:16</strong> — Stories, Reels, video vertical</li>
+      <li><strong>3:2</strong> — foto clásica</li>
+      <li><strong>2:3</strong> — orientación retrato</li>
+    </ul>
+
+    <!-- ENRICH-ES -->
+    <h3>Cómo elegir el encuadre</h3>
+    <ul>
+      <li>Coloca el sujeto principal en una de las intersecciones de una cuadrícula imaginaria de 3×3 (la regla de los tercios): el encuadre resulta más vivo que con el sujeto en el centro exacto.</li>
+      <li>Deja un pequeño margen alrededor del sujeto para que no parezca apretado.</li>
+      <li>Para Stories y Reels, deja margen extra: en el formato vertical 9:16 la interfaz de la aplicación tapa la parte superior e inferior.</li>
+    </ul>
+
+    <h3>Recorte y tamaño en píxeles</h3>
+    <p>Recortar no cambia los píxeles dentro del marco, solo elimina el resto. El tamaño resultante en píxeles es el del marco de recorte. Si necesitas unas dimensiones exactas, recorta primero a la proporción correcta, después escala con <a href="img-resize.html">Cambiar tamaño de foto</a> y por último reduce el peso con <a href="img-compress.html">Comprimir imágenes</a>.</p>
+
+    <h3>Avatares y fotos redondas</h3>
+    <p>Para un avatar redondo, sube un cuadrado 1:1: el redondeo lo hace la web o la aplicación. En tu propia web, usa <code>border-radius: 50%</code>. Para fotos de carné o pasaporte con requisitos concretos, consulta <a href="photo-id.html">Foto para documentos</a>.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía el archivo a un servidor?</div>
+        <div class="faq-a">No. El recorte ocurre completamente en tu navegador mediante la API Canvas. Tu imagen nunca sale de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo elegir el área libremente?</div>
+        <div class="faq-a">Sí, el modo «Libre» te permite estirar el marco de recorte en cualquier dirección sin una proporción fija.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Pierde calidad la imagen al recortarla?</div>
+        <div class="faq-a">El recorte en sí no modifica los píxeles dentro del marco. La calidad solo puede bajar al guardar en JPG o WebP, que usan compresión con pérdida. PNG conserva los píxeles tal cual.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Anotar fotos</span></a>
+      <a class="rel-card" href="/es/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Girar foto</span></a>
+      <a class="rel-card" href="/es/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Imagen a texto (OCR)</span></a>
+      <a class="rel-card" href="/es/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Aumentar resolución de imagen</span></a>
+      <a class="rel-card" href="/es/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Imagen a vector SVG</span></a>
+      <a class="rel-card" href="/es/bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Quitar fondo de foto</span></a>
+    </div>
+    <p class="related-note">La categoría «Imágenes» y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-crop.js?v=20261208"></script>
+</body>
+</html>

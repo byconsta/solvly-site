@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sort Lines and Remove Duplicates Online | Solvly</title>
+  <meta name="description" content="Sort lines alphabetically, by length or by number, and remove duplicate and empty lines. All in your browser, nothing sent to a server.">
+  <meta name="keywords" content="sort lines online, remove duplicate lines, sort a list online, remove repeated text lines">
+  <link rel="canonical" href="https://solvly.xyz/en/sort-lines.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sort-lines.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sort-lines.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sort-lines.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sort-lines.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sort-lines.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sort-lines.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Sort Lines and Remove Duplicates Online">
+  <meta property="og:description" content="Sort lines alphabetically, by length or by number, and remove duplicate and empty lines. All in your browser, nothing sent to a server.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/sort-lines.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sort Lines and Remove Duplicates Online">
+  <meta name="twitter:description" content="Sort lines alphabetically, by length or by number, and remove duplicate and empty lines. All in your browser, nothing sent to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/sort-lines.html#app",
+      "name": "Sort Lines and Remove Duplicates",
+      "url": "https://solvly.xyz/en/sort-lines.html",
+      "description": "Sort lines alphabetically, by length or by number, and remove duplicate and empty lines. All in your browser, nothing sent to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sort Lines and Remove Duplicates",
+          "item": "https://solvly.xyz/en/sort-lines.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/sort-lines.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Processing happens entirely in your browser using JavaScript. Your text never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does \"Ignore case\" work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When sorting, lines are compared without regard to capitalization. When removing duplicates, \"Moscow\" and \"moscow\" are treated as the same line — only the first one encountered is kept."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is numeric sort different from alphabetical sort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In alphabetical sort, \"10\" comes before \"9\" because characters are compared. Numeric sort recognizes the numeric values inside lines and orders them correctly."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Sort Lines</span>
+    </nav>
+    <h1 class="tool-title">Sort Lines and Remove Duplicates</h1>
+    <p class="tool-desc">Sort a list, remove repeats and empty lines. The result is computed instantly, right in your browser.</p>
+  </section>
+
+  <section class="converter">
+    <div class="sl-wrap">
+
+      <!-- Sorting -->
+      <div class="sl-controls">
+        <div class="sl-control-group">
+          <span class="sl-control-label">Sort</span>
+          <div class="vat-mode-tabs">
+            <button class="vat-mode-tab active" data-sort="none">No sorting</button>
+            <button class="vat-mode-tab" data-sort="alpha">A → Z</button>
+            <button class="vat-mode-tab" data-sort="alpha-desc">Z → A</button>
+            <button class="vat-mode-tab" data-sort="length">By length</button>
+            <button class="vat-mode-tab" data-sort="numeric">By number</button>
+            <button class="vat-mode-tab" data-sort="reverse">Reverse</button>
+            <button class="vat-mode-tab" data-sort="shuffle">Shuffle</button>
+          </div>
+        </div>
+
+        <div class="sl-control-group">
+          <span class="sl-control-label">Processing</span>
+          <div class="sl-checks">
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-dedup">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Remove duplicates</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-empty" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Remove empty lines</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-trim" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Trim edge whitespace</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-case">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Ignore case</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-numbering">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Number the lines</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panes -->
+      <div class="sl-panes">
+        <div class="sl-pane">
+          <div class="sl-pane-head">
+            <span class="sl-pane-title">Source list</span>
+            <div class="sl-pane-actions">
+              <button class="btn-copy" id="btn-sample">Sample</button>
+              <button class="btn-copy" id="btn-paste">📋</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="sl-input" class="sl-textarea" spellcheck="false" placeholder="Paste a list of lines..."></textarea>
+          <div class="sl-pane-foot"><span id="in-stats">0 lines</span></div>
+        </div>
+
+        <div class="sl-pane">
+          <div class="sl-pane-head">
+            <span class="sl-pane-title">Result</span>
+            <div class="sl-pane-actions">
+              <button class="format-copy" id="btn-copy-out">Copy</button>
+              <button class="btn-copy" id="btn-download">⬇</button>
+            </div>
+          </div>
+          <textarea id="sl-output" class="sl-textarea sl-out" spellcheck="false" readonly placeholder="The result will appear here..."></textarea>
+          <div class="sl-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+      </div>
+
+      <!-- Processing summary -->
+      <div class="sl-summary" id="sl-summary" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Why sort lines</h2>
+    <p>Working with lists is a common task: cleaning up a keyword export, removing repeated email addresses, arranging a product list. The tool does it in one step, no Excel or formulas needed.</p>
+
+    <h3>Sort modes</h3>
+    <ul>
+      <li><strong>A → Z</strong> — alphabetical, works correctly with any script</li>
+      <li><strong>By length</strong> — from short lines to long ones</li>
+      <li><strong>By number</strong> — understands numbers inside lines, "10" comes after "9", not before</li>
+      <li><strong>Reverse</strong> — flips the line order</li>
+      <li><strong>Shuffle</strong> — random order</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data sent to a server?</div>
+        <div class="faq-a">No. Processing happens entirely in your browser using JavaScript. Your text never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How does "Ignore case" work?</div>
+        <div class="faq-a">When sorting, lines are compared without regard to capitalization. When removing duplicates, "Moscow" and "moscow" are treated as the same line — only the first one encountered is kept.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How is numeric sort different from alphabetical sort?</div>
+        <div class="faq-a">In alphabetical sort, "10" comes before "9" because characters are compared. Numeric sort recognizes the numeric values inside lines and orders them correctly.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Fix Keyboard Layout</span></a>
+      <a class="rel-card" href="translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Transliteration</span></a>
+      <a class="rel-card" href="stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Text Stemming</span></a>
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Text Case Converter</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Text Cleaner</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Typography Fixer</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sort-lines.js?v=20261208"></script>
+</body>
+</html>

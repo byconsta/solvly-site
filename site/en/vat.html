@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>VAT Calculator Online — Add or Extract VAT | Solvly</title>
+  <meta name="description" content="Free online VAT calculator. Extract or add VAT at 20%, 10%, or any other rate. Instant calculation, no registration.">
+  <meta name="keywords" content="vat calculator online, extract vat, add vat, vat 20 percent, free vat calculator">
+  <link rel="canonical" href="https://solvly.xyz/en/vat.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/vat.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/vat.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/vat.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/vat.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/vat.html">
+  <meta property="og:title" content="VAT Calculator Online — Solvly">
+  <meta property="og:description" content="Extract or add VAT at any rate. Instant calculation with a breakdown.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/vat.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/vat.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VAT Calculator Online — Add or Extract VAT">
+  <meta name="twitter:description" content="Free online VAT calculator. Extract or add VAT at 20%, 10%, or any other rate. Instant calculation, no registration.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/vat.html#app",
+      "name": "VAT Calculator",
+      "url": "https://solvly.xyz/en/vat.html",
+      "description": "Free online VAT calculator. Extract or add VAT at 20%, 10%, or any other rate. Instant calculation, no registration.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "VAT Calculator",
+          "item": "https://solvly.xyz/en/vat.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/vat.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the difference between \"add\" and \"extract\" VAT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\"Add\" means adding VAT to an amount that doesn't include tax. For example, an item costs $1000 without VAT, with 20% VAT it's $1200. \"Extract\" means finding the VAT already included in an amount. For example, in a $1200 invoice (VAT included), the VAT is $200 and the amount without VAT is $1000."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I enter a custom rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — enter any value in the rate field. The calculator supports decimal values, such as 5% or 7.5%."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>VAT Calculator</span>
+    </nav>
+    <h1 class="tool-title">VAT Calculator</h1>
+    <p class="tool-desc">Enter an amount and a rate — the calculator instantly works out the VAT, and the amount with and without tax.</p>
+  </section>
+
+  <section class="converter">
+    <div class="vat-wrap">
+
+      <!-- MODE -->
+      <div class="vat-mode-tabs">
+        <button class="vat-mode-tab active" data-mode="add">Add VAT</button>
+        <button class="vat-mode-tab" data-mode="extract">Extract VAT</button>
+      </div>
+      <div class="vat-mode-desc" id="mode-desc">Amount without VAT → calculate VAT and the total amount</div>
+
+      <!-- INPUT -->
+      <div class="vat-inputs">
+
+        <div class="vat-field-group">
+          <label class="vat-label">Amount</label>
+          <div class="vat-input-wrap">
+            <input type="number" id="vat-amount" class="vat-input" placeholder="0" min="0" step="any">
+            <span class="vat-input-suffix">$</span>
+          </div>
+        </div>
+
+        <div class="vat-field-group">
+          <label class="vat-label">VAT rate</label>
+          <div class="vat-rate-row">
+            <div class="vat-rate-presets">
+              <button class="img-format-tab" data-rate="10">10%</button>
+              <button class="img-format-tab active" data-rate="20">20%</button>
+            </div>
+            <div class="vat-input-wrap" style="max-width:140px;">
+              <input type="number" id="vat-rate" class="vat-input" value="20" min="0" max="100" step="0.1">
+              <span class="vat-input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RESULT -->
+      <div class="vat-result" id="vat-result" style="display:none;">
+
+        <div class="vat-result-cards">
+          <div class="vat-card">
+            <div class="vat-card-label" id="card1-label">Amount without VAT</div>
+            <div class="vat-card-value" id="card1-value">0.00 $</div>
+            <button class="vat-copy-btn" data-target="card1-value">⎘</button>
+          </div>
+          <div class="vat-card accent">
+            <div class="vat-card-label">VAT amount</div>
+            <div class="vat-card-value" id="vat-value">0.00 $</div>
+            <button class="vat-copy-btn" data-target="vat-value">⎘</button>
+          </div>
+          <div class="vat-card">
+            <div class="vat-card-label" id="card3-label">Amount with VAT</div>
+            <div class="vat-card-value" id="card3-value">0.00 $</div>
+            <button class="vat-copy-btn" data-target="card3-value">⎘</button>
+          </div>
+        </div>
+
+        <!-- Formula -->
+        <div class="vat-formula" id="vat-formula"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How to calculate VAT</h2>
+    <p>VAT (value-added tax) is an indirect tax included in the price of goods or services. Standard rates vary by country — commonly 20%, with a reduced rate (often around 10%) for items like food, children's products, and books.</p>
+
+    <h3>Calculation formulas</h3>
+    <ul>
+      <li><strong>Add 20% VAT</strong> — multiply the amount without VAT by 1.20. VAT = amount × 0.20</li>
+      <li><strong>Extract 20% VAT</strong> — divide the amount with VAT by 1.20. VAT = amount × 20 / 120</li>
+      <li><strong>Add 10% VAT</strong> — multiply the amount without VAT by 1.10. VAT = amount × 0.10</li>
+      <li><strong>Extract 10% VAT</strong> — divide the amount with VAT by 1.10. VAT = amount × 10 / 110</li>
+    </ul>
+
+    <h3>When to use which</h3>
+    <ul>
+      <li><strong>Add VAT</strong> — when you have a price without tax and need to calculate the final amount for the buyer</li>
+      <li><strong>Extract VAT</strong> — when you have a price that already includes tax and need to find out how much of it is VAT</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the difference between "add" and "extract" VAT?</div>
+        <div class="faq-a">"Add" means adding VAT to an amount that doesn't include tax. For example, an item costs $1000 without VAT, with 20% VAT it's $1200. "Extract" means finding the VAT already included in an amount. For example, in a $1200 invoice (VAT included), the VAT is $200 and the amount without VAT is $1000.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I enter a custom rate?</div>
+        <div class="faq-a">Yes — enter any value in the rate field. The calculator supports decimal values, such as 5% or 7.5%.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Number to Words</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">BMI Calculator</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Loan Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference & Age</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendar & World Time</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/vat.js?v=20261208"></script>
+</body>
+</html>

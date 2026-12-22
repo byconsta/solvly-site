@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trim MP3 Online — Cut a Clip from Audio | Solvly</title>
+  <meta name="description" content="Trim MP3, WAV, M4A, OGG or FLAC right in your browser. No re-encoding, no quality loss, with a waveform view. Your file never leaves your device.">
+  <meta name="keywords" content="trim mp3 online, cut audio clip, cut song clip, trim music, ringtone from song, trim wav">
+  <link rel="canonical" href="https://solvly.xyz/en/audio-trim.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/audio-trim.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/audio-trim.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/audio-trim.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/audio-trim.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/audio-trim.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/audio-trim.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Trim MP3 Online — Cut a Clip from Audio">
+  <meta property="og:description" content="Trim MP3, WAV, M4A, OGG or FLAC right in your browser. No re-encoding, no quality loss, with a waveform view. Your file never leaves your device.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/audio-trim.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trim MP3 Online — Cut a Clip from Audio">
+  <meta name="twitter:description" content="Trim MP3, WAV, M4A, OGG or FLAC right in your browser. No re-encoding, no quality loss, with a waveform view. Your file never leaves your device.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/audio-trim.html#app",
+      "name": "Audio Trimmer",
+      "url": "https://solvly.xyz/en/audio-trim.html",
+      "description": "Trim MP3, WAV, M4A, OGG or FLAC right in your browser. No re-encoding, no quality loss, with a waveform view. Your file never leaves your device.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Audio Trimmer",
+          "item": "https://solvly.xyz/en/audio-trim.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/audio-trim.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Processing happens right in your browser: FFmpeg is compiled to WebAssembly and runs on your device. The file is never sent anywhere, there's no queue, no watermarks, and the only size limit is your device's memory."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does trimming degrade the quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the no re-encoding mode — no. The audio is copied into the new file byte-for-byte, so the quality stays exactly the same and processing takes seconds. In the re-encode mode, the audio is compressed again and quality drops slightly: re-compressing already-compressed audio always loses something. Use it only when you need an exact cut, a different format, or smoothed edges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did the cut shift by a fraction of a second?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compressed audio isn't stored as a continuous stream but as frames roughly 26 milliseconds long. Without re-encoding, cuts can only happen at frame boundaries, so the start and end may shift by hundredths of a second. It's not audible. If you need frame-accurate timing, switch to the re-encode mode — there the cut lands exactly on the time you set."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I hear a click at the cut point?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A click happens when a clip is cut off mid-waveform. Turn on \"smooth start and end\" in the re-encode mode: half a second of fade-in at the start and fade-out at the end removes the click. For very short clips, the fade duration shortens automatically so it doesn't eat the whole clip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why isn't the waveform drawn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two reasons. For recordings longer than 30 minutes we intentionally skip it: drawing the waveform requires decoding the audio into an uncompressed form, and an hour-long recording would take hundreds of megabytes of memory and could crash the tab. The other reason is that the browser can't parse this particular format. Either way, trimming still works as usual — you just set the clip with the sliders and time fields."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a slow first run normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On the first trim, your browser downloads FFmpeg — about 25 megabytes. After that it stays in the browser cache, and later trims start instantly."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Audio Trimmer</span>
+    </nav>
+    <h1 class="tool-title">Trim MP3 and Other Audio</h1>
+    <p class="tool-desc">Cut the piece you need from a song, lecture or podcast. Without re-encoding, quality doesn't change at all. The file is processed on your device and never uploaded anywhere.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- UPLOAD -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.opus,.flac">
+      <div class="img-dropzone-icon">✂️</div>
+      <div class="img-dropzone-title">Drop your audio file here</div>
+      <div class="img-dropzone-sub">MP3, WAV, M4A, AAC, OGG, FLAC · processed on your device</div>
+      <button class="btn-action" style="pointer-events:none;">Choose File</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div class="at-editor" id="editor" style="display:none;">
+
+      <div class="at-file" id="file-meta"></div>
+
+      <div class="at-wave-wrap">
+        <canvas id="wave" class="at-wave"></canvas>
+      </div>
+      <div class="at-wave-note" id="wave-note"></div>
+
+      <div class="at-audio-wrap">
+        <audio id="preview" controls preload="metadata"></audio>
+      </div>
+
+      <div class="at-timeline-box">
+        <div class="at-range-label">
+          <span class="textarea-label">Clip</span>
+          <span class="at-duration" id="clip-duration"></span>
+        </div>
+
+        <div class="at-sliders">
+          <div class="at-slider-row">
+            <span class="at-slider-name">Start</span>
+            <input type="range" id="start-range" class="img-range at-range" min="0" max="100" step="0.1" value="0">
+            <input type="text" id="start-time" class="at-time-input" value="0:00.0">
+          </div>
+          <div class="at-slider-row">
+            <span class="at-slider-name">End</span>
+            <input type="range" id="end-range" class="img-range at-range" min="0" max="100" step="0.1" value="100">
+            <input type="text" id="end-time" class="at-time-input" value="0:00.0">
+          </div>
+        </div>
+
+        <div class="at-quick">
+          <button class="format-copy" id="btn-set-start">Start = current point</button>
+          <button class="format-copy" id="btn-set-end">End = current point</button>
+          <button class="format-copy" id="btn-play-clip">▶ Play clip</button>
+        </div>
+      </div>
+
+      <div class="at-mode-box">
+        <span class="textarea-label">Trim mode</span>
+        <div class="at-mode-tabs" id="mode-tabs">
+          <button class="at-mode-tab active" data-mode="copy">No re-encoding</button>
+          <button class="at-mode-tab" data-mode="encode">Re-encode</button>
+        </div>
+        <div class="at-mode-hint" id="mode-hint">
+          Cuts the clip without re-encoding — takes seconds, quality does not change at all.
+          The cut follows audio frame boundaries, so it may shift by hundredths of a second. The original format is kept.
+        </div>
+
+        <div class="at-encode-opts" id="encode-opts" style="display:none;">
+          <div class="at-opt-row">
+            <label class="at-opt-label" for="out-format">Format</label>
+            <select id="out-format" class="at-select">
+              <option value="mp3">MP3 — universal</option>
+              <option value="m4a">M4A — same compression, slightly better sound</option>
+              <option value="wav">WAV — uncompressed, heavy file</option>
+            </select>
+          </div>
+          <div class="at-opt-row" id="quality-row">
+            <label class="at-opt-label" for="out-quality">Quality</label>
+            <select id="out-quality" class="at-select">
+              <option value="high">High — 320 kbps</option>
+              <option value="medium" selected>Standard — 192 kbps</option>
+              <option value="low">Economy — 128 kbps</option>
+            </select>
+          </div>
+          <label class="at-check">
+            <input type="checkbox" id="use-fade">
+            <span>Smooth start and end — removes the click at the cut</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="at-actions">
+        <button class="btn-action" id="btn-trim">Trim</button>
+        <button class="btn-action-outline" id="btn-reset">Another File</button>
+      </div>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="at-progress" id="progress" style="display:none;">
+      <div class="at-progress-bar"><div class="at-progress-fill" id="progress-fill"></div></div>
+      <div class="at-progress-text" id="progress-text">Loading FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Cancel</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="at-result" id="result" style="display:none;">
+      <div class="at-result-info" id="result-info"></div>
+      <div class="at-audio-wrap">
+        <audio id="result-audio" controls></audio>
+      </div>
+      <div class="at-actions">
+        <button class="btn-action" id="btn-download">Download Clip</button>
+        <button class="btn-action-outline" id="btn-again">Trim Again</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to trim audio</h2>
+    <p>Drop your file, mark the start and end of the clip, and click "Trim." Set the boundaries three ways: with the sliders, in the time fields as <code>minutes:seconds.tenths</code>, or with the "Start = current point" buttons — play the recording, stop at the right spot, and set the marker. The "Play clip" button lets you preview the selection before trimming.</p>
+
+    <h3>Two modes and the difference between them</h3>
+    <ul>
+      <li><strong>No re-encoding</strong> — the audio is copied into the new file as-is. Quality stays exactly the same, processing takes seconds, and the format is kept. Limitation: cuts can only happen at audio frame boundaries, so accuracy is around hundredths of a second.</li>
+      <li><strong>Re-encode</strong> — the audio is compressed again. The cut lands exactly on the time you set, you can change the format and smooth the edges. The cost is longer processing time and a slight quality loss: re-compressing already-compressed audio always loses something.</li>
+    </ul>
+    <p>The first mode is on by default — it's what you need most of the time. Pick the second when you need frame-accurate timing, a different format, or hear a click at the cut.</p>
+
+    <h3>What it's for</h3>
+    <ul>
+      <li><strong>Ringtone</strong> — cut out the chorus and set it as your ringtone.</li>
+      <li><strong>Lecture or meeting</strong> — keep the fifteen minutes you need instead of a three-hour recording.</li>
+      <li><strong>Podcast</strong> — cut a clip to share a quote.</li>
+      <li><strong>Editing</strong> — prepare a piece for further work in an audio editor.</li>
+    </ul>
+
+    <h3>Honest about the limits</h3>
+    <p>The tool cuts <em>one continuous piece</em>. It can't join several clips, change the volume, or mix tracks — for that you need a full audio editor.</p>
+    <p>The waveform is only built for recordings shorter than 30 minutes. Drawing it requires decoding the audio into an uncompressed form, and an hour-long recording would take hundreds of megabytes of memory — the tab could simply crash. For long files the waveform isn't drawn, but trimming still works as usual.</p>
+    <p>On the first trim, your browser downloads FFmpeg, about 25 megabytes. After that it's served from cache and starts instantly.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file uploaded to a server?</div>
+        <div class="faq-a">No. Processing happens right in your browser: FFmpeg is compiled to WebAssembly and runs on your device. The file is never sent anywhere, there's no queue, no watermarks, and the only size limit is your device's memory.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does trimming degrade the quality?</div>
+        <div class="faq-a">In the no re-encoding mode — no. The audio is copied into the new file byte-for-byte, so the quality stays exactly the same and processing takes seconds. In the re-encode mode, the audio is compressed again and quality drops slightly: re-compressing already-compressed audio always loses something. Use it only when you need an exact cut, a different format, or smoothed edges.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why did the cut shift by a fraction of a second?</div>
+        <div class="faq-a">Compressed audio isn't stored as a continuous stream but as frames roughly 26 milliseconds long. Without re-encoding, cuts can only happen at frame boundaries, so the start and end may shift by hundredths of a second. It's not audible. If you need frame-accurate timing, switch to the re-encode mode — there the cut lands exactly on the time you set.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What if I hear a click at the cut point?</div>
+        <div class="faq-a">A click happens when a clip is cut off mid-waveform. Turn on "smooth start and end" in the re-encode mode: half a second of fade-in at the start and fade-out at the end removes the click. For very short clips, the fade duration shortens automatically so it doesn't eat the whole clip.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why isn't the waveform drawn?</div>
+        <div class="faq-a">Two reasons. For recordings longer than 30 minutes we intentionally skip it: drawing the waveform requires decoding the audio into an uncompressed form, and an hour-long recording would take hundreds of megabytes of memory and could crash the tab. The other reason is that the browser can't parse this particular format. Either way, trimming still works as usual — you just set the clip with the sliders and time fields.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is a slow first run normal?</div>
+        <div class="faq-a">Yes. On the first trim, your browser downloads FFmpeg — about 25 megabytes. After that it stays in the browser cache, and later trims start instantly.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extract Audio from Video</span></a>
+      <a class="rel-card" href="/en/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Trim Video</span></a>
+      <a class="rel-card" href="/en/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Remove Audio from Video</span></a>
+      <a class="rel-card" href="/en/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Speech to Text (Transcription)</span></a>
+      <a class="rel-card" href="/en/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Video Converter</span></a>
+      <a class="rel-card" href="/en/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Screen Recorder</span></a>
+    </div>
+    <p class="related-note">The "Video & Audio" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/audio-trim.js?v=20261208"></script>
+</body>
+</html>

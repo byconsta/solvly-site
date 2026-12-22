@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Información del equipo online — pantalla, gráfica, batería | Solvly</title>
+  <meta name="description" content="Consulta la resolución de pantalla, la frecuencia de actualización, el modelo de tarjeta gráfica, el número de núcleos, el nivel de batería y los parámetros de red directamente en el navegador. El informe se copia con un botón — ideal para enviarlo a soporte.">
+  <meta name="keywords" content="saber resolución de pantalla, qué tarjeta gráfica tengo, frecuencia de actualización del monitor online, especificaciones del ordenador online, cuántos núcleos tiene mi procesador, comprobar sistema en el navegador">
+  <link rel="canonical" href="https://solvly.xyz/es/sysinfo.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sysinfo.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sysinfo.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sysinfo.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sysinfo.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sysinfo.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sysinfo.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Información del equipo online — pantalla, gráfica, batería">
+  <meta property="og:description" content="Consulta la resolución de pantalla, la frecuencia de actualización, el modelo de tarjeta gráfica, el número de núcleos, el nivel de batería y los parámetros de red directamente en el navegador. El informe se copia con un botón — ideal para enviarlo a soporte.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/sysinfo.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Información del equipo online — pantalla, gráfica, batería">
+  <meta name="twitter:description" content="Consulta la resolución de pantalla, la frecuencia de actualización, el modelo de tarjeta gráfica, el número de núcleos, el nivel de batería y los parámetros de red directamente en el navegador. El informe se copia con un botón — ideal para enviarlo a soporte.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/sysinfo.html#app",
+      "name": "Información del sistema",
+      "url": "https://solvly.xyz/es/sysinfo.html",
+      "description": "Consulta la resolución de pantalla, la frecuencia de actualización, el modelo de tarjeta gráfica, el número de núcleos, el nivel de batería y los parámetros de red directamente en el navegador. El informe se copia con un botón — ideal para enviarlo a soporte.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Dispositivos",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Información del sistema",
+          "item": "https://solvly.xyz/es/sysinfo.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/sysinfo.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se envían los datos a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, todo se lee y se muestra directamente en tu navegador. El informe también se genera de forma local — solo llega al portapapeles o al archivo que tú decidas guardar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la frecuencia de actualización no muestra exactamente 60 o 144 Hz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No existe una interfaz que indique la frecuencia directamente, así que se mide a partir del número de fotogramas dibujados por segundo. Un margen de error de unos pocos hercios es normal, y si en ese momento el sistema está ocupado con una tarea pesada el valor puede bajar notablemente — en ese caso, simplemente pulsa «Actualizar»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La tarjeta gráfica se detectó de forma imprecisa o no se detectó en absoluto",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El modelo se obtiene del subsistema gráfico, y algunos navegadores lo ocultan deliberadamente para reducir el rastreo — especialmente Firefox con protección reforzada y los modos de navegación privada. En ese caso se muestra una descripción genérica en lugar del nombre del modelo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede saber la temperatura del procesador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desde el navegador, no, y no es una limitación de este sitio en particular. Para temperaturas, voltajes y velocidad de los ventiladores hacen falta programas que trabajen directamente con los controladores del sistema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Esta página muestra mi dirección IP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La IP la ve el servidor al que te conectas, no el propio navegador, así que no aparece aquí. Para eso hay una herramienta aparte de consulta de IP en el sitio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Entonces, ¿cualquier sitio ve todo esto sobre mí?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, y vale la pena saberlo. La resolución de pantalla, el modelo de la tarjeta gráfica, el número de núcleos, la zona horaria, los idiomas y el conjunto de tecnologías compatibles están disponibles para cualquier página abierta sin pedir permiso. Juntos forman una «huella del navegador» que permite reconocer un dispositivo entre sitios. No se puede eliminar por completo, pero la protección contra el rastreo de Firefox y el modo de bloqueo de Safari reducen notablemente los datos disponibles — se puede ver aquí mismo: algunas filas quedan vacías."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Información del sistema</span>
+    </nav>
+    <h1 class="tool-title">Información del sistema</h1>
+    <p class="tool-desc">Resolución y frecuencia de actualización de la pantalla, modelo de tarjeta gráfica, número de núcleos, nivel de batería, tipo de conexión y tecnologías compatibles — todo lo que el navegador sabe sobre tu ordenador. No hace falta instalar nada, los datos se leen en el momento y no se envían a ningún sitio. El informe se copia con un botón: muy útil cuando desde soporte técnico te piden las especificaciones.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="si-actions">
+      <button class="btn-action" id="btn-copy" type="button">📋 Copiar informe</button>
+      <button class="btn-action-outline" id="btn-save" type="button">⬇ Guardar en archivo</button>
+      <button class="btn-action-outline" id="btn-reload" type="button">↻ Actualizar</button>
+    </div>
+
+    <div class="si-grid" id="si-root"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué puede contar el navegador sobre un ordenador</h2>
+    <p>Esta página reúne datos que cualquier página web puede obtener sin instalar programas: tamaño y densidad de píxeles de la pantalla, profundidad de color y gama, frecuencia de actualización medida, sistema operativo y versión del navegador, número de núcleos lógicos, modelo de tarjeta gráfica, nivel de batería, tipo de conexión de red y lista de códecs de vídeo compatibles. Todo se lee en tu dispositivo y se queda en él.</p>
+    <p>Un botón aparte convierte el resultado en un informe de texto. Este es el uso más práctico: el soporte técnico de tu proveedor, un vendedor en una tienda o el administrador del trabajo te piden «las especificaciones» y no sabes dónde encontrarlas. En vez de buscar por los ajustes, basta con copiar la lista ya lista y pegarla en la conversación.</p>
+
+    <h3>Qué no puede ver el navegador</h3>
+    <p>Ninguna página web — ni en Windows, ni en macOS, ni en Linux — puede leer la temperatura del procesador o la gráfica, los voltajes, la velocidad de los ventiladores o el estado de los discos: esos datos solo están disponibles para programas a nivel del sistema operativo, y ningún sitio puede acceder a ellos. Tampoco hay un modelo exacto de procesador ni su frecuencia, solo el número de hilos lógicos. De la batería solo se puede saber el porcentaje y el estado de carga, no la capacidad, el desgaste ni el voltaje. El espacio del disco, los programas instalados, la dirección MAC y los números de serie no son accesibles en absoluto.</p>
+
+    <h3>Por qué algunas filas quedan vacías</h3>
+    <p>Los navegadores difieren deliberadamente en lo que exponen. El nivel de batería solo lo indican Chrome, Edge y Opera: Firefox eliminó esa interfaz en 2017, cuando se descubrió que el porcentaje de carga podía usarse para rastrear a un usuario entre sitios, y Safari nunca la implementó. La cantidad de memoria RAM y los parámetros de red también son funciones exclusivas de Chromium, y la memoria se redondea y nunca se muestra por encima de 8 GB. En estos casos, en lugar de inventar un valor, se muestra «el navegador no lo indica».</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían los datos a algún sitio?</div>
+        <div class="faq-a">No, todo se lee y se muestra directamente en tu navegador. El informe también se genera de forma local — solo llega al portapapeles o al archivo que tú decidas guardar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué la frecuencia de actualización no muestra exactamente 60 o 144 Hz?</div>
+        <div class="faq-a">No existe una interfaz que indique la frecuencia directamente, así que se mide a partir del número de fotogramas dibujados por segundo. Un margen de error de unos pocos hercios es normal, y si en ese momento el sistema está ocupado con una tarea pesada el valor puede bajar notablemente — en ese caso, simplemente pulsa «Actualizar».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">La tarjeta gráfica se detectó de forma imprecisa o no se detectó en absoluto</div>
+        <div class="faq-a">El modelo se obtiene del subsistema gráfico, y algunos navegadores lo ocultan deliberadamente para reducir el rastreo — especialmente Firefox con protección reforzada y los modos de navegación privada. En ese caso se muestra una descripción genérica en lugar del nombre del modelo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede saber la temperatura del procesador?</div>
+        <div class="faq-a">Desde el navegador, no, y no es una limitación de este sitio en particular. Para temperaturas, voltajes y velocidad de los ventiladores hacen falta programas que trabajen directamente con los controladores del sistema.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Esta página muestra mi dirección IP?</div>
+        <div class="faq-a">No. La IP la ve el servidor al que te conectas, no el propio navegador, así que no aparece aquí. Para eso hay una herramienta aparte de consulta de IP en el sitio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Entonces, ¿cualquier sitio ve todo esto sobre mí?</div>
+        <div class="faq-a">Sí, y vale la pena saberlo. La resolución de pantalla, el modelo de la tarjeta gráfica, el número de núcleos, la zona horaria, los idiomas y el conjunto de tecnologías compatibles están disponibles para cualquier página abierta sin pedir permiso. Juntos forman una «huella del navegador» que permite reconocer un dispositivo entre sitios. No se puede eliminar por completo, pero la protección contra el rastreo de Firefox y el modo de bloqueo de Safari reducen notablemente los datos disponibles — se puede ver aquí mismo: algunas filas quedan vacías.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Prueba de cámara y micrófono</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Verificador de contraste</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Generador de gradientes CSS</span></a>
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Física: fórmulas y constantes</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Conversor de alcohol</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compresor ZIP y 7z</span></a>
+    </div>
+    <p class="related-note">La sección «Dispositivos» y otras categorías están en la <a href="/es/">página de inicio de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sysinfo.js?v=20261208"></script>
+</body>
+</html>

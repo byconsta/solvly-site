@@ -1,0 +1,120 @@
+/* ===== FAVICON GENERATOR ===== */
+
+.fav-result {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Кастомный фон-цвет в опциях */
+.fav-bg-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.fav-bg-custom {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 5px 10px 5px 6px;
+  transition: border-color 0.15s;
+}
+.fav-bg-custom:hover { border-color: var(--accent); }
+.fav-bg-custom input[type="color"] {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Сетка превью размеров — flex с gap */
+.fav-sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.fav-size-cell {
+  flex: 1 1 120px;
+  max-width: 180px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+}
+
+.fav-size-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff
+    repeating-conic-gradient(#f1f5f9 0% 25%, #fff 0% 50%) 0 / 16px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.fav-size-preview img { display: block; image-rendering: auto; }
+
+.fav-size-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.fav-dl-one { padding: 4px 10px; }
+
+/* Кнопки скачивания */
+.fav-download-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.fav-download-row .btn-action { text-decoration: none; }
+
+/* Блок с HTML-тегами */
+.fav-code-block {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-top: 10px;
+}
+
+.b64-out-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.fav-code {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .fav-sizes { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+}

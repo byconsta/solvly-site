@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Обрізати відео онлайн — вирізати фрагмент за часом | Solvly</title>
+  <meta name="description" content="Безкоштовне обрізання відео прямо в браузері. Виріжте потрібний фрагмент за часом — швидко без втрати якості або точно з перекодуванням. Файл не завантажується на сервер.">
+  <meta name="keywords" content="обрізати відео онлайн, вирізати фрагмент відео, обрізання відео безкоштовно, trim video, нарізка відео в браузері">
+  <link rel="canonical" href="https://solvly.xyz/uk/video-trim.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-trim.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-trim.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-trim.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-trim.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-trim.html">
+  <meta property="og:title" content="Обрізати відео онлайн — Solvly">
+  <meta property="og:description" content="Виріжте фрагмент відео за часом прямо в браузері. Без завантаження на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/video-trim.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-trim.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Обрізати відео онлайн — вирізати фрагмент за часом">
+  <meta name="twitter:description" content="Безкоштовне обрізання відео прямо в браузері. Виріжте потрібний фрагмент за часом — швидко без втрати якості або точно з перекодуванням. Файл не завантажується на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/video-trim.html#app",
+      "name": "Обрізати відео",
+      "url": "https://solvly.xyz/uk/video-trim.html",
+      "description": "Безкоштовне обрізання відео прямо в браузері. Виріжте потрібний фрагмент за часом — швидко без втрати якості або точно з перекодуванням. Файл не завантажується на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Відео та аудіо",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Обрізати відео",
+          "item": "https://solvly.xyz/uk/video-trim.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/video-trim.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи завантажується відео на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Обробка йде через FFmpeg.wasm прямо в браузері — файл лишається на вашому пристрої й нікуди не передається."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому перший запуск такий довгий?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Під час першого використання браузер завантажує ядро FFmpeg — це близько 30 мегабайтів, зазвичай займає кілька десятків секунд. Далі воно береться з кешу, і запуск відбувається майже миттєво."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Який розмір файлу потягне?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Усе залежить від пам’яті вашого пристрою, бо відео обробляється локально. Ролики до кількох сотень мегабайтів зазвичай проходять нормально; з дуже важкими файлами браузер може не впоратися."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Який режим вибрати?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Якщо фрагмент потрібен «приблизно звідси дотут» — беріть швидкий: це секунди й жодної втрати якості. Якщо важлива точність до кадру, наприклад для монтажу, вибирайте точний режим і почекайте перекодування."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Обрізати відео</span></nav>
+    <h1 class="tool-title">Обрізати відео</h1>
+    <p class="tool-desc">Виріжте потрібний фрагмент із відео — задайте початок і кінець, виберіть швидкий або точний режим. Усе обробляється в браузері, файл не йде на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🎬</div>
+      <div class="img-dropzone-title">Перетягніть відео сюди</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI · обробка йде на вашому пристрої</div>
+      <button class="btn-action" style="pointer-events:none;">Вибрати відео</button>
+    </div>
+
+    <!-- РЕДАКТОР -->
+    <div class="vt-editor" id="editor" style="display:none;">
+
+      <div class="vt-file" id="file-meta"></div>
+
+      <!-- Превью -->
+      <div class="vt-video-wrap">
+        <video id="preview" playsinline controls></video>
+      </div>
+
+      <!-- Таймлайн -->
+      <div class="vt-timeline-box">
+        <div class="vt-range-label"><span class="textarea-label">Фрагмент</span> <span class="vt-duration" id="clip-duration"></span></div>
+
+        <div class="vt-sliders">
+          <div class="vt-slider-row"><span class="vt-slider-name">Початок</span> <input type="range" id="start-range" class="img-range vt-range" min="0" max="100" step="0.1" value="0"> <input type="text" id="start-time" class="vt-time-input" value="00:00.0"></div>
+          <div class="vt-slider-row"><span class="vt-slider-name">Кінець</span> <input type="range" id="end-range" class="img-range vt-range" min="0" max="100" step="0.1" value="100"> <input type="text" id="end-time" class="vt-time-input" value="00:00.0"></div>
+        </div>
+
+        <div class="vt-quick">
+          <button class="format-copy" id="btn-set-start">Початок = поточний кадр</button>
+          <button class="format-copy" id="btn-set-end">Кінець = поточний кадр</button>
+          <button class="format-copy" id="btn-play-clip">▶ Програти фрагмент</button>
+        </div>
+      </div>
+
+      <!-- Режим -->
+      <div class="vt-mode-box">
+        <span class="textarea-label">Режим обрізання</span>
+        <div class="vat-mode-tabs" id="mode-tabs">
+          <button class="vat-mode-tab active" data-mode="fast">Швидкий (без втрати якості)</button>
+          <button class="vat-mode-tab" data-mode="exact">Точний (з перекодуванням)</button>
+        </div>
+        <div class="vt-mode-hint" id="mode-hint">Копіює потік без перестискання — займає секунди, якість не змінюється. Розріз «притягується» до найближчого ключового кадру, тому початок може зсунутися на частки секунди.</div>
+      </div>
+
+      <div class="vt-actions">
+        <button class="btn-action" id="btn-trim">Обрізати й завантажити</button>
+        <button class="btn-action-outline" id="btn-clear">Завантажити інше відео</button>
+      </div>
+
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div class="vt-progress" id="progress" style="display:none;">
+      <div class="vt-progress-bar"><div class="vt-progress-fill" id="progress-fill"></div></div>
+      <div class="vt-progress-text" id="progress-text">Завантажуємо FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Скасувати</button>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="vt-result" id="result" style="display:none;">
+      <div class="vt-result-info" id="result-info"></div>
+      <div class="vt-video-wrap">
+        <video id="result-preview" playsinline controls></video>
+      </div>
+      <div class="vt-actions">
+        <button class="btn-action" id="btn-download">Завантажити фрагмент</button>
+        <button class="btn-action-outline" id="btn-again">Обрізати ще раз</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як обрізати відео в браузері</h2>
+    <p>Інструмент вирізає фрагмент із відеофайлу за допомогою FFmpeg, скомпільованого під WebAssembly. Це означає, що відео обробляється прямо на вашому пристрої: файл не завантажується на сервер, не стоїть у черзі й не позначається водяним знаком. Задайте початок і кінець фрагмента повзунками або впишіть час вручну — і отримайте готовий кліп.</p>
+
+    <h3>Два режими — у чому різниця</h3>
+    <ul>
+      <li><strong>Швидкий</strong> — потік копіюється без перестискання. Працює за секунди, якість лишається початковою. Але розріз можливий лише по ключових кадрах, тому початок фрагмента може зміститися на частки секунди від заданого.</li>
+      <li><strong>Точний</strong> — відео перекодовується заново, тому розріз іде рівно за вказаним часом. Займає помітно більше часу й трохи знижує якість, зате межа кадру точна.</li>
+    </ul>
+
+    <h3>Чому швидкий режим ріже неточно</h3>
+    <p>Відео зберігається не покадрово, а групами кадрів: повний кадр (ключовий), а потім кілька кадрів, що описують лише зміни відносно нього. Почати відтворення з середини такої групи неможливо — немає від чого відлічувати. Тому обрізання без перекодування завжди починається з найближчого ключового кадру. Якщо потрібна точність до кадру, використовуйте точний режим.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажується відео на сервер?</div>
+        <div class="faq-a">Ні. Обробка йде через FFmpeg.wasm прямо в браузері — файл лишається на вашому пристрої й нікуди не передається.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому перший запуск такий довгий?</div>
+        <div class="faq-a">Під час першого використання браузер завантажує ядро FFmpeg — це близько 30 мегабайтів, зазвичай займає кілька десятків секунд. Далі воно береться з кешу, і запуск відбувається майже миттєво.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Який розмір файлу потягне?</div>
+        <div class="faq-a">Усе залежить від пам’яті вашого пристрою, бо відео обробляється локально. Ролики до кількох сотень мегабайтів зазвичай проходять нормально; з дуже важкими файлами браузер може не впоратися.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Який режим вибрати?</div>
+        <div class="faq-a">Якщо фрагмент потрібен «приблизно звідси дотут» — беріть швидкий: це секунди й жодної втрати якості. Якщо важлива точність до кадру, наприклад для монтажу, вибирайте точний режим і почекайте перекодування.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Витягти звук з відео</span></a> <a class="rel-card" href="/uk/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Мовлення в текст (розшифровка)</span></a> <a class="rel-card" href="/uk/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Прибрати звук з відео</span></a> <a class="rel-card" href="/uk/video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Відео в GIF</span></a> <a class="rel-card" href="/uk/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запис екрана</span></a> <a class="rel-card" href="/uk/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Конвертер відео</span></a></div>
+    <p class="related-note">Розділ «Відео та аудіо» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-trim.js?v=20261208"></script>
+</body>
+</html>

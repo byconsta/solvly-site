@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Online OCR — Extract Text From an Image | Solvly</title>
+  <meta name="description" content="Free online OCR. Upload a photo, screenshot or scanned document — get text instantly. Supports English, Spanish and more.">
+  <meta name="keywords" content="ocr online, extract text from photo, image to text converter, recognize text online free">
+  <link rel="canonical" href="https://solvly.xyz/en/img-to-text.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-to-text.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-to-text.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-to-text.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-to-text.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-to-text.html">
+  <meta property="og:title" content="OCR — Extract Text From an Image | Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-to-text.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online OCR. Upload a photo, screenshot or scanned document — get text instantly. Supports English, Spanish and more.">
+  <meta property="og:url" content="https://solvly.xyz/en/img-to-text.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Online OCR — Extract Text From an Image">
+  <meta name="twitter:description" content="Free online OCR. Upload a photo, screenshot or scanned document — get text instantly. Supports English, Spanish and more.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-to-text.html#app",
+      "name": "Image to Text (OCR)",
+      "url": "https://solvly.xyz/en/img-to-text.html",
+      "description": "Free online OCR. Upload a photo, screenshot or scanned document — get text instantly. Supports English, Spanish and more.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Image to Text (OCR)",
+          "item": "https://solvly.xyz/en/img-to-text.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-to-text.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are images sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tesseract.js runs entirely in your browser via WebAssembly. Your files never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the first recognition slow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On first run, the browser downloads language data (~4 MB per language). After that it's cached and later recognitions run faster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the confidence percentage mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tesseract rates how confident it is about each recognized character. 90%+ is excellent. Below 70% usually means a blurry image or unclear text."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Image to Text</span>
+    </nav>
+    <h1 class="tool-title">Image to Text (OCR)</h1>
+    <p class="tool-desc">Upload a photo, screenshot or scanned document — AI recognizes the text right in your browser. Supports English, Spanish and other languages.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ocr-wrap">
+
+      <!-- UPLOAD -->
+      <div class="ocr-upload-area" id="ocr-upload-area">
+
+        <div class="img-dropzone" id="ocr-dropzone">
+          <input type="file" id="ocr-file-input" accept="image/*,.pdf">
+          <div class="img-dropzone-icon">🔍</div>
+          <div class="img-dropzone-title">Drop your image here</div>
+          <div class="img-dropzone-sub">PNG, JPG, WebP, BMP, TIFF · up to 20 MB</div>
+          <button class="btn-action" style="pointer-events:none;">Choose File</button>
+        </div>
+
+        <!-- Language settings -->
+        <div class="ocr-settings">
+          <div class="img-setting-group">
+            <label class="img-setting-label">Language of the text in the image</label>
+            <div class="ocr-lang-grid">
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="eng" checked>
+                <span class="ocr-lang-box">🇬🇧 English</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="rus">
+                <span class="ocr-lang-box">🇷🇺 Русский</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="deu">
+                <span class="ocr-lang-box">🇩🇪 Deutsch</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="fra">
+                <span class="ocr-lang-box">🇫🇷 Français</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="spa">
+                <span class="ocr-lang-box">🇪🇸 Español</span>
+              </label>
+              <label class="ocr-lang-check">
+                <input type="checkbox" name="lang" value="chi_sim">
+                <span class="ocr-lang-box">🇨🇳 中文</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PROGRESS -->
+      <div id="ocr-progress" style="display:none;">
+        <div class="upscale-loading-wrap">
+          <div class="upscale-loading-bar">
+            <div class="upscale-loading-fill" id="ocr-progress-fill"></div>
+          </div>
+          <div class="upscale-loading-text" id="ocr-progress-text">Loading model...</div>
+          <div class="upscale-loading-sub">The first run downloads language data (~10 MB). Later recognitions will be faster.</div>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div id="ocr-result" style="display:none;">
+
+        <div class="ocr-result-layout">
+
+          <!-- Image preview -->
+          <div class="ocr-image-preview">
+            <img id="ocr-img-preview" src="" alt="Source image">
+          </div>
+
+          <!-- Recognized text -->
+          <div class="ocr-text-result">
+            <div class="ocr-result-header">
+              <div>
+                <span class="textarea-label">Recognized text</span>
+                <span class="ocr-confidence" id="ocr-confidence"></span>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="format-copy" id="btn-copy-text">Copy</button>
+                <button class="btn-copy" id="btn-dl-txt">⬇ TXT</button>
+              </div>
+            </div>
+            <textarea id="ocr-text-output" class="ocr-output-textarea" spellcheck="false" placeholder="Recognized text will appear here..."></textarea>
+            <div class="ocr-stats" id="ocr-stats"></div>
+          </div>
+
+        </div>
+
+        <div style="display:flex;gap:10px;margin-top:16px;">
+          <button class="btn-action" id="btn-new-image">📷 New Image</button>
+          <button class="btn-action-outline" id="btn-recognize-again">🔄 Recognize Again</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>OCR — optical character recognition</h2>
+    <p>OCR (Optical Character Recognition) is a technology that analyzes an image and extracts its text. This tool uses Tesseract.js — a browser build of the Tesseract engine, originally developed by Google.</p>
+
+    <h3>What kinds of images work best</h3>
+    <ul>
+      <li>✅ Screenshots with text</li>
+      <li>✅ Photos of documents, books, receipts</li>
+      <li>✅ Scanned PDFs and images</li>
+      <li>✅ Photos of signs, plaques, menus</li>
+      <li>⚠️ Handwritten text — recognized worse than print</li>
+      <li>⚠️ Very small or blurry text — lower accuracy</li>
+    </ul>
+
+    <h3>Tips for better results</h3>
+    <ul>
+      <li>Use high-contrast images (black text on a white background)</li>
+      <li>The higher the resolution, the more accurate the recognition</li>
+      <li>Select only the languages you need — extra ones slow it down and reduce accuracy</li>
+      <li>Avoid tilted or distorted images</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are images sent to a server?</div>
+        <div class="faq-a">No. Tesseract.js runs entirely in your browser via WebAssembly. Your files never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is the first recognition slow?</div>
+        <div class="faq-a">On first run, the browser downloads language data (~4 MB per language). After that it's cached and later recognitions run faster.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What does the confidence percentage mean?</div>
+        <div class="faq-a">Tesseract rates how confident it is about each recognized character. 90%+ is excellent. Below 70% usually means a blurry image or unclear text.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="/en/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+      <a class="rel-card" href="/en/bg-remove.html"><span class="rel-icon">🖼️</span><span class="rel-name">Background Remover</span></a>
+      <a class="rel-card" href="/en/img-convert.html"><span class="rel-icon">🔄</span><span class="rel-name">Image Converter</span></a>
+      <a class="rel-card" href="/en/heic-to-jpg.html"><span class="rel-icon">📷</span><span class="rel-name">HEIC → JPG</span></a>
+      <a class="rel-card" href="/en/exif.html"><span class="rel-icon">🕵️</span><span class="rel-name">EXIF: View & Remove</span></a>
+    </div>
+    <p class="related-note">The “Images” category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-to-text.js?v=20261208"></script>
+</body>
+</html>

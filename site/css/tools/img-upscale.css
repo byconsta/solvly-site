@@ -1,0 +1,68 @@
+/* ===== IMG UPSCALE ===== */
+.upscale-preview-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.upscale-orig-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.upscale-orig-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.upscale-orig-dims {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.upscale-orig-size {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* LOADING */
+.upscale-loading-wrap {
+  max-width: 500px;
+  margin: 48px auto;
+  padding: 0 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.upscale-loading-bar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.upscale-loading-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 0.4s ease;
+  width: 0%;
+}
+
+.upscale-loading-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.upscale-loading-sub {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}

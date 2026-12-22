@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MD5, SHA-1, SHA-256, Base64 Online — Hashing and Encoding | Solvly</title>
+  <meta name="description" content="Free online string hashing tool: MD5, SHA-1, SHA-256, SHA-512. Base64 encoding and decoding. No sign-up, all in your browser.">
+  <meta name="keywords" content="md5 online, sha1 online, sha256 online, base64 encode, base64 decode, hash string online">
+  <link rel="canonical" href="https://solvly.xyz/en/hash.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/hash.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/hash.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/hash.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/hash.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/hash.html">
+  <meta property="og:title" content="MD5, SHA-1, SHA-256, Base64 Online — Solvly">
+  <meta property="og:description" content="Hash strings with MD5, SHA-1, SHA-256, SHA-512 and encode/decode Base64 right in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/hash.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/hash.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MD5, SHA-1, SHA-256, Base64 Online — Hashing and Encoding">
+  <meta name="twitter:description" content="Free online string hashing tool: MD5, SHA-1, SHA-256, SHA-512. Base64 encoding and decoding. No sign-up, all in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/hash.html#app",
+      "name": "MD5, SHA-1, SHA-256, Base64",
+      "url": "https://solvly.xyz/en/hash.html",
+      "description": "Free online string hashing tool: MD5, SHA-1, SHA-256, SHA-512. Base64 encoding and decoding. No sign-up, all in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MD5, SHA-1, SHA-256, Base64",
+          "item": "https://solvly.xyz/en/hash.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/hash.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I recover the original text from an MD5 or SHA hash?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Hash functions are one-way — recovering the original text from a hash is mathematically impossible. The only option is brute-forcing a collision, which is practically infeasible for SHA-256."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. MD5 is implemented in JavaScript, SHA runs through the browser's built-in Web Crypto API. Base64 uses standard browser functions. Nothing leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is MD5 considered outdated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Practical collisions have been found for MD5 — different inputs producing the same hash. SHA-256 or SHA-512 is recommended for new projects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I change a WordPress password through the database?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hash the new password with MD5, then in phpMyAdmin find the wp_users table and replace the user_pass field's value with the resulting hash. Or use the safer approach — the wp_set_password function via wp-cli."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>MD5, SHA, Base64</span>
+    </nav>
+    <h1 class="tool-title">MD5, SHA-1, SHA-256, Base64</h1>
+    <p class="tool-desc">Hash strings and encode Base64 right in your browser. Data is never sent to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- INPUT -->
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="hash-input">Source string</label>
+      <textarea
+        id="hash-input"
+        placeholder="Enter text or a string to process..."
+        spellcheck="false"
+        style="height:120px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span class="char-count" id="hash-hint">0 characters</span>
+        <button class="btn-copy" id="hash-clear">✕ Clear</button>
+      </div>
+    </div>
+
+    <!-- ALGO TABS -->
+    <div class="hash-tabs" id="hash-tabs">
+      <button class="hash-tab active" data-algo="md5">MD5</button>
+      <button class="hash-tab" data-algo="sha1">SHA-1</button>
+      <button class="hash-tab" data-algo="sha256">SHA-256</button>
+      <button class="hash-tab" data-algo="sha512">SHA-512</button>
+      <button class="hash-tab" data-algo="base64enc">Base64 Encode</button>
+      <button class="hash-tab" data-algo="base64dec">Base64 Decode</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="hash-result-wrap">
+      <div class="hash-result-label" id="hash-result-label">MD5 hash</div>
+      <div class="hash-result-row">
+        <div class="hash-result-text" id="hash-result-text">Enter text above...</div>
+        <button class="format-copy" id="hash-copy">Copy</button>
+      </div>
+      <div class="hash-result-meta" id="hash-result-meta"></div>
+    </div>
+
+    <!-- ALL HASHES -->
+    <div class="hash-all-wrap" id="hash-all-wrap" style="display:none;">
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">All hashes at once</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="hash-all-list" id="hash-all-list"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Hashing and encoding algorithms</h2>
+
+    <h3>MD5</h3>
+    <p>Produces a 128-bit hash as 32 hexadecimal characters. The algorithm is outdated from a cryptographic-security standpoint, but is still widely used for file integrity checks and password storage in older CMSs (WordPress, Joomla).</p>
+
+    <h3>SHA-1</h3>
+    <p>A 160-bit hash (40 characters). Also considered outdated for cryptography, but still found in older-generation digital signatures and certificates.</p>
+
+    <h3>SHA-256 and SHA-512</h3>
+    <p>Modern, reliable algorithms from the SHA-2 family. SHA-256 is used in Bitcoin, SSL certificates, and modern authentication systems. SHA-512 produces a longer hash and is used where maximum strength is needed.</p>
+
+    <h3>Base64</h3>
+    <p>Not an encryption algorithm — it's a way of encoding binary data as text. Used for transmitting data in URLs, email, JSON, and HTML. Attackers sometimes hide malicious code in Base64 — a decoder helps you read it.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I recover the original text from an MD5 or SHA hash?</div>
+        <div class="faq-a">No. Hash functions are one-way — recovering the original text from a hash is mathematically impossible. The only option is brute-forcing a collision, which is practically infeasible for SHA-256.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is data sent to a server?</div>
+        <div class="faq-a">No. MD5 is implemented in JavaScript, SHA runs through the browser's built-in Web Crypto API. Base64 uses standard browser functions. Nothing leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is MD5 considered outdated?</div>
+        <div class="faq-a">Practical collisions have been found for MD5 — different inputs producing the same hash. SHA-256 or SHA-512 is recommended for new projects.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I change a WordPress password through the database?</div>
+        <div class="faq-a">Hash the new password with MD5, then in phpMyAdmin find the wp_users table and replace the user_pass field's value with the resulting hash. Or use the safer approach — the wp_set_password function via wp-cli.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">ZIP and 7z Archiver</span></a>
+      <a class="rel-card" href="/en/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF to WOFF (fonts)</span></a>
+      <a class="rel-card" href="/en/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS to CSS</span></a>
+      <a class="rel-card" href="/en/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Unix Timestamp Converter</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Number Base Converter</span></a>
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT Decoder</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on <a href="/en/">Solvly's homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/hash.js?v=20261208"></script>
+</body>
+</html>

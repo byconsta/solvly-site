@@ -1,0 +1,157 @@
+/* ===== YANDEX DISK ===== */
+.yadisk-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.yadisk-input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.yadisk-input-row .slug-input { flex: 1; }
+
+.yadisk-examples {
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.yadisk-examples code {
+  background: var(--surface);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--accent);
+}
+
+.yadisk-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 32px;
+  justify-content: center;
+  color: var(--muted);
+}
+
+.yadisk-error {
+  padding: 16px 20px;
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: var(--radius);
+  color: #DC2626;
+  font-size: 14px;
+}
+
+.yadisk-folder-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.yadisk-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.yadisk-bc-link {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.yadisk-bc-link:hover { text-decoration: underline; }
+.yadisk-bc-sep { color: var(--muted); }
+.yadisk-bc-current { color: var(--text); font-weight: 600; }
+
+.yadisk-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.yadisk-count {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.yadisk-files {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.yadisk-file-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1.5px solid transparent;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.yadisk-file-item.is-dir {
+  background: var(--accent-light);
+  border-color: rgba(37,99,235,0.1);
+}
+
+.yadisk-file-item:hover { border-color: var(--accent); background: #fff; }
+
+.yadisk-file-icon { font-size: 22px; flex-shrink: 0; }
+
+.yadisk-file-info { flex: 1; min-width: 0; }
+
+.yadisk-file-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-all;
+  margin-bottom: 3px;
+}
+
+.yadisk-folder-link.yadisk-file-name {
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.yadisk-folder-link.yadisk-file-name:hover { text-decoration: underline; }
+
+.yadisk-file-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+.yadisk-file-actions { flex-shrink: 0; }
+
+.yadisk-dl-btn {
+  min-width: 40px;
+  font-size: 16px;
+}
+
+.yadisk-empty {
+  padding: 40px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .yadisk-input-row { flex-direction: column; }
+  .yadisk-file-item { flex-wrap: wrap; }
+}

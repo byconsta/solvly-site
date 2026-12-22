@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SCSS a CSS online — compilador de Sass en el navegador, gratis | Solvly</title>
+  <meta name="description" content="Compila SCSS a CSS directamente en tu navegador — un motor Sass real (libsass). Variables, anidación, mixins, bucles. Resaltado, copia y descarga. Sin subir nada a un servidor.">
+  <meta name="keywords" content="scss a css, compilador sass, scss to css, sass online, compilar scss, convertir scss a css">
+  <link rel="canonical" href="https://solvly.xyz/es/scss-to-css.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/scss-to-css.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/scss-to-css.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/scss-to-css.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/scss-to-css.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/scss-to-css.html">
+  <meta property="og:title" content="SCSS a CSS — compilador de Sass en el navegador">
+  <meta property="og:description" content="Compilación real de SCSS a CSS directamente en tu navegador: variables, mixins, anidación. Gratis.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/scss-to-css.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/scss-to-css.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SCSS a CSS online — compilador de Sass en el navegador, gratis">
+  <meta name="twitter:description" content="Compila SCSS a CSS directamente en tu navegador — un motor Sass real (libsass). Variables, anidación, mixins, bucles. Resaltado, copia y descarga. Sin subir nada a un servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/scss-to-css.html#app",
+      "name": "SCSS a CSS",
+      "url": "https://solvly.xyz/es/scss-to-css.html",
+      "description": "Compila SCSS a CSS directamente en tu navegador — un motor Sass real (libsass). Variables, anidación, mixins, bucles. Resaltado, copia y descarga. Sin subir nada a un servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SCSS a CSS",
+          "item": "https://solvly.xyz/es/scss-to-css.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/scss-to-css.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es una compilación real de Sass?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Se usa libsass — el mismo motor que usan muchas herramientas de compilación. El resultado coincide con el de compilar en tu propio ordenador, no es una sustitución aproximada de variables."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envía el código a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El motor de Sass funciona directamente en tu navegador, y el código nunca se transmite a ninguna parte. Esto lo hace seguro para proyectos privados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué hay una pausa la primera vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera compilación carga el motor de Sass (unos 4 MB). Esto ocurre una sola vez — después el navegador lo sirve desde la caché y la compilación es instantánea."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se admite la sintaxis .sass (con indentación)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La herramienta funciona con la sintaxis SCSS (con llaves) — la más utilizada. La sintaxis Sass antigua, basada en indentación, no está soportada."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>SCSS a CSS</span>
+    </nav>
+    <h1 class="tool-title">SCSS a CSS</h1>
+    <p class="tool-desc">Compila SCSS a CSS normal directamente en tu navegador. Se usa un motor Sass real (libsass), así que funcionan las variables, la anidación, los mixins, las funciones y los bucles. El código nunca se sube a un servidor.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="scss-toolbar">
+      <button class="btn-action" id="btn-compile">⚡ Compilar</button>
+      <button class="btn-copy" id="btn-example">Ejemplo</button>
+      <label class="scss-opt">
+        Salida:
+        <select id="output-style">
+          <option value="expanded">Expandida</option>
+          <option value="compressed">Comprimida (minificada)</option>
+        </select>
+      </label>
+      <div class="scss-toolbar-spacer"></div>
+      <button class="btn-copy" id="btn-copy">📋 Copiar CSS</button>
+      <button class="btn-copy" id="btn-download">⬇ Descargar .css</button>
+    </div>
+
+    <div class="scss-loading" id="scss-loading">
+      <span class="scss-spin"></span>
+      <span>Cargando el motor de Sass (~4 MB, una vez)…</span>
+    </div>
+
+    <div class="scss-cols">
+      <div>
+        <div class="scss-col-label">SCSS</div>
+        <textarea id="scss-input" class="scss-input" spellcheck="false" placeholder="Pega aquí tu código SCSS o pulsa &quot;Ejemplo&quot;…"></textarea>
+      </div>
+      <div>
+        <div class="scss-col-label">Resultado CSS</div>
+        <pre id="scss-output" class="scss-output"></pre>
+      </div>
+    </div>
+    <div class="scss-status" id="scss-status"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo compilar SCSS a CSS</h2>
+    <p>Pega tu código SCSS en el campo de la izquierda y pulsa «Compilar» — a la derecha aparecerá el CSS listo. La herramienta usa un motor Sass real (libsass), así que procesa correctamente variables, reglas anidadas, mixins, funciones de color, matemáticas y bucles. Puedes copiar el resultado o descargarlo como archivo, y elegir entre una salida expandida o comprimida.</p>
+    <p>La compilación ocurre directamente en tu navegador: el motor de Sass se carga una vez (unos 4 MB) y se guarda en caché, tras lo cual todo funciona localmente. El código no se envía a un servidor, lo cual es útil para proyectos de trabajo.</p>
+
+    <h3>Qué se admite</h3>
+    <ul>
+      <li><strong>Variables</strong> — <code>$primary: #2563eb;</code> y su uso en cualquier propiedad.</li>
+      <li><strong>Anidación</strong> — selectores anidados y referencia al padre con <code>&amp;</code>.</li>
+      <li><strong>Mixins</strong> — <code>@mixin</code> y <code>@include</code> con parámetros.</li>
+      <li><strong>Funciones</strong> — <code>darken()</code>, <code>lighten()</code>, matemáticas y otras funciones integradas.</li>
+      <li><strong>Bucles y condicionales</strong> — <code>@for</code>, <code>@each</code>, <code>@if</code> para generar reglas.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es una compilación real de Sass?</div>
+        <div class="faq-a">Sí. Se usa libsass — el mismo motor que usan muchas herramientas de compilación. El resultado coincide con el de compilar en tu propio ordenador, no es una sustitución aproximada de variables.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envía el código a un servidor?</div>
+        <div class="faq-a">No. El motor de Sass funciona directamente en tu navegador, y el código nunca se transmite a ninguna parte. Esto lo hace seguro para proyectos privados.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué hay una pausa la primera vez?</div>
+        <div class="faq-a">La primera compilación carga el motor de Sass (unos 4 MB). Esto ocurre una sola vez — después el navegador lo sirve desde la caché y la compilación es instantánea.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se admite la sintaxis .sass (con indentación)?</div>
+        <div class="faq-a">La herramienta funciona con la sintaxis SCSS (con llaves) — la más utilizada. La sintaxis Sass antigua, basada en indentación, no está soportada.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Convertidor de Unix Timestamp</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Sistemas numéricos</span></a>
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">Decodificador JWT</span></a>
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Probador de expresiones regulares</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Visualización de datos</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">Minificador de CSS y JS</span></a>
+    </div>
+    <p class="related-note">La sección «Herramientas para desarrolladores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/scss-to-css.js?v=20261208"></script>
+</body>
+</html>

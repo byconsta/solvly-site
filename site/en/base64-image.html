@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Base64 ↔ Image Converter Online — Free | Solvly</title>
+  <meta name="description" content="Free Base64 ↔ image converter. Turn a picture into Base64 (data URI) or decode Base64 back into an image, right in your browser. Nothing uploaded to a server.">
+  <meta name="keywords" content="base64 image, image to base64, base64 to image, data uri converter, image to data uri, decode base64 image">
+  <link rel="canonical" href="https://solvly.xyz/en/base64-image.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/base64-image.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/base64-image.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/base64-image.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/base64-image.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/base64-image.html">
+  <meta property="og:title" content="Base64 ↔ Image Converter — Solvly">
+  <meta property="og:description" content="Encode an image to Base64 (data URI) and decode it back. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/base64-image.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/base64-image.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Base64 ↔ Image Converter Online — Free">
+  <meta name="twitter:description" content="Free Base64 ↔ image converter. Turn a picture into Base64 (data URI) or decode Base64 back into an image, right in your browser. Nothing uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/base64-image.html#app",
+      "name": "Base64 ↔ Image",
+      "url": "https://solvly.xyz/en/base64-image.html",
+      "description": "Free Base64 ↔ image converter. Turn a picture into Base64 (data URI) or decode Base64 back into an image, right in your browser. Nothing uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Base64 ↔ Image",
+          "item": "https://solvly.xyz/en/base64-image.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/base64-image.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the image uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Encoding and decoding happen through FileReader and Canvas right in your browser. The image never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the Base64 string bigger than the file itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Base64 encodes every 3 bytes as four characters, so the size grows by about 33%. That's a normal cost of representing binary data as text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I paste a string without the data: prefix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In decode mode you can paste either a full data URI or a \"bare\" Base64 string — the tool will try to detect the format automatically and show the image."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which formats are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any raster format the browser understands: PNG, JPG, WebP, GIF, plus SVG. The format is preserved when encoding and detected from the prefix when decoding."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Base64 ↔ Image</span>
+    </nav>
+    <h1 class="tool-title">Base64 ↔ Image</h1>
+    <p class="tool-desc">Turn an image into a Base64 string (data URI), or decode Base64 back into a picture. Everything runs in your browser — files never go to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- MODE -->
+    <div class="vat-mode-tabs" style="margin-bottom:20px;">
+      <button class="vat-mode-tab active" data-mode="encode">Image → Base64</button>
+      <button class="vat-mode-tab" data-mode="decode">Base64 → Image</button>
+    </div>
+
+    <!-- ===== ENCODE MODE ===== -->
+    <div id="mode-encode">
+      <div class="img-dropzone" id="dropzone">
+        <input type="file" id="file-input" accept="image/*">
+        <div class="img-dropzone-icon">🖼️</div>
+        <div class="img-dropzone-title">Drop an image here</div>
+        <div class="img-dropzone-sub">JPG, PNG, WebP, GIF, SVG · or paste from clipboard (Ctrl+V)</div>
+        <button class="btn-action" style="pointer-events:none;">Choose file</button>
+      </div>
+
+      <div class="b64-enc-result" id="enc-result" style="display:none;">
+        <div class="b64-preview-row">
+          <div class="b64-preview-box">
+            <img id="enc-preview" alt="Image preview">
+          </div>
+          <div class="b64-file-meta" id="enc-meta"></div>
+        </div>
+
+        <div class="b64-out-head">
+          <span class="textarea-label">Result</span>
+          <div class="b64-copy-group">
+            <button class="format-copy" data-copy="datauri">Copy data URI</button>
+            <button class="format-copy" data-copy="raw">Base64 only</button>
+            <button class="format-copy" data-copy="css">CSS background</button>
+            <button class="format-copy" data-copy="img">&lt;img&gt;</button>
+          </div>
+        </div>
+        <textarea id="enc-output" readonly spellcheck="false"></textarea>
+        <div class="b64-size-note" id="enc-size"></div>
+
+        <button class="btn-action-outline" id="enc-clear">Clear</button>
+      </div>
+    </div>
+
+    <!-- ===== DECODE MODE ===== -->
+    <div id="mode-decode" style="display:none;">
+      <span class="textarea-label">Paste Base64 or a data URI</span>
+      <textarea id="dec-input" spellcheck="false" placeholder="data:image/png;base64,iVBORw0KGgo...&#10;&#10;or just a Base64 string with no prefix"></textarea>
+
+      <div class="b64-dec-actions">
+        <button class="btn-action" id="dec-btn">Show image</button>
+        <button class="btn-action-outline" id="dec-clear">Clear</button>
+      </div>
+
+      <div class="b64-dec-error" id="dec-error" style="display:none;"></div>
+
+      <div class="b64-dec-result" id="dec-result" style="display:none;">
+        <div class="b64-preview-box b64-preview-box--decoded">
+          <img id="dec-preview" alt="Decoded image">
+        </div>
+        <div class="b64-file-meta" id="dec-meta"></div>
+        <a class="btn-action" id="dec-download" download="image">⬇ Download image</a>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What Base64 for images is</h2>
+    <p>Base64 is a way to represent binary data (including a picture) as an ordinary text string. An image encoded in Base64 and given the prefix <code>data:image/...;base64,</code> becomes what's called a data URI — a self-contained link you can drop straight into HTML or CSS without a separate file.</p>
+
+    <h3>What it's useful for</h3>
+    <ul>
+      <li><strong>Embedding in CSS/HTML</strong> — small icons and logos can be baked right into the code, saving an extra network request.</li>
+      <li><strong>Sending through JSON or an API</strong> — an image is easy to pass as text inside your data.</li>
+      <li><strong>Emails and templates</strong> — some email templates use inline embedded images.</li>
+    </ul>
+
+    <h3>When it's better to avoid it</h3>
+    <ul>
+      <li>For large images — Base64 grows the size by about 33% and isn't cached separately.</li>
+      <li>When the same image repeats across many pages — a plain file is cheaper thanks to caching.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the image uploaded to a server?</div>
+        <div class="faq-a">No. Encoding and decoding happen through FileReader and Canvas right in your browser. The image never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is the Base64 string bigger than the file itself?</div>
+        <div class="faq-a">Base64 encodes every 3 bytes as four characters, so the size grows by about 33%. That's a normal cost of representing binary data as text.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I paste a string without the data: prefix?</div>
+        <div class="faq-a">Yes. In decode mode you can paste either a full data URI or a "bare" Base64 string — the tool will try to detect the format automatically and show the image.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which formats are supported?</div>
+        <div class="faq-a">Any raster format the browser understands: PNG, JPG, WebP, GIF, plus SVG. The format is preserved when encoding and detected from the prefix when decoding.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/favicon-generator.html"><span class="rel-icon">⭐</span><span class="rel-name">Favicon Generator</span></a>
+      <a class="rel-card" href="/en/img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Image Compression</span></a>
+      <a class="rel-card" href="/en/compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress Photo to Size</span></a>
+      <a class="rel-card" href="/en/img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Photo Watermark</span></a>
+      <a class="rel-card" href="/en/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Resize Photo</span></a>
+      <a class="rel-card" href="/en/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Crop Image</span></a>
+    </div>
+    <p class="related-note">The "Images" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/base64-image.js?v=20261208"></script>
+</body>
+</html>

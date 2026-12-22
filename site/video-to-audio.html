@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Извлечь звук из видео онлайн — видео в MP3 | Solvly</title>
+  <meta name="description" content="Бесплатное извлечение аудиодорожки из видео прямо в браузере. Сохраните звук в MP3, WAV или M4A без загрузки файла на сервер.">
+  <meta name="keywords" content="извлечь звук из видео, видео в mp3, вытащить аудио из видео, звуковая дорожка из видео, конвертор видео в mp3 онлайн">
+  <link rel="canonical" href="https://solvly.xyz/video-to-audio.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-to-audio.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-to-audio.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-to-audio.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-to-audio.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-to-audio.html">
+  <meta property="og:title" content="Извлечь звук из видео онлайн — Solvly">
+  <meta property="og:description" content="Вытащите аудиодорожку из видео в MP3, WAV или M4A прямо в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/video-to-audio.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-to-audio.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Извлечь звук из видео онлайн — видео в MP3">
+  <meta name="twitter:description" content="Бесплатное извлечение аудиодорожки из видео прямо в браузере. Сохраните звук в MP3, WAV или M4A без загрузки файла на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/video-to-audio.html#app",
+      "name": "Извлечь звук из видео",
+      "url": "https://solvly.xyz/video-to-audio.html",
+      "description": "Бесплатное извлечение аудиодорожки из видео прямо в браузере. Сохраните звук в MP3, WAV или M4A без загрузки файла на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Видео и аудио",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Извлечь звук из видео",
+          "item": "https://solvly.xyz/video-to-audio.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/video-to-audio.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Видео загружается на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Извлечение идёт через FFmpeg.wasm прямо в браузере — файл остаётся на вашем устройстве и никуда не передаётся."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему первый запуск долгий?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При первом использовании браузер скачивает ядро FFmpeg — около 30 мегабайт, обычно несколько десятков секунд. Затем оно берётся из кеша, и последующие запуски происходят быстро."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ухудшится ли качество звука?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Звук перекодируется в выбранный формат, поэтому небольшая потеря при сжатии возможна. Если качество критично, выбирайте WAV — он сохраняет дорожку без сжатия, либо ставьте максимальный битрейт для MP3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли взять только кусок видео?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Включите опцию «Взять только часть видео» и задайте начало и конец ползунками или вручную — в аудиофайл попадёт только выбранный фрагмент."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что если в видео нет звука?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Инструмент сообщит об этом: без аудиодорожки извлекать нечего. Такое бывает у видео с камер видеонаблюдения, скринкастов без микрофона или после удаления звука."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Извлечь звук из видео</span>
+    </nav>
+    <h1 class="tool-title">Извлечь звук из видео</h1>
+    <p class="tool-desc">Вытащите аудиодорожку из видеофайла и сохраните её отдельно — в MP3, WAV или M4A. Всё обрабатывается в браузере, файл не уходит на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🎵</div>
+      <div class="img-dropzone-title">Перетащите видео сюда</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI, MKV · обработка на вашем устройстве</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать видео</button>
+    </div>
+
+    <!-- НАСТРОЙКИ -->
+    <div class="va-settings" id="settings" style="display:none;">
+
+      <div class="va-file" id="file-meta"></div>
+
+      <!-- Превью -->
+      <div class="va-video-wrap">
+        <video id="preview" playsinline controls></video>
+      </div>
+
+      <!-- Формат -->
+      <div class="va-group">
+        <span class="textarea-label">Формат аудио</span>
+        <div class="img-format-tabs" id="format-tabs">
+          <button class="img-format-tab active" data-fmt="mp3">MP3</button>
+          <button class="img-format-tab" data-fmt="wav">WAV</button>
+          <button class="img-format-tab" data-fmt="m4a">M4A</button>
+        </div>
+        <div class="va-fmt-hint" id="fmt-hint">Универсальный формат со сжатием — открывается везде.</div>
+      </div>
+
+      <!-- Качество (для mp3/m4a) -->
+      <div class="va-group" id="quality-group">
+        <span class="textarea-label">Качество: <strong id="quality-val">192 kbps</strong></span>
+        <input type="range" id="quality" class="img-range va-range" min="1" max="4" step="1" value="3">
+        <div class="va-fmt-hint">Чем выше битрейт, тем лучше звук и больше файл.</div>
+      </div>
+
+      <!-- Обрезка по времени -->
+      <div class="va-group">
+        <label class="pwd-check">
+          <input type="checkbox" id="use-range">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Взять только часть видео</span>
+        </label>
+
+        <div class="va-range-box" id="range-box" style="display:none;">
+          <div class="va-slider-row">
+            <span class="va-slider-name">Начало</span>
+            <input type="range" id="start-range" class="img-range va-range" min="0" max="100" step="0.1" value="0">
+            <input type="text" id="start-time" class="va-time-input" value="00:00.0">
+          </div>
+          <div class="va-slider-row">
+            <span class="va-slider-name">Конец</span>
+            <input type="range" id="end-range" class="img-range va-range" min="0" max="100" step="0.1" value="100">
+            <input type="text" id="end-time" class="va-time-input" value="00:00.0">
+          </div>
+          <div class="va-clip-dur" id="clip-duration"></div>
+        </div>
+      </div>
+
+      <div class="va-actions">
+        <button class="btn-action" id="btn-extract">Извлечь звук</button>
+        <button class="btn-action-outline" id="btn-clear">Загрузить другое видео</button>
+      </div>
+
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div class="va-progress" id="progress" style="display:none;">
+      <div class="va-progress-bar"><div class="va-progress-fill" id="progress-fill"></div></div>
+      <div class="va-progress-text" id="progress-text">Загружаем FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Отмена</button>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="va-result" id="result" style="display:none;">
+      <div class="va-result-info" id="result-info"></div>
+      <audio id="result-audio" controls class="va-audio"></audio>
+      <div class="va-actions">
+        <button class="btn-action" id="btn-download">Скачать аудио</button>
+        <button class="btn-action-outline" id="btn-again">Извлечь ещё раз</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как вытащить звук из видео</h2>
+    <p>Инструмент отделяет аудиодорожку от видеофайла с помощью FFmpeg, скомпилированного под WebAssembly. Видео обрабатывается прямо на вашем устройстве: ничего не загружается на сервер, не стоит в очереди и не помечается водяным знаком. Достаточно перетащить файл, выбрать формат — и скачать готовую звуковую дорожку.</p>
+
+    <h3>Какой формат выбрать</h3>
+    <ul>
+      <li><strong>MP3</strong> — универсальный вариант со сжатием. Открывается на любом устройстве, файл компактный. Подходит для музыки, подкастов, лекций.</li>
+      <li><strong>WAV</strong> — без сжатия, максимальное качество, но файл в разы тяжелее. Нужен, если звук пойдёт в дальнейшую обработку или монтаж.</li>
+      <li><strong>M4A</strong> — сжатие в формате AAC: при том же размере звучит чуть лучше MP3. Удобен для техники Apple.</li>
+    </ul>
+
+    <h3>Зачем это нужно</h3>
+    <ul>
+      <li><strong>Лекции и вебинары</strong> — оставить только звук, чтобы слушать в дороге и не хранить тяжёлое видео.</li>
+      <li><strong>Музыка из клипа</strong> — сохранить аудиодорожку из собственной записи.</li>
+      <li><strong>Монтаж</strong> — вытащить звук для отдельной обработки в аудиоредакторе.</li>
+      <li><strong>Расшифровка</strong> — получить аудио для последующего перевода в текст.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Видео загружается на сервер?</div>
+        <div class="faq-a">Нет. Извлечение идёт через FFmpeg.wasm прямо в браузере — файл остаётся на вашем устройстве и никуда не передаётся.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему первый запуск долгий?</div>
+        <div class="faq-a">При первом использовании браузер скачивает ядро FFmpeg — около 30 мегабайт, обычно несколько десятков секунд. Затем оно берётся из кеша, и последующие запуски происходят быстро.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Ухудшится ли качество звука?</div>
+        <div class="faq-a">Звук перекодируется в выбранный формат, поэтому небольшая потеря при сжатии возможна. Если качество критично, выбирайте WAV — он сохраняет дорожку без сжатия, либо ставьте максимальный битрейт для MP3.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли взять только кусок видео?</div>
+        <div class="faq-a">Да. Включите опцию «Взять только часть видео» и задайте начало и конец ползунками или вручную — в аудиофайл попадёт только выбранный фрагмент.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что если в видео нет звука?</div>
+        <div class="faq-a">Инструмент сообщит об этом: без аудиодорожки извлекать нечего. Такое бывает у видео с камер видеонаблюдения, скринкастов без микрофона или после удаления звука.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Речь в текст (расшифровка)</span></a>
+      <a class="rel-card" href="video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Убрать звук из видео</span></a>
+      <a class="rel-card" href="video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Видео в GIF</span></a>
+      <a class="rel-card" href="screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запись экрана</span></a>
+      <a class="rel-card" href="video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Конвертор видео</span></a>
+      <a class="rel-card" href="video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезать видео</span></a>
+    </div>
+    <p class="related-note">Раздел «Видео и аудио» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-to-audio.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSL Certificate Check Online — Expiry Date, Issuer | Solvly</title>
+  <meta name="description" content="Free online SSL certificate check for a domain. See the expiry date, issuer, and which domains the certificate covers. No registration.">
+  <meta name="keywords" content="ssl certificate check, ssl checker online, ssl expiry date, check domain ssl certificate">
+  <link rel="canonical" href="https://solvly.xyz/en/ssl-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ssl-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ssl-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ssl-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ssl-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ssl-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ssl-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="SSL Certificate Check Online — Expiry Date, Issuer">
+  <meta property="og:description" content="Free online SSL certificate check for a domain. See the expiry date, issuer, and which domains the certificate covers. No registration.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/ssl-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SSL Certificate Check Online — Expiry Date, Issuer">
+  <meta name="twitter:description" content="Free online SSL certificate check for a domain. See the expiry date, issuer, and which domains the certificate covers. No registration.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/ssl-check.html#app",
+      "name": "SSL Certificate Check",
+      "url": "https://solvly.xyz/en/ssl-check.html",
+      "description": "Free online SSL certificate check for a domain. See the expiry date, issuer, and which domains the certificate covers. No registration.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SSL Certificate Check",
+          "item": "https://solvly.xyz/en/ssl-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/ssl-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the domain sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Getting SSL certificate data directly from the browser isn't technically possible, so the domain you check is sent to our server, which connects to it over a secure connection and reads the certificate. We don't store or log the domains checked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many days before expiry should I renew?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's recommended to renew a certificate at least 7-14 days before it expires. Many services (like Let's Encrypt) renew automatically 30 days before expiry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"issued for\" with an asterisk mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An entry like *.example.com means a wildcard certificate, valid for all subdomains of the domain (mail.example.com, shop.example.com, etc.)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>SSL Check</span>
+    </nav>
+    <h1 class="tool-title">SSL Certificate Check</h1>
+    <p class="tool-desc">Enter a domain — see the SSL certificate's expiry date, issuer, and which domains it covers.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ssl-wrap">
+
+      <!-- Data transfer notice -->
+      <div class="ssl-notice">
+        <span class="ssl-notice-icon">ℹ️</span>
+        <div class="ssl-notice-text">
+          <strong>How this works:</strong> unlike most of our tools, the SSL check runs on our server — the domain you enter is sent to the Solvly server, which connects to it to retrieve the certificate. We don't store or log the domains checked.
+        </div>
+      </div>
+
+      <!-- Input -->
+      <div class="ssl-input-row">
+        <input type="text" id="ssl-domain" class="ssl-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Check</button>
+      </div>
+
+      <!-- Loading -->
+      <div id="ssl-loading" class="ssl-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Connecting to the domain...</span>
+      </div>
+
+      <!-- Error -->
+      <div id="ssl-error" class="ssl-error" style="display:none;"></div>
+
+      <!-- Result -->
+      <div id="ssl-result" style="display:none;">
+
+        <!-- Status -->
+        <div class="ssl-status-card" id="ssl-status-card">
+          <div class="ssl-status-icon" id="ssl-status-icon"></div>
+          <div class="ssl-status-info">
+            <div class="ssl-status-title" id="ssl-status-title"></div>
+            <div class="ssl-status-sub" id="ssl-status-sub"></div>
+          </div>
+        </div>
+
+        <!-- Details -->
+        <div class="ssl-details">
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Issued for</span>
+            <span class="ssl-detail-value" id="ssl-subject">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Issuer</span>
+            <span class="ssl-detail-value" id="ssl-issuer">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Valid from</span>
+            <span class="ssl-detail-value" id="ssl-from">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Valid until</span>
+            <span class="ssl-detail-value" id="ssl-to">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Days left</span>
+            <span class="ssl-detail-value" id="ssl-days">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Signature algorithm</span>
+            <span class="ssl-detail-value" id="ssl-sig">—</span>
+          </div>
+        </div>
+
+        <!-- SAN domains -->
+        <div id="ssl-sans-block" style="display:none;">
+          <div class="section-header" style="margin-top:24px;">
+            <span class="section-title">Valid for these domains</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="ssl-sans" id="ssl-sans"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What an SSL certificate is</h2>
+    <p>An SSL/TLS certificate confirms a website's authenticity and encrypts data between the browser and the server. Having a valid certificate is why the address bar shows "https" and a padlock icon.</p>
+
+    <h3>What the check shows</h3>
+    <ul>
+      <li><strong>Validity period</strong> — when the certificate was issued and when it expires</li>
+      <li><strong>Issuer</strong> — the certificate authority that issued the certificate (Let's Encrypt, DigiCert, etc.)</li>
+      <li><strong>Domains (SAN)</strong> — which domains and subdomains the certificate covers</li>
+      <li><strong>Signature algorithm</strong> — the cryptographic method used</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the domain sent to a server?</div>
+        <div class="faq-a">Yes. Getting SSL certificate data directly from the browser isn't technically possible, so the domain you check is sent to our server, which connects to it over a secure connection and reads the certificate. We don't store or log the domains checked.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many days before expiry should I renew?</div>
+        <div class="faq-a">It's recommended to renew a certificate at least 7-14 days before it expires. Many services (like Let's Encrypt) renew automatically 30 days before expiry.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What does "issued for" with an asterisk mean?</div>
+        <div class="faq-a">An entry like *.example.com means a wildcard certificate, valid for all subdomains of the domain (mail.example.com, shop.example.com, etc.).</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Code & Link Security Check</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP Headers & Redirects</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detect Site CMS</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Site Uptime</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Port Check</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ssl-check.js?v=20261208"></script>
+</body>
+</html>

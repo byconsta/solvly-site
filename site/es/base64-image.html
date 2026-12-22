@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Convertidor Base64 ↔ Imagen Online — Gratis | Solvly</title>
+  <meta name="description" content="Convertidor gratuito Base64 ↔ imagen. Convierte una imagen a Base64 (data URI) o decodifica Base64 de vuelta a imagen, directamente en el navegador. Sin subir nada a un servidor.">
+  <meta name="keywords" content="base64 imagen, imagen a base64, base64 a imagen, convertidor data uri, imagen a data uri, decodificar imagen base64">
+  <link rel="canonical" href="https://solvly.xyz/es/base64-image.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/base64-image.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/base64-image.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/base64-image.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/base64-image.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/base64-image.html">
+  <meta property="og:title" content="Convertidor Base64 ↔ Imagen — Solvly">
+  <meta property="og:description" content="Codifica una imagen a Base64 (data URI) y decodifícala de vuelta. Todo en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/base64-image.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/base64-image.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Convertidor Base64 ↔ Imagen Online — Gratis">
+  <meta name="twitter:description" content="Convertidor gratuito Base64 ↔ imagen. Convierte una imagen a Base64 (data URI) o decodifica Base64 de vuelta a imagen, directamente en el navegador. Sin subir nada a un servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/base64-image.html#app",
+      "name": "Base64 ↔ imagen",
+      "url": "https://solvly.xyz/es/base64-image.html",
+      "description": "Convertidor gratuito Base64 ↔ imagen. Convierte una imagen a Base64 (data URI) o decodifica Base64 de vuelta a imagen, directamente en el navegador. Sin subir nada a un servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Imágenes",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Base64 ↔ imagen",
+          "item": "https://solvly.xyz/es/base64-image.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/base64-image.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿La imagen se sube a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La codificación y decodificación se hacen mediante FileReader y Canvas directamente en el navegador. La imagen no sale de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la cadena Base64 es más grande que el propio archivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Base64 codifica cada 3 bytes con cuatro caracteres, por lo que el tamaño crece alrededor de un 33%. Es el coste normal de representar datos binarios como texto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo pegar una cadena sin el prefijo data:?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. En el modo de decodificación puedes pegar tanto un data URI completo como una cadena Base64 «desnuda» — la herramienta intentará detectar el formato automáticamente y mostrará la imagen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué formatos son compatibles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cualquier formato rasterizado que entienda el navegador: PNG, JPG, WebP, GIF, además de SVG. El formato se conserva al codificar y se detecta a partir del prefijo al decodificar."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Base64 ↔ imagen</span>
+    </nav>
+    <h1 class="tool-title">Base64 ↔ imagen</h1>
+    <p class="tool-desc">Convierte una imagen a una cadena Base64 (data URI) o decodifica Base64 de vuelta a imagen. Todo se calcula en el navegador — los archivos no van a ningún servidor.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- MODO -->
+    <div class="vat-mode-tabs" style="margin-bottom:20px;">
+      <button class="vat-mode-tab active" data-mode="encode">Imagen → Base64</button>
+      <button class="vat-mode-tab" data-mode="decode">Base64 → imagen</button>
+    </div>
+
+    <!-- ===== MODO CODIFICACIÓN ===== -->
+    <div id="mode-encode">
+      <div class="img-dropzone" id="dropzone">
+        <input type="file" id="file-input" accept="image/*">
+        <div class="img-dropzone-icon">🖼️</div>
+        <div class="img-dropzone-title">Arrastra una imagen aquí</div>
+        <div class="img-dropzone-sub">JPG, PNG, WebP, GIF, SVG · o pega desde el portapapeles (Ctrl+V)</div>
+        <button class="btn-action" style="pointer-events:none;">Elegir archivo</button>
+      </div>
+
+      <div class="b64-enc-result" id="enc-result" style="display:none;">
+        <div class="b64-preview-row">
+          <div class="b64-preview-box">
+            <img id="enc-preview" alt="Vista previa de la imagen">
+          </div>
+          <div class="b64-file-meta" id="enc-meta"></div>
+        </div>
+
+        <div class="b64-out-head">
+          <span class="textarea-label">Resultado</span>
+          <div class="b64-copy-group">
+            <button class="format-copy" data-copy="datauri">Copiar data URI</button>
+            <button class="format-copy" data-copy="raw">Solo Base64</button>
+            <button class="format-copy" data-copy="css">CSS background</button>
+            <button class="format-copy" data-copy="img">&lt;img&gt;</button>
+          </div>
+        </div>
+        <textarea id="enc-output" readonly spellcheck="false"></textarea>
+        <div class="b64-size-note" id="enc-size"></div>
+
+        <button class="btn-action-outline" id="enc-clear">Limpiar</button>
+      </div>
+    </div>
+
+    <!-- ===== MODO DECODIFICACIÓN ===== -->
+    <div id="mode-decode" style="display:none;">
+      <span class="textarea-label">Pega Base64 o un data URI</span>
+      <textarea id="dec-input" spellcheck="false" placeholder="data:image/png;base64,iVBORw0KGgo...&#10;&#10;o simplemente una cadena Base64 sin prefijo"></textarea>
+
+      <div class="b64-dec-actions">
+        <button class="btn-action" id="dec-btn">Mostrar imagen</button>
+        <button class="btn-action-outline" id="dec-clear">Limpiar</button>
+      </div>
+
+      <div class="b64-dec-error" id="dec-error" style="display:none;"></div>
+
+      <div class="b64-dec-result" id="dec-result" style="display:none;">
+        <div class="b64-preview-box b64-preview-box--decoded">
+          <img id="dec-preview" alt="Imagen decodificada">
+        </div>
+        <div class="b64-file-meta" id="dec-meta"></div>
+        <a class="btn-action" id="dec-download" download="image">⬇ Descargar imagen</a>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es Base64 para imágenes</h2>
+    <p>Base64 es una forma de representar datos binarios (incluida una imagen) como una cadena de texto normal. Una imagen codificada en Base64 con el prefijo <code>data:image/...;base64,</code> se convierte en lo que se llama un data URI — un enlace autocontenido que puedes insertar directamente en HTML o CSS sin necesidad de un archivo aparte.</p>
+
+    <h3>Para qué sirve</h3>
+    <ul>
+      <li><strong>Incrustar en CSS/HTML</strong> — los iconos y logotipos pequeños se pueden incrustar directamente en el código y evitar una petición de red adicional.</li>
+      <li><strong>Enviar por JSON o una API</strong> — una imagen se puede transmitir cómodamente como texto dentro de los datos.</li>
+      <li><strong>Correos y plantillas</strong> — algunas plantillas de correo usan imágenes incrustadas.</li>
+    </ul>
+
+    <h3>Cuándo es mejor no usarlo</h3>
+    <ul>
+      <li>Para imágenes grandes — Base64 aumenta el tamaño alrededor de un 33% y no se almacena en caché por separado.</li>
+      <li>Cuando la misma imagen se repite en muchas páginas — un archivo normal sale más a cuenta gracias a la caché.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La imagen se sube a un servidor?</div>
+        <div class="faq-a">No. La codificación y decodificación se hacen mediante FileReader y Canvas directamente en el navegador. La imagen no sale de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué la cadena Base64 es más grande que el propio archivo?</div>
+        <div class="faq-a">Base64 codifica cada 3 bytes con cuatro caracteres, por lo que el tamaño crece alrededor de un 33%. Es el coste normal de representar datos binarios como texto.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo pegar una cadena sin el prefijo data:?</div>
+        <div class="faq-a">Sí. En el modo de decodificación puedes pegar tanto un data URI completo como una cadena Base64 «desnuda» — la herramienta intentará detectar el formato automáticamente y mostrará la imagen.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué formatos son compatibles?</div>
+        <div class="faq-a">Cualquier formato rasterizado que entienda el navegador: PNG, JPG, WebP, GIF, además de SVG. El formato se conserva al codificar y se detecta a partir del prefijo al decodificar.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/favicon-generator.html"><span class="rel-icon">⭐</span><span class="rel-name">Generador de favicon</span></a>
+      <a class="rel-card" href="/es/img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compresión de imágenes</span></a>
+      <a class="rel-card" href="/es/compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Comprimir foto a un tamaño</span></a>
+      <a class="rel-card" href="/es/img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Marca de agua en foto</span></a>
+      <a class="rel-card" href="/es/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Cambiar tamaño de foto</span></a>
+      <a class="rel-card" href="/es/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar imagen</span></a>
+    </div>
+    <p class="related-note">La sección «Imágenes» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/base64-image.js?v=20261208"></script>
+</body>
+</html>

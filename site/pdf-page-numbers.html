@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Нумерация страниц PDF онлайн — проставить номера страниц | Solvly</title>
+  <meta name="description" content="Проставьте номера страниц в PDF прямо в браузере: выбор позиции, формата и шрифта, начальная страница. Файл не загружается на сервер.">
+  <meta name="keywords" content="нумерация страниц pdf, проставить номера страниц, пронумеровать pdf онлайн, номера страниц в pdf бесплатно">
+  <link rel="canonical" href="https://solvly.xyz/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-page-numbers.html">
+  <meta property="og:title" content="Нумерация страниц PDF — Solvly">
+  <meta property="og:description" content="Проставьте номера страниц в PDF: позиция, формат, шрифт. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/pdf-page-numbers.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-page-numbers.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Нумерация страниц PDF онлайн — проставить номера страниц">
+  <meta name="twitter:description" content="Проставьте номера страниц в PDF прямо в браузере: выбор позиции, формата и шрифта, начальная страница. Файл не загружается на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/pdf-page-numbers.html#app",
+      "name": "Нумерация страниц PDF",
+      "url": "https://solvly.xyz/pdf-page-numbers.html",
+      "description": "Проставьте номера страниц в PDF прямо в браузере: выбор позиции, формата и шрифта, начальная страница. Файл не загружается на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Нумерация страниц PDF",
+          "item": "https://solvly.xyz/pdf-page-numbers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/pdf-page-numbers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Файл загружается на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Номера дорисовываются прямо в браузере через pdf-lib — содержимое документа не покидает ваше устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно не нумеровать титульный лист?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Поставьте «Начать со страницы» равным 2 — титульный останется чистым. Если при этом вторая страница должна получить номер 1, укажите «Первый номер» равным единице."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Номер не перекроет текст документа?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Инструмент рисует номер в поле страницы, но он не знает о вашей вёрстке. Если у документа плотные поля или там уже есть колонтитул, номер может лечь поверх. Посмотрите превью и при необходимости увеличьте отступ от края или смените позицию."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли убрать номера потом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет — номер становится частью содержимого страницы, как если бы он был там изначально. Сохраните оригинал, если он ещё может понадобиться."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Нумерация страниц PDF</span>
+    </nav>
+    <h1 class="tool-title">Нумерация страниц PDF</h1>
+    <p class="tool-desc">Проставьте номера страниц в документе: выберите позицию, формат и размер. Превью показывает результат до сохранения.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">🔢</div>
+      <div class="img-dropzone-title">Перетащите PDF сюда</div>
+      <div class="img-dropzone-sub">Номера добавятся поверх страниц, содержимое не изменится</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="pn-notice" id="notice" style="display:none;"></div>
+
+    <!-- ЗАГРУЗКА -->
+    <div class="pn-loading" id="loading" style="display:none;">
+      <div class="pn-loading-text">Читаем документ…</div>
+    </div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="pn-panel" id="panel" style="display:none;">
+
+      <div class="pn-file" id="file-meta"></div>
+
+      <div class="pn-layout">
+
+        <!-- Превью -->
+        <div class="pn-preview-col">
+          <span class="pn-col-label">Превью</span>
+          <div class="pn-preview-box">
+            <div class="pn-preview" id="preview">
+              <div class="pn-num-mark" id="num-mark">1</div>
+            </div>
+          </div>
+          <div class="pn-preview-nav">
+            <button class="format-copy" id="btn-prev">← Назад</button>
+            <span class="pn-preview-page" id="preview-page">Страница 1</span>
+            <button class="format-copy" id="btn-next">Вперёд →</button>
+          </div>
+        </div>
+
+        <!-- Настройки -->
+        <div class="pn-settings-col">
+
+          <div class="pn-group">
+            <span class="pn-col-label">Положение на странице</span>
+            <div class="pn-pos-grid" id="pos-grid">
+              <button class="pn-pos" data-pos="tl" title="Сверху слева"></button>
+              <button class="pn-pos" data-pos="tc" title="Сверху по центру"></button>
+              <button class="pn-pos" data-pos="tr" title="Сверху справа"></button>
+              <button class="pn-pos" data-pos="bl" title="Снизу слева"></button>
+              <button class="pn-pos active" data-pos="bc" title="Снизу по центру"></button>
+              <button class="pn-pos" data-pos="br" title="Снизу справа"></button>
+            </div>
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label" for="f-format">Формат номера</label>
+            <div class="select-wrap">
+              <select id="f-format">
+                <option value="n" selected>1</option>
+                <option value="n_total">1 / 12</option>
+                <option value="dash">— 1 —</option>
+                <option value="dot">1.</option>
+                <option value="page_en">Page 1</option>
+                <option value="page_of_en">Page 1 of 12</option>
+              </select>
+            </div>
+            <div class="pn-hint" id="format-hint">Только цифра — самый универсальный вариант.</div>
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label">Размер: <strong id="size-val">11</strong> pt</label>
+            <input type="range" id="f-size" class="img-range pn-range" min="7" max="20" step="1" value="11">
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label">Отступ от края: <strong id="margin-val">28</strong> pt</label>
+            <input type="range" id="f-margin" class="img-range pn-range" min="10" max="60" step="2" value="28">
+          </div>
+
+          <div class="pn-row">
+            <div class="pn-group pn-group--half">
+              <label class="pn-label" for="f-start">Начать со страницы</label>
+              <input type="number" id="f-start" class="pn-input" value="1" min="1" step="1">
+            </div>
+            <div class="pn-group pn-group--half">
+              <label class="pn-label" for="f-first">Первый номер</label>
+              <input type="number" id="f-first" class="pn-input" value="1" min="0" step="1">
+            </div>
+          </div>
+          <div class="pn-hint">Например: нумеровать с 3-й страницы, но считать её первой.</div>
+
+          <div class="pn-group">
+            <label class="pn-label" for="f-color">Цвет</label>
+            <div class="pn-color-row">
+              <input type="color" id="f-color" class="pn-color" value="#333333">
+              <button class="format-copy" data-color="#333333">Тёмный</button>
+              <button class="format-copy" data-color="#888888">Серый</button>
+              <button class="format-copy" data-color="#2563EB">Синий</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="pn-actions">
+        <button class="btn-action" id="btn-save">Проставить номера и скачать</button>
+        <button class="btn-action-outline" id="btn-clear">Загрузить другой PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как пронумеровать страницы PDF</h2>
+    <p>Инструмент добавляет номера поверх готового документа с помощью библиотеки pdf-lib прямо в браузере. Содержимое страниц не перерисовывается: текст остаётся выделяемым, изображения сохраняют качество — номер просто дорисовывается сверху. Документ не загружается на сервер, поэтому работать можно с любыми файлами, включая конфиденциальные.</p>
+
+    <h3>Что можно настроить</h3>
+    <ul>
+      <li><strong>Положение</strong> — шесть точек: три сверху и три снизу. Классика для документов — снизу по центру или снизу справа.</li>
+      <li><strong>Формат</strong> — просто цифра, «1 / 12» с общим количеством, номер в тире или с точкой.</li>
+      <li><strong>Начальная страница</strong> — если титульный лист нумеровать не нужно, начните со второй или третьей.</li>
+      <li><strong>Первый номер</strong> — можно начать отсчёт не с единицы: удобно, когда документ продолжает другой.</li>
+    </ul>
+
+    <h3>Про кириллицу в номерах</h3>
+    <p>Форматы со словами доступны только на английском — и на то есть техническая причина. Стандартные шрифты, встроенные в формат PDF, не содержат кириллических символов: чтобы написать «Страница 5», в документ пришлось бы внедрять целый шрифтовой файл, а это несколько сотен килобайт к весу каждого документа. Поэтому текстовые варианты остались английскими, а для русских документов лучше подходят чисто цифровые форматы — они универсальны и ничего не весят.</p>
+
+    <h3>Куда ставить номер</h3>
+    <p>Для документов, которые будут сшивать или подшивать, номер обычно ставят снизу по центру — так он не попадёт под скрепку и не обрежется при подрезке. Для отчётов и презентаций чаще выбирают нижний правый угол: взгляд при перелистывании естественно падает именно туда. Отступ от края стоит держать не меньше 20 пунктов, иначе принтер может обрезать номер при печати.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файл загружается на сервер?</div>
+        <div class="faq-a">Нет. Номера дорисовываются прямо в браузере через pdf-lib — содержимое документа не покидает ваше устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно не нумеровать титульный лист?</div>
+        <div class="faq-a">Да. Поставьте «Начать со страницы» равным 2 — титульный останется чистым. Если при этом вторая страница должна получить номер 1, укажите «Первый номер» равным единице.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Номер не перекроет текст документа?</div>
+        <div class="faq-a">Инструмент рисует номер в поле страницы, но он не знает о вашей вёрстке. Если у документа плотные поля или там уже есть колонтитул, номер может лечь поверх. Посмотрите превью и при необходимости увеличьте отступ от края или смените позицию.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли убрать номера потом?</div>
+        <div class="faq-a">Нет — номер становится частью содержимого страницы, как если бы он был там изначально. Сохраните оригинал, если он ещё может понадобиться.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Водяной знак на PDF</span></a>
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF в текст</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Открыть файл (просмотр)</span></a>
+      <a class="rel-card" href="compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Сжать PDF</span></a>
+      <a class="rel-card" href="pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Объединить PDF</span></a>
+      <a class="rel-card" href="img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Картинки в PDF</span></a>
+    </div>
+    <p class="related-note">Раздел «PDF» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-page-numbers.js?v=20261208" type="module"></script>
+</body>
+</html>

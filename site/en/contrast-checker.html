@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online Color Contrast Checker — WCAG AA and AAA | Solvly</title>
+  <meta name="description" content="Free text-and-background contrast checker against the WCAG standard. Contrast ratio, AA and AAA grades, a live preview, and passing shade suggestions.">
+  <meta name="keywords" content="contrast checker, wcag color contrast, contrast ratio, text accessibility, contrast checker online, text readability">
+  <link rel="canonical" href="https://solvly.xyz/en/contrast-checker.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/contrast-checker.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/contrast-checker.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/contrast-checker.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/contrast-checker.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/contrast-checker.html">
+  <meta property="og:title" content="Color Contrast Checker — Solvly">
+  <meta property="og:description" content="Check text-and-background contrast against WCAG: ratio, AA/AAA grades, live preview.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/contrast-checker.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/contrast-checker.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Color Contrast Checker — WCAG AA and AAA">
+  <meta name="twitter:description" content="Free text-and-background contrast checker against the WCAG standard. Contrast ratio, AA and AAA grades, a live preview, and passing shade suggestions.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/contrast-checker.html#app",
+      "name": "Contrast Checker",
+      "url": "https://solvly.xyz/en/contrast-checker.html",
+      "description": "Free text-and-background contrast checker against the WCAG standard. Contrast ratio, AA and AAA grades, a live preview, and passing shade suggestions.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Design",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contrast Checker",
+          "item": "https://solvly.xyz/en/contrast-checker.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/contrast-checker.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What do AA and AAA mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These are conformance levels of the WCAG accessibility standard. AA is the common bar most sites aim for, and the one accessibility laws usually cite. AAA is a stricter level: harder to meet, and worth it where the audience is known to include people with vision impairments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What counts as large text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By the standard, text is large from 24px regular weight or 18.66px bold. The threshold is looser for such text because large letters stay readable even at lower contrast."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does yellow on white fail the check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because contrast is calculated from brightness, not hue difference. Yellow is very light — close to white in brightness — even though the colors look distinct. The eye tells them apart by hue, but reading such text is hard, and the standard captures that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do icons and borders need to be checked too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — a separate requirement applies to interface elements: meaningful graphical elements and input borders need a contrast ratio of at least 3. Otherwise a user simply won't see where a field ends."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is any data sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculation runs entirely in your browser using the formula from the specification — colors are never sent anywhere."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Contrast Checker</span>
+    </nav>
+    <h1 class="tool-title">Contrast Checker</h1>
+    <p class="tool-desc">Check whether text is readable on a given background: contrast ratio, WCAG grades, and a live preview. Everything is calculated in your browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- COLOR PICKERS -->
+    <div class="cc-colors">
+      <div class="cc-color-field">
+        <label class="cc-label" for="fg-text">Text color</label>
+        <div class="cc-color-row">
+          <input type="color" id="fg-picker" class="cc-picker" value="#64748B">
+          <input type="text" id="fg-text" class="cc-input" value="#64748B" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+
+      <button class="cc-swap" id="btn-swap" title="Swap">⇄</button>
+
+      <div class="cc-color-field">
+        <label class="cc-label" for="bg-text">Background color</label>
+        <div class="cc-color-row">
+          <input type="color" id="bg-picker" class="cc-picker" value="#FFFFFF">
+          <input type="text" id="bg-text" class="cc-input" value="#FFFFFF" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+    </div>
+
+    <!-- PREVIEW -->
+    <div class="cc-preview-wrap">
+      <span class="textarea-label">How it looks</span>
+      <div class="cc-preview" id="preview">
+        <div class="cc-prev-large" id="prev-large">Large heading</div>
+        <div class="cc-prev-normal" id="prev-normal">Normal body text — this is where readability usually trips up. Check whether it's comfortable to read.</div>
+        <div class="cc-prev-small" id="prev-small">Small text: footnotes, captions, fine print</div>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="cc-ratio-box" id="ratio-box">
+      <div class="cc-ratio-main">
+        <div class="cc-ratio-num" id="ratio-num">4.6</div>
+        <div class="cc-ratio-label">contrast ratio</div>
+      </div>
+      <div class="cc-verdict" id="verdict"></div>
+    </div>
+
+    <!-- GRADES -->
+    <div class="cc-grades" id="grades"></div>
+
+    <!-- FIX SUGGESTIONS -->
+    <div class="cc-fix" id="fix-box" style="display:none;">
+      <div class="cc-fix-head">
+        <span class="textarea-label">Nearest passing shades</span>
+        <span class="cc-fix-hint">We found a text color that passes the standard on your background</span>
+      </div>
+      <div class="cc-fix-items" id="fix-items"></div>
+    </div>
+
+    <!-- PRESETS -->
+    <div class="cc-presets">
+      <span class="cc-presets-label">Examples:</span>
+      <button class="format-copy" data-fg="#000000" data-bg="#FFFFFF">Black on white</button>
+      <button class="format-copy" data-fg="#64748B" data-bg="#FFFFFF">Gray on white</button>
+      <button class="format-copy" data-fg="#FFFFFF" data-bg="#2563EB">White on blue</button>
+      <button class="format-copy" data-fg="#FFFF00" data-bg="#FFFFFF">Yellow on white</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What contrast is and why it matters</h2>
+    <p>Contrast is the difference in brightness between text and the background behind it. The bigger the difference, the easier it is to read. To a designer, light-gray text on white can look elegant, but for someone with weaker vision, on a cheap monitor, or just in bright sunlight, that same text becomes unreadable. The WCAG standard sets a measurable threshold: contrast is expressed as a number from 1 (identical colors) to 21 (black on white).</p>
+
+    <h3>Which thresholds to meet</h3>
+    <ul>
+      <li><strong>AA for normal text — 4.5 or higher.</strong> The baseline requirement worth aiming for on any site.</li>
+      <li><strong>AA for large text — 3 or higher.</strong> Text counts as large from 24px, or 18.66px if bold.</li>
+      <li><strong>AAA for normal text — 7 or higher.</strong> A stricter requirement: government sites, healthcare, older audiences.</li>
+      <li><strong>AAA for large text — 4.5 or higher.</strong></li>
+    </ul>
+
+    <h3>How the ratio is calculated</h3>
+    <p>The formula from the W3C specification doesn't just measure color difference — it uses the relative luminance of each color. Channel values are converted to linear form, then combined with different weights: green contributes the most, blue the least, because that's how the human eye actually perceives brightness. That's why yellow on white gives poor contrast even though the colors look very different visually, while blue on white scores well.</p>
+
+    <h3>What to keep in mind in practice</h3>
+    <ul>
+      <li><strong>Check real pairs.</strong> Text on a button, on a banner, on a colored block — each has its own background.</li>
+      <li><strong>Text over an image</strong> can't formally be checked — the background changes pixel by pixel. The fix is a backing panel or a darkening overlay behind the text.</li>
+      <li><strong>Placeholders and captions</strong> are the most commonly forgotten: they're often made pale, but they're still text that needs to be read.</li>
+      <li><strong>Contrast isn't the only accessibility requirement</strong>, but it's the simplest and most measurable one.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What do AA and AAA mean?</div>
+        <div class="faq-a">These are conformance levels of the WCAG accessibility standard. AA is the common bar most sites aim for, and the one accessibility laws usually cite. AAA is a stricter level: harder to meet, and worth it where the audience is known to include people with vision impairments.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What counts as large text?</div>
+        <div class="faq-a">By the standard, text is large from 24px regular weight or 18.66px bold. The threshold is looser for such text because large letters stay readable even at lower contrast.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does yellow on white fail the check?</div>
+        <div class="faq-a">Because contrast is calculated from brightness, not hue difference. Yellow is very light — close to white in brightness — even though the colors look distinct. The eye tells them apart by hue, but reading such text is hard, and the standard captures that.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Do icons and borders need to be checked too?</div>
+        <div class="faq-a">Yes — a separate requirement applies to interface elements: meaningful graphical elements and input borders need a contrast ratio of at least 3. Otherwise a user simply won't see where a field ends.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is any data sent to a server?</div>
+        <div class="faq-a">No. The calculation runs entirely in your browser using the formula from the specification — colors are never sent anywhere.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">HEX RGB Color Converter</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Color Palette Generator</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Camera & Mic Test</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">System Info</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Molar Mass</span></a>
+    </div>
+    <p class="related-note">The "Design" section and other categories are on the <a href="/en/">Solvly home page</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/contrast-checker.js?v=20261208"></script>
+</body>
+</html>

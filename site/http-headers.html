@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка HTTP-заголовков и редиректов онлайн | Solvly</title>
+  <meta name="description" content="Посмотрите HTTP-заголовки ответа сервера, код статуса и цепочку редиректов для любого URL. Проверка кеширования, сжатия и безопасности.">
+  <meta name="keywords" content="http заголовки онлайн, проверка редиректов, код ответа сервера, response headers checker, цепочка редиректов">
+  <link rel="canonical" href="https://solvly.xyz/http-headers.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/http-headers.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/http-headers.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/http-headers.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/http-headers.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/http-headers.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/http-headers.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Проверка HTTP-заголовков и редиректов онлайн">
+  <meta property="og:description" content="Посмотрите HTTP-заголовки ответа сервера, код статуса и цепочку редиректов для любого URL. Проверка кеширования, сжатия и безопасности.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/http-headers.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Проверка HTTP-заголовков и редиректов онлайн">
+  <meta name="twitter:description" content="Посмотрите HTTP-заголовки ответа сервера, код статуса и цепочку редиректов для любого URL. Проверка кеширования, сжатия и безопасности.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/http-headers.html#app",
+      "name": "Проверка HTTP-заголовков",
+      "url": "https://solvly.xyz/http-headers.html",
+      "description": "Посмотрите HTTP-заголовки ответа сервера, код статуса и цепочку редиректов для любого URL. Проверка кеширования, сжатия и безопасности.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Проверка HTTP-заголовков",
+          "item": "https://solvly.xyz/http-headers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/http-headers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем HEAD отличается от GET?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HEAD запрашивает только заголовки, без тела страницы — это быстрее и не нагружает сервер. GET загружает страницу целиком, из-за чего иногда возвращает дополнительные заголовки. Некоторые сайты блокируют HEAD-запросы, тогда стоит попробовать GET."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько редиректов допустимо?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В идеале ноль или один. Каждый редирект добавляет полный сетевой запрос. Типичная лишняя цепочка — http → https → www → страница: её можно свести к одному переходу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Отправляется ли адрес на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Браузер не может получить заголовки стороннего сайта из-за политики CORS, поэтому запрос идёт через наш сервер. Мы не сохраняем и не логируем проверяемые адреса."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>HTTP-заголовки</span>
+    </nav>
+    <h1 class="tool-title">Проверка HTTP-заголовков</h1>
+    <p class="tool-desc">Введите адрес — увидите код ответа, все заголовки сервера и полную цепочку редиректов.</p>
+  </section>
+
+  <section class="converter">
+    <div class="hh-wrap">
+
+      <!-- Уведомление -->
+      <div class="hh-notice">
+        <span class="hh-notice-icon">ℹ️</span>
+        <div class="hh-notice-text">
+          <strong>Как это работает:</strong> браузер не может прочитать заголовки чужого сайта из-за политики CORS, поэтому запрос выполняется на нашем сервере — введённый адрес отправляется на сервер Solvly. Мы не сохраняем проверяемые URL.
+        </div>
+      </div>
+
+      <!-- Ввод -->
+      <div class="hh-input-row">
+        <input type="text" id="hh-url" class="hh-input" placeholder="example.com или https://example.com/page" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Проверить</button>
+      </div>
+
+      <div class="hh-method">
+        <span class="hh-method-label">Метод:</span>
+        <div class="vat-mode-tabs">
+          <button class="vat-mode-tab active" data-method="HEAD">HEAD</button>
+          <button class="vat-mode-tab" data-method="GET">GET</button>
+        </div>
+        <span class="hh-method-hint">HEAD быстрее, GET показывает больше заголовков</span>
+      </div>
+
+      <!-- Загрузка -->
+      <div id="hh-loading" class="hh-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Запрашиваем сервер...</span>
+      </div>
+
+      <!-- Ошибка -->
+      <div id="hh-error" class="hh-error" style="display:none;"></div>
+
+      <!-- Результат -->
+      <div id="hh-result" style="display:none;">
+
+        <!-- Итог -->
+        <div class="hh-summary" id="hh-summary"></div>
+
+        <!-- Цепочка редиректов -->
+        <div id="hh-chain-block" style="display:none;">
+          <div class="section-header" style="margin-top:24px;">
+            <span class="section-title">Цепочка редиректов</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="hh-chain" id="hh-chain"></div>
+        </div>
+
+        <!-- Заголовки -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Заголовки ответа</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="hh-headers" id="hh-headers"></div>
+
+        <!-- Анализ -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Что важно</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="hh-analysis" id="hh-analysis"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем смотреть HTTP-заголовки</h2>
+    <p>Каждый ответ сервера содержит служебные заголовки: они управляют кешированием, сжатием, безопасностью и определяют, куда браузер перенаправит пользователя. Проверка помогает найти лишние редиректы, отсутствующее сжатие или незакрытые дыры в безопасности.</p>
+
+    <h3>На что смотреть</h3>
+    <ul>
+      <li><strong>Код ответа</strong> — 200 хорошо, 301/302 редирект, 404 не найдено, 5xx ошибка сервера</li>
+      <li><strong>Content-Encoding</strong> — включено ли сжатие gzip или brotli</li>
+      <li><strong>Cache-Control</strong> — как долго браузер кеширует страницу</li>
+      <li><strong>Strict-Transport-Security</strong> — принудительный HTTPS</li>
+      <li><strong>Цепочка редиректов</strong> — каждый лишний переход замедляет загрузку</li>
+    </ul>
+
+    <h3>Справочник HTTP-заголовков</h3>
+    <p>Полный разбор заголовков, которые чаще всего встречаются в ответах сервера, с объяснением зачем каждый нужен.</p>
+
+    <h4>Кеширование</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Cache-Control</code></td><td>Главный заголовок кеширования: как долго и где хранить ответ (max-age, no-cache, private, public).</td></tr>
+      <tr><td><code>ETag</code></td><td>Отпечаток версии файла. Браузер по нему проверяет, изменился ли ресурс, и экономит трафик.</td></tr>
+      <tr><td><code>Last-Modified</code></td><td>Дата последнего изменения. Используется для условных запросов.</td></tr>
+      <tr><td><code>Expires</code></td><td>Дата, до которой ответ актуален. Устаревший способ, вытесняется Cache-Control.</td></tr>
+      <tr><td><code>Vary</code></td><td>От каких заголовков запроса зависит ответ. Критично для правильного кеширования на CDN.</td></tr>
+      <tr><td><code>Age</code></td><td>Сколько секунд ответ пролежал в кеше прокси или CDN.</td></tr>
+    </table>
+
+    <h4>Сжатие и содержимое</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Content-Encoding</code></td><td>Способ сжатия: gzip, br (brotli), deflate. Уменьшает размер и ускоряет загрузку.</td></tr>
+      <tr><td><code>Content-Type</code></td><td>Тип содержимого и кодировка, например text/html; charset=utf-8.</td></tr>
+      <tr><td><code>Content-Length</code></td><td>Размер тела ответа в байтах.</td></tr>
+      <tr><td><code>Transfer-Encoding</code></td><td>Способ передачи: chunked означает отправку по частям без заранее известного размера.</td></tr>
+      <tr><td><code>Content-Disposition</code></td><td>Показать содержимое в браузере (inline) или скачать файлом (attachment).</td></tr>
+    </table>
+
+    <h4>Безопасность</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Strict-Transport-Security</code></td><td>HSTS — заставляет браузер всегда использовать HTTPS. Защита от подмены соединения.</td></tr>
+      <tr><td><code>Content-Security-Policy</code></td><td>CSP — белый список источников скриптов и стилей. Основная защита от XSS-атак.</td></tr>
+      <tr><td><code>X-Content-Type-Options</code></td><td>Значение nosniff запрещает браузеру угадывать тип файла — защита от MIME-sniffing.</td></tr>
+      <tr><td><code>X-Frame-Options</code></td><td>Разрешает или запрещает встраивать сайт в iframe. Защита от кликджекинга.</td></tr>
+      <tr><td><code>Referrer-Policy</code></td><td>Какую информацию об источнике перехода передавать другим сайтам.</td></tr>
+      <tr><td><code>Permissions-Policy</code></td><td>Доступ страницы к камере, микрофону, геолокации и другим возможностям.</td></tr>
+    </table>
+
+    <h4>CORS (кросс-доменные запросы)</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Access-Control-Allow-Origin</code></td><td>С каких доменов разрешены запросы к ресурсу через браузер.</td></tr>
+      <tr><td><code>Access-Control-Allow-Methods</code></td><td>Какие HTTP-методы разрешены при кросс-доменных запросах.</td></tr>
+      <tr><td><code>Access-Control-Allow-Credentials</code></td><td>Разрешена ли передача cookie при кросс-доменных запросах.</td></tr>
+    </table>
+
+    <h4>Сервер и инфраструктура</h4>
+    <table class="hh-ref-table">
+      <tr><td><code>Server</code></td><td>ПО сервера: nginx, Apache и т.д. Часто скрывают из соображений безопасности.</td></tr>
+      <tr><td><code>X-Powered-By</code></td><td>Технология бэкенда: PHP, Express. Обычно отключают, чтобы не раскрывать стек.</td></tr>
+      <tr><td><code>X-Cache</code></td><td>Статус кеша CDN: HIT — отдано из кеша, MISS — запрошено с сервера.</td></tr>
+      <tr><td><code>CF-Cache-Status</code></td><td>Статус кеширования Cloudflare. Наличие CF-Ray говорит, что сайт за Cloudflare.</td></tr>
+      <tr><td><code>Set-Cookie</code></td><td>Устанавливает cookie в браузере. Может встречаться несколько раз.</td></tr>
+      <tr><td><code>Location</code></td><td>Адрес перенаправления при редиректе (коды 3xx).</td></tr>
+    </table>
+
+    <h3>Справочник кодов ответа HTTP</h3>
+    <p>Код статуса — трёхзначное число, которым сервер отвечает на каждый запрос. Первая цифра определяет группу: 2xx — успех, 3xx — перенаправление, 4xx — ошибка на стороне клиента, 5xx — ошибка на стороне сервера.</p>
+
+    <h4>2xx — успешные</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>200</code></td><td>OK</td><td>Запрос выполнен успешно, сервер вернул содержимое.</td></tr>
+      <tr><td><code>201</code></td><td>Created</td><td>Запрос выполнен, создан новый ресурс. Обычно ответ на POST.</td></tr>
+      <tr><td><code>202</code></td><td>Accepted</td><td>Запрос принят в обработку, но ещё не завершён.</td></tr>
+      <tr><td><code>204</code></td><td>No Content</td><td>Запрос выполнен, но тело ответа отсутствует.</td></tr>
+      <tr><td><code>206</code></td><td>Partial Content</td><td>Отдана часть файла. Используется при докачке и стриминге.</td></tr>
+    </table>
+
+    <h4>3xx — перенаправления</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>301</code></td><td>Moved Permanently</td><td>Ресурс переехал навсегда. Поисковики переносят вес на новый адрес.</td></tr>
+      <tr><td><code>302</code></td><td>Found</td><td>Временное перенаправление. Исходный адрес остаётся основным.</td></tr>
+      <tr><td><code>303</code></td><td>See Other</td><td>Смотрите другой ресурс, обычно через GET-запрос.</td></tr>
+      <tr><td><code>304</code></td><td>Not Modified</td><td>Ресурс не изменился с прошлого запроса — браузер берёт версию из кеша.</td></tr>
+      <tr><td><code>307</code></td><td>Temporary Redirect</td><td>Временное перенаправление с сохранением метода запроса.</td></tr>
+      <tr><td><code>308</code></td><td>Permanent Redirect</td><td>Постоянное перенаправление с сохранением метода запроса.</td></tr>
+    </table>
+
+    <h4>4xx — ошибки клиента</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>400</code></td><td>Bad Request</td><td>Сервер не понял запрос из-за неверного синтаксиса.</td></tr>
+      <tr><td><code>401</code></td><td>Unauthorized</td><td>Требуется авторизация. Пользователь не вошёл в систему.</td></tr>
+      <tr><td><code>403</code></td><td>Forbidden</td><td>Доступ запрещён, даже с авторизацией.</td></tr>
+      <tr><td><code>404</code></td><td>Not Found</td><td>Страница или ресурс не найдены.</td></tr>
+      <tr><td><code>405</code></td><td>Method Not Allowed</td><td>HTTP-метод не поддерживается для этого адреса.</td></tr>
+      <tr><td><code>408</code></td><td>Request Timeout</td><td>Сервер не дождался запроса от клиента.</td></tr>
+      <tr><td><code>410</code></td><td>Gone</td><td>Ресурс удалён навсегда, без нового адреса.</td></tr>
+      <tr><td><code>418</code></td><td>I'm a teapot</td><td>Шуточный код из первоапрельской спецификации: «Я чайник».</td></tr>
+      <tr><td><code>429</code></td><td>Too Many Requests</td><td>Слишком много запросов за короткое время. Сработало ограничение частоты.</td></tr>
+    </table>
+
+    <h4>5xx — ошибки сервера</h4>
+    <table class="hh-ref-table hh-code-table">
+      <tr><td><code>500</code></td><td>Internal Server Error</td><td>Внутренняя ошибка сервера. Самая общая серверная ошибка.</td></tr>
+      <tr><td><code>501</code></td><td>Not Implemented</td><td>Сервер не поддерживает функциональность для выполнения запроса.</td></tr>
+      <tr><td><code>502</code></td><td>Bad Gateway</td><td>Промежуточный сервер получил неверный ответ от вышестоящего.</td></tr>
+      <tr><td><code>503</code></td><td>Service Unavailable</td><td>Сервер временно недоступен: перегрузка или технические работы.</td></tr>
+      <tr><td><code>504</code></td><td>Gateway Timeout</td><td>Промежуточный сервер не дождался ответа от вышестоящего.</td></tr>
+    </table>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем HEAD отличается от GET?</div>
+        <div class="faq-a">HEAD запрашивает только заголовки, без тела страницы — это быстрее и не нагружает сервер. GET загружает страницу целиком, из-за чего иногда возвращает дополнительные заголовки. Некоторые сайты блокируют HEAD-запросы, тогда стоит попробовать GET.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сколько редиректов допустимо?</div>
+        <div class="faq-a">В идеале ноль или один. Каждый редирект добавляет полный сетевой запрос. Типичная лишняя цепочка — http → https → www → страница: её можно свести к одному переходу.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Отправляется ли адрес на сервер?</div>
+        <div class="faq-a">Да. Браузер не может получить заголовки стороннего сайта из-за политики CORS, поэтому запрос идёт через наш сервер. Мы не сохраняем и не логируем проверяемые адреса.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Определить CMS сайта</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Доступность сайта</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Проверка порта</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois домена</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Мой IP и геолокация</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Калькулятор подсетей</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/http-headers.js?v=20261208"></script>
+</body>
+</html>

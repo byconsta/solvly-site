@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Генератор robots.txt онлайн — создать robots.txt для сайта | Solvly</title>
+  <meta name="description" content="Бесплатный генератор robots.txt. Готовые шаблоны для WordPress, OpenCart, Bitrix, настройка Disallow, Sitemap, Crawl-delay и Clean-param. Всё в браузере.">
+  <meta name="keywords" content="генератор robots.txt, создать robots txt, robots txt онлайн, robots txt для wordpress, настройка robots txt, disallow правила">
+  <link rel="canonical" href="https://solvly.xyz/robots-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/robots-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/robots-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/robots-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/robots-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/robots-generator.html">
+  <meta property="og:title" content="Генератор robots.txt онлайн — Solvly">
+  <meta property="og:description" content="Соберите robots.txt по шаблону или с нуля: Disallow, Sitemap, Clean-param. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/robots-generator.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/robots-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор robots.txt онлайн — создать robots.txt для сайта">
+  <meta name="twitter:description" content="Бесплатный генератор robots.txt. Готовые шаблоны для WordPress, OpenCart, Bitrix, настройка Disallow, Sitemap, Crawl-delay и Clean-param. Всё в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/robots-generator.html#app",
+      "name": "Генератор robots.txt",
+      "url": "https://solvly.xyz/robots-generator.html",
+      "description": "Бесплатный генератор robots.txt. Готовые шаблоны для WordPress, OpenCart, Bitrix, настройка Disallow, Sitemap, Crawl-delay и Clean-param. Всё в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор robots.txt",
+          "item": "https://solvly.xyz/robots-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/robots-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Куда положить файл?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Строго в корень сайта, чтобы он открывался по адресу вида ваш-сайт.ру/robots.txt. В подпапках роботы его не ищут."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Обязателен ли robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Без него сайт индексируется полностью — для небольших проектов этого часто достаточно. Файл нужен, когда есть что исключить из обхода: служебные разделы, дубли, страницы фильтров."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Скроет ли robots.txt страницу от поиска?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Не гарантированно. Запрет означает «не обходи», но если на страницу ведут ссылки с других сайтов, поисковик может показать её в выдаче без описания. Для надёжного исключения используйте мета-тег noindex на самой странице."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Понимает ли Google директиву Crawl-delay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, Google её игнорирует — скорость обхода настраивается в Search Console. Яндекс на неё раньше реагировал, но сейчас тоже ориентируется на собственные настройки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как проверить, что файл работает?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Откройте его в браузере по адресу сайта — он должен отдаваться как обычный текст. Затем проверьте правила в Яндекс.Вебмастере или Google Search Console: там есть инструменты, показывающие, разрешён ли обход конкретного адреса."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор robots.txt</span>
+    </nav>
+    <h1 class="tool-title">Генератор robots.txt</h1>
+    <p class="tool-desc">Соберите файл robots.txt для своего сайта: возьмите готовый шаблон под вашу CMS или настройте правила вручную. Файл формируется прямо в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ШАБЛОН -->
+    <div class="rb-group">
+      <span class="textarea-label">Шаблон</span>
+      <div class="vat-mode-tabs" id="preset-tabs">
+        <button class="vat-mode-tab active" data-preset="basic">Обычный сайт</button>
+        <button class="vat-mode-tab" data-preset="wordpress">WordPress</button>
+        <button class="vat-mode-tab" data-preset="opencart">OpenCart</button>
+        <button class="vat-mode-tab" data-preset="bitrix">1С-Битрикс</button>
+        <button class="vat-mode-tab" data-preset="empty">С нуля</button>
+      </div>
+      <div class="rb-preset-hint" id="preset-hint">Базовые правила: закрыты служебные разделы, открыто всё остальное.</div>
+    </div>
+
+    <!-- ДОСТУП -->
+    <div class="rb-group">
+      <span class="textarea-label">Доступ для поисковиков</span>
+      <div class="vat-mode-tabs" id="access-tabs">
+        <button class="vat-mode-tab active" data-access="open">Открыть сайт</button>
+        <button class="vat-mode-tab" data-access="closed">Закрыть весь сайт</button>
+      </div>
+      <div class="rb-warn" id="access-warn" style="display:none;">
+        ⚠️ Сайт будет полностью закрыт от индексации. Используйте это только для тестовых площадок и копий сайта.
+      </div>
+    </div>
+
+    <!-- ОСНОВНОЕ -->
+    <div class="rb-group">
+      <label class="rb-label" for="host-input">Адрес сайта</label>
+      <input type="text" id="host-input" class="rb-input" placeholder="example.com или https://example.com">
+      <div class="rb-hint">Нужен для строки Sitemap. Можно оставить пустым.</div>
+    </div>
+
+    <div class="rb-group">
+      <label class="rb-label" for="sitemap-input">Путь к карте сайта</label>
+      <input type="text" id="sitemap-input" class="rb-input" value="/sitemap.xml" placeholder="/sitemap.xml">
+      <div class="rb-hint">Обычно /sitemap.xml. Если карты нет — очистите поле.</div>
+    </div>
+
+    <!-- ЗАПРЕТЫ -->
+    <div class="rb-group">
+      <label class="rb-label" for="disallow-input">Запретить (Disallow)</label>
+      <textarea id="disallow-input" class="rb-textarea" spellcheck="false" placeholder="/admin/&#10;/cart/&#10;/*?"></textarea>
+      <div class="rb-hint">По одному пути на строку. Знак * — любая последовательность символов.</div>
+    </div>
+
+    <div class="rb-group">
+      <label class="rb-label" for="allow-input">Разрешить (Allow)</label>
+      <textarea id="allow-input" class="rb-textarea rb-textarea--sm" spellcheck="false" placeholder="/wp-admin/admin-ajax.php"></textarea>
+      <div class="rb-hint">Исключения из запретов. Обычно нужно для служебных скриптов и стилей.</div>
+    </div>
+
+    <!-- ДОПОЛНИТЕЛЬНО -->
+    <div class="rb-group">
+      <span class="textarea-label">Дополнительно</span>
+
+      <div class="rb-extra-row">
+        <label class="rb-label rb-label--inline" for="delay-input">Пауза между запросами (Crawl-delay)</label>
+        <input type="number" id="delay-input" class="rb-input rb-input--num" min="0" max="60" step="0.5" placeholder="нет">
+        <span class="rb-unit">сек</span>
+      </div>
+      <div class="rb-hint">Google эту директиву игнорирует. Оставьте пустым, если нагрузка на сервер не проблема.</div>
+
+      <div class="rb-extra-row" style="margin-top:16px;">
+        <label class="rb-label rb-label--inline" for="clean-input">Clean-param (только Яндекс)</label>
+        <input type="text" id="clean-input" class="rb-input" placeholder="utm_source&utm_medium&sid">
+      </div>
+      <div class="rb-hint">Параметры URL, которые не меняют содержимое страницы. Разделяйте символом &amp;</div>
+    </div>
+
+    <!-- БОТЫ -->
+    <div class="rb-group">
+      <span class="textarea-label">Отдельные правила для ботов</span>
+      <div class="rb-bots" id="bots">
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="yandex">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Отдельный блок для Яндекса</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="google">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Отдельный блок для Google</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="block-ai">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Запретить ИИ-краулеры (GPTBot и др.)</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" class="bot-check" value="block-bad">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Запретить парсеры (AhrefsBot, SemrushBot)</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="rb-result">
+      <div class="rb-result-head">
+        <span class="textarea-label">Готовый robots.txt</span>
+        <div class="rb-result-actions">
+          <button class="format-copy" id="btn-copy">Копировать</button>
+          <button class="format-copy" id="btn-download">Скачать файл</button>
+        </div>
+      </div>
+      <pre class="rb-output" id="output"></pre>
+      <div class="rb-note">Положите файл в корень сайта, чтобы он открывался по адресу <span id="robots-url">example.com/robots.txt</span></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем нужен robots.txt</h2>
+    <p>Robots.txt — текстовый файл в корне сайта, который подсказывает поисковым роботам, какие разделы обходить, а какие пропускать. Он не защищает страницы от посторонних и не гарантирует, что закрытый раздел не попадёт в поиск, но помогает не тратить лимит обхода на служебные страницы: корзину, фильтры, админку, страницы поиска по сайту.</p>
+
+    <h3>Как устроен файл</h3>
+    <ul>
+      <li><strong>User-agent</strong> — для какого робота написан блок правил. Звёздочка означает «для всех».</li>
+      <li><strong>Disallow</strong> — путь, который обходить не нужно.</li>
+      <li><strong>Allow</strong> — исключение из запрета: разрешает конкретный адрес внутри закрытого раздела.</li>
+      <li><strong>Sitemap</strong> — полная ссылка на карту сайта. Указывается один раз и действует для всех роботов.</li>
+      <li><strong>Clean-param</strong> — директива Яндекса: перечисляет параметры адреса, которые не меняют содержимое страницы.</li>
+    </ul>
+
+    <h3>Частые ошибки</h3>
+    <ul>
+      <li><strong>Закрыть весь сайт и забыть.</strong> Строка Disallow со слэшем на боевом сайте убирает его из поиска целиком.</li>
+      <li><strong>Прятать через robots то, что нужно скрыть.</strong> Файл открыт всем — не указывайте в нём пути к приватным разделам, это скорее подсказка злоумышленнику.</li>
+      <li><strong>Закрывать стили и скрипты.</strong> Поисковику нужно видеть страницу так же, как её видит посетитель, иначе он может счесть её сломанной.</li>
+      <li><strong>Полагаться на robots для удаления из индекса.</strong> Если страница уже проиндексирована, надёжнее закрыть её мета-тегом noindex, а не запретом обхода.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Куда положить файл?</div>
+        <div class="faq-a">Строго в корень сайта, чтобы он открывался по адресу вида ваш-сайт.ру/robots.txt. В подпапках роботы его не ищут.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Обязателен ли robots.txt?</div>
+        <div class="faq-a">Нет. Без него сайт индексируется полностью — для небольших проектов этого часто достаточно. Файл нужен, когда есть что исключить из обхода: служебные разделы, дубли, страницы фильтров.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Скроет ли robots.txt страницу от поиска?</div>
+        <div class="faq-a">Не гарантированно. Запрет означает «не обходи», но если на страницу ведут ссылки с других сайтов, поисковик может показать её в выдаче без описания. Для надёжного исключения используйте мета-тег noindex на самой странице.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Понимает ли Google директиву Crawl-delay?</div>
+        <div class="faq-a">Нет, Google её игнорирует — скорость обхода настраивается в Search Console. Яндекс на неё раньше реагировал, но сейчас тоже ориентируется на собственные настройки.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как проверить, что файл работает?</div>
+        <div class="faq-a">Откройте его в браузере по адресу сайта — он должен отдаваться как обычный текст. Затем проверьте правила в Яндекс.Вебмастере или Google Search Console: там есть инструменты, показывающие, разрешён ли обход конкретного адреса.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">Генератор sitemap.xml</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode конвертор</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Скачать с Яндекс Диска</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Проверка Open Graph</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Генератор мета-тегов</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/robots-generator.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Loan Calculator Online — Payment & Total Interest | Solvly</title>
+  <meta name="description" content="Loan calculator: work out your monthly payment, total interest, and total amount owed. Annuity schedule, month-by-month payoff table. Free, right in your browser.">
+  <meta name="keywords" content="loan calculator, monthly payment calculator, total interest, annuity payment, payment schedule, loan calculator online">
+  <link rel="canonical" href="https://solvly.xyz/en/loan.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/loan.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/loan.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/loan.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/loan.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/loan.html">
+  <meta property="og:title" content="Loan Calculator — Payment & Interest">
+  <meta property="og:description" content="Calculate your monthly payment, total interest, and payoff schedule right in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/loan.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/loan.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Loan Calculator Online — Payment & Total Interest">
+  <meta name="twitter:description" content="Loan calculator: work out your monthly payment, total interest, and total amount owed. Annuity schedule, month-by-month payoff table. Free, right in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/loan.html#app",
+      "name": "Loan Calculator",
+      "url": "https://solvly.xyz/en/loan.html",
+      "description": "Loan calculator: work out your monthly payment, total interest, and total amount owed. Annuity schedule, month-by-month payoff table. Free, right in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Loan Calculator",
+          "item": "https://solvly.xyz/en/loan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/loan.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is total interest on a loan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's the difference between the total of all payments and the amount you originally borrowed. In effect, it's the cost of using the bank's money — what you pay on top of the principal, in the form of interest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is most of the payment interest at the start of the term?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Interest is charged on the remaining balance. At the start the balance is highest, so more of the payment goes to interest. As you pay down the loan, the balance shrinks and more of each payment goes toward the principal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator account for early repayment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The base calculation shows the payment without early repayments. Paying early reduces the remaining balance and total interest — check your bank's app for the exact benefit, since recalculation rules differ between banks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will this match the bank's own calculation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The math is exact for the annuity schedule. Small differences can arise from insurance, fees, rounding, and the loan's disbursement date. It's a great tool for comparing terms, but check the final figures in your loan agreement."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Loan Calculator</span>
+    </nav>
+    <h1 class="tool-title">Loan Calculator</h1>
+    <p class="tool-desc">Calculate your monthly payment, total interest, and total loan cost using the annuity schedule. Enter the amount, rate, and term — see the payment, a balance-reduction chart, and a full month-by-month payment table. Everything is computed in your browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="loan-box">
+      <div class="loan-field">
+        <label class="loan-label">Loan amount</label>
+        <div class="loan-input-wrap">
+          <input type="number" id="loan-amount" class="loan-input" value="1000000" min="0" step="10000">
+          <span class="loan-input-suffix">$</span>
+        </div>
+        <input type="range" id="loan-amount-slider" class="loan-slider" min="10000" max="10000000" step="10000" value="1000000">
+      </div>
+
+      <div class="loan-field">
+        <label class="loan-label">Interest rate (annual)</label>
+        <div class="loan-input-wrap">
+          <input type="number" id="loan-rate" class="loan-input" value="20" min="0" max="100" step="0.1">
+          <span class="loan-input-suffix">%</span>
+        </div>
+        <input type="range" id="loan-rate-slider" class="loan-slider" min="0" max="40" step="0.1" value="20">
+      </div>
+
+      <div class="loan-field">
+        <label class="loan-label">Loan term</label>
+        <div class="loan-term-row">
+          <div class="loan-input-wrap">
+            <input type="number" id="loan-term" class="loan-input" value="5" min="1" step="1">
+          </div>
+          <div class="loan-term-unit">
+            <button class="loan-unit-btn active" data-unit="years">years</button>
+            <button class="loan-unit-btn" data-unit="months">mo.</button>
+          </div>
+        </div>
+        <input type="range" id="loan-term-slider" class="loan-slider" min="1" max="30" step="1" value="5">
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="loan-result" id="loan-result">
+      <div class="loan-main">
+        <span class="loan-main-icon">💳</span>
+        <div>
+          <div class="loan-main-value" id="main-value"></div>
+          <div class="loan-main-sub" id="main-sub"></div>
+        </div>
+      </div>
+
+      <div class="loan-cards">
+        <div class="loan-card">
+          <div class="loan-card-label">Total interest</div>
+          <div class="loan-card-value" id="card-overpay"></div>
+        </div>
+        <div class="loan-card">
+          <div class="loan-card-label">Total you'll pay</div>
+          <div class="loan-card-value" id="card-total"></div>
+        </div>
+        <div class="loan-card">
+          <div class="loan-card-label">Interest as % of amount</div>
+          <div class="loan-card-value" id="card-rate"></div>
+        </div>
+      </div>
+
+      <div class="loan-chart-wrap">
+        <div class="loan-chart-title">Remaining balance by month</div>
+        <canvas class="loan-canvas" id="loan-canvas"></canvas>
+        <div class="loan-legend">
+          <div class="loan-legend-item"><span class="loan-legend-dot" style="background:#2563EB;"></span>Remaining principal</div>
+        </div>
+      </div>
+
+      <button class="loan-table-toggle" id="table-toggle">📋 <span>Show payment schedule</span></button>
+      <div class="loan-table-scroll" id="table-scroll">
+        <table class="loan-table">
+          <thead>
+            <tr><th>Mo.</th><th>Payment</th><th>Principal</th><th>Interest</th><th>Balance</th></tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="loan-note">
+      <span class="loan-note-icon">⚠️</span>
+      <span>Calculated using the annuity schedule (equal monthly payments) — the most common method used by banks. Your actual payment may differ due to insurance, fees, disbursement date, and how interest is accrued. This calculator gives a precise mathematical estimate for comparing terms, but doesn't replace your loan agreement.</span>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How the loan calculator works</h2>
+    <p>The calculator computes the payment using the annuity schedule — where you pay the same amount every month for the whole term. Early on, most of the payment goes to interest; toward the end, most goes to paying down the principal. The formula factors in the loan amount, annual rate, and term, and returns the monthly payment, total interest, and total amount paid.</p>
+    <p>Enter the amount, rate, and term — the result recalculates instantly. The chart shows how the remaining balance shrinks over time, and the payment table breaks down each month: how much goes to interest, how much to principal, and what the balance is. This helps you understand the real cost of a loan and compare different terms.</p>
+
+    <h3>What is an annuity payment</h3>
+    <p>An annuity payment means equal payments over the entire loan term. They're easy to plan for since the amount doesn't change. The alternative is a declining-balance schedule, where payments start higher and decrease over time; the total interest is usually lower, but not all banks offer it. This calculator uses the annuity schedule, since it's the most common.</p>
+
+    <h3>How to reduce total interest</h3>
+    <ul>
+      <li>Shorten the loan term — a shorter term means less total interest (but a higher monthly payment).</li>
+      <li>Make early payments — they reduce the principal and the interest charged on it.</li>
+      <li>Compare rates across banks — even 1–2% makes a noticeable difference in the total.</li>
+      <li>Watch out for insurance and fees — they increase the real cost of the loan.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What is total interest on a loan?</div>
+        <div class="faq-a">It's the difference between the total of all payments and the amount you originally borrowed. In effect, it's the cost of using the bank's money — what you pay on top of the principal, in the form of interest.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is most of the payment interest at the start of the term?</div>
+        <div class="faq-a">Interest is charged on the remaining balance. At the start the balance is highest, so more of the payment goes to interest. As you pay down the loan, the balance shrinks and more of each payment goes toward the principal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the calculator account for early repayment?</div>
+        <div class="faq-a">The base calculation shows the payment without early repayments. Paying early reduces the remaining balance and total interest — check your bank's app for the exact benefit, since recalculation rules differ between banks.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will this match the bank's own calculation?</div>
+        <div class="faq-a">The math is exact for the annuity schedule. Small differences can arise from insurance, fees, rounding, and the loan's disbursement date. It's a great tool for comparing terms, but check the final figures in your loan agreement.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference & Age</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendar & World Time</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Shoe Size Chart</span></a>
+      <a class="rel-card" href="clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Clothing Size Chart</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/loan.js?v=20261208"></script>
+</body>
+</html>

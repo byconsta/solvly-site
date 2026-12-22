@@ -1,0 +1,128 @@
+/* ===== LOREM IPSUM ===== */
+.lr-wrap { display: flex; flex-direction: column; gap: 18px; }
+
+.lr-control { display: flex; flex-direction: column; gap: 8px; }
+
+.lr-control-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.lr-control-label strong { color: var(--accent); }
+
+.lr-controls-row {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.lr-controls-row .lr-control:first-child { flex: 1; min-width: 260px; }
+
+.lr-count-block { min-width: 200px; }
+
+.lr-range {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.lr-options {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* Вывод */
+.lr-output-block {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.lr-output-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-bottom: 1.5px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.lr-output-title {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.lr-output-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lr-stats { font-size: 12px; color: var(--muted); }
+
+.lr-output {
+  padding: 20px 22px;
+  background: #fff;
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+.lr-p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.lr-p:last-child { margin-bottom: 0; }
+
+.lr-ul {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lr-ul li {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* HTML-режим */
+.lr-code {
+  margin: 0;
+  padding: 0;
+  background: none;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 700px) {
+  .lr-controls-row { flex-direction: column; gap: 16px; }
+  .lr-controls-row .lr-control:first-child,
+  .lr-count-block { min-width: 100%; width: 100%; }
+  .lr-output { padding: 16px; }
+}

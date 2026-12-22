@@ -1,0 +1,101 @@
+/* ===== IP INFO ===== */
+.ip-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  padding: 48px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.ip-main-card {
+  text-align: center;
+  padding: 32px 24px;
+  background: linear-gradient(135deg, var(--accent) 0%, #1D4ED8 100%);
+  border-radius: var(--radius);
+  color: #fff;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.ip-main-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.ip-main-value {
+  font-size: 36px;
+  font-weight: 800;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+.ip-main-card .btn-copy {
+  background: rgba(255,255,255,0.2);
+  border-color: rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+.ip-main-card .btn-copy:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.ip-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.ip-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ip-card.wide { grid-column: span 2; }
+
+.ip-card-icon { font-size: 20px; }
+
+.ip-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ip-card-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.ip-card-value a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.ip-card-value a:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .ip-cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .ip-card.wide { grid-column: span 2; }
+  .ip-main-value { font-size: 24px; }
+}
+
+@media (max-width: 400px) {
+  .ip-cards-grid { grid-template-columns: 1fr; }
+  .ip-card.wide { grid-column: span 1; }
+}

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regex Tester Online — Test Regular Expressions | Solvly</title>
+  <meta name="description" content="Free online regex tester. Test regular expressions in real time with match highlighting and capture groups.">
+  <meta name="keywords" content="regex tester, regular expression tester online, test regex, regex101 alternative">
+  <link rel="canonical" href="https://solvly.xyz/en/regex-tester.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/regex-tester.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/regex-tester.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/regex-tester.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/regex-tester.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/regex-tester.html">
+  <meta property="og:title" content="Regex Tester — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/regex-tester.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online regex tester. Test regular expressions in real time with match highlighting and capture groups.">
+  <meta property="og:url" content="https://solvly.xyz/en/regex-tester.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Regex Tester Online — Test Regular Expressions">
+  <meta name="twitter:description" content="Free online regex tester. Test regular expressions in real time with match highlighting and capture groups.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/regex-tester.html#app",
+      "name": "Regex Tester",
+      "url": "https://solvly.xyz/en/regex-tester.html",
+      "description": "Free online regex tester. Test regular expressions in real time with match highlighting and capture groups.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Regex Tester",
+          "item": "https://solvly.xyz/en/regex-tester.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/regex-tester.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the difference between the g, i, m flags?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "g (global) finds all matches, not just the first. i (ignore case) ignores letter case. m (multiline) makes ^ and $ work per line instead of for the whole text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are capture groups?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parts of the pattern in parentheses (...) that are \"remembered\" separately. For example, in /(\\d{3})-(\\d{4})/ the first group captures the code, the second the number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't \\w match accented letters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In JavaScript, \\w means only Latin letters A–Z, digits and the underscore. For letters like é or ñ, use \\p{L} with the u flag turned on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are regular expressions the same in JavaScript, PHP and Python?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The core constructs are the same, but there are differences: the syntax of named groups, lookbehind support, flags and Unicode handling. This tester uses the JavaScript engine, so re-check the result in your own language."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Regex tester</span>
+    </nav>
+    <h1 class="tool-title">Regex Tester</h1>
+    <p class="tool-desc">Enter a regex and test text — matches are highlighted instantly. Supports capture groups and all JavaScript flags.</p>
+  </section>
+
+  <section class="converter">
+    <div class="regex-wrap">
+
+      <!-- PATTERN -->
+      <div class="regex-pattern-row">
+        <div class="regex-pattern-wrap">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-pattern" class="regex-pattern-input" placeholder="enter a pattern..." spellcheck="false">
+          <span class="regex-slash">/</span>
+          <input type="text" id="regex-flags" class="regex-flags-input" placeholder="gi" maxlength="6" spellcheck="false">
+        </div>
+        <div class="regex-error" id="regex-error"></div>
+      </div>
+
+      <!-- FLAGS -->
+      <div class="regex-flags-checks">
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="g" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">g — global</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="i" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">i — ignore case</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="m">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">m — multiline</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="s">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">s — dot matches any char</span>
+        </label>
+        <label class="pwd-check small">
+          <input type="checkbox" data-flag="u">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">u — unicode</span>
+        </label>
+      </div>
+
+      <!-- TEXT -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">Test text</label>
+        <div class="regex-highlight-wrap">
+          <div id="regex-highlight" class="regex-highlight"></div>
+          <textarea id="regex-test-text" class="regex-textarea" spellcheck="false" placeholder="Paste text to test the regex against..."></textarea>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div class="regex-result-info" id="regex-result-info"></div>
+
+      <!-- GROUPS -->
+      <div id="regex-groups-wrap" style="display:none;">
+        <div class="section-header" style="margin-top:20px;">
+          <span class="section-title">Matches and groups</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="regex-matches-list" id="regex-matches-list"></div>
+      </div>
+
+      <!-- CHEATSHEET -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Regex cheat sheet</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="regex-cheatsheet">
+        <div class="regex-cheat-item"><code>.</code><span>any character</span></div>
+        <div class="regex-cheat-item"><code>\d</code><span>digit [0-9]</span></div>
+        <div class="regex-cheat-item"><code>\w</code><span>letter, digit, _</span></div>
+        <div class="regex-cheat-item"><code>\s</code><span>whitespace character</span></div>
+        <div class="regex-cheat-item"><code>^</code><span>start of line</span></div>
+        <div class="regex-cheat-item"><code>$</code><span>end of line</span></div>
+        <div class="regex-cheat-item"><code>*</code><span>0 or more times</span></div>
+        <div class="regex-cheat-item"><code>+</code><span>1 or more times</span></div>
+        <div class="regex-cheat-item"><code>?</code><span>0 or 1 time</span></div>
+        <div class="regex-cheat-item"><code>{n,m}</code><span>n to m times</span></div>
+        <div class="regex-cheat-item"><code>[abc]</code><span>one of these characters</span></div>
+        <div class="regex-cheat-item"><code>(...)</code><span>capture group</span></div>
+        <div class="regex-cheat-item"><code>(?:...)</code><span>non-capturing group</span></div>
+        <div class="regex-cheat-item"><code>a|b</code><span>a or b</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Regex tester online</h2>
+    <p>The tool lets you test regex patterns in real time, see matches highlighted right in the text, and analyze capture groups. Uses the JavaScript regular expression engine.</p>
+
+    <!-- ENRICH-EN -->
+    <h3>Ready-made patterns</h3>
+    <ul>
+      <li><strong>US-style date MM/DD/YYYY</strong> — <code>\b\d{2}\/\d{2}\/\d{4}\b</code></li>
+      <li><strong>Number with decimals</strong> — <code>-?\d+(?:\.\d+)?</code></li>
+      <li><strong>HEX color</strong> — <code>#(?:[0-9a-fA-F]{3}){1,2}\b</code></li>
+      <li><strong>Web address</strong> — <code>https?:\/\/[^\s]+</code></li>
+      <li><strong>Email (simplified)</strong> — <code>^[^\s@]+@[^\s@]+\.[^\s@]+$</code></li>
+      <li><strong>IPv4 (no range check)</strong> — <code>\b(?:\d{1,3}\.){3}\d{1,3}\b</code></li>
+    </ul>
+    <p>These are handy for searching and extracting data. For strict validation (an email address, say), a single regex is usually not enough.</p>
+
+    <h3>Greedy and lazy quantifiers</h3>
+    <p>The quantifiers <code>*</code> and <code>+</code> are “greedy” by default: they match as much as possible. In the text <code>&lt;b&gt;one&lt;/b&gt; and &lt;b&gt;two&lt;/b&gt;</code>, the pattern <code>&lt;b&gt;.*&lt;/b&gt;</code> matches everything from the first tag to the last, while the lazy <code>&lt;b&gt;.*?&lt;/b&gt;</code> finds two separate matches.</p>
+
+    <h3>Letters beyond A–Z</h3>
+    <p>In JavaScript, <code>\w</code> and <code>\b</code> only know Latin letters, digits and the underscore, so words like “café”, “naïve” or “Zoë” are split at the accented letter. Turn on the <code>u</code> flag and use <code>\p{L}</code>, which matches letters of any alphabet.</p>
+
+    <h3>Useful constructs</h3>
+    <ul>
+      <li><code>(?&lt;year&gt;\d{4})</code> — a named capture group.</li>
+      <li><code>(?=...)</code> and <code>(?!...)</code> — check that some text does (or doesn't) follow, without consuming it.</li>
+      <li><code>(?&lt;=...)</code> — check what comes before the match (supported in modern browsers).</li>
+      <li>The characters <code>. * + ? ( ) [ ] { } \ ^ $ |</code> must be escaped with a backslash if you want to match them literally.</li>
+    </ul>
+
+    <h3>Slow regular expressions</h3>
+    <p>Nested quantifiers such as <code>(a+)+</code> can cause catastrophic backtracking on long text: matching starts taking seconds or longer. If the tester freezes on your input, simplify the pattern and avoid nested repetition.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the difference between the g, i, m flags?</div>
+        <div class="faq-a">g (global) finds all matches, not just the first. i (ignore case) ignores letter case. m (multiline) makes ^ and $ work per line instead of for the whole text.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What are capture groups?</div>
+        <div class="faq-a">Parts of the pattern in parentheses (...) that are "remembered" separately. For example, in /(\d{3})-(\d{4})/ the first group captures the code, the second the number.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why doesn't \w match accented letters?</div>
+        <div class="faq-a">In JavaScript, \w means only Latin letters A–Z, digits and the underscore. For letters like é or ñ, use \p{L} with the u flag turned on.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are regular expressions the same in JavaScript, PHP and Python?</div>
+        <div class="faq-a">The core constructs are the same, but there are differences: the syntax of named groups, lookbehind support, flags and Unicode handling. This tester uses the JavaScript engine, so re-check the result in your own language.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Data Visualization</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS & JS Minifier</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON Tools</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON Converter</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Encode / Decode</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/regex-tester.js?v=20261208"></script>
+</body>
+</html>

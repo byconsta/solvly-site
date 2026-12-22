@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Кредитный калькулятор онлайн — расчёт платежа и переплаты | Solvly</title>
+  <meta name="description" content="Кредитный калькулятор: рассчитайте ежемесячный платёж, переплату и общую сумму по кредиту. Аннуитетная схема, график погашения по месяцам. Бесплатно, прямо в браузере.">
+  <meta name="keywords" content="кредитный калькулятор, калькулятор кредита, ежемесячный платёж, переплата по кредиту, аннуитетный платёж, график погашения, расчёт кредита онлайн">
+  <link rel="canonical" href="https://solvly.xyz/loan.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/loan.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/loan.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/loan.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/loan.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/loan.html">
+  <meta property="og:title" content="Кредитный калькулятор — платёж и переплата">
+  <meta property="og:description" content="Рассчитайте ежемесячный платёж, переплату и график погашения кредита прямо в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/loan.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/loan.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Кредитный калькулятор онлайн — расчёт платежа и переплаты">
+  <meta name="twitter:description" content="Кредитный калькулятор: рассчитайте ежемесячный платёж, переплату и общую сумму по кредиту. Аннуитетная схема, график погашения по месяцам. Бесплатно, прямо в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/loan.html#app",
+      "name": "Кредитный калькулятор",
+      "url": "https://solvly.xyz/loan.html",
+      "description": "Кредитный калькулятор: рассчитайте ежемесячный платёж, переплату и общую сумму по кредиту. Аннуитетная схема, график погашения по месяцам. Бесплатно, прямо в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Кредитный калькулятор",
+          "item": "https://solvly.xyz/loan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/loan.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что такое переплата по кредиту?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это разница между общей суммой всех платежей и суммой, которую вы взяли в кредит. Фактически это стоимость пользования деньгами банка — то, что вы платите сверх тела кредита в виде процентов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему в начале срока большая часть платежа — это проценты?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Проценты начисляются на остаток долга. В начале остаток максимальный, поэтому и процентов больше. По мере погашения остаток уменьшается, и всё большая часть платежа идёт на само тело кредита."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Учитывает ли калькулятор досрочное погашение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Базовый расчёт показывает платёж без досрочных взносов. Досрочное погашение уменьшает остаток долга и переплату — точную выгоду лучше уточнять в приложении банка, так как порядок пересчёта у разных банков отличается."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Совпадёт ли расчёт с банковским?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Математически расчёт точен для аннуитетной схемы. Небольшие расхождения возможны из-за страховок, комиссий, округлений и даты выдачи кредита. Для сравнения условий калькулятор подходит полностью, но итоговые цифры смотрите в договоре."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Кредитный калькулятор</span>
+    </nav>
+    <h1 class="tool-title">Кредитный калькулятор</h1>
+    <p class="tool-desc">Рассчитайте ежемесячный платёж, переплату и общую стоимость кредита по аннуитетной схеме. Введите сумму, ставку и срок — увидите платёж, график уменьшения долга и полную таблицу платежей по месяцам. Всё считается в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="loan-box">
+      <div class="loan-field">
+        <label class="loan-label">Сумма кредита</label>
+        <div class="loan-input-wrap">
+          <input type="number" id="loan-amount" class="loan-input" value="1000000" min="0" step="10000">
+          <span class="loan-input-suffix">₽</span>
+        </div>
+        <input type="range" id="loan-amount-slider" class="loan-slider" min="10000" max="10000000" step="10000" value="1000000">
+      </div>
+
+      <div class="loan-field">
+        <label class="loan-label">Процентная ставка (годовых)</label>
+        <div class="loan-input-wrap">
+          <input type="number" id="loan-rate" class="loan-input" value="20" min="0" max="100" step="0.1">
+          <span class="loan-input-suffix">%</span>
+        </div>
+        <input type="range" id="loan-rate-slider" class="loan-slider" min="0" max="40" step="0.1" value="20">
+      </div>
+
+      <div class="loan-field">
+        <label class="loan-label">Срок кредита</label>
+        <div class="loan-term-row">
+          <div class="loan-input-wrap">
+            <input type="number" id="loan-term" class="loan-input" value="5" min="1" step="1">
+          </div>
+          <div class="loan-term-unit">
+            <button class="loan-unit-btn active" data-unit="years">лет</button>
+            <button class="loan-unit-btn" data-unit="months">мес.</button>
+          </div>
+        </div>
+        <input type="range" id="loan-term-slider" class="loan-slider" min="1" max="30" step="1" value="5">
+      </div>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="loan-result" id="loan-result">
+      <div class="loan-main">
+        <span class="loan-main-icon">💳</span>
+        <div>
+          <div class="loan-main-value" id="main-value"></div>
+          <div class="loan-main-sub" id="main-sub"></div>
+        </div>
+      </div>
+
+      <div class="loan-cards">
+        <div class="loan-card">
+          <div class="loan-card-label">Переплата</div>
+          <div class="loan-card-value" id="card-overpay"></div>
+        </div>
+        <div class="loan-card">
+          <div class="loan-card-label">Всего выплатите</div>
+          <div class="loan-card-value" id="card-total"></div>
+        </div>
+        <div class="loan-card">
+          <div class="loan-card-label">Переплата от суммы</div>
+          <div class="loan-card-value" id="card-rate"></div>
+        </div>
+      </div>
+
+      <div class="loan-chart-wrap">
+        <div class="loan-chart-title">Остаток долга по месяцам</div>
+        <canvas class="loan-canvas" id="loan-canvas"></canvas>
+        <div class="loan-legend">
+          <div class="loan-legend-item"><span class="loan-legend-dot" style="background:#2563EB;"></span>Остаток основного долга</div>
+        </div>
+      </div>
+
+      <button class="loan-table-toggle" id="table-toggle">📋 <span>Показать график платежей</span></button>
+      <div class="loan-table-scroll" id="table-scroll">
+        <table class="loan-table">
+          <thead>
+            <tr><th>Мес.</th><th>Платёж</th><th>Основной долг</th><th>Проценты</th><th>Остаток</th></tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="loan-note">
+      <span class="loan-note-icon">⚠️</span>
+      <span>Расчёт по аннуитетной схеме (равные ежемесячные платежи) — самой распространённой в банках. Реальный платёж может отличаться из-за страховок, комиссий, даты выдачи и способа начисления процентов. Калькулятор даёт точную математическую оценку для сравнения условий, но не заменяет договор с банком.</span>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как работает кредитный калькулятор</h2>
+    <p>Калькулятор считает платёж по аннуитетной схеме — когда весь срок вы платите одинаковую сумму каждый месяц. В начале большая часть платежа идёт на проценты, а ближе к концу — на погашение основного долга. Формула учитывает сумму кредита, годовую ставку и срок, и выдаёт размер ежемесячного платежа, полную переплату и общую сумму выплат.</p>
+    <p>Введите сумму, ставку и срок — результат пересчитывается мгновенно. График показывает, как уменьшается остаток долга, а таблица платежей расписывает каждый месяц: сколько уходит на проценты, сколько на тело кредита и какой остаток. Это помогает понять реальную стоимость кредита и сравнить разные условия.</p>
+
+    <h3>Что такое аннуитетный платёж</h3>
+    <p>Аннуитетный платёж — это равные выплаты в течение всего срока кредита. Их удобно планировать, потому что сумма не меняется. Альтернатива — дифференцированные платежи, при которых сначала платежи больше, а потом уменьшаются; итоговая переплата по ним обычно меньше, но не все банки их предлагают. Этот калькулятор использует аннуитетную схему как наиболее распространённую.</p>
+
+    <h3>Как уменьшить переплату</h3>
+    <ul>
+      <li>Сократите срок кредита — чем короче срок, тем меньше переплата (но выше ежемесячный платёж).</li>
+      <li>Вносите досрочные платежи — они уменьшают основной долг и проценты на него.</li>
+      <li>Сравните ставки в разных банках — даже 1–2% заметно влияют на итоговую сумму.</li>
+      <li>Обратите внимание на страховки и комиссии — они увеличивают реальную стоимость кредита.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что такое переплата по кредиту?</div>
+        <div class="faq-a">Это разница между общей суммой всех платежей и суммой, которую вы взяли в кредит. Фактически это стоимость пользования деньгами банка — то, что вы платите сверх тела кредита в виде процентов.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему в начале срока большая часть платежа — это проценты?</div>
+        <div class="faq-a">Проценты начисляются на остаток долга. В начале остаток максимальный, поэтому и процентов больше. По мере погашения остаток уменьшается, и всё большая часть платежа идёт на само тело кредита.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Учитывает ли калькулятор досрочное погашение?</div>
+        <div class="faq-a">Базовый расчёт показывает платёж без досрочных взносов. Досрочное погашение уменьшает остаток долга и переплату — точную выгоду лучше уточнять в приложении банка, так как порядок пересчёта у разных банков отличается.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Совпадёт ли расчёт с банковским?</div>
+        <div class="faq-a">Математически расчёт точен для аннуитетной схемы. Небольшие расхождения возможны из-за страховок, комиссий, округлений и даты выдачи кредита. Для сравнения условий калькулятор подходит полностью, но итоговые цифры смотрите в договоре.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Разница дат и возраст</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Календарь и мировое время</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Конвертор единиц измерения</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Алко-конвертер</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Размеры обуви</span></a>
+      <a class="rel-card" href="clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Размеры одежды</span></a>
+    </div>
+    <p class="related-note">Раздел «Числа» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/loan.js?v=20261208"></script>
+</body>
+</html>

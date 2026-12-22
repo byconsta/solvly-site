@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Redact PDF Online — Remove Text, Don't Just Black It Out | Solvly</title>
+  <meta name="description" content="Truly hide passport numbers, amounts and addresses in a PDF: the text is deleted from the file, not just hidden under a black rectangle. Preview before saving, all in your browser.">
+  <meta name="keywords" content="redact pdf online, remove text from pdf, black out pdf online, remove sensitive data from pdf, hide personal data in pdf">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-redact.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-redact.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-redact.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-redact.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-redact.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-redact.html">
+  <meta property="og:title" content="Redact PDF Online — Remove Text, Don't Just Black It Out">
+  <meta property="og:description" content="Truly hide passport numbers, amounts and addresses in a PDF: the text is deleted from the file, not just hidden under a black rectangle. Preview before saving, all in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-redact.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-redact.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Redact PDF Online — Remove Text, Don't Just Black It Out">
+  <meta name="twitter:description" content="Truly hide passport numbers, amounts and addresses in a PDF: the text is deleted from the file, not just hidden under a black rectangle. Preview before saving, all in your browser.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-redact.html#app",
+      "name": "Redact PDF",
+      "url": "https://solvly.xyz/en/pdf-redact.html",
+      "description": "Truly hide passport numbers, amounts and addresses in a PDF: the text is deleted from the file, not just hidden under a black rectangle. Preview before saving, all in your browser.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Redact PDF",
+          "item": "https://solvly.xyz/en/pdf-redact.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-redact.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it really impossible to recover the data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The removed text can't be extracted from the finished file — it's not in the page content anymore. But no tool can give a full guarantee: data can be duplicated in the document's metadata, in attachments, or in bookmarks. For especially sensitive documents, check the result: open the saved file, try selecting and copying the blacked-out area, and run it through a PDF text-extraction tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did the whole line disappear along with the number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That means the line is drawn in the file as a single chunk, and only the whole chunk can be removed — not part of it. This happens often, which is why the list of what will be deleted is shown beforehand. If losing the neighboring text isn't acceptable, you'll need to leave the line as is and cover it only visually, keeping in mind the text will stay in the file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with scans and photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but differently: a scan has no text, only an image, so the area is simply covered with an opaque rectangle. There's nothing to copy out of an image, so that's enough for scans — just make sure to fully cover the area, with some margin at the edges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the document uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The file is read and rebuilt right in your browser. For a tool that handles contracts and documents with personal data, that matters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the document stay printable and searchable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Only the text in the selected areas is removed — everything else, including fonts and layout, stays unchanged. Searching the document still works — the redacted words just aren't in it anymore."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I redact data on all pages at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Areas are selected on each page separately — that's more reliable, because headers and text placement usually differ between pages. Switch between pages with the buttons; all your selections are kept and saved into the final file together."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Redact PDF</span>
+    </nav>
+    <h1 class="tool-title">Redact PDF</h1>
+    <p class="tool-desc">Drag over what you want to hide — a passport number, an amount, an address, a name. The text is <b>deleted from the file</b>, not painted over: it won't be possible to copy it out of the finished document. Before saving, you'll see exactly what will disappear. The file is processed in your browser and never leaves it.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="rd-alert">
+      <span class="rd-alert-i">⚠️</span>
+      <div>
+        <b>A black rectangle doesn't hide text.</b>
+        Most editors and online services just draw a shape on top — the text itself stays
+        in the file, and it can be selected with the mouse and copied. This is exactly how
+        documents people thought were anonymized end up leaking. Here, the text is cut out
+        of the page content.
+      </div>
+    </div>
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept=".pdf,application/pdf">
+      <div class="img-dropzone-icon">🖍️</div>
+      <div class="img-dropzone-title">Drop a PDF here</div>
+      <div class="img-dropzone-sub">A contract, a statement, a scanned document</div>
+      <button class="btn-action" style="pointer-events:none;">Choose PDF</button>
+    </div>
+
+    <div class="rd-stage" id="rd-stage">
+      <div class="rd-grid">
+
+        <div class="rd-left">
+          <div class="rd-nav">
+            <button class="rd-navbtn" id="rd-prev" type="button">‹ Back</button>
+            <span class="rd-pageinfo" id="rd-pageinfo"></span>
+            <button class="rd-navbtn" id="rd-next" type="button">Next ›</button>
+          </div>
+          <div class="rd-page" id="rd-page">
+            <canvas id="rd-canvas"></canvas>
+            <div class="rd-layer" id="rd-layer"></div>
+          </div>
+          <p class="rd-hint">Hold the left mouse button and drag over what you want to hide. The cross removes a selection.</p>
+        </div>
+
+        <div class="rd-right">
+          <div class="rd-block">
+            <div class="rd-block-t">Preview before saving</div>
+            <div class="rd-preview" id="rd-preview"></div>
+          </div>
+
+          <div class="rd-count" id="rd-list"></div>
+
+          <button class="btn-action rd-save" id="rd-save" type="button" disabled>⬇ Download without the data</button>
+          <button class="rd-btn" id="rd-clear" type="button">Clear selections on this page</button>
+          <button class="rd-btn" id="rd-new" type="button">Another document</button>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Why a black rectangle doesn't work</h2>
+    <p>A PDF document is built in layers: the text is stored separately from how it looks on screen. When a black shape is drawn over a line, only the picture changes — the line itself stays untouched in the file. All it takes is selecting the blacked-out area with the mouse and copying it to read the "hidden" data. Opening the file in a text editor or running it through any text-extraction tool shows the data too.</p>
+    <p>This is a recurring failure for organizations: documents get published where names, contract amounts and addresses can still be read under the black bars. The problem isn't carelessness — it's that the tool merely looked like it had hidden the data.</p>
+
+    <h3>How this tool redacts</h3>
+    <p>The selected area is converted into page coordinates, and then the operators drawing the text that falls inside it are removed from the document's content. The line physically disappears from the file — it can't be selected, copied, or extracted by any program. The black rectangle is still drawn, but now purely as a visual marker: so the reader can see something was hidden, and to cover images that have no text to cut out.</p>
+
+    <h3>What's worth checking before you send it</h3>
+    <p>Text in a PDF is often drawn in chunks, and the boundaries of those chunks don't always match what the eye sees. Sometimes an entire line is drawn with a single operator — in that case, deleting a passport number will also remove the name next to it. That's why the list of what will be deleted is shown before saving: check it and shrink the area if needed.</p>
+    <p>A note on scans. If the document is a photograph of a page, there's no text in it at all — just an image. There's nothing to cut out, so the rectangle simply covers part of the picture, and that's enough: you can't copy data out of a raster image. But keep in mind text recognition could still read it if the rectangle doesn't fully cover the area.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is it really impossible to recover the data?</div>
+        <div class="faq-a">The removed text can't be extracted from the finished file — it's not in the page content anymore. But no tool can give a full guarantee: data can be duplicated in the document's metadata, in attachments, or in bookmarks. For especially sensitive documents, check the result: open the saved file, try selecting and copying the blacked-out area, and run it through a PDF text-extraction tool.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why did the whole line disappear along with the number?</div>
+        <div class="faq-a">That means the line is drawn in the file as a single chunk, and only the whole chunk can be removed — not part of it. This happens often, which is why the list of what will be deleted is shown beforehand. If losing the neighboring text isn't acceptable, you'll need to leave the line as is and cover it only visually, keeping in mind the text will stay in the file.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it work with scans and photos?</div>
+        <div class="faq-a">Yes, but differently: a scan has no text, only an image, so the area is simply covered with an opaque rectangle. There's nothing to copy out of an image, so that's enough for scans — just make sure to fully cover the area, with some margin at the edges.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the document uploaded to a server?</div>
+        <div class="faq-a">No. The file is read and rebuilt right in your browser. For a tool that handles contracts and documents with personal data, that matters.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will the document stay printable and searchable?</div>
+        <div class="faq-a">Yes. Only the text in the selected areas is removed — everything else, including fonts and layout, stays unchanged. Searching the document still works — the redacted words just aren't in it anymore.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I redact data on all pages at once?</div>
+        <div class="faq-a">Areas are selected on each page separately — that's more reliable, because headers and text placement usually differ between pages. Switch between pages with the buttons; all your selections are kept and saved into the final file together.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/sign-pdf.html"><span class="rel-icon">✍️</span><span class="rel-name">Sign PDF</span></a>
+      <a class="rel-card" href="/en/pdf-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate PDF</span></a>
+      <a class="rel-card" href="/en/pdf-page-numbers.html"><span class="rel-icon">🔢</span><span class="rel-name">PDF Page Numbers</span></a>
+      <a class="rel-card" href="/en/pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Watermark PDF</span></a>
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF to Text</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Open File (viewer)</span></a>
+    </div>
+    <p class="related-note">The "PDF" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-redact.js?v=20261208" type="module"></script>
+</body>
+</html>

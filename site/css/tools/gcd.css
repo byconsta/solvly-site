@@ -1,0 +1,17 @@
+/* ===== GCD ===== */
+.gc-wrap { display: flex; flex-direction: column; gap: 14px; max-width: 640px; margin: 0 auto; }
+.gc-field { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.gc-field input { width: 100%; box-sizing: border-box; padding: 13px 14px; font-family: 'Inter', sans-serif; font-size: 18px; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 12px; outline: none; }
+.gc-field input:focus { border-color: var(--accent); }
+.gc-err { min-height: 18px; font-size: 13px; color: #dc2626; }
+.gc-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.gc-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.gc-card span { font-size: 12px; font-weight: 600; color: var(--muted); }
+.gc-card b { font-size: 24px; font-weight: 800; word-break: break-all; }
+.gc-main { background: var(--accent-light, #eff4ff); border-color: transparent; }
+.gc-main b { color: var(--accent); }
+.gc-h { font-size: 15px; font-weight: 700; margin: 6px 0 0; }
+.gc-fac { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.gc-fac li { padding: 10px 14px; background: var(--surface); border-radius: 10px; font-size: 15px; word-break: break-word; }
+.gc-fac li b { color: var(--accent); }
+@media (max-width: 480px) { .gc-cards { grid-template-columns: 1fr; } }

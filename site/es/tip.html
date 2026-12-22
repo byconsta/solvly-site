@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de propina online — dividir la cuenta | Solvly</title>
+  <meta name="description" content="Calcula la propina y divide la cuenta a partes iguales: importe de la propina, total y cantidad por persona, con redondeo opcional.">
+  <meta name="keywords" content="calculadora de propina, propina en restaurante, dividir la cuenta, cuánto dejar de propina">
+  <link rel="canonical" href="https://solvly.xyz/es/tip.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/tip.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/tip.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/tip.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/tip.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/tip.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/tip.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Calculadora de propina online — dividir la cuenta">
+  <meta property="og:description" content="Calcula la propina y divide la cuenta a partes iguales: importe de la propina, total y cantidad por persona, con redondeo opcional.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/tip.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de propina online — dividir la cuenta">
+  <meta name="twitter:description" content="Calcula la propina y divide la cuenta a partes iguales: importe de la propina, total y cantidad por persona, con redondeo opcional.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/tip.html#app",
+      "name": "Calculadora de propina y cuenta dividida",
+      "url": "https://solvly.xyz/es/tip.html",
+      "description": "Calcula la propina y divide la cuenta a partes iguales: importe de la propina, total y cantidad por persona, con redondeo opcional.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de propina y cuenta dividida",
+          "item": "https://solvly.xyz/es/tip.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/tip.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto se suele dejar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del país y del local: 15–20 % en EE. UU., poco o nada donde el servicio ya está incluido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La propina se calcula sobre el importe con impuestos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo decides tú: introduce la cantidad sobre la que quieres aplicar el porcentaje."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían mis datos a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, todo se calcula en tu navegador."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calculadora de propina y cuenta dividida</span>
+    </nav>
+    <h1 class="tool-title">Calculadora de propina y cuenta dividida</h1>
+    <p class="tool-desc">Introduce la cuenta, el porcentaje de propina y el número de personas para obtener el total y la parte de cada uno.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="tp-wrap">
+      <div class="tp-form">
+        <label class="tp-field tp-wide"><span>Importe de la cuenta</span><input type="text" id="tp-bill" inputmode="decimal" value="80" autocomplete="off"></label>
+        <label class="tp-field"><span>Propina, %</span><input type="number" id="tp-pct" min="0" max="100" step="0.5" value="10" inputmode="decimal"></label>
+        <label class="tp-field"><span>Personas</span><input type="number" id="tp-ppl" min="1" max="100" value="2" inputmode="numeric"></label>
+      </div>
+      <div class="tp-chips"><button type="button" class="tp-chip" data-p="0">0%</button><button type="button" class="tp-chip" data-p="5">5%</button><button type="button" class="tp-chip" data-p="10">10%</button><button type="button" class="tp-chip" data-p="15">15%</button><button type="button" class="tp-chip" data-p="20">20%</button></div>
+      <label class="tp-check"><input type="checkbox" id="tp-round"> Redondear hacia arriba por persona</label>
+      <div class="tp-cards">
+        <div class="tp-card"><span>Propina</span><b id="tp-tip">—</b></div>
+        <div class="tp-card"><span>Total</span><b id="tp-total">—</b></div>
+        <div class="tp-card tp-main"><span>Por persona</span><b id="tp-per">—</b></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo se calcula la propina</h2>
+    <p>La propina es un porcentaje de la cuenta. El total es la cuenta más la propina y la parte de cada persona es el total dividido entre el número de personas. En España es habitual dejar poco o nada; en otros países las costumbres son distintas.</p>
+
+    <h3>Redondeo</h3>
+    <p>Activa el redondeo hacia arriba para pagar importes enteros: cada uno paga algo más y la diferencia va a la propina.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuánto se suele dejar?</div>
+        <div class="faq-a">Depende del país y del local: 15–20 % en EE. UU., poco o nada donde el servicio ya está incluido.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La propina se calcula sobre el importe con impuestos?</div>
+        <div class="faq-a">Lo decides tú: introduce la cantidad sobre la que quieres aplicar el porcentaje.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían mis datos a algún sitio?</div>
+        <div class="faq-a">No, todo se calcula en tu navegador.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Calculadora de porcentajes</span></a>
+      <a class="rel-card" href="vat.html"><span class="rel-icon">🧾</span><span class="rel-name">Calculadora de IVA</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculadora</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Calculadora de préstamos</span></a>
+      <a class="rel-card" href="compound.html"><span class="rel-icon">📈</span><span class="rel-name">Calculadora de interés compuesto</span></a>
+      <a class="rel-card" href="random.html"><span class="rel-icon">🎰</span><span class="rel-name">Selector aleatorio</span></a>
+    </div>
+    <p class="related-note">La sección «Números» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/tip.js?v=20261208"></script>
+</body>
+</html>

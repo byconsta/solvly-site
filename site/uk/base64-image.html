@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Base64 ↔ картинка онлайн — конвертор зображень у Base64 | Solvly</title>
+  <meta name="description" content="Безкоштовний конвертор Base64 ↔ зображення. Перетворіть картинку на Base64 (data URI) або декодуйте Base64 назад у зображення прямо в браузері. Без завантаження на сервер.">
+  <meta name="keywords" content="base64 картинка, зображення в base64, base64 в картинку, data uri конвертор, картинка в data uri, декодувати base64 зображення">
+  <link rel="canonical" href="https://solvly.xyz/uk/base64-image.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/base64-image.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/base64-image.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/base64-image.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/base64-image.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/base64-image.html">
+  <meta property="og:title" content="Base64 ↔ картинка онлайн — Solvly">
+  <meta property="og:description" content="Кодуйте зображення в Base64 (data URI) і декодуйте назад. Усе в браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/base64-image.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/base64-image.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Base64 ↔ картинка онлайн — конвертор зображень у Base64">
+  <meta name="twitter:description" content="Безкоштовний конвертор Base64 ↔ зображення. Перетворіть картинку на Base64 (data URI) або декодуйте Base64 назад у зображення прямо в браузері. Без завантаження на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/base64-image.html#app",
+      "name": "Base64 ↔ картинка",
+      "url": "https://solvly.xyz/uk/base64-image.html",
+      "description": "Безкоштовний конвертор Base64 ↔ зображення. Перетворіть картинку на Base64 (data URI) або декодуйте Base64 назад у зображення прямо в браузері. Без завантаження на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Зображення",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Base64 ↔ картинка",
+          "item": "https://solvly.xyz/uk/base64-image.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/base64-image.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи завантажується зображення на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Кодування й декодування виконуються через FileReader і Canvas прямо в браузері. Картинка не залишає ваш пристрій."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому рядок Base64 більший за сам файл?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Base64 кодує кожні 3 байти чотирма символами, тому розмір зростає приблизно на 33 %. Це нормальна плата за текстове представлення двійкових даних."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна вставити рядок без префікса data:?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. У режимі декодування можна вставити як повний data URI, так і «голий» рядок Base64 — інструмент спробує визначити формат автоматично й покаже картинку."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Які формати підтримуються?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Будь-які растрові формати, які розуміє браузер: PNG, JPG, WebP, GIF, а також SVG. Формат зберігається під час кодування й визначається з префікса під час декодування."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Base64 ↔ картинка</span></nav>
+    <h1 class="tool-title">Base64 ↔ картинка</h1>
+    <p class="tool-desc">Перетворіть зображення на рядок Base64 (data URI) або декодуйте Base64 назад у картинку. Усе рахується в браузері — файли не йдуть на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- РЕЖИМ -->
+    <div class="vat-mode-tabs" style="margin-bottom:20px;">
+      <button class="vat-mode-tab active" data-mode="encode">Картинка → Base64</button>
+      <button class="vat-mode-tab" data-mode="decode">Base64 → картинка</button>
+    </div>
+
+    <!-- ===== РЕЖИМ КОДИРОВАНИЯ ===== -->
+    <div id="mode-encode">
+      <div class="img-dropzone" id="dropzone">
+        <input type="file" id="file-input" accept="image/*">
+        <div class="img-dropzone-icon">🖼️</div>
+        <div class="img-dropzone-title">Перетягніть зображення сюди</div>
+        <div class="img-dropzone-sub">JPG, PNG, WebP, GIF, SVG · або вставте з буфера (Ctrl+V)</div>
+        <button class="btn-action" style="pointer-events:none;">Вибрати файл</button>
+      </div>
+
+      <div class="b64-enc-result" id="enc-result" style="display:none;">
+        <div class="b64-preview-row">
+          <div class="b64-preview-box">
+            <img id="enc-preview" alt="Прев’ю зображення">
+          </div>
+          <div class="b64-file-meta" id="enc-meta"></div>
+        </div>
+
+        <div class="b64-out-head">
+          <span class="textarea-label">Результат</span>
+          <div class="b64-copy-group">
+            <button class="format-copy" data-copy="datauri">Копіювати data URI</button>
+            <button class="format-copy" data-copy="raw">Лише Base64</button>
+            <button class="format-copy" data-copy="css">CSS background</button>
+            <button class="format-copy" data-copy="img">&lt;img&gt;</button>
+          </div>
+        </div>
+        <textarea id="enc-output" readonly spellcheck="false"></textarea>
+        <div class="b64-size-note" id="enc-size"></div>
+
+        <button class="btn-action-outline" id="enc-clear">Очистити</button>
+      </div>
+    </div>
+
+    <!-- ===== РЕЖИМ ДЕКОДИРОВАНИЯ ===== -->
+    <div id="mode-decode" style="display:none;">
+      <span class="textarea-label">Вставте Base64 або data URI</span>
+      <textarea id="dec-input" spellcheck="false" placeholder="data:image/png;base64,iVBORw0KGgo...
+
+або просто рядок Base64 без префікса"></textarea>
+
+      <div class="b64-dec-actions">
+        <button class="btn-action" id="dec-btn">Показати зображення</button>
+        <button class="btn-action-outline" id="dec-clear">Очистити</button>
+      </div>
+
+      <div class="b64-dec-error" id="dec-error" style="display:none;"></div>
+
+      <div class="b64-dec-result" id="dec-result" style="display:none;"><div class="b64-preview-box b64-preview-box--decoded"> <img id="dec-preview" alt="Декодоване зображення"> </div> <div class="b64-file-meta" id="dec-meta"></div> <a class="btn-action" id="dec-download" download="image">⬇ Завантажити зображення</a>>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке Base64 для зображень</h2>
+    <p>Base64 — спосіб подати двійкові дані (зокрема картинку) у вигляді звичайного текстового рядка. Зображення, закодоване в Base64 і забезпечене префіксом <code>data:image/...;base64,</code>, перетворюється на так званий data URI — самодостатнє посилання, яке можна вставити прямо в HTML або CSS без окремого файлу.</p>
+
+    <h3>Навіщо це потрібно</h3>
+    <ul>
+      <li><strong>Вбудовування в CSS/HTML</strong> — маленькі іконки й логотипи можна вшити прямо в код і прибрати зайвий мережевий запит.</li>
+      <li><strong>Пересилання в JSON або API</strong> — картинку зручно передати текстом усередині даних.</li>
+      <li><strong>Листи й шаблони</strong> — деякі поштові шаблони використовують вбудовані зображення.</li>
+    </ul>
+
+    <h3>Коли краще не використовувати</h3>
+    <ul>
+      <li>Для великих зображень — Base64 збільшує розмір приблизно на 33 % і не кешується окремо.</li>
+      <li>Коли картинка повторюється на багатьох сторінках — звичайний файл вигідніший завдяки кешуванню.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажується зображення на сервер?</div>
+        <div class="faq-a">Ні. Кодування й декодування виконуються через FileReader і Canvas прямо в браузері. Картинка не залишає ваш пристрій.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому рядок Base64 більший за сам файл?</div>
+        <div class="faq-a">Base64 кодує кожні 3 байти чотирма символами, тому розмір зростає приблизно на 33 %. Це нормальна плата за текстове представлення двійкових даних.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна вставити рядок без префікса data:?</div>
+        <div class="faq-a">Так. У режимі декодування можна вставити як повний data URI, так і «голий» рядок Base64 — інструмент спробує визначити формат автоматично й покаже картинку.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Які формати підтримуються?</div>
+        <div class="faq-a">Будь-які растрові формати, які розуміє браузер: PNG, JPG, WebP, GIF, а також SVG. Формат зберігається під час кодування й визначається з префікса під час декодування.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/favicon-generator.html"><span class="rel-icon">⭐</span><span class="rel-name">Генератор favicon</span></a> <a class="rel-card" href="/uk/img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Стиснення зображень</span></a> <a class="rel-card" href="/uk/compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Стиснути фото до розміру</span></a> <a class="rel-card" href="/uk/img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Водяний знак на фото</span></a> <a class="rel-card" href="/uk/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Зміна розміру фото</span></a> <a class="rel-card" href="/uk/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрізання зображення (crop)</span></a></div>
+    <p class="related-note">Розділ «Зображення» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/base64-image.js?v=20261208"></script>
+</body>
+</html>

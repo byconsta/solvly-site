@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SCSS в CSS онлайн — компилятор Sass в браузере бесплатно | Solvly</title>
+  <meta name="description" content="Скомпилируйте SCSS в CSS прямо в браузере — настоящий движок Sass (libsass). Переменные, вложенность, миксины, циклы. Подсветка, копирование и скачивание. Без загрузки на сервер.">
+  <meta name="keywords" content="scss в css, компилятор sass, scss to css, sass онлайн, скомпилировать scss, преобразовать scss в css">
+  <link rel="canonical" href="https://solvly.xyz/scss-to-css.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/scss-to-css.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/scss-to-css.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/scss-to-css.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/scss-to-css.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/scss-to-css.html">
+  <meta property="og:title" content="SCSS в CSS — компилятор Sass в браузере">
+  <meta property="og:description" content="Настоящая компиляция SCSS в CSS прямо в браузере: переменные, миксины, вложенность. Бесплатно.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/scss-to-css.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/scss-to-css.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SCSS в CSS онлайн — компилятор Sass в браузере бесплатно">
+  <meta name="twitter:description" content="Скомпилируйте SCSS в CSS прямо в браузере — настоящий движок Sass (libsass). Переменные, вложенность, миксины, циклы. Подсветка, копирование и скачивание. Без загрузки на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/scss-to-css.html#app",
+      "name": "SCSS в CSS",
+      "url": "https://solvly.xyz/scss-to-css.html",
+      "description": "Скомпилируйте SCSS в CSS прямо в браузере — настоящий движок Sass (libsass). Переменные, вложенность, миксины, циклы. Подсветка, копирование и скачивание. Без загрузки на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SCSS в CSS",
+          "item": "https://solvly.xyz/scss-to-css.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/scss-to-css.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Это настоящая компиляция Sass?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Используется libsass — тот же движок, что и во многих сборщиках. Результат совпадает с компиляцией на компьютере, а не приблизительная замена переменных."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Отправляется ли код на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Движок Sass работает прямо в браузере, код никуда не передаётся. Это безопасно для закрытых проектов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему при первом запуске пауза?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При первой компиляции загружается движок Sass (около 4 МБ). Это происходит один раз — дальше браузер берёт его из кэша, и компиляция идёт мгновенно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Поддерживается ли синтаксис .sass (с отступами)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Инструмент работает с синтаксисом SCSS (с фигурными скобками) — он самый распространённый. Старый синтаксис Sass с отступами не поддерживается."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>SCSS в CSS</span>
+    </nav>
+    <h1 class="tool-title">SCSS в CSS</h1>
+    <p class="tool-desc">Скомпилируйте SCSS в обычный CSS прямо в браузере. Используется настоящий движок Sass (libsass), поэтому работают переменные, вложенность, миксины, функции и циклы. Код не загружается на сервер.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="scss-toolbar">
+      <button class="btn-action" id="btn-compile">⚡ Компилировать</button>
+      <button class="btn-copy" id="btn-example">Пример</button>
+      <label class="scss-opt">
+        Вывод:
+        <select id="output-style">
+          <option value="expanded">Развёрнутый</option>
+          <option value="compressed">Сжатый (minified)</option>
+        </select>
+      </label>
+      <div class="scss-toolbar-spacer"></div>
+      <button class="btn-copy" id="btn-copy">📋 Копировать CSS</button>
+      <button class="btn-copy" id="btn-download">⬇ Скачать .css</button>
+    </div>
+
+    <div class="scss-loading" id="scss-loading">
+      <span class="scss-spin"></span>
+      <span>Загружаем движок Sass (~4 МБ, один раз)…</span>
+    </div>
+
+    <div class="scss-cols">
+      <div>
+        <div class="scss-col-label">SCSS</div>
+        <textarea id="scss-input" class="scss-input" spellcheck="false" placeholder="Вставьте SCSS-код сюда или нажмите «Пример»…"></textarea>
+      </div>
+      <div>
+        <div class="scss-col-label">CSS результат</div>
+        <pre id="scss-output" class="scss-output"></pre>
+      </div>
+    </div>
+    <div class="scss-status" id="scss-status"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как скомпилировать SCSS в CSS</h2>
+    <p>Вставьте SCSS-код в левое поле и нажмите «Компилировать» — справа появится готовый CSS. Инструмент использует настоящий движок Sass (libsass), поэтому корректно обрабатывает переменные, вложенные правила, миксины, функции цвета, математику и циклы. Результат можно скопировать или скачать файлом, а также выбрать развёрнутый или сжатый вид.</p>
+    <p>Компиляция происходит прямо в браузере: движок Sass загружается один раз (около 4 МБ) и кэшируется, после чего всё работает локально. Код не отправляется на сервер, что удобно для рабочих проектов.</p>
+
+    <h3>Что поддерживается</h3>
+    <ul>
+      <li><strong>Переменные</strong> — <code>$primary: #2563eb;</code> и их использование в любых свойствах.</li>
+      <li><strong>Вложенность</strong> — вложенные селекторы и ссылка на родителя через <code>&amp;</code>.</li>
+      <li><strong>Миксины</strong> — <code>@mixin</code> и <code>@include</code> с параметрами.</li>
+      <li><strong>Функции</strong> — <code>darken()</code>, <code>lighten()</code>, математика и другие встроенные функции.</li>
+      <li><strong>Циклы и условия</strong> — <code>@for</code>, <code>@each</code>, <code>@if</code> для генерации правил.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Это настоящая компиляция Sass?</div>
+        <div class="faq-a">Да. Используется libsass — тот же движок, что и во многих сборщиках. Результат совпадает с компиляцией на компьютере, а не приблизительная замена переменных.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Отправляется ли код на сервер?</div>
+        <div class="faq-a">Нет. Движок Sass работает прямо в браузере, код никуда не передаётся. Это безопасно для закрытых проектов.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему при первом запуске пауза?</div>
+        <div class="faq-a">При первой компиляции загружается движок Sass (около 4 МБ). Это происходит один раз — дальше браузер берёт его из кэша, и компиляция идёт мгновенно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Поддерживается ли синтаксис .sass (с отступами)?</div>
+        <div class="faq-a">Инструмент работает с синтаксисом SCSS (с фигурными скобками) — он самый распространённый. Старый синтаксис Sass с отступами не поддерживается.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Конвертор Unix Timestamp</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Системы счисления</span></a>
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT декодер</span></a>
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Тестер регулярных выражений</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Визуализация данных</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS и JS минификатор</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/scss-to-css.js?v=20261208"></script>
+</body>
+</html>

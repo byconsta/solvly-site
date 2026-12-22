@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Merge PDF Online — Combine Multiple PDFs into One | Solvly</title>
+  <meta name="description" content="Free PDF merging right in your browser. Combine several documents into one, set the order by dragging. Files are never uploaded to a server.">
+  <meta name="keywords" content="merge pdf, combine pdf online, join pdf files, merge pdf free, combine pdf into one">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-merge.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-merge.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-merge.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-merge.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-merge.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-merge.html">
+  <meta property="og:title" content="Merge PDF Online — Solvly">
+  <meta property="og:description" content="Combine several PDFs into one document right in your browser. Set the order by dragging.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-merge.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-merge.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Merge PDF Online — Combine Multiple PDFs into One">
+  <meta name="twitter:description" content="Free PDF merging right in your browser. Combine several documents into one, set the order by dragging. Files are never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-merge.html#app",
+      "name": "Merge PDF",
+      "url": "https://solvly.xyz/en/pdf-merge.html",
+      "description": "Free PDF merging right in your browser. Combine several documents into one, set the order by dragging. Files are never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Merge PDF",
+          "item": "https://solvly.xyz/en/pdf-merge.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-merge.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are the files uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The merge is done with pdf-lib right in your browser. The documents' content never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many files can I combine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no hard limit. The constraint is your device's memory: a large number of very large files will take longer to process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are quality and text preserved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pages are copied as-is, without recompression: text stays text, images stay at their original quality. This isn't rasterization — it's a real merge of the documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about password-protected files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A PDF protected against opening can't be merged — the password needs to be removed first. The tool will tell you if a file is encrypted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I merge PDFs and keep continuous page numbering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Merge the files first, then add numbers with the PDF Page Numbers tool: the numbering will run continuously across the whole merged document."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Merge PDF</span>
+    </nav>
+    <h1 class="tool-title">Merge PDF</h1>
+    <p class="tool-desc">Upload several PDF files, set the order by dragging — and download one document. Everything is merged in your browser, files are never sent to a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf" multiple>
+      <div class="img-dropzone-icon">📎</div>
+      <div class="img-dropzone-title">Drop PDF files here</div>
+      <div class="img-dropzone-sub">You can pick several at once · order is set by dragging</div>
+      <button class="btn-action" style="pointer-events:none;">Choose files</button>
+    </div>
+
+    <!-- ОШИБКА -->
+    <div class="pdfm-notice" id="notice" style="display:none;"></div>
+
+    <!-- СПИСОК ФАЙЛОВ -->
+    <div class="pdfm-panel" id="panel" style="display:none;">
+
+      <div class="section-header">
+        <span class="section-title">Files</span>
+        <div class="section-line"></div>
+        <button class="btn-copy" id="btn-clear-all">✕ Clear all</button>
+      </div>
+
+      <div class="pdfm-list" id="list"></div>
+
+      <div class="pdfm-summary" id="summary"></div>
+
+      <div class="pdfm-actions">
+        <button class="btn-action" id="btn-merge">⬇ Merge and download</button>
+        <button class="btn-action-outline" id="btn-add-more">Add more</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to merge several PDFs into one</h2>
+    <p>The tool combines PDF documents into a single file right in your browser using the pdf-lib library. The pages of all files run in sequence, in the order you set. Documents aren't uploaded to a server — processing happens on your device, so it's safe to work even with confidential contracts and statements.</p>
+
+    <h3>How it works</h3>
+    <ul>
+      <li>Upload two or more PDFs — by dragging them in or with the choose-file button.</li>
+      <li>Drag the rows in the list to set the order for the merge.</li>
+      <li>Click "Merge and download" — get one document with all the pages.</li>
+    </ul>
+
+    <h3>When you need this</h3>
+    <ul>
+      <li><strong>Contracts and appendices</strong> — combine a main document and its attachments into one file.</li>
+      <li><strong>Scanned pages</strong> — merge separately scanned pages into a single document.</li>
+      <li><strong>Reports</strong> — bring several exports together into one file to send.</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Before you merge</h3>
+    <ul>
+      <li>Pages upside down or sideways? Fix them with <a href="pdf-rotate.html">Rotate PDF</a>.</li>
+      <li>Need only parts of a large file? Split it first with <a href="pdf-split.html">Split PDF</a>.</li>
+      <li>File protected with a password? Remove the protection with <a href="pdf-unlock.html">Remove PDF Password</a>.</li>
+    </ul>
+
+    <h3>After you merge</h3>
+    <ul>
+      <li>Merged file too heavy to email? <a href="compress-pdf.html">Compress PDF</a>.</li>
+      <li>Need continuous page numbering? <a href="pdf-page-numbers.html">PDF Page Numbers</a>.</li>
+      <li>Need a "Copy" or "Draft" stamp on every page? <a href="pdf-watermark.html">PDF Watermark</a>.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are the files uploaded to a server?</div>
+        <div class="faq-a">No. The merge is done with pdf-lib right in your browser. The documents' content never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How many files can I combine?</div>
+        <div class="faq-a">There's no hard limit. The constraint is your device's memory: a large number of very large files will take longer to process.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are quality and text preserved?</div>
+        <div class="faq-a">Yes. Pages are copied as-is, without recompression: text stays text, images stay at their original quality. This isn't rasterization — it's a real merge of the documents.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What about password-protected files?</div>
+        <div class="faq-a">A PDF protected against opening can't be merged — the password needs to be removed first. The tool will tell you if a file is encrypted.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I merge PDFs and keep continuous page numbering?</div>
+        <div class="faq-a">Merge the files first, then add numbers with the PDF Page Numbers tool: the numbering will run continuously across the whole merged document.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Images to PDF</span></a>
+      <a class="rel-card" href="/en/pdf-split.html"><span class="rel-icon">✂️</span><span class="rel-name">Split PDF</span></a>
+      <a class="rel-card" href="/en/pdf-unlock.html"><span class="rel-icon">🔓</span><span class="rel-name">Remove PDF Password</span></a>
+      <a class="rel-card" href="/en/sign-pdf.html"><span class="rel-icon">✍️</span><span class="rel-name">Sign PDF</span></a>
+      <a class="rel-card" href="/en/pdf-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate PDF</span></a>
+      <a class="rel-card" href="/en/pdf-page-numbers.html"><span class="rel-icon">🔢</span><span class="rel-name">PDF Page Numbers</span></a>
+    </div>
+    <p class="related-note">The "PDF" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-merge.js?v=20261208"></script>
+</body>
+</html>

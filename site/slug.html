@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Генератор URL-слагов онлайн — транслит для ЧПУ | Solvly</title>
+  <meta name="description" content="Бесплатный генератор URL-слагов из русского текста. Преобразует заголовок статьи или страницы в SEO-friendly slug с транслитерацией. Без регистрации.">
+  <meta name="keywords" content="url slug генератор, слаг url онлайн, транслит url, чпу адрес страницы, seo url генератор, slugify онлайн русский">
+  <link rel="canonical" href="https://solvly.xyz/slug.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/slug.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/slug.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/slug.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/slug.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/slug.html">
+
+  <meta property="og:title" content="Генератор URL-слагов — Solvly">
+  <meta property="og:description" content="Превратите русский заголовок в SEO-friendly URL slug. Транслитерация, удаление стоп-слов, чистый ЧПУ.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/slug.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+
+  <style>
+    .slug-main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+    }
+
+    .slug-input-wrap {
+      margin-bottom: 20px;
+    }
+
+    .slug-input {
+      width: 100%;
+      padding: 16px 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      resize: none;
+      min-height: 56px;
+    }
+
+    .slug-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+      background: #fff;
+    }
+
+    .slug-input::placeholder { color: var(--muted); }
+
+    .slug-options {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .slug-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 500;
+      user-select: none;
+    }
+
+    .slug-option input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .slug-result-wrap {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    .slug-result-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .slug-result {
+      width: 100%;
+      padding: 16px 56px 16px 18px;
+      font-family: 'Inter', monospace;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1.5px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--accent-light);
+      color: var(--accent);
+      outline: none;
+      cursor: text;
+      word-break: break-all;
+      min-height: 56px;
+      line-height: 1.5;
+    }
+
+    .slug-result.empty {
+      border-color: var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+    }
+
+    .slug-copy-btn {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+
+    .slug-copy-btn:hover { background: #1D4ED8; }
+
+    /* EXAMPLES TABLE */
+    .examples-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .examples-table th {
+      text-align: left;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .examples-table th:first-child { border-radius: 10px 0 0 0; }
+    .examples-table th:last-child { border-radius: 0 10px 0 0; }
+
+    .examples-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .examples-table tr:last-child td { border-bottom: none; }
+
+    .examples-table tr:hover td { background: var(--surface); }
+
+    .examples-table td:last-child {
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .examples-table td:first-child {
+      color: var(--text);
+      max-width: 300px;
+    }
+
+    .examples-table-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    /* SLUG PREVIEW */
+    .slug-url-preview {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+      word-break: break-all;
+    }
+
+    .slug-url-preview span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+  </style>
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор URL-слагов онлайн — транслит для ЧПУ">
+  <meta name="twitter:description" content="Бесплатный генератор URL-слагов из русского текста. Преобразует заголовок статьи или страницы в SEO-friendly slug с транслитерацией. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/slug.html#app",
+      "name": "Генератор URL-слагов",
+      "url": "https://solvly.xyz/slug.html",
+      "description": "Бесплатный генератор URL-слагов из русского текста. Преобразует заголовок статьи или страницы в SEO-friendly slug с транслитерацией. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор URL-слагов",
+          "item": "https://solvly.xyz/slug.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/slug.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему slug на латинице, а не кириллице?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Латиница является стандартом для URL. Кириллические адреса (IDN) технически работают, но при копировании превращаются в длинный punycode-код, который сложно читать и передавать. Транслитерированный slug короче и универсальнее."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие стоп-слова удаляются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Удаляются частотные русские предлоги, союзы и частицы: и, в, на, с, по, для, из, что, как, это, не, или, но, а, же, то, за, до, от, под, над, при, про, без, через и другие. Они не несут смысловой нагрузки для поисковых систем."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли использовать slug с кириллицей?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, технически Яндекс и Google индексируют страницы с кириллическими URL. Но большинство CMS и разработчиков предпочитают транслит — он надёжнее работает в разных системах и браузерах."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Влияет ли slug на SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, но умеренно. Наличие ключевых слов в URL — один из факторов ранжирования. Главное — slug должен быть коротким, читаемым и содержать основное ключевое слово страницы."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор URL-слагов</span>
+    </nav>
+    <h1 class="tool-title">Генератор URL-слагов</h1>
+    <p class="tool-desc">Введите заголовок статьи или страницы — получите готовый SEO-friendly URL slug с транслитерацией для Яндекса и Google.</p>
+  </section>
+
+  <div class="slug-main">
+
+    <!-- INPUT -->
+    <div class="slug-input-wrap">
+      <div class="slug-result-label">Заголовок страницы или статьи</div>
+      <input
+        type="text"
+        class="slug-input"
+        id="slug-input"
+        placeholder="Например: Как выбрать ноутбук для работы в 2025 году"
+        autocomplete="off"
+        spellcheck="true"
+      >
+    </div>
+
+    <!-- OPTIONS -->
+    <div class="slug-options">
+      <label class="slug-option">
+        <input type="checkbox" id="opt-stopwords" checked>
+        Удалить стоп-слова
+      </label>
+      <label class="slug-option">
+        <input type="checkbox" id="opt-numbers">
+        Удалить цифры
+      </label>
+      <label class="slug-option">
+        <input type="checkbox" id="opt-lowercase" checked disabled>
+        Нижний регистр
+      </label>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="slug-result-label">Готовый URL slug</div>
+    <div class="slug-result-wrap">
+      <div class="slug-result empty" id="slug-result">Введите заголовок выше...</div>
+      <button class="slug-copy-btn" id="slug-copy">Копировать</button>
+    </div>
+    <div class="slug-url-preview" id="slug-preview"></div>
+
+    <!-- EXAMPLES -->
+    <div class="section-header" style="margin-top: 48px;">
+      <span class="section-title">Примеры</span>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="examples-table-wrap">
+      <table class="examples-table">
+        <thead>
+          <tr>
+            <th>Заголовок страницы</th>
+            <th>URL slug</th>
+          </tr>
+        </thead>
+        <tbody id="examples-body"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <section class="seo-section">
+    <h2>Что такое URL slug и зачем он нужен</h2>
+    <p>URL slug — это часть адреса страницы, которая идёт после последнего слэша. Например, в адресе <code style="background:var(--surface);padding:2px 6px;border-radius:4px;font-size:13px;">https://example.ru/kak-vybrat-noutbuk</code> слаг — это <code style="background:var(--surface);padding:2px 6px;border-radius:4px;font-size:13px;">kak-vybrat-noutbuk</code>. Грамотно составленный slug влияет на SEO и помогает пользователям понять содержание страницы по адресу.</p>
+
+    <h3>Правила хорошего slug</h3>
+    <ul>
+      <li>Только латинские буквы, цифры и дефисы — без пробелов и спецсимволов</li>
+      <li>Нижний регистр — для единообразия и совместимости с серверами</li>
+      <li>Слова разделяются дефисом, не подчёркиванием</li>
+      <li>Короткий и информативный — в идеале 3–5 ключевых слов</li>
+      <li>Без стоп-слов (предлогов, союзов, частиц) — они не несут смысла для поиска</li>
+    </ul>
+
+    <h3>Как пользоваться генератором</h3>
+    <ul>
+      <li>Введите заголовок статьи или страницы в поле ввода</li>
+      <li>Slug генерируется автоматически с транслитерацией</li>
+      <li>Включите опцию «Удалить стоп-слова» для более чистого результата</li>
+      <li>Нажмите «Копировать» и вставьте slug в CMS</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему slug на латинице, а не кириллице?</div>
+        <div class="faq-a">Латиница является стандартом для URL. Кириллические адреса (IDN) технически работают, но при копировании превращаются в длинный punycode-код, который сложно читать и передавать. Транслитерированный slug короче и универсальнее.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какие стоп-слова удаляются?</div>
+        <div class="faq-a">Удаляются частотные русские предлоги, союзы и частицы: и, в, на, с, по, для, из, что, как, это, не, или, но, а, же, то, за, до, от, под, над, при, про, без, через и другие. Они не несут смысловой нагрузки для поисковых систем.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли использовать slug с кириллицей?</div>
+        <div class="faq-a">Да, технически Яндекс и Google индексируют страницы с кириллическими URL. Но большинство CMS и разработчиков предпочитают транслит — он надёжнее работает в разных системах и браузерах.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Влияет ли slug на SEO?</div>
+        <div class="faq-a">Да, но умеренно. Наличие ключевых слов в URL — один из факторов ранжирования. Главное — slug должен быть коротким, читаемым и содержать основное ключевое слово страницы.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">Генератор UTM-меток</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">Генератор robots.txt</span></a>
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">Генератор sitemap.xml</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode конвертор</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Скачать с Яндекс Диска</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Проверка Open Graph</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/slug.js?v=20261208"></script>
+</body>
+</html>

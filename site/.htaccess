@@ -1,0 +1,97 @@
+# ============================================================
+# Solvly — .htaccess
+# ============================================================
+
+# --- 1. Один канонический адрес: https://solvly.xyz ---
+# Порядок важен: сначала проверяем схему (с учётом прокси-заголовков),
+# затем хост без www. Исключение — ACME-проверки Let's Encrypt.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !^https$
+  RewriteRule ^ https://solvly.xyz%{REQUEST_URI} [R=301,L]
+
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteCond %{HTTP_HOST} ^www\.solvly\.xyz$ [NC]
+  RewriteRule ^ https://solvly.xyz%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# --- 2. MIME-тип для ES модулей (.mjs) — нужен для bg-remove.html и других
+#        инструментов с AI-моделями
+<IfModule mod_mime.c>
+  AddType text/javascript .mjs
+  AddType font/woff2 .woff2
+</IfModule>
+
+# --- 3. Заголовки безопасности ---
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+  Header always unset X-Powered-By
+  # CSP — боевая политика. Список хостов собран по фактическим загрузкам в коде:
+  # cdn.jsdelivr.net / cdnjs.cloudflare.com — библиотеки инструментов (pdf, ffmpeg, jszip…)
+  # dns.google, cloud-api.yandex.net, speller.yandex.net, api.languagetool.org,
+  # ipwho.is, freeipapi.com, api.country.is, rdap.org — API самих инструментов
+  # staticimgly.com — модель удаления фона, mc.yandex.ru — Метрика
+  # Нарушения собираются в ~/private-data/csp-reports.log
+  Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://mc.yandex.ru https://yandex.ru https://*.yandex.ru; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' data: blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://dns.google https://cloud-api.yandex.net https://speller.yandex.net https://api.languagetool.org https://ipwho.is https://freeipapi.com https://api.country.is https://rdap.org https://mc.yandex.ru https://staticimgly.com https://*.yandex.ru; frame-src 'self' blob: https://www.youtube.com https://yandex.ru; frame-ancestors 'self'; form-action 'self'; report-uri /csp-report.php"
+</IfModule>
+
+# --- 4. COEP/COOP для страниц с FFmpeg.wasm (нужны для SharedArrayBuffer)
+#
+# ВАЖНО: список ведётся вручную. Добавили инструмент на ffmpeg.wasm —
+# допишите его сюда, иначе страница упадёт с «SharedArrayBuffer is not defined»,
+# а соседние будут работать, и причину искать долго.
+#
+# Включать заголовки на весь сайт нельзя: require-corp запрещает загрузку любых
+# чужих ресурсов без разрешающего заголовка, и часть страниц потеряет шрифты,
+# картинки и модели.
+<IfModule mod_headers.c>
+  <FilesMatch "^(video-convert|video-trim|video-to-audio|video-mute|video-to-gif|audio-trim)\.html$">
+    Header set Cross-Origin-Embedder-Policy "require-corp"
+    Header set Cross-Origin-Opener-Policy "same-origin"
+  </FilesMatch>
+</IfModule>
+
+# --- 5. Запрет отдачи того, что не должно попадать в веб ---
+# (на этом хостинге статику отдаёт nginx мимо Apache, поэтому .htaccess —
+#  лишь вторая линия защиты; первая — не держать такие файлы здесь вовсе)
+<FilesMatch "\.(sql|gz|zip|tar|tgz|log|bak|old|orig|swp|swo|env|ini|sh|cnf)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(wp-config\.php.*|\.htpasswd|\.git.*|\.DS_Store|\.ftpquota|composer\.(json|lock))$">
+  Require all denied
+</FilesMatch>
+
+# --- 6. Сжатие ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json text/xml application/xml image/svg+xml text/plain
+</IfModule>
+
+# --- 7. Кеш статики ---
+# css/js грузятся с версией в URL (?v=YYYYMMDD), поэтому кеш можно держать год.
+# HTML — коротко: именно в нём меняются ссылки и тексты.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html                 "access plus 0 seconds"
+  ExpiresByType text/css                  "access plus 1 year"
+  ExpiresByType application/javascript    "access plus 1 year"
+  ExpiresByType text/javascript           "access plus 1 year"
+  ExpiresByType image/svg+xml             "access plus 1 year"
+  ExpiresByType image/png                 "access plus 1 year"
+  ExpiresByType image/jpeg                "access plus 1 year"
+  ExpiresByType image/webp                "access plus 1 year"
+  ExpiresByType image/avif                "access plus 1 year"
+  ExpiresByType font/woff2                "access plus 1 year"
+  ExpiresByType application/wasm          "access plus 1 year"
+  ExpiresByType application/json          "access plus 1 hours"
+  ExpiresByType text/xml                  "access plus 1 hours"
+  ExpiresByType application/xml           "access plus 1 hours"
+</IfModule>
+
+# --- 8. PHP 8.2 handler ---
+AddHandler application/x-httpd-ea-php82___lsphp .php

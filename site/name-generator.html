@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор ФИО онлайн — случайные фамилия, имя, отчество | Solvly</title>
+  <meta name="description" content="Бесплатный генератор ФИО: случайные фамилия, имя и отчество с учётом пола. До 100 за раз, выгрузка в TXT, CSV и JSON. Без регистрации, всё в браузере.">
+  <meta name="keywords" content="генератор фио, генератор фио онлайн, случайное фио, генератор имён и фамилий, случайные имена и фамилии, сгенерировать фио, тестовые данные фио">
+  <link rel="canonical" href="https://solvly.xyz/name-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/name-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/name-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/name-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/name-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/name-generator.html">
+  <meta property="og:title" content="Генератор ФИО — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/name-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный генератор ФИО: случайные фамилия, имя и отчество с учётом пола. До 100 за раз, выгрузка в TXT, CSV и JSON. Без регистрации, всё в браузере.">
+  <meta property="og:url" content="https://solvly.xyz/name-generator.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор ФИО онлайн — фамилия, имя, отчество">
+  <meta name="twitter:description" content="Бесплатный генератор ФИО: случайные фамилия, имя и отчество с учётом пола. До 100 за раз, выгрузка в TXT, CSV и JSON. Без регистрации, всё в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/name-generator.html#app",
+      "name": "Генератор ФИО",
+      "url": "https://solvly.xyz/name-generator.html",
+      "description": "Бесплатный генератор ФИО: случайные фамилия, имя и отчество с учётом пола. До 100 за раз, выгрузка в TXT, CSV и JSON. Без регистрации, всё в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Генераторы",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор ФИО",
+          "item": "https://solvly.xyz/name-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/name-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Это имена реальных людей?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Имена, фамилии и отчества берутся из списков распространённых вариантов и комбинируются случайно. Сочетание может совпасть с именем реального человека, но это случайность: готовых «людей» в генераторе нет."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как образуются женские фамилии и отчества?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Женские фамилии строятся по правилам: Иванов — Иванова, Ильин — Ильина, Ковальский — Ковальская, Толстой — Толстая. Фамилии на -ко, -ых, -их и подобные не меняются (Шевченко, Черных). Отчество строится от мужского имени: Сергей — Сергеевна, Дмитрий — Дмитриевна, Лев — Львовна, Илья — Ильинична."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли использовать сгенерированные ФИО для тестирования?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, для этого генератор и сделан. Скопируйте список или скачайте CSV или JSON: в файлах отдельные поля фамилии, имени, отчества и пола, поэтому их удобно загружать в базу или импортировать в таблицу. Для данных, которые должны выглядеть как реальные документы, генератор не подходит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Повторяются ли ФИО в списке?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Внутри одного списка повторов нет. Между разными запусками совпадения возможны, но комбинаций очень много: больше миллиона вариантов для каждого пола."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Передаются ли данные на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Генерация идёт в вашем браузере, а случайные числа берутся из встроенного криптографического генератора браузера."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор ФИО</span>
+    </nav>
+    <h1 class="tool-title">Генератор ФИО</h1>
+    <p class="tool-desc">Случайные фамилия, имя и отчество в согласованной форме: Иванова Мария Сергеевна, Петров Алексей Николаевич. Выберите пол, формат и количество.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ng-wrap">
+
+      <div class="img-setting-group">
+        <label class="img-setting-label">Пол</label>
+        <div class="img-format-tabs">
+          <button class="img-format-tab active" data-gender="any">Любой</button>
+          <button class="img-format-tab" data-gender="male">Мужской</button>
+          <button class="img-format-tab" data-gender="female">Женский</button>
+        </div>
+      </div>
+
+      <div class="ng-row">
+        <div class="img-setting-group">
+          <label class="img-setting-label" for="ng-format">Формат записи</label>
+          <select id="ng-format" class="ng-select">
+            <option value="fio">Фамилия Имя Отчество</option>
+            <option value="fi">Фамилия Имя</option>
+            <option value="if">Имя Фамилия</option>
+            <option value="ifo">Имя Отчество Фамилия</option>
+            <option value="initials">Фамилия И. О.</option>
+            <option value="initials2">И. О. Фамилия</option>
+          </select>
+        </div>
+        <div class="img-setting-group">
+          <label class="img-setting-label" for="ng-count">Сколько</label>
+          <select id="ng-count" class="ng-select">
+            <option value="1">1</option>
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="25">25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="pwd-check">
+        <input type="checkbox" id="ng-oneline">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Копировать списком через запятую (одной строкой)</span>
+      </label>
+
+      <button class="btn-action" id="ng-generate" style="width:100%;">🔄 Сгенерировать</button>
+
+      <div class="section-header" style="margin-top:12px;">
+        <span class="section-title">Результат</span>
+        <div class="section-line"></div>
+        <div class="ng-tools">
+          <button class="btn-copy" id="ng-copy">Копировать всё</button>
+          <button class="btn-copy" id="ng-txt">TXT</button>
+          <button class="btn-copy" id="ng-csv">CSV</button>
+          <button class="btn-copy" id="ng-json">JSON</button>
+        </div>
+      </div>
+      <div class="ng-list" id="ng-list"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что делает генератор ФИО</h2>
+
+    <p>Генератор собирает случайные ФИО из списков распространённых русских имён, фамилий и отчеств. Все части согласованы по полу и друг с другом: у мужчины получается «Соловьёв Владимир Ефимович», у женщины — «Соловьёва Ксения Ефимовна». Отчество образуется от отдельно выбранного мужского имени по правилам русского языка: Василий — Васильевич, Пётр — Петрович, Илья — Ильич, Никита — Никитична. Женские фамилии строятся по правилам склонения (Иванов — Иванова, Ковальский — Ковальская), а неизменяемые (Шевченко, Черных) остаются как есть. Всё считается в вашем браузере, данные никуда не отправляются.</p>
+
+    <h3>Для чего нужны случайные ФИО</h3>
+
+    <ul>
+      <li><strong>Тестирование</strong> форм, баз данных, CRM и импортов: правдоподобные данные вместо «ааа» и «Тест Тестов».</li>
+      <li><strong>Макеты и прототипы</strong>: списки клиентов, сотрудников, карточки профилей с живыми именами.</li>
+      <li><strong>Персонажи</strong> для книг, сценариев, игр и настольных ролевых кампаний.</li>
+      <li><strong>Примеры в документации</strong>, учебных материалах и шаблонах договоров, где нельзя использовать реальные данные.</li>
+      <li><strong>Демо-данные</strong> для презентаций и скриншотов.</li>
+    </ul>
+
+    <h3>Форматы записи</h3>
+
+    <p>Полное ФИО («Иванов Пётр Сергеевич»), «Фамилия Имя» для списков, «Имя Фамилия» для интерфейсов, «Имя Отчество Фамилия» для обращений и инициалы в двух вариантах: «Иванов П. С.» и «П. С. Иванов». Формат можно менять, список пересоберётся сразу.</p>
+
+    <h3>Выгрузка для разработчиков и тестировщиков</h3>
+
+    <p>Список можно скопировать целиком (по строке или через запятую) или скачать: TXT — по имени на строку; CSV — колонки <code>last_name, first_name, patronymic, gender, full_name</code> в UTF-8 с BOM, чтобы Excel правильно открыл кириллицу; JSON — массив объектов с теми же полями. За один раз создаётся до 100 записей, генерацию можно повторять.</p>
+
+    <h3>Важно</h3>
+
+    <p>Все сочетания вымышленные. Случайная комбинация может совпасть с именем реального человека, и это совпадение случайно. Генератор предназначен для тестовых данных, примеров и творчества. Не используйте его для подачи данных в государственные органы, банки и сервисы, для регистрации под чужими данными и обхода проверок. Паспортные данные, СНИЛС, ИНН и номера карт генератор не создаёт.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Это имена реальных людей?</div>
+        <div class="faq-a">Нет. Имена, фамилии и отчества берутся из списков распространённых вариантов и комбинируются случайно. Сочетание может совпасть с именем реального человека, но это случайность: готовых «людей» в генераторе нет.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как образуются женские фамилии и отчества?</div>
+        <div class="faq-a">Женские фамилии строятся по правилам: Иванов — Иванова, Ильин — Ильина, Ковальский — Ковальская, Толстой — Толстая. Фамилии на -ко, -ых, -их и подобные не меняются (Шевченко, Черных). Отчество строится от мужского имени: Сергей — Сергеевна, Дмитрий — Дмитриевна, Лев — Львовна, Илья — Ильинична.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли использовать сгенерированные ФИО для тестирования?</div>
+        <div class="faq-a">Да, для этого генератор и сделан. Скопируйте список или скачайте CSV или JSON: в файлах отдельные поля фамилии, имени, отчества и пола, поэтому их удобно загружать в базу или импортировать в таблицу. Для данных, которые должны выглядеть как реальные документы, генератор не подходит.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Повторяются ли ФИО в списке?</div>
+        <div class="faq-a">Внутри одного списка повторов нет. Между разными запусками совпадения возможны, но комбинаций очень много: больше миллиона вариантов для каждого пола.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Передаются ли данные на сервер?</div>
+        <div class="faq-a">Нет. Генерация идёт в вашем браузере, а случайные числа берутся из встроенного криптографического генератора браузера.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">Генератор UUID/GUID</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Генератор паролей</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum (рыба)</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Бросить кубик</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">Генератор QR-кодов</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Подсчёт знаков и слов</span></a>
+    </div>
+    <p class="related-note">Раздел «Генераторы» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/name-generator.js?v=20261208"></script>
+</body>
+</html>

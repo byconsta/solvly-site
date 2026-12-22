@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка SPF, DKIM и DMARC домена онлайн | Solvly</title>
+  <meta name="description" content="Проверьте почтовые записи домена: SPF, DKIM, DMARC и MX. Считаем лимит DNS-запросов в SPF, разбираем политику DMARC. Бесплатно, без регистрации.">
+  <meta name="keywords" content="проверка spf, проверка dmarc, проверка dkim, spf запись домена, dmarc онлайн, почтовые записи домена, письма попадают в спам">
+  <link rel="canonical" href="https://solvly.xyz/mail-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/mail-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/mail-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/mail-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/mail-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/mail-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/mail-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Проверка SPF, DKIM и DMARC домена онлайн">
+  <meta property="og:description" content="Проверьте почтовые записи домена: SPF, DKIM, DMARC и MX. Считаем лимит DNS-запросов в SPF, разбираем политику DMARC. Бесплатно, без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/mail-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Проверка SPF, DKIM и DMARC домена онлайн">
+  <meta name="twitter:description" content="Проверьте почтовые записи домена: SPF, DKIM, DMARC и MX. Считаем лимит DNS-запросов в SPF, разбираем политику DMARC. Бесплатно, без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/mail-check.html#app",
+      "name": "Проверка почтовых записей",
+      "url": "https://solvly.xyz/mail-check.html",
+      "description": "Проверьте почтовые записи домена: SPF, DKIM, DMARC и MX. Считаем лимит DNS-запросов в SPF, разбираем политику DMARC. Бесплатно, без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Проверка почтовых записей",
+          "item": "https://solvly.xyz/mail-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/mail-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему DKIM не найден, хотя он настроен?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Селектор DKIM — произвольное слово, которое выбирает почтовая служба, и получить список селекторов из DNS невозможно. Мы перебираем самые распространённые, но этого списка не хватит для нестандартной настройки. Точный селектор есть в заголовке любого вашего письма: откройте исходный текст письма и найдите в строке DKIM-Signature параметр s= — его и введите в поле «свой селектор»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что за лимит в 10 DNS-запросов у SPF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стандарт разрешает при проверке SPF сделать не больше десяти обращений к DNS. Каждый механизм include, a, mx, ptr, exists и redirect тратит одно обращение, причём считается вся цепочка целиком, включая записи чужих сервисов рассылок. На одиннадцатом обращении получатель прекращает проверку с ошибкой. Запись при этом выглядит правильной, а SPF не работает — поэтому мы разворачиваем всю цепочку и показываем число."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Достаточно ли одного SPF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. SPF проверяет только адрес отправляющего сервера и ломается при пересылке письма. DKIM подписывает само письмо и переживает пересылку. DMARC связывает их вместе и говорит получателю, что делать с письмом, не прошедшим проверку, а также присылает отчёты о попытках подделки. Полноценная защита получается только из всех трёх."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Мои данные куда-то отправляются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Проверка идёт из вашего браузера через публичный DNS-over-HTTPS компании Google. Наш сервер запросов не видит и ничего не сохраняет, но домен, который вы проверяете, виден Google — как при любом обращении к публичному DNS. Все проверяемые записи и без того общедоступны: это открытая часть DNS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "С чего начать, если ничего не настроено?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сначала SPF с мягким отказом ~all, перечислив в нём все сервисы, которые шлют почту от вашего имени. Затем DKIM — его включают в панели почтовой службы. Затем DMARC с политикой p=none и адресом для отчётов: пару недель вы просто смотрите, кто шлёт письма от вашего домена. Убедившись, что свои письма проходят проверку, переводите политику на quarantine, а потом на reject. Порядок важен: если начать со строгой политики, в спам уедет ваша собственная рассылка."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Проверка почтовых записей</span>
+    </nav>
+    <h1 class="tool-title">Проверка почтовых записей: SPF, DKIM, DMARC</h1>
+    <p class="tool-desc">Введите домен — посмотрим, кто вправе отправлять письма от его имени, подписываются ли письма и что происходит с подделками. Проверка идёт из браузера, через защищённый DNS.</p>
+  </section>
+
+  <section class="converter">
+    <div class="mc-wrap">
+
+      <div class="mc-input-row">
+        <input type="text" id="mc-domain" class="mc-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Проверить</button>
+      </div>
+
+      <div class="mc-sel-row">
+        <label class="mc-sel-label" for="mc-selector">Свой селектор DKIM (необязательно)</label>
+        <input type="text" id="mc-selector" class="mc-input mc-input-sm" placeholder="например, google или selector1" autocomplete="off" spellcheck="false">
+        <span class="mc-sel-hint">Селектор нельзя узнать из DNS. Без него мы перебираем распространённые варианты, и это не всегда срабатывает — точный ищите в заголовке письма, параметр <code>s=</code> в строке <code>DKIM-Signature</code>.</span>
+      </div>
+
+      <div id="mc-loading" class="mc-loading" style="display:none;">
+        <div class="mc-spinner"></div>
+        <span id="mc-loading-text">Запрашиваем DNS…</span>
+      </div>
+
+      <div id="mc-error" class="mc-error" style="display:none;"></div>
+
+      <div id="mc-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем нужны SPF, DKIM и DMARC</h2>
+    <p>Электронная почта устроена доверчиво: поле «От кого» отправитель заполняет сам, и без дополнительных записей никто не мешает написать там чужой адрес. Три записи в DNS закрывают эту дыру с разных сторон — и работают они только вместе.</p>
+
+    <h3>Что делает каждая запись</h3>
+    <ul>
+      <li><strong>SPF</strong> — список серверов, которым разрешено слать письма от имени домена. Получатель сверяет адрес отправившего сервера со списком. Слабое место: при пересылке письма адрес меняется, и проверка перестаёт проходить.</li>
+      <li><strong>DKIM</strong> — цифровая подпись самого письма закрытым ключом; открытый ключ лежит в DNS. Подпись переживает пересылку, потому что привязана к содержимому, а не к серверу.</li>
+      <li><strong>DMARC</strong> — правило, что делать с письмом, не прошедшим проверку: пропустить, положить в спам или отклонить. Плюс адрес, куда присылать отчёты о попытках подделки. Без DMARC две предыдущие записи остаются рекомендацией, которую получатель вправе не учитывать.</li>
+      <li><strong>MX</strong> — серверы, принимающие почту для домена. К защите отношения не имеет, но показан здесь для полноты картины.</li>
+    </ul>
+
+    <h3>Что мы проверяем</h3>
+    <ul>
+      <li>SPF: есть ли запись, не завелось ли их несколько, насколько строг режим <code>all</code>, не используется ли устаревший <code>ptr</code></li>
+      <li>SPF: разворачиваем всю цепочку <code>include</code> и считаем DNS-запросы — при превышении десяти проверка у получателя падает, хотя запись выглядит исправной</li>
+      <li>DKIM: перебираем распространённые селекторы, смотрим длину ключа и не отозван ли он</li>
+      <li>DMARC: политика, отчёты, доля охваченных писем, правило для поддоменов</li>
+    </ul>
+
+    <h3>Чего этот инструмент не делает</h3>
+    <p>Он читает только то, что опубликовано в DNS. Он не отправляет тестовых писем, а значит не может подтвердить, что почта действительно доходит и что подпись DKIM ставится верно — публикация ключа и его фактическое применение это разные вещи. Отсутствие найденного DKIM тоже ничего не доказывает: селектор может быть любым словом. Для настоящей проверки отправьте письмо и посмотрите заголовок <code>Authentication-Results</code> у получателя.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему DKIM не найден, хотя он настроен?</div>
+        <div class="faq-a">Селектор DKIM — произвольное слово, которое выбирает почтовая служба, и получить список селекторов из DNS невозможно. Мы перебираем самые распространённые, но этого списка не хватит для нестандартной настройки. Точный селектор есть в заголовке любого вашего письма: откройте исходный текст письма и найдите в строке DKIM-Signature параметр s= — его и введите в поле «свой селектор».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что за лимит в 10 DNS-запросов у SPF?</div>
+        <div class="faq-a">Стандарт разрешает при проверке SPF сделать не больше десяти обращений к DNS. Каждый механизм include, a, mx, ptr, exists и redirect тратит одно обращение, причём считается вся цепочка целиком, включая записи чужих сервисов рассылок. На одиннадцатом обращении получатель прекращает проверку с ошибкой. Запись при этом выглядит правильной, а SPF не работает — поэтому мы разворачиваем всю цепочку и показываем число.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Достаточно ли одного SPF?</div>
+        <div class="faq-a">Нет. SPF проверяет только адрес отправляющего сервера и ломается при пересылке письма. DKIM подписывает само письмо и переживает пересылку. DMARC связывает их вместе и говорит получателю, что делать с письмом, не прошедшим проверку, а также присылает отчёты о попытках подделки. Полноценная защита получается только из всех трёх.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Мои данные куда-то отправляются?</div>
+        <div class="faq-a">Проверка идёт из вашего браузера через публичный DNS-over-HTTPS компании Google. Наш сервер запросов не видит и ничего не сохраняет, но домен, который вы проверяете, виден Google — как при любом обращении к публичному DNS. Все проверяемые записи и без того общедоступны: это открытая часть DNS.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">С чего начать, если ничего не настроено?</div>
+        <div class="faq-a">Сначала SPF с мягким отказом ~all, перечислив в нём все сервисы, которые шлют почту от вашего имени. Затем DKIM — его включают в панели почтовой службы. Затем DMARC с политикой p=none и адресом для отчётов: пару недель вы просто смотрите, кто шлёт письма от вашего домена. Убедившись, что свои письма проходят проверку, переводите политику на quarantine, а потом на reject. Порядок важен: если начать со строгой политики, в спам уедет ваша собственная рассылка.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Проверка SSL-сертификата</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP-заголовки и редиректы</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS домена</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Доступность сайта</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка кода и ссылок</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/mail-check.js?v=20261208"></script>
+</body>
+</html>

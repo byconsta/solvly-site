@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>English Text Stemming Online — Word Frequency & Stats | Solvly</title>
+  <meta name="description" content="Free online text analysis tool: Porter stemming for English, word frequency, character, word and sentence counts. No sign-up.">
+  <meta name="keywords" content="text stemming online, porter stemmer, word frequency in text, text analysis, character count, seo text analysis">
+  <link rel="canonical" href="https://solvly.xyz/en/stemming.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/stemming.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/stemming.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/stemming.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/stemming.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/stemming.html">
+
+  <meta property="og:title" content="English Text Stemming Online — Solvly">
+  <meta property="og:description" content="Text analysis: Porter-stemmed word frequency, character, word and sentence statistics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/stemming.html">
+
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="English Text Stemming Online — Word Frequency & Stats">
+  <meta name="twitter:description" content="Free online text analysis tool: Porter stemming for English, word frequency, character, word and sentence counts. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/stemming.html#app",
+      "name": "Text Stemming",
+      "url": "https://solvly.xyz/en/stemming.html",
+      "description": "Free online text analysis tool: Porter stemming for English, word frequency, character, word and sentence counts. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Text Stemming",
+          "item": "https://solvly.xyz/en/stemming.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/stemming.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does the word stem look \"wrong\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Porter stemmer is a dictionary-free algorithm that works by rules for stripping endings. Because of that it can sometimes get the stem wrong, but it runs very fast and needs no external resources. Accurate lemmatization requires a dictionary-based approach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are non-English words counted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, only English words of 3 or more characters are included in the frequency analysis. Words in other alphabets and digits aren't part of the frequency stats, but they do count toward the overall character and word totals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All analysis happens in your browser. Your text never leaves your device."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Text Stemming</span>
+    </nav>
+    <h1 class="tool-title">Text Stemming</h1>
+    <p class="tool-desc">Word frequency analysis accounting for word forms, using the Porter algorithm. Character, word and sentence statistics — for SEO and content work.</p>
+  </section>
+
+  <section class="converter">
+    <div class="textarea-wrap">
+      <label class="textarea-label" for="input-text">📄 Source text</label>
+      <textarea
+        id="input-text"
+        placeholder="Paste or type the text to analyze..."
+        spellcheck="true"
+        style="height: 220px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span></span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+          <button class="btn-copy" id="btn-clear">✕ Clear</button>
+          <button class="btn-action" id="btn-analyze">Analyze</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" style="display:none;">
+    <div class="stats-grid-wrap">
+      <div class="stats-cards">
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-with-spaces">0</div>
+          <div class="stat-card-label">characters with spaces</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-no-spaces">0</div>
+          <div class="stat-card-label">characters without spaces</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-words">0</div>
+          <div class="stat-card-label">words</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-num" id="stat-sentences">0</div>
+          <div class="stat-card-label">sentences</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="freq-section">
+      <div class="section-header" style="max-width:860px;margin:0 auto;padding:0 24px 16px;">
+        <span class="section-title">Word frequency (Porter stemming)</span>
+        <div class="section-line"></div>
+        <span style="font-size:13px;color:var(--muted);">top 50</span>
+      </div>
+      <div id="freq-block" class="freq-list"></div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What is text stemming</h2>
+    <p>Stemming means extracting a word's core by stripping its endings and suffixes. The Porter algorithm groups different word forms ("run", "running", "runs") under one root, giving a more accurate picture of how often a concept actually appears in the text.</p>
+
+    <h3>Statistics shown</h3>
+    <ul>
+      <li><strong>Characters with spaces</strong> — the full length of the text, including spaces and punctuation.</li>
+      <li><strong>Characters without spaces</strong> — this is usually the number given in a brief to a copywriter.</li>
+      <li><strong>Words</strong> — the number of tokens separated by whitespace.</li>
+      <li><strong>Sentences</strong> — the number of complete sentences (by periods, exclamation and question marks).</li>
+    </ul>
+
+    <h3>What word frequency analysis is for</h3>
+    <p>The tool helps SEO specialists and copywriters gauge keyword density in a text, spot keyword stuffing or, conversely, underuse of needed terms. It's also useful when analyzing competitors' content.</p>
+
+    <h3>Text length for SEO</h3>
+    <p>Briefs to copywriters usually specify a character count without spaces. The right amount depends on the topic and the competition — there's no universal number. A practical rule of thumb: the text should be exactly long enough to fully answer the reader's question.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q">Why does the word stem look "wrong"?</div>
+        <div class="faq-a">The Porter stemmer is a dictionary-free algorithm that works by rules for stripping endings. Because of that it can sometimes get the stem wrong, but it runs very fast and needs no external resources. Accurate lemmatization requires a dictionary-based approach.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are non-English words counted?</div>
+        <div class="faq-a">No, only English words of 3 or more characters are included in the frequency analysis. Words in other alphabets and digits aren't part of the frequency stats, but they do count toward the overall character and word totals.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is data sent anywhere?</div>
+        <div class="faq-a">No. All analysis happens in your browser. Your text never leaves your device.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Text Case Converter</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Text Cleaner</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Typography Fixer</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Text Editor</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Spell Checker</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Character & Word Counter</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/stemming.js?v=20261208"></script>
+</body>
+</html>

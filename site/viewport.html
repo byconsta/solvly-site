@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Как сайт выглядит на разных экранах — проверка адаптивности | Solvly</title>
+  <meta name="description" content="Посмотрите сайт сразу на телефоне, планшете и мониторе: десять готовых разрешений, свои размеры, поворот экрана. Инструмент заранее проверяет, разрешает ли сайт показ в рамке.">
+  <meta name="keywords" content="проверить адаптивность сайта, как сайт выглядит на телефоне, проверка сайта на разных разрешениях, эмулятор устройств онлайн, адаптивная вёрстка проверка">
+  <link rel="canonical" href="https://solvly.xyz/viewport.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/viewport.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/viewport.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/viewport.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/viewport.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/viewport.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/viewport.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Как сайт выглядит на разных экранах — проверка адаптивности">
+  <meta property="og:description" content="Посмотрите сайт сразу на телефоне, планшете и мониторе: десять готовых разрешений, свои размеры, поворот экрана. Инструмент заранее проверяет, разрешает ли сайт показ в рамке.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/viewport.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Как сайт выглядит на разных экранах — проверка адаптивности">
+  <meta name="twitter:description" content="Посмотрите сайт сразу на телефоне, планшете и мониторе: десять готовых разрешений, свои размеры, поворот экрана. Инструмент заранее проверяет, разрешает ли сайт показ в рамке.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/viewport.html#app",
+      "name": "Как сайт выглядит на разных экранах",
+      "url": "https://solvly.xyz/viewport.html",
+      "description": "Посмотрите сайт сразу на телефоне, планшете и мониторе: десять готовых разрешений, свои размеры, поворот экрана. Инструмент заранее проверяет, разрешает ли сайт показ в рамке.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Как сайт выглядит на разных экранах",
+          "item": "https://solvly.xyz/viewport.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/viewport.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Область осталась пустой, что делать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Почти всегда причина в запрете на встраивание — сообщение об этом появляется над рамками. Реже сайт запрещает показ только на отдельных страницах, например на странице входа. Проверить сайт целиком в таком случае можно только открыв его напрямую и уменьшив окно браузера."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Это точная копия того, что увидит пользователь телефона?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По размерам и вёрстке — да, страница получает ровно ту ширину, что и на устройстве. По остальному есть различия: у телефона другой движок, другие шрифты, иначе работает прокрутка и всплывающая клавиатура. Для проверки адаптивной вёрстки этого достаточно, для тонкой отладки нужен настоящий телефон."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько экранов можно поставить рядом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "До четырёх. Больше помещается, но каждый становится слишком мелким, чтобы что-то разглядеть. Если нужно сравнить много размеров, удобнее смотреть по два-три и переключаться."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему указано 390 пикселей, а у iPhone экран больше?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Потому что для вёрстки важны логические пиксели, а не физические. Экран iPhone 14 имеет 1170 физических точек, но сайт видит ширину 390 — остальное даёт плотность пикселей, которая на резкость влияет, а на разметку нет. Все размеры в списке указаны именно так, как их видит страница."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Виден ли переход владельцу сайта?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, сайт получит обычные запросы страницы — по одному на каждую рамку. В статистике это выглядит как несколько просмотров. Ничего необычного или вредного при этом не происходит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли так проверить сайт на локальном компьютере?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Только если он доступен по адресу в сети. Адреса вида localhost работают лишь на вашей машине, и рамка обратится к вашему же компьютеру — иногда это срабатывает, если сервер запущен, но полагаться на такую проверку не стоит."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Сайт на разных экранах</span>
+    </nav>
+    <h1 class="tool-title">Как сайт выглядит на разных экранах</h1>
+    <p class="tool-desc">Откройте страницу сразу на телефоне, планшете и мониторе и сравните рядом. Десять готовых разрешений, свои размеры, поворот в альбомную ориентацию. Инструмент заранее проверяет, разрешает ли сайт показывать себя в рамке, и честно предупреждает, если нет.</p>
+  </section>
+
+  <section class="converter vp-wide">
+
+    <div class="vp-form">
+      <input type="text" id="vp-input" class="vp-input" placeholder="example.com или https://example.com" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="vp-go" type="button">Посмотреть</button>
+    </div>
+
+    <div class="vp-note">
+      Это проверка <b>размеров экрана</b>, а не браузеров. Страницу рисует ваш браузер — показать,
+      как сайт выглядит в Safari на айфоне, из другого браузера технически невозможно, для этого
+      нужны настоящие устройства.
+    </div>
+
+    <div class="vp-chips" id="vp-chips"></div>
+
+    <div class="vp-tools">
+      <div class="vp-custom">
+        <span>Свой размер</span>
+        <input type="number" id="vp-w" placeholder="ширина" min="200" max="4000">
+        <span class="vp-x">×</span>
+        <input type="number" id="vp-h" placeholder="высота" min="200" max="4000">
+        <button class="vp-btn" id="vp-add" type="button">Добавить</button>
+      </div>
+      <div class="vp-right">
+        <label class="vp-zoom">
+          <span>Масштаб</span>
+          <select id="vp-zoom">
+            <option value="0" selected>По ширине</option>
+            <option value="1">100 %</option>
+            <option value="0.75">75 %</option>
+            <option value="0.5">50 %</option>
+            <option value="0.33">33 %</option>
+          </select>
+        </label>
+        <button class="vp-btn" id="vp-rotate" type="button">⟳ Альбомная</button>
+        <a class="vp-btn" id="vp-open" href="#" target="_blank" rel="noopener noreferrer">Открыть в новой вкладке ↗</a>
+      </div>
+    </div>
+
+    <div class="vp-stage" id="vp-stage">
+      <div class="vp-status" id="vp-status"></div>
+      <div class="vp-frames" id="vp-frames"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем смотреть сайт на разных экранах</h2>
+    <p>Больше половины посетителей приходит с телефонов, но вёрстку почти всегда делают на большом мониторе. Самые частые поломки видны сразу: меню наезжает на логотип, таблица уезжает за край и появляется горизонтальная прокрутка, кнопка прижимается к тексту так, что в неё невозможно попасть пальцем, картинка растягивается на весь экран. Всё это заметно за минуту, если поставить рядом телефон, планшет и монитор.</p>
+    <p>Инструмент открывает вашу страницу в нескольких рамках заданных размеров одновременно. Можно повернуть экраны в альбомную ориентацию — про этот режим забывают чаще всего, а именно в нём разваливаются шапки и модальные окна. Свой размер пригодится под конкретное устройство заказчика.</p>
+
+    <h3>Почему некоторые сайты не открываются</h3>
+    <p>Сайт может запретить показывать себя внутри рамки — заголовком X-Frame-Options или директивой CSP. Это защита от кликджекинга: приёма, при котором злоумышленник прячет чужую страницу под своей и обманом собирает клики пользователя. Поэтому банки, госуслуги, соцсети и поисковики так себя закрывают, и правильно делают.</p>
+    <p>Обойти запрет нельзя — его проверяет сам браузер, и никакой сервис тут не поможет. Мы заранее читаем заголовки сайта и сразу говорим, чего ждать, вместо того чтобы показывать пустой белый прямоугольник без объяснений. Если проверяете свой сайт и он закрыт, посмотреть его можно, временно смягчив этот заголовок в настройках сервера.</p>
+
+    <h3>Чем это отличается от проверки в разных браузерах</h3>
+    <p>Здесь меняется только размер области, в которой рисуется страница. Сам движок остаётся тот же — ваш браузер. Различия в отображении между Chrome, Safari и Firefox таким способом не увидеть: для этого нужны реальные устройства или платные сервисы с фермами техники. Мы не выдаём одно за другое, потому что ложная уверенность «я проверил в Safari» вреднее, чем её отсутствие.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Область осталась пустой, что делать?</div>
+        <div class="faq-a">Почти всегда причина в запрете на встраивание — сообщение об этом появляется над рамками. Реже сайт запрещает показ только на отдельных страницах, например на странице входа. Проверить сайт целиком в таком случае можно только открыв его напрямую и уменьшив окно браузера.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Это точная копия того, что увидит пользователь телефона?</div>
+        <div class="faq-a">По размерам и вёрстке — да, страница получает ровно ту ширину, что и на устройстве. По остальному есть различия: у телефона другой движок, другие шрифты, иначе работает прокрутка и всплывающая клавиатура. Для проверки адаптивной вёрстки этого достаточно, для тонкой отладки нужен настоящий телефон.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сколько экранов можно поставить рядом?</div>
+        <div class="faq-a">До четырёх. Больше помещается, но каждый становится слишком мелким, чтобы что-то разглядеть. Если нужно сравнить много размеров, удобнее смотреть по два-три и переключаться.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему указано 390 пикселей, а у iPhone экран больше?</div>
+        <div class="faq-a">Потому что для вёрстки важны логические пиксели, а не физические. Экран iPhone 14 имеет 1170 физических точек, но сайт видит ширину 390 — остальное даёт плотность пикселей, которая на резкость влияет, а на разметку нет. Все размеры в списке указаны именно так, как их видит страница.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Виден ли переход владельцу сайта?</div>
+        <div class="faq-a">Да, сайт получит обычные запросы страницы — по одному на каждую рамку. В статистике это выглядит как несколько просмотров. Ничего необычного или вредного при этом не происходит.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли так проверить сайт на локальном компьютере?</div>
+        <div class="faq-a">Только если он доступен по адресу в сети. Адреса вида localhost работают лишь на вашей машине, и рамка обратится к вашему же компьютеру — иногда это срабатывает, если сервер запущен, но полагаться на такую проверку не стоит.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Генератор мета-тегов</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Проверка SSL-сертификата</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка кода и ссылок</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP-заголовки и редиректы</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Определить CMS сайта</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/viewport.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CSS и JS минификатор онлайн — minify и unminify | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн минификатор и форматтер CSS и JavaScript. Сжимайте и восстанавливайте код прямо в браузере. Без регистрации.">
+  <meta name="keywords" content="css minify онлайн, js minify онлайн, css unminify, js beautify, минификатор css, минификатор javascript">
+  <link rel="canonical" href="https://solvly.xyz/code-tools.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/code-tools.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/code-tools.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/code-tools.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/code-tools.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/code-tools.html">
+  <meta property="og:title" content="CSS и JS минификатор онлайн — Solvly">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/code-tools.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/code-tools.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн минификатор и форматтер CSS и JavaScript. Сжимайте и восстанавливайте код прямо в браузере. Без регистрации.">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSS и JS минификатор онлайн — minify и unminify">
+  <meta name="twitter:description" content="Бесплатный онлайн минификатор и форматтер CSS и JavaScript. Сжимайте и восстанавливайте код прямо в браузере. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/code-tools.html#app",
+      "name": "CSS и JS минификатор",
+      "url": "https://solvly.xyz/code-tools.html",
+      "description": "Бесплатный онлайн минификатор и форматтер CSS и JavaScript. Сжимайте и восстанавливайте код прямо в браузере. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CSS и JS минификатор",
+          "item": "https://solvly.xyz/code-tools.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/code-tools.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Насколько уменьшается размер файла?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Обычно CSS уменьшается на 20–40%, JavaScript — на 30–60%. Файлы с большим количеством комментариев и отступов сжимаются сильнее."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли восстановить оригинальный код из минифицированного?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Форматтер восстанавливает читаемую структуру кода с отступами и переносами. Но комментарии и оригинальные имена переменных (если они были изменены обфускатором) восстановить невозможно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Код отправляется на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Вся обработка происходит прямо в браузере через JavaScript. Ваш код не покидает устройство."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>CSS и JS инструменты</span>
+    </nav>
+    <h1 class="tool-title">CSS и JS минификатор</h1>
+    <p class="tool-desc">Минифицируйте CSS и JavaScript для ускорения сайта, или форматируйте минифицированный код для чтения. Всё прямо в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ТАБЫ ЯЗЫКА -->
+    <div class="json-tabs">
+      <button class="json-tab active" data-lang="css">🎨 CSS</button>
+      <button class="json-tab" data-lang="js">⚡ JavaScript</button>
+    </div>
+
+    <!-- ТАБЫ РЕЖИМА -->
+    <div class="code-mode-tabs" id="code-mode-tabs">
+      <button class="code-mode-tab active" data-mode="minify">🗜 Минификатор</button>
+      <button class="code-mode-tab" data-mode="beautify">✨ Форматтер</button>
+    </div>
+
+    <div class="json-editor-wrap">
+
+      <!-- INPUT -->
+      <div class="textarea-wrap">
+        <label class="textarea-label" id="input-label">CSS код</label>
+        <textarea id="code-input" class="json-textarea" placeholder="Вставьте CSS код..." spellcheck="false" style="height:260px;"></textarea>
+        <div class="textarea-footer">
+          <span class="char-count" id="code-hint">0 символов</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-copy" id="btn-clear">✕ Очистить</button>
+            <button class="btn-copy" id="btn-paste">📋 Вставить</button>
+            <button class="btn-action" id="btn-run">Выполнить</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- OUTPUT -->
+      <div id="code-output-wrap" style="display:none;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <div>
+            <label class="textarea-label" id="output-label">Результат</label>
+            <span class="code-stats" id="code-stats"></span>
+          </div>
+          <button class="format-copy" id="btn-copy-out">Копировать</button>
+        </div>
+        <pre class="json-output" id="code-output" style="max-height:400px;"></pre>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем минифицировать CSS и JavaScript</h2>
+    <p>Минификация удаляет из кода все комментарии, лишние пробелы и переносы строк, которые не нужны браузеру для выполнения. Это уменьшает размер файлов на 30–70% и ускоряет загрузку страницы.</p>
+
+    <h3>Минификация vs форматирование</h3>
+    <ul>
+      <li><strong>Минификация</strong> — сжимает код для продакшена. Файл становится меньше, загружается быстрее, но нечитаем для человека.</li>
+      <li><strong>Форматирование (Unminify)</strong> — восстанавливает читаемость минифицированного кода. Полезно когда нужно разобраться в чужом минифицированном коде.</li>
+    </ul>
+
+    <h3>Советы</h3>
+    <ul>
+      <li>Минифицируйте CSS и JS перед деплоем на продакшен</li>
+      <li>Храните исходный (неминифицированный) код в репозитории</li>
+      <li>Для автоматической минификации используйте Webpack, Vite или gulp</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Насколько уменьшается размер файла?</div>
+        <div class="faq-a">Обычно CSS уменьшается на 20–40%, JavaScript — на 30–60%. Файлы с большим количеством комментариев и отступов сжимаются сильнее.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли восстановить оригинальный код из минифицированного?</div>
+        <div class="faq-a">Форматтер восстанавливает читаемую структуру кода с отступами и переносами. Но комментарии и оригинальные имена переменных (если они были изменены обфускатором) восстановить невозможно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Код отправляется на сервер?</div>
+        <div class="faq-a">Нет. Вся обработка происходит прямо в браузере через JavaScript. Ваш код не покидает устройство.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON инструменты</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON конвертор</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron-выражения</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/code-tools.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EXIF онлайн — посмотреть и удалить метаданные фото бесплатно | Solvly</title>
+  <meta name="description" content="Посмотрите EXIF-данные фотографии: камера, дата съёмки, GPS-координаты, серийный номер. Удалите метаданные из JPG, PNG и WebP без потери качества — прямо в браузере, файлы не уходят на сервер.">
+  <meta name="keywords" content="exif онлайн, удалить метаданные фото, посмотреть exif, убрать геолокацию из фото, метаданные jpg, очистить exif, gps в фото, exif viewer, удалить exif png">
+  <link rel="canonical" href="https://solvly.xyz/exif.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/exif.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/exif.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/exif.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/exif.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/exif.html">
+  <meta property="og:title" content="EXIF — посмотреть и удалить метаданные фото">
+  <meta property="og:description" content="Камера, дата, GPS-координаты снимка — и очистка метаданных без потери качества. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/exif.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/exif.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXIF онлайн — посмотреть и удалить метаданные фото бесплатно">
+  <meta name="twitter:description" content="Посмотрите EXIF-данные фотографии: камера, дата съёмки, GPS-координаты, серийный номер. Удалите метаданные из JPG, PNG и WebP без потери качества — прямо в браузере, файлы не уходят на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/exif.html#app",
+      "name": "EXIF: просмотр и удаление метаданных",
+      "url": "https://solvly.xyz/exif.html",
+      "description": "Посмотрите EXIF-данные фотографии: камера, дата съёмки, GPS-координаты, серийный номер. Удалите метаданные из JPG, PNG и WebP без потери качества — прямо в браузере, файлы не уходят на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Изображения",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "EXIF: просмотр и удаление метаданных",
+          "item": "https://solvly.xyz/exif.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/exif.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Загружаются ли фотографии на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Файлы читаются и пересобираются прямо в браузере, они не покидают ваше устройство. Это особенно важно для инструмента про приватность: отправлять снимок с геометкой на чужой сервер ради удаления этой геометки было бы странно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему после удаления EXIF фото повернулось набок?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Многие камеры снимают всегда в одной ориентации и записывают в EXIF пометку «повернуть при показе». Когда метаданные удаляются, пометка исчезает вместе с ними. Включите галочку «Применить поворот из EXIF к пикселям» — тогда изображение будет физически развёрнуто и останется правильным везде. Строки, которых это касается, помечены значком с типом поворота."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие форматы поддерживаются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG, PNG и WebP. В JPEG вычищаются блоки Exif, XMP, IPTC и комментарии, в PNG — текстовые поля, eXIf и метка времени, в WebP — чанки EXIF и XMP. Для HEIC с айфона сначала воспользуйтесь конвертером HEIC → JPG — при конвертации метаданные тоже не переносятся."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли восстановить удалённые метаданные?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Из очищенного файла — нет, эти данные из него удалены полностью. Но исходник остаётся у вас на устройстве нетронутым: инструмент ничего не перезаписывает, а отдаёт новый файл с пометкой «-clean» в имени."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Инструмент пишет «метаданных не найдено» — это нормально?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, так бывает со скриншотами, картинками из мессенджеров и файлами, уже прошедшими обработку соцсетями. Значит, чистить нечего и снимок можно публиковать как есть."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>EXIF: просмотр и удаление</span>
+    </nav>
+    <h1 class="tool-title">EXIF: просмотр и удаление метаданных</h1>
+    <p class="tool-desc">Посмотрите, что ваша фотография рассказывает о вас: модель камеры или телефона, дату съёмки, настройки, серийный номер и точные GPS-координаты. Одной кнопкой уберите всё это из JPG, PNG и WebP — без перекодирования, качество снимка не меняется. Файлы обрабатываются в браузере и никуда не отправляются.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🕵️</div>
+      <div class="img-dropzone-title">Перетащите фотографии сюда</div>
+      <div class="img-dropzone-sub">JPG, PNG или WebP · можно сразу несколько (до 40) · до 50 МБ каждая</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать файлы</button>
+    </div>
+
+    <!-- STAGE -->
+    <div class="exif-stage" id="exif-stage">
+
+      <div class="exif-bar">
+        <div class="exif-summary" id="exif-summary"></div>
+        <div class="exif-bar-actions">
+          <button class="btn-action-outline" id="btn-add-more" type="button">＋ Добавить ещё</button>
+          <button class="btn-action-outline exif-clear" id="btn-clear-all" type="button">✕ Очистить</button>
+        </div>
+      </div>
+
+      <label class="pwd-check exif-rotate-opt">
+        <input type="checkbox" id="chk-rotate">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Применить поворот из EXIF к пикселям <span class="exif-hint">— нужно, если снимок после чистки ложится набок. Файл будет перекодирован, размер и качество немного изменятся.</span></span>
+      </label>
+
+      <div class="exif-list" id="exif-list"></div>
+
+      <button class="btn-action exif-zip" id="btn-zip" type="button">⬇ Скачать ZIP</button>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое EXIF и чем он опасен</h2>
+    <p>EXIF — это служебная информация, которую камера или смартфон записывает внутрь файла снимка. Там оказывается модель устройства, дата и время до секунды, настройки съёмки, иногда имя владельца, серийный номер камеры и объектива, название программы-редактора. Самое чувствительное — GPS-координаты: телефоны по умолчанию сохраняют точку съёмки с точностью до нескольких метров.</p>
+    <p>Мессенджеры и соцсети обычно вырезают метаданные при загрузке, но не все и не всегда: фото, отправленное файлом, выложенное на форуме, доске объявлений или в облаке, чаще всего сохраняет координаты дома и распорядок дня владельца. Перед публикацией снимок стоит проверить.</p>
+
+    <h3>Как посмотреть и удалить метаданные</h3>
+    <p>Перетащите одну или сразу несколько фотографий в область загрузки. Для каждой сразу видно, сколько полей найдено и есть ли геометка — кнопка «Данные» раскрывает полный список, а координаты можно открыть на карте, чтобы понять, что именно выдаёт снимок. Дальше скачайте очищенный файл отдельно или все сразу в ZIP-архиве.</p>
+
+    <h3>Портится ли качество фотографии</h3>
+    <p>Нет. Инструмент не пережимает изображение: контейнер файла пересобирается заново, а блоки с метаданными просто не переносятся. Пиксели остаются байт в байт теми же, JPEG не теряет качество от повторного сжатия. Цветовой ICC-профиль сохраняется — иначе цвета на снимке поплыли бы. Исключение одно: если вы включите галочку «Применить поворот из EXIF к пикселям», файл будет перекодирован — это неизбежно, потому что пиксели физически разворачиваются.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Загружаются ли фотографии на сервер?</div>
+        <div class="faq-a">Нет. Файлы читаются и пересобираются прямо в браузере, они не покидают ваше устройство. Это особенно важно для инструмента про приватность: отправлять снимок с геометкой на чужой сервер ради удаления этой геометки было бы странно.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему после удаления EXIF фото повернулось набок?</div>
+        <div class="faq-a">Многие камеры снимают всегда в одной ориентации и записывают в EXIF пометку «повернуть при показе». Когда метаданные удаляются, пометка исчезает вместе с ними. Включите галочку «Применить поворот из EXIF к пикселям» — тогда изображение будет физически развёрнуто и останется правильным везде. Строки, которых это касается, помечены значком с типом поворота.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какие форматы поддерживаются?</div>
+        <div class="faq-a">JPG, PNG и WebP. В JPEG вычищаются блоки Exif, XMP, IPTC и комментарии, в PNG — текстовые поля, eXIf и метка времени, в WebP — чанки EXIF и XMP. Для HEIC с айфона сначала воспользуйтесь конвертером HEIC → JPG — при конвертации метаданные тоже не переносятся.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли восстановить удалённые метаданные?</div>
+        <div class="faq-a">Из очищенного файла — нет, эти данные из него удалены полностью. Но исходник остаётся у вас на устройстве нетронутым: инструмент ничего не перезаписывает, а отдаёт новый файл с пометкой «-clean» в имени.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Инструмент пишет «метаданных не найдено» — это нормально?</div>
+        <div class="faq-a">Да, так бывает со скриншотами, картинками из мессенджеров и файлами, уже прошедшими обработку соцсетями. Значит, чистить нечего и снимок можно публиковать как есть.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="photo-id.html"><span class="rel-icon">🪪</span><span class="rel-name">Фото на документы</span></a>
+      <a class="rel-card" href="base64-image.html"><span class="rel-icon">🔀</span><span class="rel-name">Base64 ↔ картинка</span></a>
+      <a class="rel-card" href="favicon-generator.html"><span class="rel-icon">⭐</span><span class="rel-name">Генератор favicon</span></a>
+      <a class="rel-card" href="img-compress.html"><span class="rel-icon">🗜️</span><span class="rel-name">Сжатие изображений</span></a>
+      <a class="rel-card" href="compress-to-size.html"><span class="rel-icon">🗜️</span><span class="rel-name">Сжать фото до размера</span></a>
+      <a class="rel-card" href="img-watermark.html"><span class="rel-icon">💦</span><span class="rel-name">Водяной знак на фото</span></a>
+    </div>
+    <p class="related-note">Раздел «Изображения» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/exif.js?v=20261208"></script>
+</body>
+</html>

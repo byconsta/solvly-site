@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de Disponibilidad de un Sitio Online — Ping, Respuesta, Traceroute | Solvly</title>
+  <meta name="description" content="Comprueba si un sitio está disponible: ping ICMP, tiempo de respuesta por etapas (DNS, TCP, TLS, TTFB) y trazado de ruta. Gratis, online.">
+  <meta name="keywords" content="verificar disponibilidad de sitio, el sitio no funciona, hacer ping a un sitio online, tiempo de respuesta del servidor, trazado de ruta, is it down">
+  <link rel="canonical" href="https://solvly.xyz/es/uptime.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/uptime.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/uptime.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/uptime.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/uptime.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/uptime.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/uptime.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Verificación de Disponibilidad de un Sitio Online — Ping, Respuesta, Traceroute">
+  <meta property="og:description" content="Comprueba si un sitio está disponible: ping ICMP, tiempo de respuesta por etapas (DNS, TCP, TLS, TTFB) y trazado de ruta. Gratis, online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/uptime.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificación de Disponibilidad de un Sitio Online — Ping, Respuesta, Traceroute">
+  <meta name="twitter:description" content="Comprueba si un sitio está disponible: ping ICMP, tiempo de respuesta por etapas (DNS, TCP, TLS, TTFB) y trazado de ruta. Gratis, online.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/uptime.html#app",
+      "name": "Verificación de Disponibilidad del Sitio",
+      "url": "https://solvly.xyz/es/uptime.html",
+      "description": "Comprueba si un sitio está disponible: ping ICMP, tiempo de respuesta por etapas (DNS, TCP, TLS, TTFB) y trazado de ruta. Gratis, online.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificación de Disponibilidad del Sitio",
+          "item": "https://solvly.xyz/es/uptime.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/uptime.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "El sitio funciona para mí, pero la herramienta dice que no funciona",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La verificación se realiza desde nuestro servidor, no desde tu dispositivo. Si el sitio funciona para ti pero no es accesible desde fuera, puede deberse a un bloqueo regional, a una regla del firewall del servidor, o a que el sitio solo es accesible en tu red local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el ping no pasa pero el sitio carga bien?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muchos servidores bloquean deliberadamente el ping ICMP por seguridad, mientras siguen respondiendo a las solicitudes HTTP. Por eso el indicador principal de disponibilidad es el código de estado HTTP, no el ping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es un trazado de ruta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una lista de los nodos intermedios (routers) por los que pasa la solicitud desde nuestro servidor hasta el sitio. Ayuda a identificar en qué parte de la red se produce un retraso o un corte."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Disponibilidad del Sitio</span>
+    </nav>
+    <h1 class="tool-title">Verificación de Disponibilidad del Sitio</h1>
+    <p class="tool-desc">Descubre si un sitio funciona, con qué rapidez responde y cómo es la ruta hasta el servidor.</p>
+  </section>
+
+  <section class="converter">
+    <div class="up-wrap">
+
+      <!-- Aviso -->
+      <div class="up-notice">
+        <span class="up-notice-icon">ℹ️</span>
+        <div class="up-notice-text">
+          <strong>Cómo funciona:</strong> la verificación se ejecuta desde nuestro servidor — el dominio que introduces se hace ping y se consulta desde el lado de Solvly, no desde tu navegador. Por eso el resultado muestra la disponibilidad del sitio "desde fuera", no desde tu propia conexión.
+        </div>
+      </div>
+
+      <!-- Entrada -->
+      <div class="up-input-row">
+        <input type="text" id="up-domain" class="up-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Comprobar</button>
+      </div>
+
+      <!-- Carga -->
+      <div id="up-loading" class="up-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span id="up-loading-text">Comprobando disponibilidad...</span>
+      </div>
+
+      <!-- Error -->
+      <div id="up-error" class="up-error" style="display:none;"></div>
+
+      <!-- Resultado -->
+      <div id="up-result" style="display:none;">
+
+        <!-- Estado -->
+        <div class="up-status-card" id="up-status-card">
+          <div class="up-status-icon" id="up-status-icon"></div>
+          <div class="up-status-info">
+            <div class="up-status-title" id="up-status-title"></div>
+            <div class="up-status-sub" id="up-status-sub"></div>
+          </div>
+        </div>
+
+        <!-- Tiempos -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Tiempo de respuesta por etapas</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="up-timings" id="up-timings"></div>
+
+        <!-- Ping -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Ping ICMP</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="up-ping" id="up-ping"></div>
+
+        <!-- Trazado -->
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Trazado de ruta</span>
+          <div class="section-line"></div>
+        </div>
+        <div id="up-trace-block">
+          <button class="btn-action-outline" id="btn-trace">🛰 Trazar ruta</button>
+          <div id="up-trace-loading" class="up-loading" style="display:none;">
+            <div class="spell-spinner"></div>
+            <span>Trazando la ruta (puede tardar hasta un minuto)...</span>
+          </div>
+          <div class="up-trace" id="up-trace"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué muestra la verificación</h2>
+    <p>La herramienta comprueba la disponibilidad de un sitio de varias formas a la vez y muestra exactamente dónde se produce un retraso: en el sistema de nombres de dominio, al establecer la conexión, o del lado del servidor.</p>
+
+    <h3>Etapas de la respuesta</h3>
+    <ul>
+      <li><strong>DNS lookup</strong> — tiempo para resolver el nombre de dominio a una dirección IP</li>
+      <li><strong>Conexión TCP</strong> — establecimiento de la conexión con el servidor</li>
+      <li><strong>TLS handshake</strong> — negociación del cifrado para HTTPS</li>
+      <li><strong>TTFB</strong> — tiempo hasta el primer byte de la respuesta, refleja la velocidad del propio servidor</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El sitio funciona para mí, pero la herramienta dice que no funciona</div>
+        <div class="faq-a">La verificación se realiza desde nuestro servidor, no desde tu dispositivo. Si el sitio funciona para ti pero no es accesible desde fuera, puede deberse a un bloqueo regional, a una regla del firewall del servidor, o a que el sitio solo es accesible en tu red local.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué el ping no pasa pero el sitio carga bien?</div>
+        <div class="faq-a">Muchos servidores bloquean deliberadamente el ping ICMP por seguridad, mientras siguen respondiendo a las solicitudes HTTP. Por eso el indicador principal de disponibilidad es el código de estado HTTP, no el ping.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es un trazado de ruta?</div>
+        <div class="faq-a">Es una lista de los nodos intermedios (routers) por los que pasa la solicitud desde nuestro servidor hasta el sitio. Ayuda a identificar en qué parte de la red se produce un retraso o un corte.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Mi IP y Geolocalización</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Calculadora de Subredes</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Generador de Slugs URL</span></a>
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">Generador de Etiquetas UTM</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/uptime.js?v=20261208"></script>
+</body>
+</html>

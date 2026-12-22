@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Очистка текста онлайн — убрать HTML, лишние пробелы и невидимые символы | Solvly</title>
+  <meta name="description" content="Бесплатная очистка текста: убрать HTML-теги, лишние пробелы, пустые строки, невидимые символы и переносы. Всё обрабатывается в браузере.">
+  <meta name="keywords" content="очистка текста онлайн, убрать html теги из текста, удалить лишние пробелы, убрать переносы строк, очистить текст от форматирования, невидимые символы">
+  <link rel="canonical" href="https://solvly.xyz/text-cleaner.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/text-cleaner.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/text-cleaner.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/text-cleaner.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/text-cleaner.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/text-cleaner.html">
+  <meta property="og:title" content="Очистка текста онлайн — Solvly">
+  <meta property="og:description" content="Уберите HTML, лишние пробелы, невидимые символы и переносы — текст станет чистым.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/text-cleaner.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/text-cleaner.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Очистка текста онлайн — убрать HTML, лишние пробелы и невидимые символы">
+  <meta name="twitter:description" content="Бесплатная очистка текста: убрать HTML-теги, лишние пробелы, пустые строки, невидимые символы и переносы. Всё обрабатывается в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/text-cleaner.html#app",
+      "name": "Очистка текста",
+      "url": "https://solvly.xyz/text-cleaner.html",
+      "description": "Бесплатная очистка текста: убрать HTML-теги, лишние пробелы, пустые строки, невидимые символы и переносы. Всё обрабатывается в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Очистка текста",
+          "item": "https://solvly.xyz/text-cleaner.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/text-cleaner.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Текст передаётся на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Вся обработка идёт в браузере на вашем устройстве. Можно спокойно чистить рабочие документы и переписку."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему после вставки из PDF текст рваный?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В PDF нет абзацев в привычном смысле — есть строки, расставленные по координатам. При копировании каждая строка становится отдельной, а слова, перенесённые по слогам, остаются разорванными. Набор «Текст из PDF» склеивает такие слова и собирает строки обратно в абзацы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем «убрать HTML-теги» отличается от «раскодировать мнемоники»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Первое удаляет сами теги вроде <p> и <div>. Второе превращает служебные записи в нормальные символы: &nbsp; становится пробелом, &amp; — амперсандом, \" — кавычкой. Часто нужны оба правила сразу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли отменить очистку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Исходный текст остаётся в левом поле нетронутым — снимите галочки, и результат пересчитается. Ничего не теряется: правила применяются к исходнику заново при каждом изменении."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Очистка текста</span>
+    </nav>
+    <h1 class="tool-title">Очистка текста</h1>
+    <p class="tool-desc">Уберите из текста HTML-теги, лишние пробелы, невидимые символы и разрывы строк. Выберите нужные правила — результат обновляется сразу.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ПРЕСЕТЫ -->
+    <div class="tc-presets">
+      <span class="tc-presets-label">Быстрые наборы:</span>
+      <button class="format-copy" data-preset="web">Текст с сайта</button>
+      <button class="format-copy" data-preset="pdf">Текст из PDF</button>
+      <button class="format-copy" data-preset="soft">Лёгкая чистка</button>
+      <button class="format-copy" data-preset="hard">Только буквы</button>
+      <button class="format-copy" data-preset="none">Сбросить</button>
+    </div>
+
+    <!-- ПРАВИЛА -->
+    <div class="tc-rules">
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Разметка и символы</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="html" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать HTML-теги</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="entities">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Раскодировать HTML-мнемоники (&amp;nbsp; → пробел)</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="invisible" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать невидимые символы</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="emoji">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать эмодзи</span>
+        </label>
+      </div>
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Пробелы и строки</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="spaces" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Схлопнуть повторяющиеся пробелы</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="trim" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать пробелы по краям строк</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="empty">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Удалить пустые строки</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="breaks">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Склеить в один абзац (убрать переносы)</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="hyphen">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Склеить слова, разорванные переносом</span>
+        </label>
+      </div>
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Содержимое</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="urls">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать ссылки</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="numbers">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать цифры</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="punct">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Убрать знаки препинания</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="quotes">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Привести кавычки и тире к простым</span>
+        </label>
+      </div>
+
+    </div>
+
+    <!-- ПОЛЯ -->
+    <div class="tc-panes">
+      <div class="tc-pane">
+        <div class="tc-pane-head">
+          <span class="textarea-label">Исходный текст</span>
+          <button class="format-copy" id="btn-clear-in">Очистить</button>
+        </div>
+        <textarea id="input" class="tc-textarea" spellcheck="false" placeholder="Вставьте текст сюда…"></textarea>
+        <div class="tc-stat" id="stat-in">0 символов</div>
+      </div>
+
+      <div class="tc-pane">
+        <div class="tc-pane-head">
+          <span class="textarea-label">Результат</span>
+          <div class="tc-pane-actions">
+            <button class="format-copy" id="btn-copy">Копировать</button>
+            <button class="format-copy" id="btn-download">Скачать .txt</button>
+          </div>
+        </div>
+        <textarea id="output" class="tc-textarea tc-textarea--out" spellcheck="false" readonly placeholder="Здесь появится очищенный текст"></textarea>
+        <div class="tc-stat" id="stat-out">0 символов</div>
+      </div>
+    </div>
+
+    <!-- ИТОГ -->
+    <div class="tc-summary" id="summary" style="display:none;"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем чистить текст</h2>
+    <p>Текст, скопированный из браузера, PDF или документа, редко бывает чистым. Вместе с буквами приходят HTML-теги, неразрывные пробелы, мягкие переносы, двойные отступы и невидимые символы, которых не видно в редакторе, но которые ломают вёрстку, поиск и импорт данных. Этот инструмент убирает мусор по выбранным правилам — прямо в браузере, без отправки текста на сервер.</p>
+
+    <h3>Что такое невидимые символы</h3>
+    <p>Это символы без графического начертания: неразрывные пробелы, нулевой ширины пробел, мягкий перенос, метки направления письма. Внешне текст выглядит нормально, но поиск по слову не находит совпадение, а при импорте в базу появляются странные значения. Особенно часто такое прилетает при копировании с веб-страниц и из PDF.</p>
+
+    <h3>Готовые наборы</h3>
+    <ul>
+      <li><strong>Текст с сайта</strong> — убирает разметку, невидимые символы и лишние пробелы. Подходит, когда скопировали статью прямо из браузера.</li>
+      <li><strong>Текст из PDF</strong> — дополнительно склеивает слова, разорванные переносом по слогам, и объединяет строки в абзацы. PDF ломает текст построчно, и без этого получается рваный результат.</li>
+      <li><strong>Лёгкая чистка</strong> — только пробелы и края строк, содержимое не трогается.</li>
+      <li><strong>Только буквы</strong> — максимальная зачистка: без цифр, знаков препинания и ссылок. Нужно для лингвистического анализа и подготовки словарей.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Текст передаётся на сервер?</div>
+        <div class="faq-a">Нет. Вся обработка идёт в браузере на вашем устройстве. Можно спокойно чистить рабочие документы и переписку.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему после вставки из PDF текст рваный?</div>
+        <div class="faq-a">В PDF нет абзацев в привычном смысле — есть строки, расставленные по координатам. При копировании каждая строка становится отдельной, а слова, перенесённые по слогам, остаются разорванными. Набор «Текст из PDF» склеивает такие слова и собирает строки обратно в абзацы.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем «убрать HTML-теги» отличается от «раскодировать мнемоники»?</div>
+        <div class="faq-a">Первое удаляет сами теги вроде &lt;p&gt; и &lt;div&gt;. Второе превращает служебные записи в нормальные символы: &amp;nbsp; становится пробелом, &amp;amp; — амперсандом, &amp;quot; — кавычкой. Часто нужны оба правила сразу.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли отменить очистку?</div>
+        <div class="faq-a">Исходный текст остаётся в левом поле нетронутым — снимите галочки, и результат пересчитается. Ничего не теряется: правила применяются к исходнику заново при каждом изменении.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Типограф</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Редактор текста</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Проверка правописания</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Подсчёт знаков и слов</span></a>
+      <a class="rel-card" href="text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Сравнение текстов (diff)</span></a>
+      <a class="rel-card" href="translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Переводчик текста</span></a>
+    </div>
+    <p class="related-note">Раздел «Текст» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/text-cleaner.js?v=20261208"></script>
+</body>
+</html>

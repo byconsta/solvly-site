@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unix Timestamp Converter Online — Timestamp to Date and Back | Solvly</title>
+  <meta name="description" content="Free Unix timestamp converter to date and back. Current time, timezone-aware, supports seconds and milliseconds.">
+  <meta name="keywords" content="unix timestamp converter, timestamp to date online, date to timestamp, epoch converter">
+  <link rel="canonical" href="https://solvly.xyz/en/timestamp.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/timestamp.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/timestamp.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/timestamp.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/timestamp.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/timestamp.html">
+  <meta property="og:title" content="Unix Timestamp Converter — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/timestamp.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free Unix timestamp converter to date and back. Current time, timezone-aware, supports seconds and milliseconds.">
+  <meta property="og:url" content="https://solvly.xyz/en/timestamp.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unix Timestamp Converter Online — Timestamp to Date and Back">
+  <meta name="twitter:description" content="Free Unix timestamp converter to date and back. Current time, timezone-aware, supports seconds and milliseconds.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/timestamp.html#app",
+      "name": "Unix Timestamp Converter",
+      "url": "https://solvly.xyz/en/timestamp.html",
+      "description": "Free Unix timestamp converter to date and back. Current time, timezone-aware, supports seconds and milliseconds.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Unix Timestamp Converter",
+          "item": "https://solvly.xyz/en/timestamp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/timestamp.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the difference between seconds and milliseconds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Unix timestamp standard is measured in seconds. JavaScript uses milliseconds (Date.now()). If the timestamp number has more than 10 digits, it's most likely milliseconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens in 2038?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The \"Year 2038 problem\" — systems with a 32-bit timestamp will overflow on January 19, 2038. Modern 64-bit systems don't have this problem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a Unix timestamp depend on the time zone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The same timestamp means the same instant for everyone, wherever they are. The time zone only matters when you display that instant as local time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Unix time include leap seconds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unix time counts every day as exactly 86,400 seconds and ignores leap seconds, which keeps it simple and predictable for ordinary applications."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Timestamp converter</span>
+    </nav>
+    <h1 class="tool-title">Unix Timestamp Converter</h1>
+    <p class="tool-desc">Convert a Unix timestamp to a date and back. Current time updates in real time.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ts-wrap">
+
+      <!-- CURRENT TIME -->
+      <div class="ts-current">
+        <div class="ts-current-label">Current time</div>
+        <div class="ts-current-value" id="ts-current-value"></div>
+        <div class="ts-current-date" id="ts-current-date"></div>
+        <button class="btn-copy" id="btn-use-current">Use now →</button>
+      </div>
+
+      <!-- TWO COLUMNS -->
+      <div class="ts-columns">
+
+        <!-- TIMESTAMP -> DATE -->
+        <div class="ts-col">
+          <label class="img-setting-label">Unix Timestamp</label>
+          <div class="ts-input-row">
+            <input type="text" id="ts-input" class="ts-input" placeholder="1735689600">
+            <div class="img-format-tabs">
+              <button class="img-format-tab active" data-unit="s">Seconds</button>
+              <button class="img-format-tab" data-unit="ms">Milliseconds</button>
+            </div>
+          </div>
+
+          <div class="ts-result-box" id="ts-to-date-result">
+            <div class="ts-result-row">
+              <span class="ts-result-label">UTC</span>
+              <span class="ts-result-val" id="res-utc"></span>
+            </div>
+            <div class="ts-result-row">
+              <span class="ts-result-label">Local time</span>
+              <span class="ts-result-val" id="res-local"></span>
+            </div>
+            <div class="ts-result-row">
+              <span class="ts-result-label">ISO 8601</span>
+              <span class="ts-result-val" id="res-iso"></span>
+            </div>
+            <div class="ts-result-row">
+              <span class="ts-result-label">Relative</span>
+              <span class="ts-result-val" id="res-relative"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DATE -> TIMESTAMP -->
+        <div class="ts-col">
+          <label class="img-setting-label">Date and time</label>
+          <div class="ts-date-inputs">
+            <input type="date" id="date-input" class="ts-input">
+            <input type="time" id="time-input" class="ts-input" step="1">
+          </div>
+
+          <div class="ts-result-box">
+            <div class="ts-result-row">
+              <span class="ts-result-label">Timestamp (sec)</span>
+              <span class="ts-result-val" id="res-ts-sec"></span>
+              <button class="pwd-icon-btn" data-copy="res-ts-sec">⎘</button>
+            </div>
+            <div class="ts-result-row">
+              <span class="ts-result-label">Timestamp (ms)</span>
+              <span class="ts-result-val" id="res-ts-ms"></span>
+              <button class="pwd-icon-btn" data-copy="res-ts-ms">⎘</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>What is a Unix Timestamp</h2>
+    <p>A Unix timestamp (epoch time) is the number of seconds that have elapsed since January 1, 1970, 00:00:00 UTC. It's used in programming to store dates independently of timezone and format.</p>
+
+    <h3>Uses</h3>
+    <ul>
+      <li>Storing dates in databases</li>
+      <li>Working with APIs — many services return dates as timestamps</li>
+      <li>Comparing dates and calculating intervals</li>
+      <li>Logging events</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>Example values</h3>
+    <ul>
+      <li><strong>0</strong> — January 1, 1970, 00:00:00 UTC (the start of the Unix epoch);</li>
+      <li><strong>1000000000</strong> — September 9, 2001, 01:46:40 UTC;</li>
+      <li><strong>1700000000</strong> — November 14, 2023, 22:13:20 UTC;</li>
+      <li><strong>2147483647</strong> — January 19, 2038, 03:14:07 UTC (the limit of a signed 32-bit integer, the “Year 2038 problem”).</li>
+    </ul>
+
+    <h3>How to get the current timestamp</h3>
+    <ul>
+      <li><strong>JavaScript</strong> — <code>Math.floor(Date.now() / 1000)</code> (seconds), <code>Date.now()</code> (milliseconds);</li>
+      <li><strong>Python</strong> — <code>int(time.time())</code>;</li>
+      <li><strong>PHP</strong> — <code>time()</code>;</li>
+      <li><strong>Go</strong> — <code>time.Now().Unix()</code>;</li>
+      <li><strong>MySQL</strong> — <code>UNIX_TIMESTAMP()</code>;</li>
+      <li><strong>PostgreSQL</strong> — <code>EXTRACT(EPOCH FROM now())</code>;</li>
+      <li><strong>Linux and macOS terminal</strong> — <code>date +%s</code>.</li>
+    </ul>
+
+    <h3>Common mistakes</h3>
+    <ul>
+      <li>Mixing up seconds and milliseconds: 10 digits is seconds, 13 digits is milliseconds. If your date lands in the far future, you probably passed milliseconds where seconds were expected.</li>
+      <li>Comparing local time with UTC. A timestamp is always UTC; the time zone only matters when you display it.</li>
+      <li>Negative values are dates before 1970, not an error.</li>
+    </ul>
+
+    <h3>ISO 8601</h3>
+    <p>A string like <code>2023-11-14T22:13:20Z</code> is the standard text format for a date and time. The <code>Z</code> at the end means UTC; an explicit offset such as <code>-05:00</code> works too. These strings are convenient for JSON and for passing dates between services.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What's the difference between seconds and milliseconds?</div>
+        <div class="faq-a">The Unix timestamp standard is measured in seconds. JavaScript uses milliseconds (Date.now()). If the timestamp number has more than 10 digits, it's most likely milliseconds.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What happens in 2038?</div>
+        <div class="faq-a">The "Year 2038 problem" — systems with a 32-bit timestamp will overflow on January 19, 2038. Modern 64-bit systems don't have this problem.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does a Unix timestamp depend on the time zone?</div>
+        <div class="faq-a">No. The same timestamp means the same instant for everyone, wherever they are. The time zone only matters when you display that instant as local time.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does Unix time include leap seconds?</div>
+        <div class="faq-a">No. Unix time counts every day as exactly 86,400 seconds and ignores leap seconds, which keeps it simple and predictable for ordinary applications.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Number Base Converter</span></a>
+      <a class="rel-card" href="jwt-decoder.html"><span class="rel-icon">🔓</span><span class="rel-name">JWT Decoder</span></a>
+      <a class="rel-card" href="regex-tester.html"><span class="rel-icon">🔎</span><span class="rel-name">Regex Tester</span></a>
+      <a class="rel-card" href="data-viz.html"><span class="rel-icon">📊</span><span class="rel-name">Data Visualization</span></a>
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS & JS Minifier</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/timestamp.js?v=20261208"></script>
+</body>
+</html>

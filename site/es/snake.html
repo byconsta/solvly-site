@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jugar Snake Online — Juego Clásico en el Navegador | Solvly</title>
+  <meta name="description" content="La clásica serpiente directamente en tu navegador: tres velocidades, modo con paredes que se atraviesan, controles con flechas y deslizamientos. Sin instalar, sin registro, tu mejor marca se guarda.">
+  <meta name="keywords" content="jugar snake online, juego snake gratis, snake game navegador, serpiente clásica, jugar snake sin registro">
+  <link rel="canonical" href="https://solvly.xyz/es/snake.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/snake.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/snake.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/snake.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/snake.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/snake.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/snake.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Jugar Snake Online — Juego Clásico en el Navegador">
+  <meta property="og:description" content="La clásica serpiente directamente en tu navegador: tres velocidades, modo con paredes que se atraviesan, controles con flechas y deslizamientos. Sin instalar, sin registro, tu mejor marca se guarda.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/snake.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jugar Snake Online — Juego Clásico en el Navegador">
+  <meta name="twitter:description" content="La clásica serpiente directamente en tu navegador: tres velocidades, modo con paredes que se atraviesan, controles con flechas y deslizamientos. Sin instalar, sin registro, tu mejor marca se guarda.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/snake.html#app",
+      "name": "Snake",
+      "url": "https://solvly.xyz/es/snake.html",
+      "description": "La clásica serpiente directamente en tu navegador: tres velocidades, modo con paredes que se atraviesan, controles con flechas y deslizamientos. Sin instalar, sin registro, tu mejor marca se guarda.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Juegos",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Snake",
+          "item": "https://solvly.xyz/es/snake.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/snake.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se guarda mi mejor marca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, tu mejor puntuación se guarda en tu navegador y permanece después de cerrar la página. En otro dispositivo o en modo incógnito empezará de cero — no se envía ningún dato a ningún sitio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué a veces la serpiente no gira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No se puede girar 180 grados — el juego ignora ese movimiento. Si pulsaste dos flechas muy rápido, se ejecutan una tras otra: la primera en este turno, la segunda en el siguiente. Esto es intencionado — si no, en una combinación rápida «arriba, derecha» se perdería el primer giro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El juego va a la misma velocidad en todos los ordenadores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Los movimientos se cuentan por tiempo, no por fotogramas, así que en un monitor de 144 Hz la serpiente se mueve igual que en uno normal de 60 Hz. Si no fuera así, en una pantalla rápida el juego iría el doble de rápido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si se llena todo el tablero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eso es una victoria — el tablero tiene 400 celdas, y ocuparlas todas es extremadamente difícil. El juego reconoce ese desenlace y muestra un mensaje aparte en lugar del final habitual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede jugar desde el móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, de dos formas: desliza el dedo por el tablero en la dirección que quieras, o pulsa los botones en pantalla debajo de él. La página no se desplaza mientras lo haces, así que es cómodo jugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El juego funciona sin conexión a internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una vez que la página ha cargado una vez, sí — todo se calcula en el navegador. No hay nada que descargar ni instalar."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Snake</span>
+    </nav>
+    <h1 class="tool-title">Snake</h1>
+    <p class="tool-desc">El mismo juego de los teléfonos con botones. Come comida, crece y no choques — ni contra la pared ni contigo mismo. Tres velocidades, modo con paredes que se atraviesan, controles con flechas, WASD o deslizamientos en el móvil. Tu mejor marca se guarda en el navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sn-bar">
+      <div class="sn-score-box">
+        <div class="sn-score"><b id="sn-score">0</b><span>puntos</span></div>
+        <div class="sn-score"><b id="sn-best">0</b><span>mejor marca</span></div>
+      </div>
+      <div class="sn-opts">
+        <label class="sn-field">
+          <span>Velocidad</span>
+          <select id="sn-speed">
+            <option value="easy">Tranquila</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Rápida</option>
+          </select>
+        </label>
+        <label class="pwd-check sn-check">
+          <input type="checkbox" id="sn-walls">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Paredes atravesables</span>
+        </label>
+        <button class="sn-btn" id="sn-restart" type="button">↻ De nuevo</button>
+      </div>
+    </div>
+
+    <div class="sn-wrap">
+      <div class="sn-board">
+        <canvas id="sn-canvas"></canvas>
+        <div class="sn-overlay" id="sn-overlay"></div>
+      </div>
+
+      <div class="sn-pad" id="sn-pad">
+        <button class="sn-dir sn-up" data-d="up" type="button">↑</button>
+        <button class="sn-dir sn-left" data-d="left" type="button">←</button>
+        <button class="sn-dir sn-down" data-d="down" type="button">↓</button>
+        <button class="sn-dir sn-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo jugar</h2>
+    <p>Controles: flechas o teclas WASD, espacio para pausar. En el móvil, desliza el dedo por el tablero en la dirección que quieras o usa los botones debajo de él. Cada comida que comes alarga la serpiente en una celda y suma un punto, y cada cinco puntos el juego se acelera un poco.</p>
+    <p>No se puede girar sobre sí misma: la serpiente no puede moverse en la dirección opuesta a la que lleva, porque chocaría al instante contra su propio cuello. Pero sí puedes avanzar tranquilamente hacia la celda donde está ahora mismo la punta de la cola — para cuando llegues, ya se habrá movido hacia delante. Ese truco es lo que permite sobrevivir cuando el tablero está casi lleno.</p>
+
+    <h3>Modo con paredes atravesables</h3>
+    <p>Si activas esta opción, la serpiente deja de chocar contra los bordes: al salir por el borde derecho, aparece por la izquierda, y al salir por arriba sale por abajo. Al principio se hace más fácil jugar, pero más difícil al final — con una serpiente larga las paredes ya no ayudan a orientarse, y es más fácil enredarse con el propio cuerpo.</p>
+
+    <h3>Un par de trucos para una puntuación alta</h3>
+    <p>Mantente cerca de los bordes y avanza pegado a las paredes, dejando libre el centro del tablero — así siempre tienes una vía de escape. No persigas la comida en línea recta si aparece en una esquina detrás de tu cuerpo: rodéala. Y lo más importante — no pienses en hacia dónde girar ahora, sino en hacia dónde irás después de la siguiente comida. Normalmente se pierde no por no ver una pared, sino por haberse acorralado tres movimientos antes.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se guarda mi mejor marca?</div>
+        <div class="faq-a">Sí, tu mejor puntuación se guarda en tu navegador y permanece después de cerrar la página. En otro dispositivo o en modo incógnito empezará de cero — no se envía ningún dato a ningún sitio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué a veces la serpiente no gira?</div>
+        <div class="faq-a">No se puede girar 180 grados — el juego ignora ese movimiento. Si pulsaste dos flechas muy rápido, se ejecutan una tras otra: la primera en este turno, la segunda en el siguiente. Esto es intencionado — si no, en una combinación rápida «arriba, derecha» se perdería el primer giro.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El juego va a la misma velocidad en todos los ordenadores?</div>
+        <div class="faq-a">Sí. Los movimientos se cuentan por tiempo, no por fotogramas, así que en un monitor de 144 Hz la serpiente se mueve igual que en uno normal de 60 Hz. Si no fuera así, en una pantalla rápida el juego iría el doble de rápido.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué pasa si se llena todo el tablero?</div>
+        <div class="faq-a">Eso es una victoria — el tablero tiene 400 celdas, y ocuparlas todas es extremadamente difícil. El juego reconoce ese desenlace y muestra un mensaje aparte en lugar del final habitual.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede jugar desde el móvil?</div>
+        <div class="faq-a">Sí, de dos formas: desliza el dedo por el tablero en la dirección que quieras, o pulsa los botones en pantalla debajo de él. La página no se desplaza mientras lo haces, así que es cómodo jugar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El juego funciona sin conexión a internet?</div>
+        <div class="faq-a">Una vez que la página ha cargado una vez, sí — todo se calcula en el navegador. No hay nada que descargar ni instalar.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Comprobador de Contraste</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Generador de Degradados CSS</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Ajustar una Reacción</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Conversor de Colores HEX RGB</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Generador de Paletas de Colores</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Prueba de Cámara y Micrófono</span></a>
+    </div>
+    <p class="related-note">La sección "Juegos" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/snake.js?v=20261208"></script>
+</body>
+</html>

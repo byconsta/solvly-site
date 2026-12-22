@@ -1,0 +1,11 @@
+# бэкапы, которые остаются от правок прямо на сервере
+*.bak-*
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+# секреты — только на сервере, в ~/private-data/
+config.php
+*.log
+*.sql
+*.zip

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Визуализация данных онлайн — диаграммы из CSV, JSON, Excel | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн инструмент для визуализации данных. Загрузите CSV, JSON, TXT или Excel — получите красивые диаграммы и графики.">
+  <link rel="canonical" href="https://solvly.xyz/data-viz.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/data-viz.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/data-viz.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/data-viz.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/data-viz.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/data-viz.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/data-viz.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Визуализация данных онлайн — диаграммы из CSV, JSON, Excel">
+  <meta property="og:description" content="Бесплатный онлайн инструмент для визуализации данных. Загрузите CSV, JSON, TXT или Excel — получите красивые диаграммы и графики.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/data-viz.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Визуализация данных онлайн — диаграммы из CSV, JSON, Excel">
+  <meta name="twitter:description" content="Бесплатный онлайн инструмент для визуализации данных. Загрузите CSV, JSON, TXT или Excel — получите красивые диаграммы и графики.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/data-viz.html#app",
+      "name": "Визуализация данных",
+      "url": "https://solvly.xyz/data-viz.html",
+      "description": "Бесплатный онлайн инструмент для визуализации данных. Загрузите CSV, JSON, TXT или Excel — получите красивые диаграммы и графики.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Визуализация данных",
+          "item": "https://solvly.xyz/data-viz.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/data-viz.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Какой формат CSV поддерживается?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Поддерживаются запятая (,), точка с запятой (;) и табуляция в качестве разделителей. Первая строка должна содержать заголовки столбцов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой формат JSON поддерживается?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Массив объектов: [{\"name\": \"A\", \"value\": 10}, {\"name\": \"B\", \"value\": 20}]. Ключи первого объекта становятся столбцами."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Визуализация данных</span>
+    </nav>
+    <h1 class="tool-title">Визуализация данных</h1>
+    <p class="tool-desc">Загрузите файл или вставьте данные — получите диаграммы и графики мгновенно. Поддерживает CSV, JSON, TXT, Excel.</p>
+  </section>
+
+  <section class="converter">
+    <div class="viz-wrap">
+
+      <!-- ШАГ 1: ИСТОЧНИК ДАННЫХ -->
+      <div class="viz-step" id="step-source">
+        <div class="viz-step-title">1. Источник данных</div>
+
+        <div class="viz-source-tabs">
+          <button class="viz-source-tab active" data-source="file">📁 Файл</button>
+          <button class="viz-source-tab" data-source="paste">📋 Вставить текст</button>
+          <button class="viz-source-tab" data-source="url">🔗 URL</button>
+          <button class="viz-source-tab" data-source="sample">🎲 Пример</button>
+        </div>
+
+        <!-- Файл -->
+        <div class="viz-source-panel active" id="panel-file">
+          <div class="img-dropzone" id="viz-dropzone" style="padding:32px 24px;">
+            <input type="file" id="viz-file-input" accept=".csv,.json,.txt,.tsv,.xlsx,.xls">
+            <div class="img-dropzone-icon">📊</div>
+            <div class="img-dropzone-title">Перетащите файл сюда</div>
+            <div class="img-dropzone-sub">CSV, JSON, TXT, TSV, Excel (.xlsx)</div>
+            <button class="btn-action" style="pointer-events:none;">Выбрать файл</button>
+          </div>
+        </div>
+
+        <!-- Вставить -->
+        <div class="viz-source-panel" id="panel-paste">
+          <textarea id="viz-paste" class="json-textarea" style="height:180px;" placeholder="Вставьте CSV, JSON или данные через табуляцию...
+Пример CSV:
+Месяц,Продажи,Расходы
+Январь,120,80
+Февраль,150,90
+Март,200,110"></textarea>
+          <button class="btn-action" id="btn-parse-paste" style="margin-top:10px;">Разобрать →</button>
+        </div>
+
+        <!-- URL -->
+        <div class="viz-source-panel" id="panel-url">
+          <div style="display:flex;gap:10px;">
+            <input type="url" id="viz-url" class="slug-input" placeholder="https://example.com/data.csv" style="flex:1;">
+            <button class="btn-action" id="btn-load-url">⬇ Загрузить</button>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin-top:8px;">Поддерживаются публичные CSV и JSON файлы</div>
+        </div>
+
+        <!-- Пример -->
+        <div class="viz-source-panel" id="panel-sample">
+          <div class="viz-samples">
+            <button class="viz-sample-btn" data-sample="sales">📈 Продажи по месяцам</button>
+            <button class="viz-sample-btn" data-sample="budget">💰 Бюджет по статьям</button>
+            <button class="viz-sample-btn" data-sample="population">🌍 Население городов</button>
+            <button class="viz-sample-btn" data-sample="temperature">🌡 Температура по дням</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ШАГ 2: ПРЕДПРОСМОТР ДАННЫХ -->
+      <div class="viz-step" id="step-preview" style="display:none;">
+        <div class="viz-step-header">
+          <div class="viz-step-title">2. Данные</div>
+          <button class="btn-copy" id="btn-change-source">← Изменить</button>
+        </div>
+        <div class="viz-data-info" id="viz-data-info"></div>
+        <div class="viz-table-wrap" id="viz-table-wrap"></div>
+      </div>
+
+      <!-- ШАГ 3: НАСТРОЙКИ ГРАФИКА -->
+      <div class="viz-step" id="step-chart" style="display:none;">
+        <div class="viz-step-title">3. Настройки графика</div>
+
+        <div class="viz-chart-settings">
+
+          <div class="img-setting-group">
+            <label class="img-setting-label">Тип графика</label>
+            <div class="viz-chart-types">
+              <button class="viz-chart-type active" data-type="bar">
+                <span class="viz-chart-icon">📊</span>
+                <span>Столбчатый</span>
+              </button>
+              <button class="viz-chart-type" data-type="line">
+                <span class="viz-chart-icon">📈</span>
+                <span>Линейный</span>
+              </button>
+              <button class="viz-chart-type" data-type="pie">
+                <span class="viz-chart-icon">🥧</span>
+                <span>Круговой</span>
+              </button>
+              <button class="viz-chart-type" data-type="doughnut">
+                <span class="viz-chart-icon">🍩</span>
+                <span>Кольцевой</span>
+              </button>
+              <button class="viz-chart-type" data-type="area">
+                <span class="viz-chart-icon">📉</span>
+                <span>С областью</span>
+              </button>
+              <button class="viz-chart-type" data-type="radar">
+                <span class="viz-chart-icon">🕸</span>
+                <span>Радар</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="viz-axes-row">
+            <div class="img-setting-group" style="flex:1;">
+              <label class="img-setting-label">Ось X / Метки</label>
+              <select id="viz-col-x" class="viz-select"></select>
+            </div>
+            <div class="img-setting-group" style="flex:1;" id="viz-y-group">
+              <label class="img-setting-label">Ось Y / Значения</label>
+              <select id="viz-col-y" class="viz-select" multiple size="4"></select>
+              <div style="font-size:11px;color:var(--muted);margin-top:4px;">Ctrl+клик для выбора нескольких</div>
+            </div>
+          </div>
+
+          <div class="img-setting-group">
+            <label class="img-setting-label">Заголовок графика</label>
+            <input type="text" id="viz-title" class="slug-input" placeholder="Введите заголовок...">
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button class="btn-action" id="btn-build-chart">📊 Построить график</button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ГРАФИК -->
+      <div class="viz-step" id="step-result" style="display:none;">
+        <div class="viz-step-header">
+          <div class="viz-step-title">График</div>
+          <div style="display:flex;gap:8px;">
+            <button class="format-copy" id="btn-dl-png">⬇ PNG</button>
+            <button class="btn-copy" id="btn-rebuild">← Настройки</button>
+          </div>
+        </div>
+        <div class="viz-chart-wrap">
+          <canvas id="viz-chart"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Визуализация данных онлайн</h2>
+    <p>Загрузите любой файл с данными — инструмент автоматически распознает структуру и предложит построить диаграммы. Все операции происходят в браузере, данные не уходят на сервер.</p>
+
+    <h3>Поддерживаемые форматы</h3>
+    <ul>
+      <li><strong>CSV</strong> — данные через запятую или точку с запятой</li>
+      <li><strong>TSV</strong> — данные через табуляцию</li>
+      <li><strong>JSON</strong> — массив объектов</li>
+      <li><strong>Excel (.xlsx)</strong> — таблицы Excel</li>
+      <li><strong>TXT</strong> — текст с разделителями</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой формат CSV поддерживается?</div>
+        <div class="faq-a">Поддерживаются запятая (,), точка с запятой (;) и табуляция в качестве разделителей. Первая строка должна содержать заголовки столбцов.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой формат JSON поддерживается?</div>
+        <div class="faq-a">Массив объектов: [{"name": "A", "value": 10}, {"name": "B", "value": 20}]. Ключи первого объекта становятся столбцами.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS и JS минификатор</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON инструменты</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON конвертор</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL encode / decode</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/data-viz.js?v=20261208"></script>
+</body>
+</html>

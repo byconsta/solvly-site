@@ -1,0 +1,256 @@
+/* ===== УРАВНЕНИЯ И СИСТЕМЫ ===== */
+/* Общее из tool-base.css: .btn-action, .toast */
+
+.mt-h2 { font-size: 19px; font-weight: 800; color: var(--text); margin: 0 0 6px; }
+.mt-h2-sep {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1.5px solid var(--border);
+}
+.mt-lead { margin: 0 0 14px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+
+/* --- квадратное --- */
+.q-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.q-field { display: flex; flex-direction: column; gap: 4px; width: 88px; }
+.q-field span {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.q-field input {
+  width: 100%;
+  padding: 11px 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.q-field input:focus { border-color: var(--accent); }
+.q-lbl {
+  padding-bottom: 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+}
+.q-form .btn-action { margin-left: 6px; padding: 12px 24px; }
+
+/* --- примеры --- */
+.mt-examples {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.mt-ex-label { font-size: 12.5px; color: var(--muted); }
+.q-ex, .s-ex {
+  padding: 6px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.q-ex:hover, .s-ex:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+
+/* --- результат --- */
+.mt-result:empty { display: none; }
+
+.mt-eq {
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--surface);
+  border-radius: 12px;
+}
+
+.mt-step {
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+}
+.mt-step-t {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+.mt-step-b {
+  font-family: 'Courier New', monospace;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--text);
+  word-break: break-word;
+}
+.mt-step-b b { color: var(--accent); }
+
+/* корни — главное на экране */
+.mt-roots {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.mt-root {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 13px 18px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: 12px;
+}
+.mt-root span {
+  font-family: 'Courier New', monospace;
+  font-size: 15px;
+  color: var(--muted);
+}
+.mt-root b {
+  font-family: 'Courier New', monospace;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--accent);
+}
+.mt-root i {
+  font-size: 12.5px;
+  font-style: normal;
+  color: var(--muted);
+}
+
+.mt-note,
+.mt-warn {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  border-radius: 12px;
+}
+.mt-note { color: var(--muted); background: var(--surface); }
+.mt-warn { color: #92400E; background: #FFFBEB; border: 1.5px solid #FDE68A; }
+.mt-warn b { color: #B45309; }
+
+/* --- система --- */
+.s-controls {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.s-size-field { display: flex; flex-direction: column; gap: 4px; }
+.s-size-field span {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.s-size-field select {
+  padding: 10px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+}
+.s-examples { margin-bottom: 0; }
+
+.s-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: 12px;
+  overflow-x: auto;
+}
+.s-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.s-row input {
+  width: 62px;
+  flex-shrink: 0;
+  padding: 9px 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.s-row input:focus { border-color: var(--accent); }
+.s-var {
+  font-family: 'Courier New', monospace;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 1px;
+}
+.s-op {
+  font-family: 'Courier New', monospace;
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0 4px;
+}
+
+.s-actions { display: flex; gap: 8px; margin: 14px 0 12px; flex-wrap: wrap; }
+.mt-btn {
+  padding: 12px 18px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--muted);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.mt-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+/* --- мобильные --- */
+@media (max-width: 640px) {
+  .q-form { gap: 6px; }
+  .q-field { width: 72px; }
+  .q-form .btn-action { width: 100%; margin-left: 0; margin-top: 6px; }
+  .mt-eq { font-size: 16px; }
+  .mt-root b { font-size: 19px; }
+  .s-row input { width: 54px; font-size: 14px; }
+  .s-actions .btn-action { flex: 1; }
+  .s-controls { flex-direction: column; align-items: stretch; }
+}

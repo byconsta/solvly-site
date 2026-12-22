@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL encode / decode онлайн — кодирование ссылок и параметров | Solvly</title>
+  <meta name="description" content="Кодируйте и декодируйте URL онлайн. Percent-encoding для ссылок, параметров запроса и кириллицы. Разбор параметров URL. Всё в браузере.">
+  <meta name="keywords" content="url encode онлайн, url decode, кодирование ссылки, percent encoding, декодировать url кириллица">
+  <link rel="canonical" href="https://solvly.xyz/url-encode.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/url-encode.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/url-encode.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/url-encode.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/url-encode.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/url-encode.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/url-encode.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="URL encode / decode онлайн — кодирование ссылок и параметров">
+  <meta property="og:description" content="Кодируйте и декодируйте URL онлайн. Percent-encoding для ссылок, параметров запроса и кириллицы. Разбор параметров URL. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/url-encode.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="URL encode / decode онлайн — кодирование ссылок и параметров">
+  <meta name="twitter:description" content="Кодируйте и декодируйте URL онлайн. Percent-encoding для ссылок, параметров запроса и кириллицы. Разбор параметров URL. Всё в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/url-encode.html#app",
+      "name": "URL encode / decode",
+      "url": "https://solvly.xyz/url-encode.html",
+      "description": "Кодируйте и декодируйте URL онлайн. Percent-encoding для ссылок, параметров запроса и кириллицы. Разбор параметров URL. Всё в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Разработчикам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "URL encode / decode",
+          "item": "https://solvly.xyz/url-encode.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/url-encode.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Какой режим выбрать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Если кодируете значение одного параметра (например поисковый запрос) — выбирайте «Компонент». Если кодируете ссылку целиком и хотите сохранить её структуру — «Полный URL»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему кириллица превращается в длинные коды?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Каждый символ кодируется в байты UTF-8, а каждый байт записывается как %XX. Русские буквы занимают два байта, поэтому одна буква даёт два процентных кода — например «п» становится %D0%BF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что означает + в ссылке?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В параметрах формы (формат application/x-www-form-urlencoded) пробел иногда записывается как +. При декодировании инструмент распознаёт оба варианта — и %20, и плюс."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>URL encode / decode</span>
+    </nav>
+    <h1 class="tool-title">URL encode / decode</h1>
+    <p class="tool-desc">Кодируйте ссылки и параметры для безопасной передачи в URL или расшифровывайте закодированные адреса.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ue-wrap">
+
+      <!-- Направление -->
+      <div class="ue-direction">
+        <button class="ue-dir-btn active" data-dir="encode">🔒 Кодировать</button>
+        <button class="ue-dir-btn" data-dir="decode">🔓 Декодировать</button>
+      </div>
+
+      <!-- Режим кодирования -->
+      <div class="ue-mode" id="ue-mode-block">
+        <div class="ue-mode-label">Режим:</div>
+        <div class="ue-mode-btns">
+          <button class="ue-mode-btn active" data-mode="component">
+            <span class="ue-mode-name">Компонент</span>
+            <span class="ue-mode-desc">кодирует &amp; / ? : = — для значений параметров</span>
+          </button>
+          <button class="ue-mode-btn" data-mode="full">
+            <span class="ue-mode-name">Полный URL</span>
+            <span class="ue-mode-desc">не трогает структуру ссылки</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Панели -->
+      <div class="ue-panes">
+        <div class="ue-pane">
+          <div class="ue-pane-head">
+            <span class="ue-pane-title" id="in-title">Исходный текст</span>
+            <div class="ue-pane-actions">
+              <button class="btn-copy" id="btn-sample">Пример</button>
+              <button class="btn-copy" id="btn-paste">📋</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="ue-input" class="ue-textarea" spellcheck="false" placeholder="Введите текст или URL..."></textarea>
+          <div class="ue-pane-foot"><span id="in-stats">0 символов</span></div>
+        </div>
+
+        <div class="ue-pane">
+          <div class="ue-pane-head">
+            <span class="ue-pane-title" id="out-title">Результат</span>
+            <div class="ue-pane-actions">
+              <button class="btn-copy" id="btn-copy-out">Копировать</button>
+              <button class="btn-copy" id="btn-swap" title="Перенести результат в ввод">⇄</button>
+            </div>
+          </div>
+          <textarea id="ue-output" class="ue-textarea ue-out" spellcheck="false" readonly placeholder="Результат появится здесь..."></textarea>
+          <div class="ue-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+      </div>
+
+      <div class="ue-error" id="ue-error" style="display:none;"></div>
+
+      <!-- Разбор параметров URL -->
+      <div id="ue-params-block" style="display:none;">
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Параметры ссылки</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="ue-params" id="ue-params"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое URL-кодирование</h2>
+    <p>URL-кодирование (percent-encoding) заменяет символы, недопустимые в адресе, на комбинации со знаком процента. Например, пробел превращается в %20, а кириллическая буква «а» — в %D0%B0. Это нужно, чтобы браузеры и серверы правильно понимали ссылку.</p>
+
+    <h3>Два режима кодирования</h3>
+    <ul>
+      <li><strong>Компонент</strong> — кодирует служебные символы <code>&amp; / ? : = #</code>. Используйте для значений параметров, чтобы они не сломали структуру ссылки.</li>
+      <li><strong>Полный URL</strong> — оставляет структурные символы нетронутыми, кодирует только пробелы, кириллицу и спецсимволы. Используйте для целого адреса.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой режим выбрать?</div>
+        <div class="faq-a">Если кодируете значение одного параметра (например поисковый запрос) — выбирайте «Компонент». Если кодируете ссылку целиком и хотите сохранить её структуру — «Полный URL».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему кириллица превращается в длинные коды?</div>
+        <div class="faq-a">Каждый символ кодируется в байты UTF-8, а каждый байт записывается как %XX. Русские буквы занимают два байта, поэтому одна буква даёт два процентных кода — например «п» становится %D0%BF.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что означает + в ссылке?</div>
+        <div class="faq-a">В параметрах формы (формат application/x-www-form-urlencoded) пробел иногда записывается как +. При декодировании инструмент распознаёт оба варианта — и %20, и плюс.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Cron-выражения</span></a>
+      <a class="rel-card" href="hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Архиватор ZIP и 7z</span></a>
+      <a class="rel-card" href="ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF в WOFF (шрифты)</span></a>
+      <a class="rel-card" href="scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS в CSS</span></a>
+    </div>
+    <p class="related-note">Раздел «Разработчикам» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/url-encode.js?v=20261208"></script>
+</body>
+</html>

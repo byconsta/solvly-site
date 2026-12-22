@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Physics: Formulas & Constants — Online Calculator | Solvly</title>
+  <meta name="description" content="A reference of physical constants and a formula solver: mechanics, electricity, heat, oscillations. Leave blank the value you need to find — everything else gets calculated. Free, no sign-up.">
+  <meta name="keywords" content="physical constants, physics formulas, ohm's law calculator, kinetic energy calculator, physics reference online, planck constant value, acceleration of gravity">
+  <link rel="canonical" href="https://solvly.xyz/en/physics.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/physics.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/physics.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/physics.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/physics.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/physics.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/physics.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Physics: Formulas & Constants — Online Calculator">
+  <meta property="og:description" content="A reference of physical constants and a formula solver: mechanics, electricity, heat, oscillations. Leave blank the value you need to find — everything else gets calculated. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/physics.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Physics: Formulas & Constants — Online Calculator">
+  <meta name="twitter:description" content="A reference of physical constants and a formula solver: mechanics, electricity, heat, oscillations. Leave blank the value you need to find — everything else gets calculated. Free, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/physics.html#app",
+      "name": "Physics: Formulas & Constants",
+      "url": "https://solvly.xyz/en/physics.html",
+      "description": "A reference of physical constants and a formula solver: mechanics, electricity, heat, oscillations. Leave blank the value you need to find — everything else gets calculated. Free, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Science",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Physics: Formulas & Constants",
+          "item": "https://solvly.xyz/en/physics.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/physics.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What units should I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SI units only: meters, kilograms, seconds, newtons, pascals, joules. Each field is labeled with its unit. If your data is in other units — say, volume in liters or mass in grams — convert it first: 1 liter is 0.001 m³, and 1 gram is 0.001 kg."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't some quantities be calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In some formulas a quantity appears in a way that can't be isolated algebraically — for example, a pendulum's length from the acceleration of gravity in certain forms. In those cases the tool tells you honestly that the formula doesn't express that quantity, instead of returning a wrong result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate are the constant values?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These are the values from the latest CODATA-recommended set, adopted internationally. Constants that are exact by definition are given in full; measured ones are given to the number of digits justified by experiment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this during a test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That depends on your school's rules — phones usually aren't allowed during tests. This tool is meant for practice and self-checking: work the problem by hand, then check it here and see where you went wrong."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a result look like 2.998×10⁸?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's how very large and very small numbers are written, so you don't have to count zeros. 2.998×10⁸ means 299,800,000, and 5.29×10⁻¹¹ means 0.0000000000529. The tool switches to this notation automatically when a number is out of a reasonable range."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will more sections be added?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the \"Science\" section has just started: there's already a periodic table for chemistry, and molar mass, reaction balancing and math tools are planned next. Let us know which formulas you're missing."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Physics</span>
+    </nav>
+    <h1 class="tool-title">Physics: Formulas & Constants</h1>
+    <p class="tool-desc">Fundamental constants with exact values and two dozen school formulas that calculate instantly. It doesn't work like an ordinary calculator: fill in the values you know, leave blank the one you need to find, and the formula rearranges itself — whichever way it's needed.</p>
+  </section>
+
+  <section class="converter">
+
+    <input type="text" id="ph-search" class="ph-search" placeholder="Search: ohm, energy, planck, pressure…" autocomplete="off">
+
+    <h2 class="ph-h2">Fundamental constants</h2>
+    <p class="ph-lead">Click a card to copy its value. The "exact" tag means the quantity is fixed by the definition of the SI, not measured.</p>
+    <div class="ph-constants" id="ph-constants"></div>
+
+    <h2 class="ph-h2">Formulas</h2>
+    <p class="ph-lead">All quantities in SI units. The acceleration of gravity is preset to 9.81 — change it if you need to.</p>
+    <div class="ph-formulas" id="ph-formulas"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to use the solver</h2>
+    <p>Take Ohm's law. If you know the voltage and resistance, fill those in and leave the current field blank — it gets calculated. If instead you know the current and voltage and need the resistance, leave that blank. One card replaces three separate calculators, because the tool rearranges the formula for you.</p>
+    <p>Exactly one field should be left blank: if more than one is empty, the problem is underdetermined, and the tool tells you that instead of returning a random number. You can write the decimal part with either a period or a comma.</p>
+
+    <h3>Why some constants say "exact" and others don't</h3>
+    <p>Since 2019 the SI has been redefined: the speed of light, the Planck, Boltzmann and Avogadro constants, and the elementary charge were all given fixed values by definition, and the meter, kilogram, kelvin, mole and ampere are now expressed through them. These numbers have no uncertainty — they aren't measured, they're set. The remaining constants are still determined experimentally and carry an uncertainty. The gravitational constant is the worst-measured of all: despite two centuries of experiments, it's only known to the fifth digit.</p>
+
+    <h3>About the acceleration of gravity</h3>
+    <p>The value 9.80665 m/s² is the standard one, adopted by convention for calculations. The real acceleration depends on location: about 9.78 at the equator, about 9.83 at the poles, and it decreases noticeably with altitude. School problems usually use 9.8 or round to 10, so the g field in the formulas is left open — enter whatever value your problem calls for.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What units should I use?</div>
+        <div class="faq-a">SI units only: meters, kilograms, seconds, newtons, pascals, joules. Each field is labeled with its unit. If your data is in other units — say, volume in liters or mass in grams — convert it first: 1 liter is 0.001 m³, and 1 gram is 0.001 kg.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why can't some quantities be calculated?</div>
+        <div class="faq-a">In some formulas a quantity appears in a way that can't be isolated algebraically — for example, a pendulum's length from the acceleration of gravity in certain forms. In those cases the tool tells you honestly that the formula doesn't express that quantity, instead of returning a wrong result.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How accurate are the constant values?</div>
+        <div class="faq-a">These are the values from the latest CODATA-recommended set, adopted internationally. Constants that are exact by definition are given in full; measured ones are given to the number of digits justified by experiment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I use this during a test?</div>
+        <div class="faq-a">That depends on your school's rules — phones usually aren't allowed during tests. This tool is meant for practice and self-checking: work the problem by hand, then check it here and see where you went wrong.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does a result look like 2.998×10⁸?</div>
+        <div class="faq-a">That's how very large and very small numbers are written, so you don't have to count zeros. 2.998×10⁸ means 299,800,000, and 5.29×10⁻¹¹ means 0.0000000000529. The tool switches to this notation automatically when a number is out of a reasonable range.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will more sections be added?</div>
+        <div class="faq-a">Yes, the "Science" section has just started: there's already a periodic table for chemistry, and molar mass, reaction balancing and math tools are planned next. Let us know which formulas you're missing.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Periodic Table</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Equation Solver</span></a>
+      <a class="rel-card" href="dna.html"><span class="rel-icon">🧬</span><span class="rel-name">DNA & Genetic Code</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Balance a Reaction</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Molar Mass</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Color Converter HEX RGB</span></a>
+    </div>
+    <p class="related-note">The "Science" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/physics.js?v=20261208"></script>
+</body>
+</html>

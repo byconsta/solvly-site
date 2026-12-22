@@ -1,0 +1,188 @@
+/* ===== TTF → WOFF: ПАКЕТНЫЙ КОНВЕРТЕР ШРИФТОВ ===== */
+/* Общее из tool-base.css: .img-dropzone, .btn-action, .btn-action-outline,
+   .format-copy, .toast. Здесь — только специфика списка шрифтов. */
+
+.font-stage { display: none; }
+.font-stage.show { display: block; }
+
+/* --- верхняя панель: счётчик + кнопки --- */
+.font-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 14px;
+}
+.font-summary {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+.font-bar-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.font-bar-actions .btn-action-outline {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+.font-clear { color: #DC2626; border-color: #FECACA; }
+.font-clear:hover { background: #FEF2F2; border-color: #EF4444; }
+
+/* --- общий инпут предпросмотра --- */
+.font-preview-input {
+  width: 100%;
+  padding: 11px 16px;
+  margin-bottom: 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.font-preview-input:focus { border-color: var(--accent); }
+
+/* --- список шрифтов --- */
+.font-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.font-row {
+  padding: 14px 16px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s, background 0.15s;
+}
+.font-row:hover { border-color: var(--accent); }
+.font-row.is-work { opacity: 0.7; }
+.font-row.is-err { background: #FEF2F2; border-color: #FECACA; }
+.font-row.is-err:hover { border-color: #FECACA; }
+
+.font-row-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.font-row-icon { font-size: 22px; flex-shrink: 0; }
+
+.font-row-info { flex: 1; min-width: 0; }
+.font-row-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-all;
+}
+.font-row-meta {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.font-row.is-err .font-row-meta { color: #DC2626; }
+
+/* кнопка скачивания в строке */
+.font-row-dl {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+.font-row-dl:hover { background: #1D4ED8; }
+.font-row-dl:disabled { opacity: 0.4; cursor: default; background: var(--muted); }
+
+/* крестик удаления */
+.font-row-del {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--muted);
+  background: transparent;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.font-row-del:hover { color: #DC2626; border-color: #FECACA; background: #FEF2F2; }
+
+/* предпросмотр строки — рисуется уже сконвертированным WOFF */
+.font-row-sample {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 26px;
+  line-height: 1.35;
+  color: var(--text);
+  word-break: break-word;
+}
+.font-row.is-err .font-row-sample { display: none; }
+.font-row.is-work .font-row-sample { color: var(--muted); }
+
+/* --- кнопка ZIP --- */
+.font-zip {
+  width: 100%;
+  margin-top: 18px;
+}
+.font-zip:disabled { opacity: 0.45; cursor: default; }
+
+/* --- блок готового CSS --- */
+.font-css-block { margin-top: 24px; }
+.font-css-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.font-css-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.font-css-hint {
+  background: #1e1e2e;
+  color: #cdd6f4;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-x: auto;
+  max-height: 320px;
+  overflow-y: auto;
+}
+.font-css-hint .k { color: #89b4fa; }
+.font-css-hint .s { color: #a6e3a1; }
+.font-css-hint .c { color: #6c7086; }
+
+/* --- мобильные --- */
+@media (max-width: 600px) {
+  .font-bar { flex-direction: column; align-items: stretch; }
+  .font-bar-actions .btn-action-outline { flex: 1; }
+  .font-row-head { flex-wrap: wrap; }
+  .font-row-info { flex: 1 1 100%; order: -1; }
+  .font-row-icon { order: -2; }
+  .font-row-dl { flex: 1; }
+  .font-row-sample { font-size: 20px; }
+}

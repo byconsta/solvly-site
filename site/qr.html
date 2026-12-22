@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Генератор QR-кодов онлайн — бесплатно, SVG и PNG | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-генератор QR-кодов. Создавайте QR для ссылок, текста, телефона, email. Скачивайте в SVG и PNG. Без регистрации.">
+  <meta name="keywords" content="генератор qr кода онлайн, создать qr код бесплатно, qr код для ссылки, qr код svg, qr код png">
+  <link rel="canonical" href="https://solvly.xyz/qr.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/qr.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/qr.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/qr.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/qr.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/qr.html">
+  <meta property="og:title" content="Генератор QR-кодов онлайн — Solvly">
+  <meta property="og:description" content="Создайте QR-код для ссылки, текста, телефона или email. Скачайте в SVG или PNG.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/qr.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/qr.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор QR-кодов онлайн — бесплатно, SVG и PNG">
+  <meta name="twitter:description" content="Бесплатный онлайн-генератор QR-кодов. Создавайте QR для ссылок, текста, телефона, email. Скачивайте в SVG и PNG. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/qr.html#app",
+      "name": "Генератор QR-кодов",
+      "url": "https://solvly.xyz/qr.html",
+      "description": "Бесплатный онлайн-генератор QR-кодов. Создавайте QR для ссылок, текста, телефона, email. Скачивайте в SVG и PNG. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Генераторы",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор QR-кодов",
+          "item": "https://solvly.xyz/qr.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/qr.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "QR-код бессрочный?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. QR-код содержит данные прямо внутри себя — он не зависит от нашего сервера. Ссылка будет работать пока работает сам сайт по этой ссылке."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли добавить логотип на QR-код?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Логотип накладывается отдельно в графическом редакторе. Выберите уровень коррекции H (30%) — тогда QR останется читаемым даже если логотип закроет до 30% площади."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой минимальный размер для печати?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Минимум 2×2 см для сканирования обычным смартфоном. Для баннеров и плакатов используйте SVG — он сохранит чёткость при любом размере печати."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные куда-то отправляются?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. QR-код генерируется прямо в браузере с помощью JavaScript-библиотеки. Ваши данные не передаются на сервер."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Код с логотипом точно будет работать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Мы проверяем каждый готовый код распознавателем прямо в браузере и пишем результат под настройками. Но проверка идёт по идеальной картинке на экране, а камера телефона на бумаге, под углом и при слабом освещении видит хуже. Поэтому перед печатью обязательно наведите на код телефон — особенно если он уходит в тираж."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему полоса ломает код чаще квадрата?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Через середину кода по горизонтали и вертикали проходит служебная линия синхронизации из чередующихся тёмных и светлых модулей — по ней распознаватель определяет размер сетки. Полоса во всю ширину перерезает её целиком, тогда как центральный квадрат задевает лишь короткий участок. Если полоса нужна именно для вида, делайте её узкой и обязательно смотрите на результат проверки."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор QR-кодов</span>
+    </nav>
+    <h1 class="tool-title">Генератор QR-кодов</h1>
+    <p class="tool-desc">Введите текст, ссылку, телефон или email — QR-код появится мгновенно. Скачайте в SVG (векторный) или PNG.</p>
+  </section>
+
+  <section class="converter">
+    <div class="qr-layout">
+
+      <!-- LEFT: inputs -->
+      <div class="qr-inputs">
+
+        <!-- Type tabs -->
+        <div class="qr-type-tabs">
+          <button class="qr-type-tab active" data-type="url">🔗 Ссылка</button>
+          <button class="qr-type-tab" data-type="text">📝 Текст</button>
+          <button class="qr-type-tab" data-type="tel">📞 Телефон</button>
+          <button class="qr-type-tab" data-type="email">✉️ Email</button>
+          <button class="qr-type-tab" data-type="wifi">📶 Wi-Fi</button>
+        </div>
+
+        <!-- Dynamic input area -->
+        <div id="qr-input-area">
+          <!-- Заполняется JS -->
+        </div>
+
+        <!-- Options -->
+        <div class="qr-options">
+          <div class="img-setting-group">
+            <label class="img-setting-label">Размер (PNG): <strong id="size-val">400</strong>px</label>
+            <input type="range" id="size-range" min="100" max="1000" value="400" step="50" class="img-range">
+          </div>
+
+          <div class="img-setting-group">
+            <label class="img-setting-label">Коррекция ошибок</label>
+            <div style="display:flex;gap:6px;">
+              <button class="img-format-tab" data-ecl="L">L — 7%</button>
+              <button class="img-format-tab active" data-ecl="M">M — 15%</button>
+              <button class="img-format-tab" data-ecl="Q">Q — 25%</button>
+              <button class="img-format-tab" data-ecl="H">H — 30%</button>
+            </div>
+          </div>
+
+          <div class="qr-colors">
+            <div class="img-setting-group">
+              <label class="img-setting-label">Цвет QR</label>
+              <div class="qr-color-wrap">
+                <input type="color" id="color-dark" value="#000000" class="qr-color-input">
+                <span class="qr-color-val" id="dark-val">#000000</span>
+              </div>
+            </div>
+            <div class="img-setting-group">
+              <label class="img-setting-label">Фон</label>
+              <div class="qr-color-wrap">
+                <input type="color" id="color-light" value="#FFFFFF" class="qr-color-input">
+                <span class="qr-color-val" id="light-val">#FFFFFF</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="qr-logo-block">
+            <label class="qr-check">
+              <input type="checkbox" id="use-logo">
+              <span>Логотип в центре</span>
+            </label>
+
+            <div class="qr-logo-opts" id="logo-opts" style="display:none;">
+
+              <div class="img-setting-group">
+                <label class="img-setting-label" for="logo-file">Картинка логотипа</label>
+                <input type="file" id="logo-file" accept="image/*,.svg" class="qr-logo-input">
+                <span class="qr-logo-hint">Необязательно: без картинки останется пустое место, куда логотип можно поставить позже в редакторе.</span>
+              </div>
+
+              <div class="img-setting-group">
+                <label class="img-setting-label">Форма выреза</label>
+                <div class="img-format-tabs" id="logo-shape">
+                  <button class="img-format-tab active" type="button" data-shape="square">Квадрат</button>
+                  <button class="img-format-tab" type="button" data-shape="circle">Круг</button>
+                  <button class="img-format-tab" type="button" data-shape="band">Полоса</button>
+                </div>
+              </div>
+
+              <div class="img-setting-group">
+                <label class="img-setting-label" for="logo-size">Размер выреза: <span id="logo-size-val">22%</span></label>
+                <input type="range" id="logo-size" class="img-range" min="10" max="35" value="22">
+              </div>
+
+              <div class="qr-verdict" id="logo-verdict"></div>
+            </div>
+      </div>
+
+      <!-- RIGHT: preview -->
+      <div class="qr-preview-wrap">
+        <div class="qr-preview" id="qr-preview">
+          <div class="qr-placeholder" id="qr-placeholder">
+            <span>QR-код появится здесь</span>
+          </div>
+          <div id="qr-output" style="display:none;"></div>
+        </div>
+
+        <div class="qr-actions" id="qr-actions" style="display:none;">
+          <button class="btn-action" id="btn-dl-svg">⬇ SVG</button>
+          <button class="btn-action-outline" id="btn-dl-png">⬇ PNG</button>
+          <button class="btn-copy" id="btn-copy-svg">Копировать SVG</button>
+        </div>
+
+        <div class="qr-content-preview" id="qr-content-preview"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое QR-код и как им пользоваться</h2>
+    <p>QR-код (Quick Response) — это двумерный штрихкод, который может хранить до нескольких килобайт данных: ссылки, текст, контакты, данные Wi-Fi. Смартфон считывает его камерой за долю секунды.</p>
+
+    <h3>Типы QR-кодов которые можно создать</h3>
+    <ul>
+      <li><strong>Ссылка</strong> — при сканировании открывает сайт в браузере. Самый популярный тип.</li>
+      <li><strong>Текст</strong> — отображает произвольный текст. Подходит для визиток и объявлений.</li>
+      <li><strong>Телефон</strong> — при сканировании предлагает позвонить на номер.</li>
+      <li><strong>Email</strong> — открывает почтовый клиент с заполненным адресом и темой.</li>
+      <li><strong>Wi-Fi</strong> — автоматически подключает к сети без ввода пароля вручную.</li>
+    </ul>
+
+    <h3>SVG vs PNG — что выбрать</h3>
+    <ul>
+      <li><strong>SVG</strong> — векторный формат. Масштабируется без потери качества до любого размера. Идеален для печати на баннерах, визитках, упаковке.</li>
+      <li><strong>PNG</strong> — растровый формат. Подходит для размещения на сайте, в презентациях и документах. Выберите нужный размер в ползунке.</li>
+    </ul>
+
+    <h3>Коррекция ошибок</h3>
+    <p>Уровень коррекции определяет сколько данных можно восстановить если QR-код частично повреждён или закрыт логотипом. H (30%) позволяет перекрыть до 30% кода — подходит если вы хотите наложить логотип поверх.</p>
+
+    <h3>Логотип внутри кода</h3>
+    <p>QR-код хранит данные с запасом, поэтому часть его можно закрыть — код всё равно прочитается. Запас задаётся уровнем коррекции: у самого высокого, H, он около 30% объёма данных. Но 30% запаса не равны 30% площади: закрывать больше четверти картинки рискованно, а служебные квадраты по углам трогать нельзя вовсе.</p>
+    <p>Поэтому мы не обещаем, что «всё получится», а <strong>проверяем готовый код настоящим распознавателем</strong> прямо в браузере и пишем результат: читается или нет. Если написано, что не читается, — уменьшите вырез или смените форму.</p>
+    <ul>
+      <li><strong>Квадрат</strong> — самый надёжный вариант, места хватает под большинство логотипов</li>
+      <li><strong>Круг</strong> — то же самое, но с круглым вырезом</li>
+      <li><strong>Полоса</strong> во всю ширину выглядит эффектно, но ломает код чаще: посередине проходит служебная линия синхронизации. Проверка покажет, повезло ли именно вам</li>
+    </ul>
+    <p>При включении логотипа уровень коррекции переключается на H автоматически — без этого запаса вырез почти наверняка сломает код. Картинку можно не загружать: тогда останется пустое место, куда логотип вставляется позже в редакторе. В SVG логотип вкладывается внутрь файла, так что он остаётся самодостаточным.</p>
+    <p><strong>Проверьте телефоном перед печатью.</strong> Распознаватель в браузере работает с идеальной картинкой, а камера на бумаге, под углом и при плохом свете видит хуже. Это особенно важно, если код уходит в тираж.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">QR-код бессрочный?</div>
+        <div class="faq-a">Да. QR-код содержит данные прямо внутри себя — он не зависит от нашего сервера. Ссылка будет работать пока работает сам сайт по этой ссылке.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли добавить логотип на QR-код?</div>
+        <div class="faq-a">Логотип накладывается отдельно в графическом редакторе. Выберите уровень коррекции H (30%) — тогда QR останется читаемым даже если логотип закроет до 30% площади.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какой минимальный размер для печати?</div>
+        <div class="faq-a">Минимум 2×2 см для сканирования обычным смартфоном. Для баннеров и плакатов используйте SVG — он сохранит чёткость при любом размере печати.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные куда-то отправляются?</div>
+        <div class="faq-a">Нет. QR-код генерируется прямо в браузере с помощью JavaScript-библиотеки. Ваши данные не передаются на сервер.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Код с логотипом точно будет работать?</div>
+        <div class="faq-a">Мы проверяем каждый готовый код распознавателем прямо в браузере и пишем результат под настройками. Но проверка идёт по идеальной картинке на экране, а камера телефона на бумаге, под углом и при слабом освещении видит хуже. Поэтому перед печатью обязательно наведите на код телефон — особенно если он уходит в тираж.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему полоса ломает код чаще квадрата?</div>
+        <div class="faq-a">Через середину кода по горизонтали и вертикали проходит служебная линия синхронизации из чередующихся тёмных и светлых модулей — по ней распознаватель определяет размер сетки. Полоса во всю ширину перерезает её целиком, тогда как центральный квадрат задевает лишь короткий участок. Если полоса нужна именно для вида, делайте её узкой и обязательно смотрите на результат проверки.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="qr-scan.html"><span class="rel-icon">🔍</span><span class="rel-name">Сканер QR-кода</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Генератор паролей</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка пароля</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Бросить кубик</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum (рыба)</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">Генератор UUID/GUID</span></a>
+    </div>
+    <p class="related-note">Раздел «Генераторы» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/qr.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Spell Checker Online — Russian Text Spelling | Solvly</title>
+  <meta name="description" content="Free online spell checker for Russian text. Finds spelling errors and typos. No sign-up.">
+  <meta name="keywords" content="spell checker online, russian text spelling, check text for errors, russian spellchecker online">
+  <link rel="canonical" href="https://solvly.xyz/en/spellcheck.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/spellcheck.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/spellcheck.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/spellcheck.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/spellcheck.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/spellcheck.html">
+
+  <meta property="og:title" content="Spell Checker Online — Solvly">
+  <meta property="og:description" content="Check Russian text for spelling errors and typos. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/spellcheck.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/spellcheck.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spell Checker Online — Russian Text Spelling">
+  <meta name="twitter:description" content="Free online spell checker for Russian text. Finds spelling errors and typos. No sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/spellcheck.html#app",
+      "name": "Spell Checker",
+      "url": "https://solvly.xyz/en/spellcheck.html",
+      "description": "Free online spell checker for Russian text. Finds spelling errors and typos. No sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Text",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spell Checker",
+          "item": "https://solvly.xyz/en/spellcheck.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/spellcheck.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the text saved anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The text is sent to Yandex Speller only to check spelling and is never stored on our servers. Yandex processes requests anonymously."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a text length limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yandex Speller handles up to 10,000 characters per request. For longer texts, we recommend checking them in parts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are some correctly spelled words flagged as errors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rare words, professional terms, names, and abbreviations may not be in the dictionary. Click the word and choose \"Skip\" if you're sure it's spelled correctly."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Spell Checker</span>
+    </nav>
+    <h1 class="tool-title">Spell Checker</h1>
+    <p class="tool-desc">Paste your text and click "Check" — errors are highlighted right in the text. Click a misspelled word to see correction options.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- INPUT -->
+    <div class="textarea-wrap" id="input-wrap">
+      <label class="textarea-label" for="spell-input">Text to check</label>
+      <textarea
+        id="spell-input"
+        placeholder="Paste or type text in Russian..."
+        spellcheck="false"
+        style="height: 220px;"
+      ></textarea>
+      <div class="textarea-footer">
+        <span class="char-count" id="spell-hint">0 characters</span>
+        <div style="display:flex;gap:8px;">
+          <button class="btn-copy" id="btn-clear">✕ Clear</button>
+          <button class="btn-action" id="btn-check">Check</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result-wrap" style="display:none;">
+
+      <!-- Status -->
+      <div id="spell-status" class="spell-status"></div>
+
+      <!-- Highlighted text -->
+      <div class="textarea-wrap">
+        <label class="textarea-label">Result</label>
+        <div class="spell-result-text" id="spell-result-text"></div>
+      </div>
+
+      <!-- Error list -->
+      <div id="errors-list" class="spell-errors-list"></div>
+
+      <div style="margin-top:16px;display:flex;gap:8px;">
+        <button class="btn-action-outline" id="btn-back">← Edit text</button>
+        <button class="btn-action" id="btn-copy-corrected">Copy corrected text</button>
+      </div>
+    </div>
+
+    <!-- LOADING -->
+    <div id="loading-wrap" style="display:none;" class="spell-loading">
+      <div class="spell-spinner"></div>
+      <span>Checking text...</span>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How the spell checker works</h2>
+    <p>The tool uses Yandex Speller — a professional spelling service that knows Russian extremely well, including complex word forms, proper names, and specialized vocabulary.</p>
+
+    <h3>What is checked</h3>
+    <ul>
+      <li>Spelling errors and typos</li>
+      <li>Words typed in the wrong case</li>
+      <li>Repeated consecutive words</li>
+      <li>Words with digits inside them</li>
+    </ul>
+
+    <h3>What isn't checked</h3>
+    <ul>
+      <li>Punctuation and commas</li>
+      <li>Grammatical errors (case agreement)</li>
+      <li>Style and logical flow</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the text saved anywhere?</div>
+        <div class="faq-a">The text is sent to Yandex Speller only to check spelling and is never stored on our servers. Yandex processes requests anonymously.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is there a text length limit?</div>
+        <div class="faq-a">Yandex Speller handles up to 10,000 characters per request. For longer texts, we recommend checking them in parts.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why are some correctly spelled words flagged as errors?</div>
+        <div class="faq-a">Rare words, professional terms, names, and abbreviations may not be in the dictionary. Click the word and choose "Skip" if you're sure it's spelled correctly.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Character & Word Counter</span></a>
+      <a class="rel-card" href="/en/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Text Compare (Diff)</span></a>
+      <a class="rel-card" href="/en/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Text Translator</span></a>
+      <a class="rel-card" href="/en/sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Sort Lines</span></a>
+      <a class="rel-card" href="/en/perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Fix Keyboard Layout</span></a>
+      <a class="rel-card" href="/en/translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Transliteration</span></a>
+    </div>
+    <p class="related-note">The "Text" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/spellcheck.js?v=20261208"></script>
+</body>
+</html>

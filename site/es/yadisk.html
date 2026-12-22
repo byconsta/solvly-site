@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Descargar Archivos de Yandex Disk — con Enlace Público | Solvly</title>
+  <meta name="description" content="Herramienta gratuita para ver y descargar archivos desde enlaces públicos de Yandex Disk. Pega un enlace y verás todos los archivos.">
+  <meta name="keywords" content="descargar yandex disk, yandex disk downloader, descargar archivos de yandex disk online">
+  <link rel="canonical" href="https://solvly.xyz/es/yadisk.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/yadisk.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/yadisk.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/yadisk.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/yadisk.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/yadisk.html">
+  <meta property="og:title" content="Descargar Archivos de Yandex Disk — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/yadisk.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Herramienta gratuita para ver y descargar archivos desde enlaces públicos de Yandex Disk. Pega un enlace y verás todos los archivos.">
+  <meta property="og:url" content="https://solvly.xyz/es/yadisk.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Descargar Archivos de Yandex Disk — con Enlace Público">
+  <meta name="twitter:description" content="Herramienta gratuita para ver y descargar archivos desde enlaces públicos de Yandex Disk. Pega un enlace y verás todos los archivos.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/yadisk.html#app",
+      "name": "Descargar de Yandex Disk",
+      "url": "https://solvly.xyz/es/yadisk.html",
+      "description": "Herramienta gratuita para ver y descargar archivos desde enlaces públicos de Yandex Disk. Pega un enlace y verás todos los archivos.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Descargar de Yandex Disk",
+          "item": "https://solvly.xyz/es/yadisk.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/yadisk.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo descargar archivos privados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La herramienta solo funciona con enlaces públicos. Los archivos sin acceso abierto no se pueden descargar — eso violaría la privacidad del propietario."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no funciona la descarga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Asegúrate de que el enlace sea público y esté activo. Yandex Disk puede restringir temporalmente el acceso a archivos con un gran número de descargas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay un límite de tamaño de archivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay límite por parte de nuestro servicio. Los límites los establece el propio Yandex Disk."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Yandex Disk</span>
+    </nav>
+    <h1 class="tool-title">Descargar de Yandex Disk</h1>
+    <p class="tool-desc">Pega un enlace público a una carpeta o archivo — verás su contenido y podrás descargar lo que necesites.</p>
+  </section>
+
+  <section class="converter">
+    <div class="yadisk-wrap">
+
+      <!-- ENTRADA -->
+      <div class="yadisk-input-row">
+        <input type="url" id="yadisk-url" class="slug-input" placeholder="https://disk.yandex.ru/d/xxxxx o https://yadi.sk/d/xxxxx">
+        <button class="btn-action" id="btn-load">🔍 Abrir</button>
+      </div>
+      <div class="yadisk-examples">
+        Formatos de enlace admitidos:
+        <code>disk.yandex.ru/d/...</code>
+        <code>disk.yandex.ru/i/...</code>
+        <code>yadi.sk/d/...</code>
+      </div>
+
+      <!-- CARGANDO -->
+      <div class="yadisk-loading" id="yadisk-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Cargando la lista de archivos...</span>
+      </div>
+
+      <!-- ERROR -->
+      <div class="yadisk-error" id="yadisk-error" style="display:none;"></div>
+
+      <!-- RESULTADO -->
+      <div id="yadisk-result" style="display:none;">
+
+        <!-- Encabezado de carpeta -->
+        <div class="yadisk-folder-header">
+          <div class="yadisk-breadcrumb" id="yadisk-breadcrumb"></div>
+          <div class="yadisk-actions-row">
+            <span class="yadisk-count" id="yadisk-count"></span>
+            <button class="btn-action-outline" id="btn-dl-all" style="display:none;">⬇ Descargar todo en un archivo</button>
+          </div>
+        </div>
+
+        <!-- Lista de archivos -->
+        <div class="yadisk-files" id="yadisk-files"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo descargar archivos de Yandex Disk</h2>
+    <p>La herramienta solo funciona con enlaces públicos — los que comparte el propietario de la carpeta o el archivo. No se pueden descargar carpetas ni archivos privados sin un enlace público.</p>
+
+    <h3>Formatos de enlace admitidos</h3>
+    <ul>
+      <li><code style="background:var(--surface);padding:2px 6px;border-radius:4px;">https://disk.yandex.ru/d/XXXXXXX</code> — carpeta pública</li>
+      <li><code style="background:var(--surface);padding:2px 6px;border-radius:4px;">https://disk.yandex.ru/i/XXXXXXX</code> — archivo público</li>
+      <li><code style="background:var(--surface);padding:2px 6px;border-radius:4px;">https://yadi.sk/d/XXXXXXX</code> — enlace corto</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo descargar archivos privados?</div>
+        <div class="faq-a">No. La herramienta solo funciona con enlaces públicos. Los archivos sin acceso abierto no se pueden descargar — eso violaría la privacidad del propietario.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué no funciona la descarga?</div>
+        <div class="faq-a">Asegúrate de que el enlace sea público y esté activo. Yandex Disk puede restringir temporalmente el acceso a archivos con un gran número de descargas.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Hay un límite de tamaño de archivo?</div>
+        <div class="faq-a">No hay límite por parte de nuestro servicio. Los límites los establece el propio Yandex Disk.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Comprobación de Open Graph</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Generador de Meta Tags</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Comprobación de Certificado SSL</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Comprobación de Código y Enlaces</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">Cabeceras HTTP y Redirecciones</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/yadisk.js?v=20261208"></script>
+</body>
+</html>

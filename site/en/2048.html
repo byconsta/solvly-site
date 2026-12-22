@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Play 2048 Online — Tile Puzzle in Your Browser | Solvly</title>
+  <meta name="description" content="Classic 2048: merge matching tiles and reach the coveted one. Arrow keys and swipe controls, your best score is saved in the browser. No install, no sign-up.">
+  <meta name="keywords" content="play 2048 online, 2048 game free, tile puzzle game, 2048 in browser, play 2048 no sign-up">
+  <link rel="canonical" href="https://solvly.xyz/en/2048.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/2048.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/2048.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/2048.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/2048.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/2048.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/game2048.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Play 2048 Online — Tile Puzzle in Your Browser">
+  <meta property="og:description" content="Classic 2048: merge matching tiles and reach the coveted one. Arrow keys and swipe controls, your best score is saved in the browser. No install, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/2048.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Play 2048 Online — Tile Puzzle in Your Browser">
+  <meta name="twitter:description" content="Classic 2048: merge matching tiles and reach the coveted one. Arrow keys and swipe controls, your best score is saved in the browser. No install, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/2048.html#app",
+      "name": "2048",
+      "url": "https://solvly.xyz/en/2048.html",
+      "description": "Classic 2048: merge matching tiles and reach the coveted one. Arrow keys and swipe controls, your best score is saved in the browser. No install, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Games",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2048",
+          "item": "https://solvly.xyz/en/2048.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/2048.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does \"2 2 4\" become \"4 4\" and not \"8\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's a rule from the original game: a tile can only merge once per move. The two 2's merge into a 4, but that new 4 can't immediately merge with its neighbor too — it'll do that on the next move. Without this rule the game would be noticeably easier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My move didn't do anything, nothing's moving",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That means there's nothing to move in that direction: all the tiles are already pressed against the edge with nothing to merge. That move doesn't count, and no new tile appears — this protects you from accidentally losing your position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the score calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each merge adds the value of the resulting tile: merging two 2's adds four points, two 4's adds eight. Just moving tiles without merging earns nothing, so the score reflects how far you've actually progressed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my best score saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, your best score is stored in your browser and stays there after you close the page. In incognito mode or on another device it'll start fresh — no data is sent anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it comfortable to play on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, swipe across the board in the direction you want — the page won't scroll while you do. There are also on-screen buttons below the board if swipes feel imprecise."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>2048</span>
+    </nav>
+    <h1 class="tool-title">2048</h1>
+    <p class="tool-desc">Move the tiles — matching ones merge into one worth double. The goal is to build the 2048 tile, but the game doesn't stop there. Controls: arrow keys, WASD, or swipes. Your best score is saved in the browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="g-bar">
+      <div class="g-scores">
+        <div class="g-score">
+          <b id="g-score">0</b><span>score</span>
+          <div class="g-add" id="g-add"></div>
+        </div>
+        <div class="g-score"><b id="g-best">0</b><span>best</span></div>
+      </div>
+      <div class="g-btns">
+        <button class="g-btn g-btn-main" id="g-new" type="button">New game</button>
+      </div>
+    </div>
+
+    <div class="g-wrap">
+      <div class="g-board" id="g-board">
+        <div class="g-cells" id="g-cells"></div>
+        <div class="g-tiles" id="g-tiles"></div>
+        <div class="g-overlay" id="g-overlay"></div>
+      </div>
+
+      <div class="g-pad" id="g-pad">
+        <button class="g-dir g-up" data-d="up" type="button">↑</button>
+        <button class="g-dir g-left" data-d="left" type="button">←</button>
+        <button class="g-dir g-down" data-d="down" type="button">↓</button>
+        <button class="g-dir g-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Rules</h2>
+    <p>Each move slides every tile in the chosen direction as far as it will go. Two neighboring identical tiles merge into one — two 2's become a 4, two 4's become an 8, and so on. After every move a new tile appears in a free spot: usually a 2, occasionally a 4. A move that changes nothing on the board doesn't count and doesn't add a new tile.</p>
+    <p>An important detail: each tile can only take part in one merge per move. If a row reads "2 2 4", after the move you get "4 4", not an 8. That rule is what makes the game hard — otherwise everything would collapse too easily.</p>
+
+    <h3>How to play better</h3>
+    <p>The main trick is to keep your biggest tile in a corner and never let it move away. Pick two main directions, say left and down, and try to move only with those. A move that pushes your big tile out of the corner is dangerous: restoring order afterward is often impossible.</p>
+    <p>Build tiles in descending order along one edge — that way neighboring values always end up next to each other and merge in a chain. And watch your free space: once only one or two empty cells remain, any careless move can end the game.</p>
+
+    <h3>What comes after 2048</h3>
+    <p>Once you build the coveted tile, you'll see a congratulations message and can keep playing. Next up are 4096, 8192, and the theoretical ceiling of 131072 — reaching it requires a perfectly arranged sequence across the whole board, something only a handful of players manage. Most players consider 4096 the real goal.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does "2 2 4" become "4 4" and not "8"?</div>
+        <div class="faq-a">That's a rule from the original game: a tile can only merge once per move. The two 2's merge into a 4, but that new 4 can't immediately merge with its neighbor too — it'll do that on the next move. Without this rule the game would be noticeably easier.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">My move didn't do anything, nothing's moving</div>
+        <div class="faq-a">That means there's nothing to move in that direction: all the tiles are already pressed against the edge with nothing to merge. That move doesn't count, and no new tile appears — this protects you from accidentally losing your position.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How is the score calculated?</div>
+        <div class="faq-a">Each merge adds the value of the resulting tile: merging two 2's adds four points, two 4's adds eight. Just moving tiles without merging earns nothing, so the score reflects how far you've actually progressed.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is my best score saved?</div>
+        <div class="faq-a">Yes, your best score is stored in your browser and stays there after you close the page. In incognito mode or on another device it'll start fresh — no data is sent anywhere.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is it comfortable to play on a phone?</div>
+        <div class="faq-a">Yes, swipe across the board in the direction you want — the page won't scroll while you do. There are also on-screen buttons below the board if swipes feel imprecise.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="snake.html"><span class="rel-icon">🐍</span><span class="rel-name">Snake</span></a>
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Contrast Checker</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+      <a class="rel-card" href="keyboard-test.html"><span class="rel-icon">⌨️</span><span class="rel-name">Keyboard Tester</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">System Info</span></a>
+      <a class="rel-card" href="typing-test.html"><span class="rel-icon">⏱️</span><span class="rel-name">Typing Speed Test</span></a>
+    </div>
+    <p class="related-note">The "Games" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/game2048.js?v=20261208"></script>
+</body>
+</html>

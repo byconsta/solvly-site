@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Detectar el CMS de un Sitio Online — Motor y Tecnologías | Solvly</title>
+  <meta name="description" content="Descubre en qué motor está hecho un sitio: WordPress, Bitrix, Tilda, Joomla y otros. Además librerías, contadores de analítica, servidor y protección. Gratis, sin registro.">
+  <meta name="keywords" content="detectar cms de sitio, saber motor del sitio, en qué está hecho un sitio, detectar wordpress bitrix tilda, qué tecnologías usa un sitio, analizar sitio online">
+  <link rel="canonical" href="https://solvly.xyz/es/cms-detect.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/cms-detect.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/cms-detect.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/cms-detect.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/cms-detect.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/cms-detect.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/cms-detect.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Detectar el CMS de un Sitio Online — Motor y Tecnologías">
+  <meta property="og:description" content="Descubre en qué motor está hecho un sitio: WordPress, Bitrix, Tilda, Joomla y otros. Además librerías, contadores de analítica, servidor y protección. Gratis, sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/cms-detect.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Detectar el CMS de un Sitio Online — Motor y Tecnologías">
+  <meta name="twitter:description" content="Descubre en qué motor está hecho un sitio: WordPress, Bitrix, Tilda, Joomla y otros. Además librerías, contadores de analítica, servidor y protección. Gratis, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/cms-detect.html#app",
+      "name": "Detectar CMS del Sitio",
+      "url": "https://solvly.xyz/es/cms-detect.html",
+      "description": "Descubre en qué motor está hecho un sitio: WordPress, Bitrix, Tilda, Joomla y otros. Además librerías, contadores de analítica, servidor y protección. Gratis, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Detectar CMS del Sitio",
+          "item": "https://solvly.xyz/es/cms-detect.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/cms-detect.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué motores se reconocen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WordPress, 1C-Bitrix, Tilda, Joomla, Drupal, OpenCart, MODX, Shopify, Wix, InSales, UMI.CMS, NetCat, PrestaShop, Ghost y otros. Además se detectan por separado los frameworks — React, Vue, Angular, Next.js, Nuxt — y librerías populares."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aparece \"no determinado\" — ¿qué significa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No se encontraron indicios conocidos en la página. Suele haber tres motivos: el sitio es hecho a medida o estático, los indicios del motor están ocultos deliberadamente, o se sirvió una pantalla de protección antibots en lugar de la página. Ninguno de estos casos indica que algo vaya mal con el sitio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué se encontraron dos motores a la vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suele ser rastro de una migración: el sitio se trasladó a un nuevo sistema, pero quedaron rutas del anterior en el código o en páginas antiguas. Con menos frecuencia, el sitio realmente usa varios sistemas — por ejemplo, la sección principal en un motor y la tienda o el blog en otro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede saber la versión del motor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A veces la versión es visible en la metaetiqueta generator, y entonces se muestra. Pero la mayoría de los sitios la oculta, y con razón: el número de versión se usa para buscar vulnerabilidades conocidas. No intentamos averiguarla específicamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La verificación es visible para el dueño del sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El sitio recibe una solicitud normal de su página principal — igual que la de cualquier visitante. Aparecerá como una visita más en sus estadísticas. No verá nada inusual ni sospechoso; no se realiza ningún escaneo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia de otras herramientas del sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Esta analiza el contenido de la página y detecta tecnologías. Si necesitas datos del dominio y del servidor, consulta Whois, DNS Lookup, la verificación de certificado SSL y el análisis de cabeceras HTTP — juntos dan una visión completa de un sitio ajeno."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Detectar CMS</span>
+    </nav>
+    <h1 class="tool-title">Detectar el CMS de un Sitio</h1>
+    <p class="tool-desc">Descubre en qué motor funciona un sitio — WordPress, 1C-Bitrix, Tilda, Joomla, Drupal y otra decena de sistemas. De paso verás librerías y frameworks, contadores de analítica, chats, servidor y protección contra ataques. La herramienta muestra no solo el resultado, sino también los indicios en que se basa — para que puedas juzgar por ti mismo.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="cd-form">
+      <input type="text" id="cd-input" class="cd-input" placeholder="example.com o https://example.com" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="cd-go" type="button">Comprobar</button>
+    </div>
+
+    <div class="cd-examples" id="cd-examples">
+      <span class="cd-ex-label">Ejemplos:</span>
+      <button class="cd-ex" data-url="wordpress.org" type="button">wordpress.org</button>
+      <button class="cd-ex" data-url="tilda.cc" type="button">tilda.cc</button>
+      <button class="cd-ex" data-url="joomla.org" type="button">joomla.org</button>
+    </div>
+
+    <div class="cd-error" id="cd-error"></div>
+
+    <div class="cd-loading" id="cd-loading">
+      <span></span> Cargando la página y buscando indicios…
+    </div>
+
+    <div class="cd-result" id="cd-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo se detecta el motor</h2>
+    <p>La herramienta carga la página principal del sitio y busca en ella rastros característicos. Cada sistema de gestión deja los suyos: WordPress deja rutas a las carpetas wp-content y wp-includes, 1C-Bitrix un directorio bitrix y cookies de servicio, Tilda carga archivos desde su propio almacenamiento, y Joomla y Drupal a menudo se identifican directamente en la metaetiqueta generator. También se revisan por separado las cabeceras de respuesta del servidor — a veces ahí queda el nombre del motor o del hosting.</p>
+    <p>Ningún indicio se considera decisivo por sí solo. Cada uno tiene un peso, y la conclusión se basa en la suma: cuantos más indicios independientes coincidan, mayor es la confianza. Por eso el informe siempre muestra la lista de pruebas — puedes ver en qué se basa exactamente la conclusión y no confiar en ella a ciegas.</p>
+
+    <h3>Por qué el resultado puede ser impreciso</h3>
+    <p>Detectar por indicios siempre es una suposición, no una prueba. El dueño del sitio puede ocultar deliberadamente los indicios del motor: quitar la metaetiqueta generator, renombrar carpetas de servicio, poner un servidor de caché delante del sitio. Se hace por seguridad, para dificultar la búsqueda de vulnerabilidades conocidas. También puede ocurrir lo contrario: el sitio migró hace tiempo a otro sistema, pero quedaron rutas antiguas en el código — entonces la herramienta encuentra rastros de ambos motores y los muestra honestamente.</p>
+    <p>Otra causa frecuente de discrepancias es la protección antibots. Cloudflare, DDoS-Guard y servicios similares pueden servir una pantalla de verificación en lugar de la página, y entonces no hay nada que buscar en ella. Esto se ve en el informe en la sección "Servidor".</p>
+
+    <h3>Para qué sirve</h3>
+    <p>Lo más habitual es evaluar el sitio de otra persona: antes de comprar un proyecto ya hecho, al preparar una propuesta comercial para entender cuánto costaría una mejora, o simplemente por curiosidad si te gustó la solución de un competidor. Para un desarrollador es útil ver el conjunto de tecnologías: qué librerías están conectadas, qué analítica hay, si el sitio está detrás de un CDN. Para el dueño de su propio sitio, sirve para comprobar si el recurso revela más información de la debida sobre sí mismo.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué motores se reconocen?</div>
+        <div class="faq-a">WordPress, 1C-Bitrix, Tilda, Joomla, Drupal, OpenCart, MODX, Shopify, Wix, InSales, UMI.CMS, NetCat, PrestaShop, Ghost y otros. Además se detectan por separado los frameworks — React, Vue, Angular, Next.js, Nuxt — y librerías populares.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Aparece "no determinado" — ¿qué significa?</div>
+        <div class="faq-a">No se encontraron indicios conocidos en la página. Suele haber tres motivos: el sitio es hecho a medida o estático, los indicios del motor están ocultos deliberadamente, o se sirvió una pantalla de protección antibots en lugar de la página. Ninguno de estos casos indica que algo vaya mal con el sitio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué se encontraron dos motores a la vez?</div>
+        <div class="faq-a">Suele ser rastro de una migración: el sitio se trasladó a un nuevo sistema, pero quedaron rutas del anterior en el código o en páginas antiguas. Con menos frecuencia, el sitio realmente usa varios sistemas — por ejemplo, la sección principal en un motor y la tienda o el blog en otro.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede saber la versión del motor?</div>
+        <div class="faq-a">A veces la versión es visible en la metaetiqueta generator, y entonces se muestra. Pero la mayoría de los sitios la oculta, y con razón: el número de versión se usa para buscar vulnerabilidades conocidas. No intentamos averiguarla específicamente.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La verificación es visible para el dueño del sitio?</div>
+        <div class="faq-a">El sitio recibe una solicitud normal de su página principal — igual que la de cualquier visitante. Aparecerá como una visita más en sus estadísticas. No verá nada inusual ni sospechoso; no se realiza ningún escaneo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencia de otras herramientas del sitio?</div>
+        <div class="faq-a">Esta analiza el contenido de la página y detecta tecnologías. Si necesitas datos del dominio y del servidor, consulta Whois, DNS Lookup, la verificación de certificado SSL y el análisis de cabeceras HTTP — juntos dan una visión completa de un sitio ajeno.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Mi IP y Geolocalización</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Calculadora de Subredes</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Generador de Slugs URL</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/cms-detect.js?v=20261208"></script>
+</body>
+</html>

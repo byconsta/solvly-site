@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Website Parser Online — Scrape Page Data to CSV | Solvly</title>
+  <meta name="description" content="Collect links, images, emails, phone numbers, tables, or any elements by CSS selector from a page. Export to CSV and JSON. Free, no registration or software install.">
+  <meta name="keywords" content="website parser online, scrape data from a site, collect links from a page, extract table from site, css selector scraping, export data to csv">
+  <link rel="canonical" href="https://solvly.xyz/en/parser.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/parser.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/parser.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/parser.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/parser.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/parser.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/parser.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Website Parser Online — Scrape Page Data to CSV">
+  <meta property="og:description" content="Collect links, images, emails, phone numbers, tables, or any elements by CSS selector from a page. Export to CSV and JSON. Free, no registration or software install.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/parser.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Website Parser Online — Scrape Page Data to CSV">
+  <meta name="twitter:description" content="Collect links, images, emails, phone numbers, tables, or any elements by CSS selector from a page. Export to CSV and JSON. Free, no registration or software install.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/parser.html#app",
+      "name": "Website Parser",
+      "url": "https://solvly.xyz/en/parser.html",
+      "description": "Collect links, images, emails, phone numbers, tables, or any elements by CSS selector from a page. Export to CSV and JSON. Free, no registration or software install.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Website Parser",
+          "item": "https://solvly.xyz/en/parser.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/parser.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much data can be collected at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to 500 matches from a single page — after that, parsing stops to avoid overloading the browser. The tool can't crawl many pages at once: it works with one address per request. For larger volumes you need a program running on your own computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did the table come out incomplete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first non-empty table on the page is used. If there are several tables and you need something other than the first, use selector mode — for example table.data td to pull cells from a specific table."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Excel shows garbled characters instead of accented letters",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That shouldn't happen: the CSV file includes a special encoding marker that Excel understands. If it still doesn't open correctly, try importing the file via Data → From Text and specifying UTF-8 encoding, or open it in Google Sheets instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which selectors are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tags, classes with a dot, IDs with a hash, attributes in square brackets, nesting with a space or a greater-than sign, and comma-separated lists. Complex constructs like :nth-child and :hover aren't supported — they can usually be replaced with a simpler selector."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the site see that it's being parsed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The site receives an ordinary page request; it'll show up as one view in their stats. We don't hide that the request is automated — the tool honestly identifies itself in the header. No scanning or address guessing is performed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it parse a page that requires logging in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The tool accesses the site without your cookies or passwords, so it only sees what's available to any outsider. Account dashboards, restricted sections, and content behind a login stay out of reach."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Website Parser</span>
+    </nav>
+    <h1 class="tool-title">Website Parser</h1>
+    <p class="tool-desc">Collect data from a page: every link, image, email address, phone number, a whole table — or any elements by CSS selector. The result exports to CSV for Excel and to JSON. No software to install.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="pp-form">
+      <input type="text" id="pp-url" class="pp-url" placeholder="example.com/catalog" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="pp-go" type="button">Parse</button>
+    </div>
+
+    <div class="pp-modes" id="pp-modes">
+      <button class="pp-mode is-on" data-mode="select" type="button">By selector</button>
+      <button class="pp-mode" data-mode="links" type="button">🔗 Links</button>
+      <button class="pp-mode" data-mode="images" type="button">🖼 Images</button>
+      <button class="pp-mode" data-mode="emails" type="button">✉️ Emails</button>
+      <button class="pp-mode" data-mode="phones" type="button">📞 Phones</button>
+      <button class="pp-mode" data-mode="table" type="button">📊 Table</button>
+    </div>
+
+    <div class="pp-selwrap" id="pp-selwrap">
+      <div class="pp-selrow">
+        <label class="pp-field pp-field-wide">
+          <span>CSS selector</span>
+          <input type="text" id="pp-sel" placeholder="h2, .price, a.item" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="pp-field">
+          <span>What to take</span>
+          <select id="pp-attr">
+            <option value="text">Text</option>
+            <option value="href">Link (href)</option>
+            <option value="src">File address (src)</option>
+            <option value="title">title attribute</option>
+            <option value="alt">alt attribute</option>
+            <option value="html">HTML inside</option>
+          </select>
+        </label>
+      </div>
+      <div class="pp-presets">
+        <span class="pp-presets-l">Common:</span>
+        <button class="pp-preset" data-sel="h1, h2, h3" data-attr="text" type="button">headings</button>
+        <button class="pp-preset" data-sel=".price" data-attr="text" type="button">.price</button>
+        <button class="pp-preset" data-sel="li" data-attr="text" type="button">list items</button>
+        <button class="pp-preset" data-sel="a" data-attr="href" type="button">link addresses</button>
+        <button class="pp-preset" data-sel="[data-id]" data-attr="data-id" type="button">by attribute</button>
+      </div>
+    </div>
+
+    <div class="pp-error" id="pp-error"></div>
+    <div class="pp-loading" id="pp-loading"><span></span> Loading the page and parsing…</div>
+    <div class="pp-result" id="pp-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to use it</h2>
+    <p>Enter the page address and choose what to collect. The ready-made modes work instantly: "Links" gathers every address on the page, "Images" pulls image paths along with captions, "Emails" and "Phones" find contacts in the text, "Table" extracts the first table in full. None of that requires any special knowledge.</p>
+    <p>"By selector" mode is for people who need specific elements. The selector is written just like in CSS: <code>h2</code> takes all level-two headings, <code>.price</code> — elements with the class price, <code>a.item</code> — links with that class, <code>div &gt; p</code> — paragraphs sitting directly inside a block. Next to it you choose what to take: the text, the link address, the file path, or an attribute value.</p>
+
+    <h3>How to find the right selector</h3>
+    <p>Open the page, right-click the element you need, and choose "Inspect". The panel that opens shows the tag and its classes — for example <code>&lt;span class="product-price"&gt;</code>. That means the selector is <code>.product-price</code>. If several elements share that class, they'll all end up in the result — usually exactly what you want when collecting a list of products or listings.</p>
+
+    <h3>Why some sites come up empty</h3>
+    <p>The tool reads the page's raw HTML — the one the server hands to the browser. Many modern sites load content with scripts after the page has already loaded: product cards, reviews, feeds appear a moment later. They're not in the raw HTML, and there's no way to collect them this way — that requires a full browser rendering the whole page.</p>
+    <p>The second reason is bot protection. Major platforms recognize automated requests and serve a verification screen instead of the page. We don't try to work around it: that would be technically difficult and also unfair to site owners.</p>
+
+    <h3>On legality and etiquette</h3>
+    <p>Collecting publicly available data isn't prohibited on its own, but there are limits. Don't collect people's personal data without a legal basis — that's regulated by law. Respect the site's terms of use and its robots.txt file, where the owner states what may be crawled automatically. Don't send a flood of requests: the tool limits frequency, but you shouldn't manually hammer someone's server with dozens of requests in a row either. And remember that site content is protected by copyright — collected text can't simply be republished as your own.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How much data can be collected at once?</div>
+        <div class="faq-a">Up to 500 matches from a single page — after that, parsing stops to avoid overloading the browser. The tool can't crawl many pages at once: it works with one address per request. For larger volumes you need a program running on your own computer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why did the table come out incomplete?</div>
+        <div class="faq-a">The first non-empty table on the page is used. If there are several tables and you need something other than the first, use selector mode — for example <code>table.data td</code> to pull cells from a specific table.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Excel shows garbled characters instead of accented letters</div>
+        <div class="faq-a">That shouldn't happen: the CSV file includes a special encoding marker that Excel understands. If it still doesn't open correctly, try importing the file via Data → From Text and specifying UTF-8 encoding, or open it in Google Sheets instead.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which selectors are supported?</div>
+        <div class="faq-a">Tags, classes with a dot, IDs with a hash, attributes in square brackets, nesting with a space or a greater-than sign, and comma-separated lists. Complex constructs like <code>:nth-child</code> and <code>:hover</code> aren't supported — they can usually be replaced with a simpler selector.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the site see that it's being parsed?</div>
+        <div class="faq-a">The site receives an ordinary page request; it'll show up as one view in their stats. We don't hide that the request is automated — the tool honestly identifies itself in the header. No scanning or address guessing is performed.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can it parse a page that requires logging in?</div>
+        <div class="faq-a">No. The tool accesses the site without your cookies or passwords, so it only sees what's available to any outsider. Account dashboards, restricted sections, and content behind a login stay out of reach.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Site Uptime</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Port Check</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Domain WHOIS</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">My IP & Geolocation</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Subnet Calculator</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Slug Generator</span></a>
+    </div>
+    <p class="related-note">The "Webmaster" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/parser.js?v=20261208"></script>
+</body>
+</html>

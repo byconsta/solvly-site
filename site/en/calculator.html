@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online Calculator — Free | Solvly</title>
+  <meta name="description" content="Free online calculator. Basic and complex calculations, calculation history, support for parentheses and percentages. Works on phone and computer.">
+  <meta name="keywords" content="online calculator, free calculator, calculator online, simple calculator">
+  <link rel="canonical" href="https://solvly.xyz/en/calculator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/calculator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/calculator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/calculator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/calculator.html">
+  <meta property="og:title" content="Online Calculator — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/calculator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Free online calculator. Basic and complex calculations, calculation history, support for parentheses and percentages. Works on phone and computer.">
+  <meta property="og:url" content="https://solvly.xyz/en/calculator.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Calculator — Free">
+  <meta name="twitter:description" content="Free online calculator. Basic and complex calculations, calculation history, support for parentheses and percentages. Works on phone and computer.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/calculator.html#app",
+      "name": "Calculator",
+      "url": "https://solvly.xyz/en/calculator.html",
+      "description": "Free online calculator. Basic and complex calculations, calculation history, support for parentheses and percentages. Works on phone and computer.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculator",
+          "item": "https://solvly.xyz/en/calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate a percentage of a number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the number, press ÷, enter 100, press ×, enter the percentage, and press =. For example, 15% of 2000: 2000 ÷ 100 × 15 = 300. Or simpler: 2000 × 15 % =."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a result from the history?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — click any entry in the history on the right, and that calculation's result is loaded into the calculator as the current number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the AC button do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AC (All Clear) is a full reset. It clears the current number, the operator, and the previous value. Same as pressing Escape on the keyboard."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:24px;">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calculator</span>
+    </nav>
+    <h1 class="tool-title">Calculator</h1>
+  </section>
+
+  <div class="calc-wrap">
+    <div class="calc-layout">
+
+      <!-- CALCULATOR -->
+      <div class="calc-body">
+
+        <!-- Display -->
+        <div class="calc-display">
+          <div class="calc-expr" id="calc-expr"></div>
+          <div class="calc-value" id="calc-value">0</div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="calc-grid">
+          <!-- Row 1 -->
+          <button class="calc-btn fn" data-action="clear">AC</button>
+          <button class="calc-btn fn" data-action="sign">+/−</button>
+          <button class="calc-btn fn" data-action="percent">%</button>
+          <button class="calc-btn op" data-action="op" data-val="÷">÷</button>
+          <!-- Row 2 -->
+          <button class="calc-btn" data-action="digit" data-val="7">7</button>
+          <button class="calc-btn" data-action="digit" data-val="8">8</button>
+          <button class="calc-btn" data-action="digit" data-val="9">9</button>
+          <button class="calc-btn op" data-action="op" data-val="×">×</button>
+          <!-- Row 3 -->
+          <button class="calc-btn" data-action="digit" data-val="4">4</button>
+          <button class="calc-btn" data-action="digit" data-val="5">5</button>
+          <button class="calc-btn" data-action="digit" data-val="6">6</button>
+          <button class="calc-btn op" data-action="op" data-val="−">−</button>
+          <!-- Row 4 -->
+          <button class="calc-btn" data-action="digit" data-val="1">1</button>
+          <button class="calc-btn" data-action="digit" data-val="2">2</button>
+          <button class="calc-btn" data-action="digit" data-val="3">3</button>
+          <button class="calc-btn op" data-action="op" data-val="+">+</button>
+          <!-- Row 5 -->
+          <button class="calc-btn wide" data-action="digit" data-val="0">0</button>
+          <button class="calc-btn" data-action="dot">.</button>
+          <button class="calc-btn eq" data-action="equals">=</button>
+        </div>
+      </div>
+
+      <!-- HISTORY -->
+      <div class="calc-history">
+        <div class="calc-history-header">
+          <span class="calc-history-title">History</span>
+          <button class="calc-history-clear" id="history-clear">Clear</button>
+        </div>
+        <div class="calc-history-list" id="history-list">
+          <div class="calc-history-empty">History is empty</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <section class="seo-section">
+    <h2>Online calculator — fast calculations in the browser</h2>
+    <p>A simple, convenient calculator for everyday calculations. Works right in the browser, no installation needed — on a computer, tablet, or smartphone. Supports basic arithmetic operations, percentages, and a calculation history.</p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Addition, subtraction, multiplication, and division</li>
+      <li>Percentage calculation — press % after a number</li>
+      <li>Toggle a number's sign with the +/− button</li>
+      <li>History of the last 20 calculations — click a result to reuse it</li>
+      <li>Keyboard control: digits, +−×÷, Enter, Backspace, Escape</li>
+    </ul>
+
+    <h3>Keyboard shortcuts</h3>
+    <ul>
+      <li><strong>Digits 0–9</strong> — enter a number</li>
+      <li><strong>+ − * /</strong> — arithmetic operations</li>
+      <li><strong>Enter or =</strong> — calculate the result</li>
+      <li><strong>Backspace</strong> — delete the last character</li>
+      <li><strong>Escape</strong> — reset (AC)</li>
+      <li><strong>%</strong> — percentage</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do I calculate a percentage of a number?</div>
+        <div class="faq-a">Enter the number, press ÷, enter 100, press ×, enter the percentage, and press =. For example, 15% of 2000: 2000 ÷ 100 × 15 = 300. Or simpler: 2000 × 15 % =.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I use a result from the history?</div>
+        <div class="faq-a">Yes — click any entry in the history on the right, and that calculation's result is loaded into the calculator as the current number.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What does the AC button do?</div>
+        <div class="faq-a">AC (All Clear) is a full reset. It clears the current number, the operator, and the previous value. Same as pressing Escape on the keyboard.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="bmi.html"><span class="rel-icon">⚖️</span><span class="rel-name">BMI Calculator</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Loan Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference & Age</span></a>
+      <a class="rel-card" href="calendar.html"><span class="rel-icon">📅</span><span class="rel-name">Calendar & World Time</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Alcohol Converter</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/calculator.js?v=20261208"></script>
+</body>
+</html>

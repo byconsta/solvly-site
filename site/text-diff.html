@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Сравнение текстов онлайн — найти различия между текстами | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-инструмент для сравнения двух текстов. Показывает добавленные, удалённые и изменённые строки с подсветкой. Без регистрации.">
+  <meta name="keywords" content="сравнение текстов онлайн, diff текста, найти различия в тексте, compare text online, текст до после">
+  <link rel="canonical" href="https://solvly.xyz/text-diff.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/text-diff.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/text-diff.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/text-diff.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/text-diff.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/text-diff.html">
+  <meta property="og:title" content="Сравнение текстов — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/text-diff.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн-инструмент для сравнения двух текстов. Показывает добавленные, удалённые и изменённые строки с подсветкой. Без регистрации.">
+  <meta property="og:url" content="https://solvly.xyz/text-diff.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Сравнение текстов онлайн — найти различия между текстами">
+  <meta name="twitter:description" content="Бесплатный онлайн-инструмент для сравнения двух текстов. Показывает добавленные, удалённые и изменённые строки с подсветкой. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/text-diff.html#app",
+      "name": "Сравнение текстов",
+      "url": "https://solvly.xyz/text-diff.html",
+      "description": "Бесплатный онлайн-инструмент для сравнения двух текстов. Показывает добавленные, удалённые и изменённые строки с подсветкой. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Сравнение текстов",
+          "item": "https://solvly.xyz/text-diff.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/text-diff.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Данные отправляются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Сравнение происходит полностью в браузере. Ваши тексты не покидают устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно сравнивать код?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, инструмент отлично подходит для сравнения кода. Режим «По строкам» работает как стандартный diff в git."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему две одинаковые на вид строки отмечены как разные?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Скорее всего, отличаются невидимые символы. Тексты из Windows и Linux могут различаться переводами строк, а из Word — неразрывными пробелами. Кавычки-«ёлочки» и прямые кавычки — тоже разные символы. Включите «Игнорировать пробелы» и сравнивайте по словам: так лишние пробелы и переводы строк не будут считаться различиями."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли сравнивать очень большие тексты?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Режим «По символам» на текстах в десятки тысяч знаков может работать медленно. Для больших документов выбирайте «По строкам» или «По словам»."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Сравнение текстов</span>
+    </nav>
+    <h1 class="tool-title">Сравнение текстов</h1>
+    <p class="tool-desc">Вставьте два текста — инструмент покажет все различия: добавленные строки, удалённые и изменённые фрагменты.</p>
+  </section>
+
+  <section class="converter">
+    <div class="diff-wrap">
+
+      <!-- Режим -->
+      <div class="diff-mode-row">
+        <div class="vat-mode-tabs">
+          <button class="vat-mode-tab active" data-mode="lines">По строкам</button>
+          <button class="vat-mode-tab" data-mode="words">По словам</button>
+          <button class="vat-mode-tab" data-mode="chars">По символам</button>
+        </div>
+        <label class="pwd-check" style="margin-left:auto;">
+          <input type="checkbox" id="ignore-case">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label" style="font-size:13px;">Игнорировать регистр</span>
+        </label>
+        <label class="pwd-check">
+          <input type="checkbox" id="ignore-spaces">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label" style="font-size:13px;">Игнорировать пробелы</span>
+        </label>
+      </div>
+
+      <!-- Два поля ввода -->
+      <div class="diff-inputs">
+        <div class="textarea-wrap">
+          <label class="textarea-label">Оригинал</label>
+          <textarea id="diff-left" class="diff-textarea" placeholder="Вставьте исходный текст..." spellcheck="false"></textarea>
+          <div class="textarea-footer">
+            <span class="char-count" id="left-hint">0 строк</span>
+          </div>
+        </div>
+        <div class="textarea-wrap">
+          <label class="textarea-label">Изменённый</label>
+          <textarea id="diff-right" class="diff-textarea" placeholder="Вставьте изменённый текст..." spellcheck="false"></textarea>
+          <div class="textarea-footer">
+            <span class="char-count" id="right-hint">0 строк</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Кнопка -->
+      <div style="display:flex;gap:10px;align-items:center;">
+        <button class="btn-action" id="btn-diff">🔍 Сравнить</button>
+        <button class="btn-action-outline" id="btn-swap">⇄ Поменять местами</button>
+        <button class="btn-copy" id="btn-clear-all">✕ Очистить</button>
+      </div>
+
+      <!-- Результат -->
+      <div id="diff-result" style="display:none;">
+        <div class="diff-stats" id="diff-stats"></div>
+        <div class="diff-legend">
+          <span class="diff-legend-item added">+ Добавлено</span>
+          <span class="diff-legend-item removed">− Удалено</span>
+          <span class="diff-legend-item unchanged">Без изменений</span>
+        </div>
+        <div class="diff-output" id="diff-output"></div>
+        <div style="margin-top:12px;display:flex;gap:8px;">
+          <button class="format-copy" id="btn-copy-diff">Копировать результат</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем сравнивать тексты</h2>
+    <p>Сравнение текстов (diff) незаменимо при редактуре, проверке правок, сравнении версий документов и кода. Инструмент мгновенно показывает что изменилось между двумя версиями текста.</p>
+
+    <h3>Режимы сравнения</h3>
+    <ul>
+      <li><strong>По строкам</strong> — стандартный режим. Сравнивает тексты построчно, как git diff.</li>
+      <li><strong>По словам</strong> — показывает изменения на уровне слов. Удобно для редактуры.</li>
+      <li><strong>По символам</strong> — максимальная детализация. Видно каждый добавленный или удалённый символ.</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Какой режим выбрать</h3>
+    <ul>
+      <li><strong>По строкам</strong> — для кода, конфигов, SQL-запросов, списков и любых данных, где важна структура строк.</li>
+      <li><strong>По словам</strong> — для редактуры статей, договоров и писем: видно, какие слова добавили, убрали или заменили.</li>
+      <li><strong>По символам</strong> — чтобы найти опечатку в одном слове, отличие в номере, ссылке или ключе.</li>
+    </ul>
+
+    <h3>Для чего используют сравнение текстов</h3>
+    <ul>
+      <li>Сравнить две версии договора или инструкции перед подписанием.</li>
+      <li>Увидеть, что именно изменил редактор в вашем тексте.</li>
+      <li>Найти отличия между двумя конфигурационными файлами, JSON или SQL.</li>
+      <li>Проверить, совпадают ли два длинных ключа или ссылки.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные отправляются на сервер?</div>
+        <div class="faq-a">Нет. Сравнение происходит полностью в браузере. Ваши тексты не покидают устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно сравнивать код?</div>
+        <div class="faq-a">Да, инструмент отлично подходит для сравнения кода. Режим «По строкам» работает как стандартный diff в git.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему две одинаковые на вид строки отмечены как разные?</div>
+        <div class="faq-a">Скорее всего, отличаются невидимые символы. Тексты из Windows и Linux могут различаться переводами строк, а из Word — неразрывными пробелами. Кавычки-«ёлочки» и прямые кавычки — тоже разные символы. Включите «Игнорировать пробелы» и сравнивайте по словам: так лишние пробелы и переводы строк не будут считаться различиями.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Можно ли сравнивать очень большие тексты?</div>
+        <div class="faq-a">Режим «По символам» на текстах в десятки тысяч знаков может работать медленно. Для больших документов выбирайте «По строкам» или «По словам».</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Переводчик текста</span></a>
+      <a class="rel-card" href="sort-lines.html"><span class="rel-icon">🔤</span><span class="rel-name">Сортировка строк</span></a>
+      <a class="rel-card" href="perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Перевод раскладки</span></a>
+      <a class="rel-card" href="translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Переводчик на транслит</span></a>
+      <a class="rel-card" href="stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Стемминг текста</span></a>
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Перевод регистра текста</span></a>
+    </div>
+    <p class="related-note">Раздел «Текст» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/text-diff.js?v=20261208"></script>
+</body>
+</html>

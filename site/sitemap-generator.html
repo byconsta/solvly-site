@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Генератор sitemap.xml онлайн — создать карту сайта | Solvly</title>
+  <meta name="description" content="Бесплатный генератор карты сайта sitemap.xml. Вставьте список страниц, задайте приоритет и частоту обновления — получите готовый XML-файл. Всё в браузере.">
+  <meta name="keywords" content="генератор sitemap, создать sitemap xml, карта сайта онлайн, sitemap xml генератор, sitemap для сайта бесплатно">
+  <link rel="canonical" href="https://solvly.xyz/sitemap-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sitemap-generator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sitemap-generator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sitemap-generator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sitemap-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sitemap-generator.html">
+  <meta property="og:title" content="Генератор sitemap.xml онлайн — Solvly">
+  <meta property="og:description" content="Соберите карту сайта из списка страниц: приоритет, частота обновления, дата. Всё в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/sitemap-generator.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sitemap-generator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор sitemap.xml онлайн — создать карту сайта">
+  <meta name="twitter:description" content="Бесплатный генератор карты сайта sitemap.xml. Вставьте список страниц, задайте приоритет и частоту обновления — получите готовый XML-файл. Всё в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/sitemap-generator.html#app",
+      "name": "Генератор sitemap.xml",
+      "url": "https://solvly.xyz/sitemap-generator.html",
+      "description": "Бесплатный генератор карты сайта sitemap.xml. Вставьте список страниц, задайте приоритет и частоту обновления — получите готовый XML-файл. Всё в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор sitemap.xml",
+          "item": "https://solvly.xyz/sitemap-generator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/sitemap-generator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Обязательна ли карта сайта?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Небольшой сайт с понятной структурой и внутренними ссылками поисковики обойдут и без неё. Карта нужна, когда страниц много, они плохо связаны между собой или сайт новый и на него мало внешних ссылок."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Влияет ли priority на позиции в поиске?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Приоритет говорит только об относительной важности страниц внутри вашего же сайта и может влиять на очерёдность обхода. На ранжирование он не влияет, и Google открыто заявляет, что практически его игнорирует."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие страницы включать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Только те, что должны быть в поиске: с ответом 200, без редиректов, не закрытые в robots.txt и без мета-тега noindex. Технические страницы, дубли и результаты фильтров в карту добавлять не нужно — это сбивает робота."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли обновлять файл?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, при появлении новых страниц. На небольших сайтах это делают вручную, на крупных — генерируют автоматически при публикации. Устаревшая карта с несуществующими адресами скорее вредит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные уходят на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Список адресов обрабатывается прямо в браузере, XML собирается на вашем устройстве и никуда не отправляется."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор sitemap.xml</span>
+    </nav>
+    <h1 class="tool-title">Генератор sitemap.xml</h1>
+    <p class="tool-desc">Соберите карту сайта из списка страниц: задайте приоритет, частоту обновления и дату — и скачайте готовый XML. Всё формируется в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ДОМЕН -->
+    <div class="sm-group">
+      <label class="sm-label" for="host-input">Адрес сайта</label>
+      <input type="text" id="host-input" class="sm-input" placeholder="example.com или https://example.com">
+      <div class="sm-hint">Подставится к путям, которые начинаются со слэша. Полные ссылки останутся как есть.</div>
+    </div>
+
+    <!-- СПИСОК СТРАНИЦ -->
+    <div class="sm-group">
+      <label class="sm-label" for="urls-input">Страницы сайта</label>
+      <textarea id="urls-input" class="sm-textarea" spellcheck="false" placeholder="/&#10;/about.html&#10;/contacts.html&#10;https://example.com/blog/"></textarea>
+      <div class="sm-urls-foot">
+        <span class="sm-hint" id="urls-count">Строк: 0</span>
+        <div class="sm-urls-actions">
+          <button class="format-copy" id="btn-dedupe">Убрать дубли</button>
+          <button class="format-copy" id="btn-clear-urls">Очистить</button>
+        </div>
+      </div>
+      <div class="sm-hint">По одному адресу на строку. Можно вставлять и пути (/page.html), и полные ссылки.</div>
+    </div>
+
+    <!-- ПАРАМЕТРЫ -->
+    <div class="sm-group">
+      <span class="textarea-label">Параметры по умолчанию</span>
+
+      <div class="sm-params">
+        <div class="sm-param">
+          <label class="sm-label" for="changefreq">Частота обновления</label>
+          <div class="select-wrap">
+            <select id="changefreq">
+              <option value="">не указывать</option>
+              <option value="always">always</option>
+              <option value="hourly">hourly</option>
+              <option value="daily">daily</option>
+              <option value="weekly" selected>weekly</option>
+              <option value="monthly">monthly</option>
+              <option value="yearly">yearly</option>
+              <option value="never">never</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sm-param">
+          <label class="sm-label" for="priority">Приоритет</label>
+          <div class="select-wrap">
+            <select id="priority">
+              <option value="">не указывать</option>
+              <option value="1.0">1.0 — максимальный</option>
+              <option value="0.8" selected>0.8 — высокий</option>
+              <option value="0.5">0.5 — обычный</option>
+              <option value="0.3">0.3 — низкий</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sm-param">
+          <label class="sm-label" for="lastmod">Дата изменения</label>
+          <input type="date" id="lastmod" class="sm-input sm-input--date">
+        </div>
+      </div>
+
+      <label class="pwd-check sm-check">
+        <input type="checkbox" id="home-priority" checked>
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Главной странице — приоритет 1.0</span>
+      </label>
+
+      <label class="pwd-check sm-check">
+        <input type="checkbox" id="no-lastmod">
+        <span class="pwd-check-box"></span>
+        <span class="pwd-check-label">Не указывать дату вообще</span>
+      </label>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="sm-result">
+      <div class="sm-result-head">
+        <span class="textarea-label">Готовый sitemap.xml</span>
+        <div class="sm-result-actions">
+          <span class="sm-stat" id="sm-stat"></span>
+          <button class="format-copy" id="btn-copy">Копировать</button>
+          <button class="format-copy" id="btn-download">Скачать файл</button>
+        </div>
+      </div>
+      <pre class="sm-output" id="output"></pre>
+      <div class="sm-note">Положите файл в корень сайта и укажите его в robots.txt: <span id="sitemap-url">example.com/sitemap.xml</span></div>
+      <div class="sm-warn" id="limit-warn" style="display:none;"></div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое карта сайта</h2>
+    <p>Sitemap.xml — файл со списком страниц сайта, который помогает поисковым роботам быстрее находить и обходить контент. Особенно полезен, если сайт большой, часть страниц слабо связана внутренними ссылками или проект новый и на него ещё мало ссылаются. Карта не гарантирует попадание в индекс, но заметно ускоряет обнаружение новых страниц.</p>
+
+    <h3>Из чего состоит запись</h3>
+    <ul>
+      <li><strong>loc</strong> — полный адрес страницы. Обязательный элемент.</li>
+      <li><strong>lastmod</strong> — дата последнего изменения. Помогает роботу понять, что стоит переобойти.</li>
+      <li><strong>changefreq</strong> — предполагаемая частота обновления. Рекомендация, а не приказ: поисковики опираются на неё слабо.</li>
+      <li><strong>priority</strong> — относительная важность страницы внутри вашего сайта от 0 до 1. На позиции в выдаче не влияет, только на порядок обхода.</li>
+    </ul>
+
+    <h3>Ограничения формата</h3>
+    <ul>
+      <li>В одном файле не больше <strong>50 000 адресов</strong> и не тяжелее <strong>50 МБ</strong> в несжатом виде.</li>
+      <li>Если страниц больше — файлы разбивают на части и объединяют индексным sitemap.</li>
+      <li>Все адреса должны быть с одного домена и начинаться с протокола.</li>
+    </ul>
+
+    <h3>Что делать с готовым файлом</h3>
+    <ul>
+      <li>Положите его в корень сайта: ваш-сайт.ру/sitemap.xml</li>
+      <li>Добавьте строку Sitemap в <a href="https://solvly.xyz/robots-generator.html">robots.txt</a> — так его найдут все поисковики.</li>
+      <li>Отправьте карту в Яндекс.Вебмастер и Google Search Console для ускорения обхода.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Обязательна ли карта сайта?</div>
+        <div class="faq-a">Нет. Небольшой сайт с понятной структурой и внутренними ссылками поисковики обойдут и без неё. Карта нужна, когда страниц много, они плохо связаны между собой или сайт новый и на него мало внешних ссылок.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Влияет ли priority на позиции в поиске?</div>
+        <div class="faq-a">Нет. Приоритет говорит только об относительной важности страниц внутри вашего же сайта и может влиять на очерёдность обхода. На ранжирование он не влияет, и Google открыто заявляет, что практически его игнорирует.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какие страницы включать?</div>
+        <div class="faq-a">Только те, что должны быть в поиске: с ответом 200, без редиректов, не закрытые в robots.txt и без мета-тега noindex. Технические страницы, дубли и результаты фильтров в карту добавлять не нужно — это сбивает робота.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Нужно ли обновлять файл?</div>
+        <div class="faq-a">Да, при появлении новых страниц. На небольших сайтах это делают вручную, на крупных — генерируют автоматически при публикации. Устаревшая карта с несуществующими адресами скорее вредит.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные уходят на сервер?</div>
+        <div class="faq-a">Нет. Список адресов обрабатывается прямо в браузере, XML собирается на вашем устройстве и никуда не отправляется.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode конвертор</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Скачать с Яндекс Диска</span></a>
+      <a class="rel-card" href="og-preview.html"><span class="rel-icon">🔗</span><span class="rel-name">Проверка Open Graph</span></a>
+      <a class="rel-card" href="meta-generator.html"><span class="rel-icon">🏷️</span><span class="rel-name">Генератор мета-тегов</span></a>
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Проверка SSL-сертификата</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sitemap-generator.js?v=20261208"></script>
+</body>
+</html>

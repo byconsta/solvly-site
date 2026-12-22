@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tirar un Dado Online — Dado D6 | Solvly</title>
+  <meta name="description" content="Tira dados online gratis. De 1 a 6 dados con animación de lanzamiento. Perfecto para juegos de mesa.">
+  <meta name="keywords" content="tirar un dado online, lanzar dados online, dado online, dice roller, dado d6">
+  <link rel="canonical" href="https://solvly.xyz/es/dice.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dice.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dice.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dice.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dice.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dice.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dice.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Tirar un Dado Online — Dado D6">
+  <meta property="og:description" content="Tira dados online gratis. De 1 a 6 dados con animación de lanzamiento. Perfecto para juegos de mesa.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/dice.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tirar un Dado Online — Dado D6">
+  <meta name="twitter:description" content="Tira dados online gratis. De 1 a 6 dados con animación de lanzamiento. Perfecto para juegos de mesa.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/dice.html#app",
+      "name": "Tirar un dado",
+      "url": "https://solvly.xyz/es/dice.html",
+      "description": "Tira dados online gratis. De 1 a 6 dados con animación de lanzamiento. Perfecto para juegos de mesa.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generadores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tirar un dado",
+          "item": "https://solvly.xyz/es/dice.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/dice.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Las tiradas son realmente aleatorias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La herramienta usa la Web Crypto API — el mismo generador de números aleatorios que se usa en criptografía. Los resultados son totalmente impredecibles y equiprobables."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tirar varios dados a la vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, elige de 1 a 6 dados — todos se lanzan a la vez, y la suma se calcula automáticamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la probabilidad de sacar un seis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con un dado es de 1 entre 6, un 16,7 % aproximadamente. La probabilidad de sacar al menos un seis con dos dados es de 11 entre 36, alrededor del 30,6 %."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia un dado online de uno real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las probabilidades son las mismas que las de un dado físico equilibrado. La diferencia es la comodidad: no hace falta buscar dados ni evitar que se caigan de la mesa, y el historial de tiradas queda en pantalla."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Tirar un dado</span>
+    </nav>
+    <h1 class="tool-title">Tirar un dado</h1>
+    <p class="tool-desc">Elige el número de dados y pulsa «Tirar». Perfecto para juegos de mesa cuando no tienes dados a mano.</p>
+  </section>
+
+  <section class="converter">
+    <div class="dice-wrap">
+
+      <!-- Selección de cantidad -->
+      <div class="dice-count-row">
+        <span class="dice-count-label">Dados:</span>
+        <div class="dice-count-btns">
+          <button class="dice-count-btn active" data-count="1">1</button>
+          <button class="dice-count-btn" data-count="2">2</button>
+          <button class="dice-count-btn" data-count="3">3</button>
+          <button class="dice-count-btn" data-count="4">4</button>
+          <button class="dice-count-btn" data-count="5">5</button>
+          <button class="dice-count-btn" data-count="6">6</button>
+        </div>
+      </div>
+
+      <!-- Campo de dados -->
+      <div class="dice-arena" id="dice-arena"></div>
+
+      <!-- Fila: suma + botón -->
+      <div class="dice-action-row">
+        <div class="dice-total" id="dice-total">
+          <span class="dice-total-label">Suma:</span>
+          <span class="dice-total-value" id="dice-total-value">—</span>
+        </div>
+        <button class="btn-action dice-roll-btn" id="btn-roll">🎲 Tirar</button>
+      </div>
+
+      <!-- Historial -->
+      <div class="dice-history" id="dice-history" style="display:none;">
+        <div class="dice-history-title">Historial de tiradas</div>
+        <div class="dice-history-list" id="dice-history-list"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Dados virtuales</h2>
+    <p>Un dado online sustituye a los dados reales cuando no los tienes a mano. El resultado se genera con el generador de números aleatorios criptográficamente seguro del navegador — las tiradas son justas e impredecibles.</p>
+
+    <!-- ENRICH-ES -->
+    <h3>Probabilidades al tirar dos dados</h3>
+    <p>La suma de dos dados no se reparte por igual: cada total se puede formar de un número distinto de las 36 combinaciones posibles.</p>
+    <ul>
+      <li>2 y 12 — 1 de 36 (≈ 2,8 %);</li>
+      <li>3 y 11 — 2 de 36 (≈ 5,6 %);</li>
+      <li>4 y 10 — 3 de 36 (≈ 8,3 %);</li>
+      <li>5 y 9 — 4 de 36 (≈ 11,1 %);</li>
+      <li>6 y 8 — 5 de 36 (≈ 13,9 %);</li>
+      <li>7 — 6 de 36 (≈ 16,7 %), el total más frecuente.</li>
+    </ul>
+
+    <h3>Para qué sirve un dado online</h3>
+    <ul>
+      <li>Juegos de mesa cuando se han perdido los dados o te los has dejado en casa.</li>
+      <li>Decidir quién empieza o resolver un pequeño sorteo entre amigos.</li>
+      <li>Ejercicios de probabilidad: puedes lanzar una serie larga rápidamente y revisar el historial.</li>
+    </ul>
+
+    <h3>El dado no tiene memoria</h3>
+    <p>Cada tirada es independiente de las anteriores: tres seises seguidos no hacen más ni menos probable un cuarto seis; la probabilidad sigue siendo de 1 entre 6. El generador toma bytes aleatorios del navegador y descarta los valores que favorecerían a ciertas caras, de modo que todas salen con la misma probabilidad.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Las tiradas son realmente aleatorias?</div>
+        <div class="faq-a">Sí. La herramienta usa la Web Crypto API — el mismo generador de números aleatorios que se usa en criptografía. Los resultados son totalmente impredecibles y equiprobables.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo tirar varios dados a la vez?</div>
+        <div class="faq-a">Sí, elige de 1 a 6 dados — todos se lanzan a la vez, y la suma se calcula automáticamente.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cuál es la probabilidad de sacar un seis?</div>
+        <div class="faq-a">Con un dado es de 1 entre 6, un 16,7 % aproximadamente. La probabilidad de sacar al menos un seis con dos dados es de 11 entre 36, alrededor del 30,6 %.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencia un dado online de uno real?</div>
+        <div class="faq-a">Las probabilidades son las mismas que las de un dado físico equilibrado. La diferencia es la comodidad: no hace falta buscar dados ni evitar que se caigan de la mesa, y el historial de tiradas queda en pantalla.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">Generador de UUID/GUID</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">Generador de códigos QR</span></a>
+      <a class="rel-card" href="qr-scan.html"><span class="rel-icon">🔍</span><span class="rel-name">Escáner de códigos QR</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Generador de contraseñas</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Comprobar contraseña</span></a>
+    </div>
+    <p class="related-note">La sección «Generadores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dice.js?v=20261208"></script>
+</body>
+</html>

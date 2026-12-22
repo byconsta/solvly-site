@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Відео в GIF онлайн — зробити гіфку з відео | Solvly</title>
+  <meta name="description" content="Безкоштовне створення GIF із відео прямо в браузері. Виберіть фрагмент, налаштуйте розмір і частоту кадрів — отримайте якісну анімацію. Файл не завантажується на сервер.">
+  <meta name="keywords" content="відео в gif, зробити гіфку з відео, конвертер відео в gif онлайн, створити gif з відео безкоштовно, video to gif">
+  <link rel="canonical" href="https://solvly.xyz/uk/video-to-gif.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-to-gif.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-to-gif.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-to-gif.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-to-gif.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-to-gif.html">
+  <meta property="og:title" content="Відео в GIF онлайн — Solvly">
+  <meta property="og:description" content="Зробіть гіфку з фрагмента відео прямо в браузері. Налаштування розміру й плавності.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/video-to-gif.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-to-gif.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Відео в GIF онлайн — зробити гіфку з відео">
+  <meta name="twitter:description" content="Безкоштовне створення GIF із відео прямо в браузері. Виберіть фрагмент, налаштуйте розмір і частоту кадрів — отримайте якісну анімацію. Файл не завантажується на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/video-to-gif.html#app",
+      "name": "Відео в GIF",
+      "url": "https://solvly.xyz/uk/video-to-gif.html",
+      "description": "Безкоштовне створення GIF із відео прямо в браузері. Виберіть фрагмент, налаштуйте розмір і частоту кадрів — отримайте якісну анімацію. Файл не завантажується на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Відео та аудіо",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Відео в GIF",
+          "item": "https://solvly.xyz/uk/video-to-gif.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/video-to-gif.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи завантажується відео на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні. Обробка йде через FFmpeg.wasm прямо в браузері — файл лишається на вашому пристрої й нікуди не передається."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи збережеться звук?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, і це не обмеження інструмента: формат GIF принципово не підтримує звук. Якщо потрібна анімація зі звуком, використовуйте відео у форматі MP4 або WebM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому гіфка вийшла такою великою?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Вага зростає від трьох речей одразу: тривалості, ширини й частоти кадрів. Спробуйте скоротити фрагмент, зменшити ширину до 320 px і знизити частоту до 10 кадрів — зазвичай цього досить, щоб вкластися в розумний розмір без помітної втрати якості."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому обробка йде довше, ніж обрізання відео?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Тому що тут кожен кадр перезбирається заново й підбирається палітра — це повноцінне перекодування, а не копіювання потоку. Плюс перший запуск завантажує ядро FFmpeg, близько 30 мегабайтів. Далі воно береться з кешу."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Відео в GIF</span></nav>
+    <h1 class="tool-title">Відео в GIF</h1>
+    <p class="tool-desc">Зробіть анімацію з фрагмента відео: виберіть початок і кінець, налаштуйте розмір і плавність. Усе обробляється в браузері.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🎞️</div>
+      <div class="img-dropzone-title">Перетягніть відео сюди</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI · краще короткий фрагмент до 10 секунд</div>
+      <button class="btn-action" style="pointer-events:none;">Вибрати відео</button>
+    </div>
+
+    <!-- РЕДАКТОР -->
+    <div class="vg-editor" id="editor" style="display:none;">
+
+      <div class="vg-file" id="file-meta"></div>
+
+      <div class="vg-video-wrap">
+        <video id="preview" playsinline controls muted></video>
+      </div>
+
+      <!-- Фрагмент -->
+      <div class="vg-group">
+        <div class="vg-group-head"><span class="textarea-label">Фрагмент</span> <span class="vg-duration" id="clip-duration"></span></div>
+
+        <div class="vg-slider-row"><span class="vg-slider-name">Початок</span> <input type="range" id="start-range" class="img-range vg-range" min="0" max="100" step="0.1" value="0"> <input type="text" id="start-time" class="vg-time-input" value="00:00.0"></div>
+        <div class="vg-slider-row"><span class="vg-slider-name">Кінець</span> <input type="range" id="end-range" class="img-range vg-range" min="0" max="100" step="0.1" value="100"> <input type="text" id="end-time" class="vg-time-input" value="00:00.0"></div>
+
+        <div class="vg-quick">
+          <button class="format-copy" id="btn-set-start">Початок = поточний кадр</button>
+          <button class="format-copy" id="btn-set-end">Кінець = поточний кадр</button>
+          <button class="format-copy" id="btn-play-clip">Програти фрагмент</button>
+        </div>
+      </div>
+
+      <!-- Настройки -->
+      <div class="vg-group">
+        <span class="textarea-label">Налаштування анімації</span>
+
+        <div class="vg-settings">
+          <div class="vg-setting">
+            <label class="vg-label">Ширина: <strong id="width-val">480</strong> px</label>
+            <input type="range" id="width-range" class="img-range vg-range-full" min="160" max="800" step="20" value="480">
+            <div class="vg-setting-hint">Висота підбереться автоматично за пропорціями</div>
+          </div>
+
+          <div class="vg-setting">
+            <label class="vg-label">Кадрів за секунду: <strong id="fps-val">12</strong></label>
+            <input type="range" id="fps-range" class="img-range vg-range-full" min="5" max="25" step="1" value="12">
+            <div class="vg-setting-hint">Більше кадрів — плавніше, але важчий файл</div>
+          </div>
+        </div>
+
+        <div class="vg-quality">
+          <span class="vg-label">Якість кольорів</span>
+          <div class="img-format-tabs" id="quality-tabs">
+            <button class="img-format-tab" data-q="low">Легкий</button>
+            <button class="img-format-tab active" data-q="mid">Баланс</button>
+            <button class="img-format-tab" data-q="high">Точний</button>
+          </div>
+          <div class="vg-setting-hint" id="quality-hint">Палітра зі 128 кольорів — компроміс між вагою та картинкою.</div>
+        </div>
+
+        <div class="vg-estimate" id="estimate"></div>
+      </div>
+
+      <div class="vg-actions">
+        <button class="btn-action" id="btn-convert">Створити GIF</button>
+        <button class="btn-action-outline" id="btn-clear">Завантажити інше відео</button>
+      </div>
+
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div class="vg-progress" id="progress" style="display:none;">
+      <div class="vg-progress-bar"><div class="vg-progress-fill" id="progress-fill"></div></div>
+      <div class="vg-progress-text" id="progress-text">Завантажуємо FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Скасувати</button>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="vg-result" id="result" style="display:none;">
+      <div class="vg-result-info" id="result-info"></div>
+      <div class="vg-gif-wrap">
+        <img id="result-gif" alt="">
+      </div>
+      <div class="vg-actions">
+        <button class="btn-action" id="btn-download">Завантажити GIF</button>
+        <button class="btn-action-outline" id="btn-again">Змінити налаштування</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Як зробити GIF із відео</h2>
+    <p>Інструмент перетворює фрагмент відео на анімацію за допомогою FFmpeg, скомпільованого під WebAssembly. Відео обробляється прямо на вашому пристрої: файл не завантажується на сервер, не стоїть у черзі й не позначається водяним знаком. Виберіть відрізок повзунками, задайте ширину й плавність — і отримайте готову гіфку.</p>
+
+    <h3>Чому GIF виходить важким</h3>
+    <p>Формат GIF придуманий наприкінці вісімдесятих і не вміє стискати відео так, як сучасні кодеки. Кожен кадр зберігається майже повністю, а палітра обмежена 256 кольорами. Тому п’ятисекундний ролик, що важить у MP4 пару сотень кілобайтів, у GIF легко перетворюється на кілька мегабайтів. Керувати вагою можна трьома способами: коротший фрагмент, менша ширина, нижча частота кадрів.</p>
+
+    <h3>Як підібрати налаштування</h3>
+    <ul>
+      <li><strong>Ширина 320–480 px</strong> — достатньо для месенджерів і соцмереж. Більше потрібно рідко: гіфки майже завжди дивляться маленькими.</li>
+      <li><strong>10–15 кадрів за секунду</strong> — оптимально. Око сприймає рух плавним уже з 12 кадрів, а кожен зайвий кадр додає вагу.</li>
+      <li><strong>Фрагмент до 5–10 секунд</strong> — довгі гіфки майже завжди краще залишити відео.</li>
+      <li><strong>Якість кольорів</strong> — «Легкий» підійде для скринкастів і схем, «Точний» — для зйомки з плавними переходами та градієнтами.</li>
+    </ul>
+
+    <h3>Про палітру</h3>
+    <p>Інструмент робить два проходи: спершу аналізує фрагмент і підбирає оптимальну палітру саме під ваші кадри, потім збирає анімацію вже з нею. Це помітно чистіше, ніж брати стандартний набір кольорів: без такого підходу на градієнтах з’являються смуги й бруд. Саме тому обробка займає трохи більше часу.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи завантажується відео на сервер?</div>
+        <div class="faq-a">Ні. Обробка йде через FFmpeg.wasm прямо в браузері — файл лишається на вашому пристрої й нікуди не передається.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи збережеться звук?</div>
+        <div class="faq-a">Ні, і це не обмеження інструмента: формат GIF принципово не підтримує звук. Якщо потрібна анімація зі звуком, використовуйте відео у форматі MP4 або WebM.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому гіфка вийшла такою великою?</div>
+        <div class="faq-a">Вага зростає від трьох речей одразу: тривалості, ширини й частоти кадрів. Спробуйте скоротити фрагмент, зменшити ширину до 320 px і знизити частоту до 10 кадрів — зазвичай цього досить, щоб вкластися в розумний розмір без помітної втрати якості.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому обробка йде довше, ніж обрізання відео?</div>
+        <div class="faq-a">Тому що тут кожен кадр перезбирається заново й підбирається палітра — це повноцінне перекодування, а не копіювання потоку. Плюс перший запуск завантажує ядро FFmpeg, близько 30 мегабайтів. Далі воно береться з кешу.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запис екрана</span></a> <a class="rel-card" href="/uk/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Конвертер відео</span></a> <a class="rel-card" href="/uk/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрізати відео</span></a> <a class="rel-card" href="/uk/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Витягти звук з відео</span></a> <a class="rel-card" href="/uk/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Мовлення в текст (розшифровка)</span></a> <a class="rel-card" href="/uk/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Прибрати звук з відео</span></a></div>
+    <p class="related-note">Розділ «Відео та аудіо» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-to-gif.js?v=20261208"></script>
+</body>
+</html>

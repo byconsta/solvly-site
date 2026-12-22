@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Molar Mass Calculator Online — from a chemical formula | Solvly</title>
+  <meta name="description" content="Enter a formula — get the molar mass, the mass percent of each element, and a grams-to-moles conversion. Understands brackets, complexes, and hydrates like CuSO4·5H2O. Free, no sign-up.">
+  <meta name="keywords" content="molar mass calculator online, calculate molar mass, mass percent of an element, grams to moles, molecular mass of a compound, chemistry calculator">
+  <link rel="canonical" href="https://solvly.xyz/en/molar-mass.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/molar-mass.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/molar-mass.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/molar-mass.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/molar-mass.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/molar-mass.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/molar-mass.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Molar Mass Calculator Online — from a chemical formula">
+  <meta property="og:description" content="Enter a formula — get the molar mass, the mass percent of each element, and a grams-to-moles conversion. Understands brackets, complexes, and hydrates like CuSO4·5H2O. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/molar-mass.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Molar Mass Calculator Online — from a chemical formula">
+  <meta name="twitter:description" content="Enter a formula — get the molar mass, the mass percent of each element, and a grams-to-moles conversion. Understands brackets, complexes, and hydrates like CuSO4·5H2O. Free, no sign-up.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/molar-mass.html#app",
+      "name": "Molar Mass",
+      "url": "https://solvly.xyz/en/molar-mass.html",
+      "description": "Enter a formula — get the molar mass, the mass percent of each element, and a grams-to-moles conversion. Understands brackets, complexes, and hydrates like CuSO4·5H2O. Free, no sign-up.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Science",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Molar Mass",
+          "item": "https://solvly.xyz/en/molar-mass.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/molar-mass.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where do the atomic masses come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These are the values adopted by IUPAC — the same ones as in our periodic table. They're fractional because they account for the natural abundance of isotopes: chlorine's is about 35.45, since the natural mix contains both chlorine-35 and chlorine-37."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my result slightly different from my textbook?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A difference in the hundredths place is usually down to rounded atomic masses. School problems often use rounded values — hydrogen as 1, oxygen as 16 — which gives a slightly different total. This tool uses the full values, so the result is more precise, but it may not match the textbook in the last digit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the tool understand subscript digits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you can paste a formula straight from a document or a website: something like H₂SO₄ with real subscript characters is recognized the same way as plain H2SO4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if it says \"unknown element\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the letter case: an element symbol starts with a capital letter, and the second letter, if any, is lowercase. A common mistake is writing water as h2o, or sodium as NA instead of Na. The tool shows exactly which fragment it couldn't recognize."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I calculate the mass for several moles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, there's a conversion block for that: enter a number of moles to get the mass in grams, or the other way around. It updates instantly as you type, in either direction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it account for the charge of an ion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, charge has virtually no effect on mass: the difference of a few electrons is far below the precision of this calculation. You don't need to write the charge in the formula — the composition is enough, e.g. SO4 instead of SO4²⁻."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Molar Mass</span>
+    </nav>
+    <h1 class="tool-title">Molar Mass</h1>
+    <p class="tool-desc">Enter a chemical formula — get the molar mass, the mass percent of each element, and a grams-to-moles conversion. Understands brackets nested to any depth, square brackets for complex compounds, and hydrates written with a dot.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="mm-form">
+      <input type="text" id="mm-input" class="mm-input" placeholder="E.g.: CuSO4·5H2O" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="mm-calc" type="button">Calculate</button>
+    </div>
+
+    <div class="mm-error" id="mm-error"></div>
+
+    <div class="mm-examples" id="mm-examples">
+      <span class="mm-ex-label">Examples:</span>
+      <button class="mm-ex" data-f="H2O" type="button">H2O</button>
+      <button class="mm-ex" data-f="NaCl" type="button">NaCl</button>
+      <button class="mm-ex" data-f="H2SO4" type="button">H2SO4</button>
+      <button class="mm-ex" data-f="C6H12O6" type="button">C6H12O6</button>
+      <button class="mm-ex" data-f="Ca(OH)2" type="button">Ca(OH)2</button>
+      <button class="mm-ex" data-f="CuSO4·5H2O" type="button">CuSO4·5H2O</button>
+      <button class="mm-ex" data-f="KMnO4" type="button">KMnO4</button>
+      <button class="mm-ex" data-f="K4[Fe(CN)6]" type="button">K4[Fe(CN)6]</button>
+    </div>
+
+    <div class="mm-result" id="mm-result"></div>
+
+    <div class="mm-convert" id="mm-convert">
+      <div class="mm-conv-title">Grams ↔ moles</div>
+      <div class="mm-conv-row">
+        <label class="mm-conv-field">
+          <span>Mass, g</span>
+          <input type="text" id="mm-g" inputmode="decimal" placeholder="0">
+        </label>
+        <span class="mm-conv-eq">↔</span>
+        <label class="mm-conv-field">
+          <span>Amount of substance, mol</span>
+          <input type="text" id="mm-n" inputmode="decimal" placeholder="0">
+        </label>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>What molar mass is</h2>
+    <p>Molar mass is the mass of one mole of a substance — the amount that contains about 6.022×10²³ structural units. Numerically it matches the relative molecular mass, but it's measured in grams per mole. The calculation is simple: add up the atomic masses of every atom in the formula. For water, that's two hydrogen masses plus one oxygen mass — about 18 g/mol.</p>
+    <p>The practical point is that molar mass links two quantities a chemist measures differently: mass can be weighed on a scale, while substances react in fixed ratios by number of moles. Converting between the two is the basis of every calculation involving a chemical equation.</p>
+
+    <h3>How to write formulas</h3>
+    <p>Element symbols are written as in the periodic table: capital first letter, lowercase second. Case matters here — CO is carbon monoxide, made of two different elements, while Co is cobalt. Subscripts are ordinary digits right after the element or after a closing bracket: Ca(OH)2, Fe2(SO4)3. Square brackets work too, for complex compounds like K4[Fe(CN)6]. Hydrates are written with a dot or a multiplication sign: CuSO4·5H2O, Na2CO3*10H2O. A coefficient in front of the formula is understood as well: 2H2O means two moles of water.</p>
+
+    <h3>Mass percent of each element</h3>
+    <p>Besides the total mass, the tool shows what share of the substance each element makes up. That's useful, say, to estimate the nitrogen content of a fertilizer, the metal content of an ore, or the active ingredient in a salt. Rows are sorted by descending share, and the bar next to each one gives an at-a-glance sense of the ratio. In copper sulfate, CuSO4·5H2O, copper itself only accounts for about a quarter of the mass — the rest is the sulfate group and water.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Where do the atomic masses come from?</div>
+        <div class="faq-a">These are the values adopted by IUPAC — the same ones as in our periodic table. They're fractional because they account for the natural abundance of isotopes: chlorine's is about 35.45, since the natural mix contains both chlorine-35 and chlorine-37.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is my result slightly different from my textbook?</div>
+        <div class="faq-a">A difference in the hundredths place is usually down to rounded atomic masses. School problems often use rounded values — hydrogen as 1, oxygen as 16 — which gives a slightly different total. This tool uses the full values, so the result is more precise, but it may not match the textbook in the last digit.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the tool understand subscript digits?</div>
+        <div class="faq-a">Yes, you can paste a formula straight from a document or a website: something like H₂SO₄ with real subscript characters is recognized the same way as plain H2SO4.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What should I do if it says "unknown element"?</div>
+        <div class="faq-a">Check the letter case: an element symbol starts with a capital letter, and the second letter, if any, is lowercase. A common mistake is writing water as h2o, or sodium as NA instead of Na. The tool shows exactly which fragment it couldn't recognize.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I calculate the mass for several moles?</div>
+        <div class="faq-a">Yes, there's a conversion block for that: enter a number of moles to get the mass in grams, or the other way around. It updates instantly as you type, in either direction.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does it account for the charge of an ion?</div>
+        <div class="faq-a">No, charge has virtually no effect on mass: the difference of a few electrons is far below the precision of this calculation. You don't need to write the charge in the formula — the composition is enough, e.g. SO4 instead of SO4²⁻.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Physics: Formulas & Constants</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Periodic Table</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Equation Solver</span></a>
+      <a class="rel-card" href="dna.html"><span class="rel-icon">🧬</span><span class="rel-name">DNA & Genetic Code</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Balance a Reaction</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+    </div>
+    <p class="related-note">The "Science" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/molar-mass.js?v=20261208"></script>
+</body>
+</html>

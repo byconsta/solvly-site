@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка SSL сертификата онлайн — срок действия, издатель | Solvly</title>
+  <meta name="description" content="Бесплатная проверка SSL-сертификата домена онлайн. Узнайте срок действия, издателя, для каких доменов действителен сертификат. Без регистрации.">
+  <meta name="keywords" content="проверка ssl сертификата, ssl checker онлайн, срок действия ssl, ssl сертификат домена проверить">
+  <link rel="canonical" href="https://solvly.xyz/ssl-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ssl-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ssl-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ssl-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ssl-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ssl-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ssl-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Проверка SSL сертификата онлайн — срок действия, издатель">
+  <meta property="og:description" content="Бесплатная проверка SSL-сертификата домена онлайн. Узнайте срок действия, издателя, для каких доменов действителен сертификат. Без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/ssl-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Проверка SSL сертификата онлайн — срок действия, издатель">
+  <meta name="twitter:description" content="Бесплатная проверка SSL-сертификата домена онлайн. Узнайте срок действия, издателя, для каких доменов действителен сертификат. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/ssl-check.html#app",
+      "name": "Проверка SSL-сертификата",
+      "url": "https://solvly.xyz/ssl-check.html",
+      "description": "Бесплатная проверка SSL-сертификата домена онлайн. Узнайте срок действия, издателя, для каких доменов действителен сертификат. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Проверка SSL-сертификата",
+          "item": "https://solvly.xyz/ssl-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/ssl-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Отправляется ли домен на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Получить данные SSL-сертификата напрямую из браузера технически невозможно, поэтому проверяемый домен отправляется на наш сервер, который подключается к нему по защищённому соединению и считывает сертификат. Мы не храним и не логируем проверяемые домены."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "За сколько дней обновлять сертификат?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Рекомендуется обновлять сертификат минимум за 7-14 дней до истечения. Многие сервисы (например Let's Encrypt) обновляют автоматически за 30 дней до окончания срока."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что означает «выдан для» с звёздочкой?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Запись вида *.example.com означает wildcard-сертификат, действительный для всех поддоменов домена (mail.example.com, shop.example.com и т.д.)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Проверка SSL</span>
+    </nav>
+    <h1 class="tool-title">Проверка SSL-сертификата</h1>
+    <p class="tool-desc">Введите домен — узнайте срок действия SSL-сертификата, кем выдан и для каких доменов действителен.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ssl-wrap">
+
+      <!-- Уведомление о передаче данных -->
+      <div class="ssl-notice">
+        <span class="ssl-notice-icon">ℹ️</span>
+        <div class="ssl-notice-text">
+          <strong>Как это работает:</strong> в отличие от большинства наших инструментов, проверка SSL выполняется на нашем сервере — введённый домен отправляется на сервер Solvly, который подключается к нему для получения сертификата. Мы не сохраняем и не логируем проверяемые домены.
+        </div>
+      </div>
+
+      <!-- Ввод -->
+      <div class="ssl-input-row">
+        <input type="text" id="ssl-domain" class="ssl-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Проверить</button>
+      </div>
+
+      <!-- Загрузка -->
+      <div id="ssl-loading" class="ssl-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Подключаемся к домену...</span>
+      </div>
+
+      <!-- Ошибка -->
+      <div id="ssl-error" class="ssl-error" style="display:none;"></div>
+
+      <!-- Результат -->
+      <div id="ssl-result" style="display:none;">
+
+        <!-- Статус -->
+        <div class="ssl-status-card" id="ssl-status-card">
+          <div class="ssl-status-icon" id="ssl-status-icon"></div>
+          <div class="ssl-status-info">
+            <div class="ssl-status-title" id="ssl-status-title"></div>
+            <div class="ssl-status-sub" id="ssl-status-sub"></div>
+          </div>
+        </div>
+
+        <!-- Детали -->
+        <div class="ssl-details">
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Выдан для</span>
+            <span class="ssl-detail-value" id="ssl-subject">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Издатель</span>
+            <span class="ssl-detail-value" id="ssl-issuer">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Действителен с</span>
+            <span class="ssl-detail-value" id="ssl-from">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Действителен до</span>
+            <span class="ssl-detail-value" id="ssl-to">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Осталось дней</span>
+            <span class="ssl-detail-value" id="ssl-days">—</span>
+          </div>
+          <div class="ssl-detail-row">
+            <span class="ssl-detail-label">Алгоритм подписи</span>
+            <span class="ssl-detail-value" id="ssl-sig">—</span>
+          </div>
+        </div>
+
+        <!-- SAN домены -->
+        <div id="ssl-sans-block" style="display:none;">
+          <div class="section-header" style="margin-top:24px;">
+            <span class="section-title">Действителен для доменов</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="ssl-sans" id="ssl-sans"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое SSL-сертификат</h2>
+    <p>SSL/TLS-сертификат подтверждает подлинность сайта и обеспечивает шифрование данных между браузером и сервером. Наличие действующего сертификата — причина, по которой в адресной строке отображается «https» и значок замка.</p>
+
+    <h3>Что показывает проверка</h3>
+    <ul>
+      <li><strong>Срок действия</strong> — когда сертификат был выдан и когда истекает</li>
+      <li><strong>Издатель</strong> — центр сертификации, выпустивший сертификат (Let's Encrypt, DigiCert и др.)</li>
+      <li><strong>Домены (SAN)</strong> — для каких доменов и поддоменов действителен сертификат</li>
+      <li><strong>Алгоритм подписи</strong> — метод криптографической защиты</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Отправляется ли домен на сервер?</div>
+        <div class="faq-a">Да. Получить данные SSL-сертификата напрямую из браузера технически невозможно, поэтому проверяемый домен отправляется на наш сервер, который подключается к нему по защищённому соединению и считывает сертификат. Мы не храним и не логируем проверяемые домены.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">За сколько дней обновлять сертификат?</div>
+        <div class="faq-a">Рекомендуется обновлять сертификат минимум за 7-14 дней до истечения. Многие сервисы (например Let's Encrypt) обновляют автоматически за 30 дней до окончания срока.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что означает «выдан для» с звёздочкой?</div>
+        <div class="faq-a">Запись вида *.example.com означает wildcard-сертификат, действительный для всех поддоменов домена (mail.example.com, shop.example.com и т.д.).</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка кода и ссылок</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">HTTP-заголовки и редиректы</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Определить CMS сайта</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Доступность сайта</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Проверка порта</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois домена</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ssl-check.js?v=20261208"></script>
+</body>
+</html>

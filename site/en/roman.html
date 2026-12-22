@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roman Numerals Converter Online — Both Directions | Solvly</title>
+  <meta name="description" content="Convert Arabic numbers to Roman numerals and back, from 1 to 3999. Instant result, validation of the notation and a table of symbols.">
+  <meta name="keywords" content="roman numerals converter, roman numerals, arabic to roman, roman to arabic, roman numeral calculator">
+  <link rel="canonical" href="https://solvly.xyz/en/roman.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/roman.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/roman.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/roman.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/roman.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/roman.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/roman.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Roman Numerals Converter Online — Both Directions">
+  <meta property="og:description" content="Convert Arabic numbers to Roman numerals and back, from 1 to 3999. Instant result, validation of the notation and a table of symbols.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/roman.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roman Numerals Converter Online — Both Directions">
+  <meta name="twitter:description" content="Convert Arabic numbers to Roman numerals and back, from 1 to 3999. Instant result, validation of the notation and a table of symbols.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/roman.html#app",
+      "name": "Roman Numerals Converter",
+      "url": "https://solvly.xyz/en/roman.html",
+      "description": "Convert Arabic numbers to Roman numerals and back, from 1 to 3999. Instant result, validation of the notation and a table of symbols.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Numbers",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Roman Numerals Converter",
+          "item": "https://solvly.xyz/en/roman.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/roman.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you write 2026 in Roman numerals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MMXXVI: two thousand (MM), twenty (XX) and six (VI)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is there no zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Roman system has no symbol for zero; it appeared long before zero was widely used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I write a number above 3999?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in standard notation: a bar over a symbol was used for larger numbers, but this converter supports 1–3999."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does letter case matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, you can type Roman numerals in any case."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Roman Numerals Converter</span>
+    </nav>
+    <h1 class="tool-title">Roman Numerals Converter</h1>
+    <p class="tool-desc">Type a number or a Roman numeral and the other field fills in by itself. Works both ways.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="rm-wrap">
+      <label class="rm-field"><span>Arabic number (1–3999)</span><input type="text" id="rm-num" inputmode="numeric" value="2026" autocomplete="off"></label>
+      <div class="rm-arrow">⇅</div>
+      <label class="rm-field"><span>Roman numeral</span><input type="text" id="rm-rom" value="MMXXVI" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <div class="rm-err" id="rm-err" role="alert"></div>
+      <h2 class="rm-h">Basic symbols</h2>
+      <div class="rm-syms"><span class="rm-sym"><b>I</b> 1</span><span class="rm-sym"><b>V</b> 5</span><span class="rm-sym"><b>X</b> 10</span><span class="rm-sym"><b>L</b> 50</span><span class="rm-sym"><b>C</b> 100</span><span class="rm-sym"><b>D</b> 500</span><span class="rm-sym"><b>M</b> 1000</span></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>How Roman numerals are written</h2>
+    <p>The Roman system uses seven symbols: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000. Values are added from left to right, but if a smaller symbol comes before a larger one it is subtracted: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.</p>
+
+    <h3>The rules</h3>
+    <ul>
+      <li>I, X, C and M may repeat at most three times in a row.</li>
+      <li>V, L and D are never repeated.</li>
+      <li>Only I (from V and X), X (from L and C) and C (from D and M) can be subtracted.</li>
+      <li>Standard notation covers the numbers 1 to 3999.</li>
+    </ul>
+
+    <h3>Where they are used</h3>
+    <p>In numbering centuries and chapters, on clock faces, in the names of monarchs and events (for example Louis XIV, Super Bowl LX) and in document formatting.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">How do you write 2026 in Roman numerals?</div>
+        <div class="faq-a">MMXXVI: two thousand (MM), twenty (XX) and six (VI).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is there no zero?</div>
+        <div class="faq-a">The Roman system has no symbol for zero; it appeared long before zero was widely used.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I write a number above 3999?</div>
+        <div class="faq-a">Not in standard notation: a bar over a symbol was used for larger numbers, but this converter supports 1–3999.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does letter case matter?</div>
+        <div class="faq-a">No, you can type Roman numerals in any case.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Number to Words</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Number Base Converter</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Calculator</span></a>
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Unit Converter</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Percentage Calculator</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Date Difference &amp; Age</span></a>
+    </div>
+    <p class="related-note">The "Numbers" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/roman.js?v=20261208"></script>
+</body>
+</html>

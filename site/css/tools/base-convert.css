@@ -1,0 +1,131 @@
+/* ===== BASE CONVERTER ===== */
+.bc-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bc-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.bc-field { display: flex; flex-direction: column; gap: 8px; }
+
+.bc-label { display: flex; flex-direction: column; gap: 2px; }
+
+.bc-label-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.bc-label-base {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.bc-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.bc-input {
+  width: 100%;
+  padding: 12px 44px 12px 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.bc-input:focus { border-color: var(--accent); }
+.bc-input.bc-invalid { border-color: #DC2626; background: #FEF2F2; }
+
+.bc-copy {
+  position: absolute;
+  right: 8px;
+  width: 30px;
+  height: 30px;
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.15s;
+}
+
+.bc-copy:hover { background: var(--surface); color: var(--accent); }
+
+/* Произвольная система */
+.bc-custom {
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bc-custom-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.bc-custom-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.bc-custom-base-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.bc-custom-base {
+  width: 60px;
+  padding: 6px 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  text-align: center;
+  outline: none;
+}
+
+.bc-custom-base:focus { border-color: var(--accent); }
+
+.bc-error {
+  padding: 12px 16px;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+  border-radius: 10px;
+  color: #92400E;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .bc-fields { grid-template-columns: 1fr; }
+}

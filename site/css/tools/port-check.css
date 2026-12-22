@@ -1,0 +1,314 @@
+/* ===== PORT CHECK ===== */
+
+/* Баннер о передаче на сервер */
+.pc-notice-server {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+.pc-notice-icon { flex-shrink: 0; font-size: 16px; }
+
+/* Форма */
+.pc-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.pc-field { display: flex; flex-direction: column; }
+.pc-field--host { flex: 1; min-width: 220px; }
+.pc-field--port { flex: 0 0 120px; }
+
+.pc-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.pc-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.pc-input:focus { border-color: var(--accent); }
+.pc-input--port {
+  text-align: center;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-weight: 700;
+}
+
+.pc-form .btn-action {
+  height: 45px;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Подсказка про доступный диапазон */
+.pc-port-note {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+/* Быстрый выбор */
+.pc-quick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.pc-quick-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Результат */
+.pc-result {
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  padding: 20px 22px;
+  margin-bottom: 32px;
+}
+.pc-result--ok     { background: #F0FDF4; border-color: #BBF7D0; }
+.pc-result--closed { background: #FFFBEB; border-color: #FDE68A; }
+.pc-result--err    { background: #FEF2F2; border-color: #FECACA; }
+.pc-result--wait   { background: var(--surface); border-color: var(--border); }
+
+.pc-res-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.pc-res-badge {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+.pc-result--ok .pc-res-badge     { color: #16A34A; border-color: #BBF7D0; }
+.pc-result--closed .pc-res-badge { color: #B45309; border-color: #FDE68A; }
+
+.pc-res-target {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.pc-res-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.pc-res-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.pc-res-cell {
+  flex: 1 1 140px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.pc-res-cell-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.pc-res-cell-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.pc-res-banner {
+  margin-top: 14px;
+  background: #1e1e2e;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.pc-res-banner-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7f849c;
+  margin-bottom: 6px;
+}
+.pc-res-banner code {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #a6e3a1;
+  word-break: break-all;
+}
+
+.pc-res-hint {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Справочник */
+.pc-ref {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.pc-ref-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.pc-ref-head .textarea-label { margin-bottom: 0; }
+
+.pc-ref-search {
+  max-width: 260px;
+  padding: 9px 14px;
+  font-size: 14px;
+}
+
+.pc-ref-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.pc-table-wrap {
+  overflow-x: auto;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.pc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.pc-table thead th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--surface);
+  padding: 12px 14px;
+  border-bottom: 1.5px solid var(--border);
+  white-space: nowrap;
+}
+
+.pc-table tbody tr { border-bottom: 1px solid var(--border); }
+.pc-table tbody tr:last-child { border-bottom: none; }
+.pc-table tbody tr:hover { background: var(--accent-light); }
+
+.pc-table td {
+  padding: 12px 14px;
+  vertical-align: top;
+}
+
+.pc-td-port {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.pc-td-name {
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.pc-td-desc {
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 13px;
+  min-width: 260px;
+}
+
+.pc-td-act { text-align: right; }
+
+.pc-use {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 5px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+.pc-use:hover { border-color: var(--accent); background: var(--accent-light); }
+
+.pc-ref-empty {
+  text-align: center;
+  padding: 32px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .pc-field--port { flex: 1 1 100%; }
+  .pc-form .btn-action { width: 100%; }
+  .pc-ref-search { max-width: none; width: 100%; }
+  .pc-td-desc { min-width: 200px; }
+}

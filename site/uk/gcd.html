@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НСД і НСК онлайн — калькулятор із розкладом на прості множники | Solvly</title>
+  <meta name="description" content="Знайдіть найбільший спільний дільник і найменше спільне кратне кількох чисел, а також розклад на прості множники.">
+  <meta name="keywords" content="нсд і нск, калькулятор нсд, калькулятор нск, найбільший спільний дільник, найменше спільне кратне, розклад на прості множники">
+  <link rel="canonical" href="https://solvly.xyz/uk/gcd.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/gcd.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/gcd.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/gcd.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/gcd.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/gcd.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/gcd.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="НСД і НСК онлайн — калькулятор із розкладом на прості множники">
+  <meta property="og:description" content="Знайдіть найбільший спільний дільник і найменше спільне кратне кількох чисел, а також розклад на прості множники.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/gcd.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="НСД і НСК онлайн — калькулятор із розкладом на прості множники">
+  <meta name="twitter:description" content="Знайдіть найбільший спільний дільник і найменше спільне кратне кількох чисел, а також розклад на прості множники.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/gcd.html#app",
+      "name": "НСД і НСК — калькулятор",
+      "url": "https://solvly.xyz/uk/gcd.html",
+      "description": "Знайдіть найбільший спільний дільник і найменше спільне кратне кількох чисел, а також розклад на прості множники.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "НСД і НСК — калькулятор",
+          "item": "https://solvly.xyz/uk/gcd.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/gcd.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чому дорівнює НСД взаємно простих чисел?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Одиниці. Наприклад, НСД(8, 15) = 1, а НСК = 120."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Скільки чисел можна ввести?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Від 2 до 20 натуральних чисел."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Для чого потрібен НСК?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Наприклад, для зведення дробів до спільного знаменника."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/uk/">Головна</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>НСД і НСК — калькулятор</span>
+    </nav>
+    <h1 class="tool-title">НСД і НСК — калькулятор</h1>
+    <p class="tool-desc">Введіть два й більше числа — отримайте НСД, НСК і розклад кожного на прості множники.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="gc-wrap">
+      <label class="gc-field"><span>Числа через пробіл або кому</span><input type="text" id="gc-in" value="12 18 30" inputmode="numeric" autocomplete="off"></label>
+      <div class="gc-err" id="gc-err" role="alert"></div>
+      <div class="gc-cards">
+        <div class="gc-card gc-main"><span>НСД</span><b id="gc-gcd">—</b></div>
+        <div class="gc-card"><span>НСК</span><b id="gc-lcm">—</b></div>
+      </div>
+      <h2 class="gc-h">Розклад на прості множники</h2>
+      <ul class="gc-fac" id="gc-fac"></ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке НСД і НСК</h2>
+    <p>НСД — найбільше число, на яке діляться всі задані числа без остачі. НСК — найменше число, яке ділиться на кожне з них. Для двох чисел вірно: НСД × НСК = a × b.</p>
+
+    <h3>Як рахує калькулятор</h3>
+    <p>НСД знаходиться алгоритмом Евкліда, НСК — через НСД. Розклад на прості множники робиться перебором дільників. Підтримуються цілі додатні числа до 15 знаків, кількість чисел — до 20.</p>
+
+    <div class="faq">
+      <h3>Часті запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому дорівнює НСД взаємно простих чисел?</div>
+        <div class="faq-a">Одиниці. Наприклад, НСД(8, 15) = 1, а НСК = 120.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Скільки чисел можна ввести?</div>
+        <div class="faq-a">Від 2 до 20 натуральних чисел.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Для чого потрібен НСК?</div>
+        <div class="faq-a">Наприклад, для зведення дробів до спільного знаменника.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Калькулятор</span></a>
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Калькулятор відсотків</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Системи числення</span></a>
+      <a class="rel-card" href="number-to-words.html"><span class="rel-icon">💬</span><span class="rel-name">Число прописом</span></a>
+      <a class="rel-card" href="roman.html"><span class="rel-icon">🏛️</span><span class="rel-name">Римські цифри — конвертер</span></a>
+      <a class="rel-card" href="compound.html"><span class="rel-icon">📈</span><span class="rel-name">Калькулятор складних відсотків</span></a>
+    </div>
+    <p class="related-note">Розділ «Числа» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/gcd.js?v=20261208"></script>
+</body>
+</html>

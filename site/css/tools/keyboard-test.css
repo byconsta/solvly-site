@@ -1,0 +1,177 @@
+/* ===== ПРОВЕРКА КЛАВИАТУРЫ ===== */
+/* Общее из tool-base.css: .pwd-check, .toast */
+
+/* клавиатуре нужна ширина */
+.kb-wide { max-width: 1180px; }
+
+.kb-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.kb-stats { display: flex; gap: 22px; flex-wrap: wrap; }
+.kb-stat { display: flex; flex-direction: column; }
+.kb-stat b { font-size: 20px; font-weight: 800; color: var(--text); line-height: 1.2; }
+.kb-stat span { font-size: 12px; color: var(--muted); }
+
+.kb-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.kb-check { margin: 0; }
+.kb-btn {
+  padding: 9px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.kb-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+.kb-hint {
+  margin: 0 0 16px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* --- схема --- */
+.kb-board {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+.kb-block-main { flex: 1 1 auto; min-width: 560px; }
+.kb-side { display: flex; gap: 14px; flex-shrink: 0; }
+
+.kb-row {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+.kb-row:last-child { margin-bottom: 0; }
+.kb-gap { height: 12px; }
+
+.kb-key {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 7px;
+  box-shadow: 0 1.5px 0 var(--border);
+  user-select: none;
+  transition: background 0.08s, color 0.08s, border-color 0.08s, transform 0.08s;
+}
+.kb-key span { overflow: hidden; text-overflow: ellipsis; }
+.kb-small .kb-key, .kb-key.kb-small { height: 40px; font-size: 10.5px; }
+.kb-blank { visibility: hidden; box-shadow: none; }
+
+/* нажата прямо сейчас */
+.kb-key.is-down {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(1.5px);
+  box-shadow: none;
+}
+/* уже проверена */
+.kb-key.is-ok {
+  color: #15803D;
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+.kb-key.is-ok.is-down {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* --- нижняя часть --- */
+.kb-bottom {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 14px;
+  margin-top: 16px;
+  align-items: start;
+}
+.kb-last-box, .kb-untested:not(:empty) {
+  padding: 14px 16px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+.kb-box-t {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.kb-last-row {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.kb-last-row:last-child { border-bottom: none; }
+.kb-last-row span { flex: 0 0 45%; color: var(--muted); }
+.kb-last-row b {
+  flex: 1;
+  min-width: 0;
+  font-family: 'Courier New', monospace;
+  color: var(--text);
+  word-break: break-all;
+}
+.kb-last-empty { font-size: 13px; color: var(--muted); }
+.kb-last-note { margin-top: 7px; font-size: 12px; color: #B45309; }
+
+.kb-left-t { font-size: 12.5px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+.kb-left { display: flex; gap: 5px; flex-wrap: wrap; }
+.kb-left span {
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 6px;
+}
+.kb-done {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #15803D;
+  font-weight: 600;
+}
+
+/* --- мобильные --- */
+@media (max-width: 900px) {
+  .kb-bottom { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .kb-board { padding: 10px; }
+  .kb-key { height: 36px; font-size: 9.5px; border-radius: 5px; }
+  .kb-block-main { min-width: 460px; }
+  .kb-top { flex-direction: column; align-items: stretch; }
+  .kb-stats { justify-content: space-between; }
+}

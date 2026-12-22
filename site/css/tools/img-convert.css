@@ -1,0 +1,96 @@
+/* ===== IMAGE CONVERTER ===== */
+
+/* FILES LIST (used by img-convert, img-compress) */
+.img-files-list {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.img-file-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  border: 1.5px solid var(--border);
+  transition: border-color 0.15s;
+}
+
+.img-file-item:has(.img-status-done) { border-color: #BBF7D0; background: #F0FDF4; }
+
+.img-file-preview-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--border);
+}
+
+.img-file-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.img-file-info { flex: 1; min-width: 0; }
+
+.img-file-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 3px;
+}
+
+.img-file-meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.img-status-done { color: #16A34A; font-size: 13px; font-weight: 600; }
+.img-status-error { color: #DC2626; font-size: 13px; font-weight: 600; }
+.img-status-pending { color: var(--muted); font-size: 13px; }
+
+.img-file-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .img-file-item { flex-wrap: wrap; }
+}
+
+/* Вкладка формата, который браузер не умеет сохранять.
+   Не прячем её совсем: человек должен видеть, что формат есть, а дело в браузере. */
+.img-format-tab.disabled,
+.img-format-tab:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+.img-format-tab.disabled:hover,
+.img-format-tab:disabled:hover {
+  border-color: var(--border);
+  color: var(--muted);
+}
+
+.img-fmt-note {
+  margin-top: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  max-width: 460px;
+}

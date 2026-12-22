@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendario Online — Fecha, Hora Mundial, Eventos del Día | Solvly</title>
+  <meta name="description" content="Calendario online con hora mundial y eventos históricos. Descubre qué pasó en cualquier día de la historia.">
+  <link rel="canonical" href="https://solvly.xyz/es/calendar.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/calendar.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/calendar.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/calendar.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/calendar.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/calendar.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/calendar.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Calendario Online — Fecha, Hora Mundial, Eventos del Día">
+  <meta property="og:description" content="Calendario online con hora mundial y eventos históricos. Descubre qué pasó en cualquier día de la historia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/calendar.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calendario Online — Fecha, Hora Mundial, Eventos del Día">
+  <meta name="twitter:description" content="Calendario online con hora mundial y eventos históricos. Descubre qué pasó en cualquier día de la historia.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/calendar.html#app",
+      "name": "Calendario",
+      "url": "https://solvly.xyz/es/calendar.html",
+      "description": "Calendario online con hora mundial y eventos históricos. Descubre qué pasó en cualquier día de la historia.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Números",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calendario",
+          "item": "https://solvly.xyz/es/calendar.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/calendar.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿De dónde sale la hora de cada ciudad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Del reloj de tu dispositivo, convertido a cada huso horario con la base de datos de zonas horarias IANA. Los cambios de horario de verano se aplican automáticamente. Si el reloj de tu dispositivo está mal, las horas de las ciudades también lo estarán."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué cambia la diferencia entre ciudades a lo largo del año?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unos lugares cambian la hora por el horario de verano y otros no, y EE. UU. y Europa lo hacen en fechas distintas. Moscú se mantiene en UTC+3 todo el año, así que Nueva York va 8 horas por detrás en invierno y 7 en verano."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿De dónde vienen los hechos históricos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De la sección de efemérides de Wikipedia. Algunas fechas tienen listas largas y otras cortas; depende de la propia Wikipedia."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero" style="padding-bottom:20px;">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Calendario</span>
+    </nav>
+    <h1 class="tool-title">Calendario</h1>
+  </section>
+
+  <div class="cal-page">
+
+    <!-- TU HORA -->
+    <div class="cal-local-time" id="cal-local-time">
+      <div class="cal-local-left">
+        <div class="cal-local-label">🕐 Tu hora</div>
+        <div class="cal-local-clock" id="local-time"></div>
+        <div class="cal-local-date" id="local-date"></div>
+      </div>
+      <div class="cal-local-right" id="local-tz"></div>
+    </div>
+
+    <!-- HORA MUNDIAL -->
+    <div class="cal-clocks" id="cal-clocks">
+      <div class="cal-clock" data-tz="Europe/Moscow" data-city="Moscú" data-emoji="🇷🇺"></div>
+      <div class="cal-clock" data-tz="Europe/Paris" data-city="París" data-emoji="🇫🇷"></div>
+      <div class="cal-clock" data-tz="America/New_York" data-city="Nueva York" data-emoji="🇺🇸"></div>
+      <div class="cal-clock" data-tz="America/Los_Angeles" data-city="Los Ángeles" data-emoji="🇺🇸"></div>
+      <div class="cal-clock" data-tz="Asia/Dubai" data-city="Dubái" data-emoji="🇦🇪"></div>
+      <div class="cal-clock" data-tz="Asia/Tokyo" data-city="Tokio" data-emoji="🇯🇵"></div>
+      <div class="cal-clock" data-tz="Asia/Shanghai" data-city="Pekín" data-emoji="🇨🇳"></div>
+      <div class="cal-clock" data-tz="Asia/Singapore" data-city="Singapur" data-emoji="🇸🇬"></div>
+    </div>
+
+    <div class="cal-main">
+
+      <!-- CALENDARIO -->
+      <div class="cal-widget">
+
+        <div class="cal-nav">
+          <button class="cal-nav-btn" id="cal-prev">‹</button>
+          <div class="cal-nav-title" id="cal-nav-title"></div>
+          <button class="cal-nav-btn" id="cal-next">›</button>
+        </div>
+
+        <div class="cal-year-row">
+          <button class="cal-nav-btn small" id="cal-prev-year">«</button>
+          <button class="cal-today-btn" id="cal-today">Hoy</button>
+          <button class="cal-nav-btn small" id="cal-next-year">»</button>
+        </div>
+
+        <div class="cal-grid-header">
+          <span>Lu</span><span>Ma</span><span>Mi</span>
+          <span>Ju</span><span>Vi</span>
+          <span class="weekend">Sá</span><span class="weekend">Do</span>
+        </div>
+
+        <div class="cal-grid" id="cal-grid"></div>
+
+        <div class="cal-selected-info" id="cal-selected-info"></div>
+
+      </div>
+
+      <!-- EVENTOS DEL DÍA -->
+      <div class="cal-events">
+        <div class="cal-events-header" id="cal-events-header">
+          <span class="cal-events-title">📅 Elige un día</span>
+        </div>
+        <div class="cal-events-body" id="cal-events-body">
+          <div class="cal-events-placeholder">
+            Haz clic en cualquier día del calendario para saber qué pasó ese día en la historia.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <section class="seo-section">
+    <!-- ENRICH-ES -->
+    <h2>Calendario, hora mundial y efemérides</h2>
+    <p>Esta página reúne tres cosas: un calendario de cualquier mes y año, relojes de ocho ciudades y una lista de hechos históricos de la fecha elegida. El calendario se abre en el mes actual: las flechas ‹ › cambian de mes, « » de año, y el botón «Hoy» vuelve a la fecha actual. Las semanas empiezan en lunes y sábados y domingos aparecen resaltados.</p>
+
+    <h3>Hora mundial</h3>
+    <p>Arriba ves tu hora local y tu zona horaria, tomadas de la configuración de tu dispositivo. Debajo están los relojes de Moscú, París, Nueva York, Los Ángeles, Dubái, Tokio, Pekín y Singapur. Respecto a UTC: Moscú es UTC+3 todo el año, Dubái UTC+4, Pekín y Singapur UTC+8, Tokio UTC+9. París es UTC+1 en invierno y UTC+2 en verano; Nueva York es UTC−5 en invierno y UTC−4 en verano; Los Ángeles es UTC−8 en invierno y UTC−7 en verano.</p>
+
+    <h3>Cómo quedar entre husos horarios</h3>
+    <ul>
+      <li>Nueva York va normalmente 6 horas por detrás de España peninsular (y de París), tanto en invierno como en verano. Durante unas semanas al año la diferencia es de 5 horas, porque EE. UU. y Europa cambian la hora en fechas distintas.</li>
+      <li>EE. UU. pasa al horario de verano el segundo domingo de marzo y vuelve al de invierno el primer domingo de noviembre. Europa cambia el último domingo de marzo y vuelve el último domingo de octubre.</li>
+      <li>Los Ángeles va 17 horas por detrás de Tokio en invierno y 16 en verano, porque Japón no cambia la hora. Tampoco lo hacen Moscú, Dubái, Pekín ni Singapur.</li>
+      <li>En Latinoamérica el horario de verano ha ido desapareciendo: México lo abolió en 2022 en casi todo el país, y Argentina o Colombia llevan años sin cambiar la hora. Antes de agendar una llamada, comprueba el huso de la ciudad en concreto.</li>
+      <li>En una invitación, escribe la hora junto con una ciudad o un huso («15:00, hora de Madrid»), no solo el número.</li>
+    </ul>
+
+    <h3>Un día como hoy</h3>
+    <p>Haz clic en una fecha y a la derecha aparecen los acontecimientos, nacimientos y efemérides de ese día: es una selección de la sección de efemérides de Wikipedia, que se carga al elegir el día. Útil para trabajos escolares, publicaciones de «un día como hoy» o simple curiosidad.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿De dónde sale la hora de cada ciudad?</div>
+        <div class="faq-a">Del reloj de tu dispositivo, convertido a cada huso horario con la base de datos de zonas horarias IANA. Los cambios de horario de verano se aplican automáticamente. Si el reloj de tu dispositivo está mal, las horas de las ciudades también lo estarán.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué cambia la diferencia entre ciudades a lo largo del año?</div>
+        <div class="faq-a">Unos lugares cambian la hora por el horario de verano y otros no, y EE. UU. y Europa lo hacen en fechas distintas. Moscú se mantiene en UTC+3 todo el año, así que Nueva York va 8 horas por detrás en invierno y 7 en verano.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿De dónde vienen los hechos históricos?</div>
+        <div class="faq-a">De la sección de efemérides de Wikipedia. Algunas fechas tienen listas largas y otras cortas; depende de la propia Wikipedia.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="units.html"><span class="rel-icon">📏</span><span class="rel-name">Convertidor de unidades</span></a>
+      <a class="rel-card" href="alcohol.html"><span class="rel-icon">🥃</span><span class="rel-name">Convertidor de alcohol</span></a>
+      <a class="rel-card" href="shoe-size.html"><span class="rel-icon">👟</span><span class="rel-name">Tabla de tallas de calzado</span></a>
+      <a class="rel-card" href="clothing-size.html"><span class="rel-icon">👕</span><span class="rel-name">Tabla de tallas de ropa</span></a>
+      <a class="rel-card" href="bra-size.html"><span class="rel-icon">👙</span><span class="rel-name">Calculadora de talla de sujetador</span></a>
+      <a class="rel-card" href="aspect-ratio.html"><span class="rel-icon">📐</span><span class="rel-name">Calculadora de relación de aspecto</span></a>
+    </div>
+    <p class="related-note">La sección «Números» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/calendar.js?v=20261208"></script>
+</body>
+</html>

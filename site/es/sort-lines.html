@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ordenar Líneas y Eliminar Duplicados Online | Solvly</title>
+  <meta name="description" content="Ordena líneas alfabéticamente, por longitud o por números, y elimina duplicados y líneas vacías. Todo en el navegador, sin enviar nada al servidor.">
+  <meta name="keywords" content="ordenar líneas online, eliminar líneas duplicadas, ordenar una lista online, quitar texto repetido">
+  <link rel="canonical" href="https://solvly.xyz/es/sort-lines.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sort-lines.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sort-lines.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sort-lines.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sort-lines.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sort-lines.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sort-lines.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Ordenar Líneas y Eliminar Duplicados Online">
+  <meta property="og:description" content="Ordena líneas alfabéticamente, por longitud o por números, y elimina duplicados y líneas vacías. Todo en el navegador, sin enviar nada al servidor.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/sort-lines.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ordenar Líneas y Eliminar Duplicados Online">
+  <meta name="twitter:description" content="Ordena líneas alfabéticamente, por longitud o por números, y elimina duplicados y líneas vacías. Todo en el navegador, sin enviar nada al servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/sort-lines.html#app",
+      "name": "Ordenar líneas y eliminar duplicados",
+      "url": "https://solvly.xyz/es/sort-lines.html",
+      "description": "Ordena líneas alfabéticamente, por longitud o por números, y elimina duplicados y líneas vacías. Todo en el navegador, sin enviar nada al servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Texto",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ordenar líneas y eliminar duplicados",
+          "item": "https://solvly.xyz/es/sort-lines.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/sort-lines.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Los datos se envían a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El procesamiento se hace por completo en tu navegador con JavaScript. El texto no sale de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona «Ignorar mayúsculas/minúsculas»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Al ordenar, las líneas se comparan sin distinguir mayúsculas de minúsculas. Al eliminar duplicados, «Madrid» y «madrid» se consideran la misma línea — se conserva solo la primera que aparece."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia el orden numérico del alfabético?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el orden alfabético, «10» aparece antes que «9» porque se comparan caracteres. El orden numérico reconoce los valores numéricos dentro de las líneas y las ordena correctamente."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Ordenar líneas</span>
+    </nav>
+    <h1 class="tool-title">Ordenar líneas y eliminar duplicados</h1>
+    <p class="tool-desc">Ordena una lista, elimina repeticiones y líneas vacías. El resultado se calcula al instante, directamente en el navegador.</p>
+  </section>
+
+  <section class="converter">
+    <div class="sl-wrap">
+
+      <!-- Orden -->
+      <div class="sl-controls">
+        <div class="sl-control-group">
+          <span class="sl-control-label">Orden</span>
+          <div class="vat-mode-tabs">
+            <button class="vat-mode-tab active" data-sort="none">Sin ordenar</button>
+            <button class="vat-mode-tab" data-sort="alpha">A → Z</button>
+            <button class="vat-mode-tab" data-sort="alpha-desc">Z → A</button>
+            <button class="vat-mode-tab" data-sort="length">Por longitud</button>
+            <button class="vat-mode-tab" data-sort="numeric">Por números</button>
+            <button class="vat-mode-tab" data-sort="reverse">Invertir</button>
+            <button class="vat-mode-tab" data-sort="shuffle">Mezclar</button>
+          </div>
+        </div>
+
+        <div class="sl-control-group">
+          <span class="sl-control-label">Procesamiento</span>
+          <div class="sl-checks">
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-dedup">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Eliminar duplicados</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-empty" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Quitar líneas vacías</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-trim" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Recortar espacios en los bordes</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-case">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Ignorar mayúsculas/minúsculas</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-numbering">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Numerar las líneas</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paneles -->
+      <div class="sl-panes">
+        <div class="sl-pane">
+          <div class="sl-pane-head">
+            <span class="sl-pane-title">Lista original</span>
+            <div class="sl-pane-actions">
+              <button class="btn-copy" id="btn-sample">Ejemplo</button>
+              <button class="btn-copy" id="btn-paste">📋</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="sl-input" class="sl-textarea" spellcheck="false" placeholder="Pega una lista de líneas..."></textarea>
+          <div class="sl-pane-foot"><span id="in-stats">0 líneas</span></div>
+        </div>
+
+        <div class="sl-pane">
+          <div class="sl-pane-head">
+            <span class="sl-pane-title">Resultado</span>
+            <div class="sl-pane-actions">
+              <button class="format-copy" id="btn-copy-out">Copiar</button>
+              <button class="btn-copy" id="btn-download">⬇</button>
+            </div>
+          </div>
+          <textarea id="sl-output" class="sl-textarea sl-out" spellcheck="false" readonly placeholder="El resultado aparecerá aquí..."></textarea>
+          <div class="sl-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+      </div>
+
+      <!-- Resumen del procesamiento -->
+      <div class="sl-summary" id="sl-summary" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué ordenar líneas</h2>
+    <p>Trabajar con listas es una tarea habitual: limpiar una exportación de palabras clave, eliminar direcciones de correo repetidas, ordenar una lista de productos. La herramienta lo hace en un paso, sin Excel ni fórmulas.</p>
+
+    <h3>Modos de ordenación</h3>
+    <ul>
+      <li><strong>A → Z</strong> — alfabético, funciona correctamente con cualquier alfabeto</li>
+      <li><strong>Por longitud</strong> — de las líneas más cortas a las más largas</li>
+      <li><strong>Por números</strong> — entiende los números dentro de las líneas, «10» va después de «9», no antes</li>
+      <li><strong>Invertir</strong> — invierte el orden de las líneas</li>
+      <li><strong>Mezclar</strong> — orden aleatorio</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Los datos se envían a un servidor?</div>
+        <div class="faq-a">No. El procesamiento se hace por completo en tu navegador con JavaScript. El texto no sale de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo funciona «Ignorar mayúsculas/minúsculas»?</div>
+        <div class="faq-a">Al ordenar, las líneas se comparan sin distinguir mayúsculas de minúsculas. Al eliminar duplicados, «Madrid» y «madrid» se consideran la misma línea — se conserva solo la primera que aparece.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencia el orden numérico del alfabético?</div>
+        <div class="faq-a">En el orden alfabético, «10» aparece antes que «9» porque se comparan caracteres. El orden numérico reconoce los valores numéricos dentro de las líneas y las ordena correctamente.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Corregir distribución de teclado</span></a>
+      <a class="rel-card" href="translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Transliteración</span></a>
+      <a class="rel-card" href="stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Stemming de texto</span></a>
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Convertir mayúsculas y minúsculas</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Limpiar texto</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Corrector tipográfico</span></a>
+    </div>
+    <p class="related-note">La sección «Texto» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sort-lines.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сортировка строк и удаление дублей онлайн | Solvly</title>
+  <meta name="description" content="Отсортируйте строки по алфавиту, длине или числам, удалите дубликаты и пустые строки. Всё в браузере, без отправки на сервер.">
+  <meta name="keywords" content="сортировка строк онлайн, удалить дубликаты строк, отсортировать список, удаление повторов текста">
+  <link rel="canonical" href="https://solvly.xyz/sort-lines.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/sort-lines.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/sort-lines.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/sort-lines.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/sort-lines.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/sort-lines.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/sort-lines.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Сортировка строк и удаление дублей онлайн">
+  <meta property="og:description" content="Отсортируйте строки по алфавиту, длине или числам, удалите дубликаты и пустые строки. Всё в браузере, без отправки на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/sort-lines.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Сортировка строк и удаление дублей онлайн">
+  <meta name="twitter:description" content="Отсортируйте строки по алфавиту, длине или числам, удалите дубликаты и пустые строки. Всё в браузере, без отправки на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/sort-lines.html#app",
+      "name": "Сортировка строк и удаление дублей",
+      "url": "https://solvly.xyz/sort-lines.html",
+      "description": "Отсортируйте строки по алфавиту, длине или числам, удалите дубликаты и пустые строки. Всё в браузере, без отправки на сервер.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Текст",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Сортировка строк и удаление дублей",
+          "item": "https://solvly.xyz/sort-lines.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/sort-lines.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Данные отправляются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Обработка выполняется полностью в браузере средствами JavaScript. Текст не покидает ваше устройство."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как работает «Игнорировать регистр»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При сортировке строки сравниваются без учёта заглавных букв. При удалении дублей строки «Москва» и «москва» считаются одинаковыми — останется только первая встреченная."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем сортировка по числам отличается от алфавитной?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При алфавитной сортировке «10» окажется перед «9», потому что сравниваются символы. Сортировка по числам распознаёт числовые значения внутри строк и упорядочивает их правильно."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Сортировка строк</span>
+    </nav>
+    <h1 class="tool-title">Сортировка строк и удаление дублей</h1>
+    <p class="tool-desc">Отсортируйте список, уберите повторы и пустые строки. Результат считается мгновенно, прямо в браузере.</p>
+  </section>
+
+  <section class="converter">
+    <div class="sl-wrap">
+
+      <!-- Сортировка -->
+      <div class="sl-controls">
+        <div class="sl-control-group">
+          <span class="sl-control-label">Сортировка</span>
+          <div class="vat-mode-tabs">
+            <button class="vat-mode-tab active" data-sort="none">Без сортировки</button>
+            <button class="vat-mode-tab" data-sort="alpha">А → Я</button>
+            <button class="vat-mode-tab" data-sort="alpha-desc">Я → А</button>
+            <button class="vat-mode-tab" data-sort="length">По длине</button>
+            <button class="vat-mode-tab" data-sort="numeric">По числам</button>
+            <button class="vat-mode-tab" data-sort="reverse">Перевернуть</button>
+            <button class="vat-mode-tab" data-sort="shuffle">Перемешать</button>
+          </div>
+        </div>
+
+        <div class="sl-control-group">
+          <span class="sl-control-label">Обработка</span>
+          <div class="sl-checks">
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-dedup">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Удалить дубликаты</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-empty" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Убрать пустые строки</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-trim" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Обрезать пробелы по краям</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-case">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Игнорировать регистр</span>
+            </label>
+            <label class="pwd-check">
+              <input type="checkbox" id="sl-numbering">
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Пронумеровать строки</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Панели -->
+      <div class="sl-panes">
+        <div class="sl-pane">
+          <div class="sl-pane-head">
+            <span class="sl-pane-title">Исходный список</span>
+            <div class="sl-pane-actions">
+              <button class="btn-copy" id="btn-sample">Пример</button>
+              <button class="btn-copy" id="btn-paste">📋</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="sl-input" class="sl-textarea" spellcheck="false" placeholder="Вставьте список строк..."></textarea>
+          <div class="sl-pane-foot"><span id="in-stats">0 строк</span></div>
+        </div>
+
+        <div class="sl-pane">
+          <div class="sl-pane-head">
+            <span class="sl-pane-title">Результат</span>
+            <div class="sl-pane-actions">
+              <button class="format-copy" id="btn-copy-out">Копировать</button>
+              <button class="btn-copy" id="btn-download">⬇</button>
+            </div>
+          </div>
+          <textarea id="sl-output" class="sl-textarea sl-out" spellcheck="false" readonly placeholder="Результат появится здесь..."></textarea>
+          <div class="sl-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+      </div>
+
+      <!-- Статистика обработки -->
+      <div class="sl-summary" id="sl-summary" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Зачем сортировать строки</h2>
+    <p>Работа со списками — частая задача: почистить выгрузку ключевых слов, убрать повторяющиеся email-адреса, упорядочить список товаров. Инструмент делает это за один шаг, без Excel и формул.</p>
+
+    <h3>Режимы сортировки</h3>
+    <ul>
+      <li><strong>А → Я</strong> — по алфавиту, корректно работает с кириллицей</li>
+      <li><strong>По длине</strong> — от коротких строк к длинным</li>
+      <li><strong>По числам</strong> — понимает числа внутри строк, «10» идёт после «9», а не перед</li>
+      <li><strong>Перевернуть</strong> — меняет порядок строк на обратный</li>
+      <li><strong>Перемешать</strong> — случайный порядок</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные отправляются на сервер?</div>
+        <div class="faq-a">Нет. Обработка выполняется полностью в браузере средствами JavaScript. Текст не покидает ваше устройство.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как работает «Игнорировать регистр»?</div>
+        <div class="faq-a">При сортировке строки сравниваются без учёта заглавных букв. При удалении дублей строки «Москва» и «москва» считаются одинаковыми — останется только первая встреченная.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем сортировка по числам отличается от алфавитной?</div>
+        <div class="faq-a">При алфавитной сортировке «10» окажется перед «9», потому что сравниваются символы. Сортировка по числам распознаёт числовые значения внутри строк и упорядочивает их правильно.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="perevod-raskladki.html"><span class="rel-icon">⌨️</span><span class="rel-name">Перевод раскладки</span></a>
+      <a class="rel-card" href="translit.html"><span class="rel-icon">🔤</span><span class="rel-name">Переводчик на транслит</span></a>
+      <a class="rel-card" href="stemming.html"><span class="rel-icon">📝</span><span class="rel-name">Стемминг текста</span></a>
+      <a class="rel-card" href="text-case.html"><span class="rel-icon">🔡</span><span class="rel-name">Перевод регистра текста</span></a>
+      <a class="rel-card" href="text-cleaner.html"><span class="rel-icon">🧹</span><span class="rel-name">Очистка текста</span></a>
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Типограф</span></a>
+    </div>
+    <p class="related-note">Раздел «Текст» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/sort-lines.js?v=20261208"></script>
+</body>
+</html>

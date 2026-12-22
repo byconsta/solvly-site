@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Video to GIF Online — Make a GIF from a Video | Solvly</title>
+  <meta name="description" content="Free GIF creation from video right in your browser. Pick a clip, adjust the size and frame rate — get a quality animation. Nothing is uploaded to a server.">
+  <meta name="keywords" content="video to gif, make a gif from video, video to gif converter online, create gif from video free, video to gif">
+  <link rel="canonical" href="https://solvly.xyz/en/video-to-gif.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-to-gif.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-to-gif.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-to-gif.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-to-gif.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-to-gif.html">
+  <meta property="og:title" content="Video to GIF Online — Solvly">
+  <meta property="og:description" content="Make a GIF from a video clip right in your browser. Adjust size and smoothness.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/video-to-gif.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-to-gif.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Video to GIF Online — Make a GIF from a Video">
+  <meta name="twitter:description" content="Free GIF creation from video right in your browser. Pick a clip, adjust the size and frame rate — get a quality animation. Nothing is uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/video-to-gif.html#app",
+      "name": "Video to GIF",
+      "url": "https://solvly.xyz/en/video-to-gif.html",
+      "description": "Free GIF creation from video right in your browser. Pick a clip, adjust the size and frame rate — get a quality animation. Nothing is uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Video to GIF",
+          "item": "https://solvly.xyz/en/video-to-gif.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/video-to-gif.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the video uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Processing happens through FFmpeg.wasm right in your browser — the file stays on your device and is never transmitted anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the sound be kept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and that's not a limitation of the tool: the GIF format simply doesn't support sound at all. If you need animation with sound, use video in MP4 or WebM format."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did the GIF come out so large?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Size grows from three things at once: duration, width, and frame rate. Try shortening the clip, reducing the width to 320 px, and lowering the frame rate to 10 — that's usually enough to get a reasonable size with no noticeable quality loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does processing take longer than trimming a video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because every frame is rebuilt from scratch here and a color palette is chosen — this is a full re-encode, not a stream copy. Plus the first run downloads the FFmpeg core, about 30 megabytes. After that it's served from cache."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Video to GIF</span>
+    </nav>
+    <h1 class="tool-title">Video to GIF</h1>
+    <p class="tool-desc">Make an animation from a video clip: pick the start and end, adjust the size and smoothness. Everything is processed in your browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🎞️</div>
+      <div class="img-dropzone-title">Drop your video here</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI · a short clip under 10 seconds works best</div>
+      <button class="btn-action" style="pointer-events:none;">Choose Video</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div class="vg-editor" id="editor" style="display:none;">
+
+      <div class="vg-file" id="file-meta"></div>
+
+      <div class="vg-video-wrap">
+        <video id="preview" playsinline controls muted></video>
+      </div>
+
+      <!-- Clip -->
+      <div class="vg-group">
+        <div class="vg-group-head">
+          <span class="textarea-label">Clip</span>
+          <span class="vg-duration" id="clip-duration"></span>
+        </div>
+
+        <div class="vg-slider-row">
+          <span class="vg-slider-name">Start</span>
+          <input type="range" id="start-range" class="img-range vg-range" min="0" max="100" step="0.1" value="0">
+          <input type="text" id="start-time" class="vg-time-input" value="00:00.0">
+        </div>
+        <div class="vg-slider-row">
+          <span class="vg-slider-name">End</span>
+          <input type="range" id="end-range" class="img-range vg-range" min="0" max="100" step="0.1" value="100">
+          <input type="text" id="end-time" class="vg-time-input" value="00:00.0">
+        </div>
+
+        <div class="vg-quick">
+          <button class="format-copy" id="btn-set-start">Start = current frame</button>
+          <button class="format-copy" id="btn-set-end">End = current frame</button>
+          <button class="format-copy" id="btn-play-clip">Play clip</button>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <div class="vg-group">
+        <span class="textarea-label">Animation settings</span>
+
+        <div class="vg-settings">
+          <div class="vg-setting">
+            <label class="vg-label">Width: <strong id="width-val">480</strong> px</label>
+            <input type="range" id="width-range" class="img-range vg-range-full" min="160" max="800" step="20" value="480">
+            <div class="vg-setting-hint">Height is set automatically to keep proportions</div>
+          </div>
+
+          <div class="vg-setting">
+            <label class="vg-label">Frames per second: <strong id="fps-val">12</strong></label>
+            <input type="range" id="fps-range" class="img-range vg-range-full" min="5" max="25" step="1" value="12">
+            <div class="vg-setting-hint">More frames — smoother, but a heavier file</div>
+          </div>
+        </div>
+
+        <div class="vg-quality">
+          <span class="vg-label">Color quality</span>
+          <div class="img-format-tabs" id="quality-tabs">
+            <button class="img-format-tab" data-q="low">Light</button>
+            <button class="img-format-tab active" data-q="mid">Balanced</button>
+            <button class="img-format-tab" data-q="high">Accurate</button>
+          </div>
+          <div class="vg-setting-hint" id="quality-hint">128-color palette — a balance between file size and image quality.</div>
+        </div>
+
+        <div class="vg-estimate" id="estimate"></div>
+      </div>
+
+      <div class="vg-actions">
+        <button class="btn-action" id="btn-convert">Create GIF</button>
+        <button class="btn-action-outline" id="btn-clear">Load Another Video</button>
+      </div>
+
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="vg-progress" id="progress" style="display:none;">
+      <div class="vg-progress-bar"><div class="vg-progress-fill" id="progress-fill"></div></div>
+      <div class="vg-progress-text" id="progress-text">Loading FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Cancel</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="vg-result" id="result" style="display:none;">
+      <div class="vg-result-info" id="result-info"></div>
+      <div class="vg-gif-wrap">
+        <img id="result-gif" alt="">
+      </div>
+      <div class="vg-actions">
+        <button class="btn-action" id="btn-download">Download GIF</button>
+        <button class="btn-action-outline" id="btn-again">Change Settings</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to make a GIF from video</h2>
+    <p>This tool turns a video clip into an animation using FFmpeg compiled to WebAssembly. The video is processed right on your device: the file is never uploaded to a server, never sits in a queue, and gets no watermark. Set the range with the sliders, choose the width and smoothness — and get a ready-made GIF.</p>
+
+    <h3>Why a GIF ends up so heavy</h3>
+    <p>The GIF format was invented in the late eighties and can't compress video the way modern codecs do. Each frame is stored almost in full, and the palette is limited to 256 colors. That's why a five-second clip that weighs a couple hundred kilobytes as MP4 can easily turn into several megabytes as a GIF. You can control the size three ways: a shorter clip, a smaller width, a lower frame rate.</p>
+
+    <h3>How to pick the settings</h3>
+    <ul>
+      <li><strong>Width 320–480 px</strong> — enough for messaging apps and social media. You rarely need more: GIFs are almost always viewed small.</li>
+      <li><strong>10–15 frames per second</strong> — the sweet spot. The eye perceives motion as smooth starting around 12 frames, and every extra frame adds weight.</li>
+      <li><strong>A clip under 5–10 seconds</strong> — longer GIFs are almost always better left as video.</li>
+      <li><strong>Color quality</strong> — "Light" is fine for screencasts and diagrams, "Accurate" for footage with smooth transitions and gradients.</li>
+    </ul>
+
+    <h3>About the palette</h3>
+    <p>The tool makes two passes: first it analyzes the clip and picks the optimal palette specifically for your frames, then assembles the animation using it. This is noticeably cleaner than using a standard color set — without this approach, gradients get banding and mud. That's exactly why processing takes a bit longer.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the video uploaded to a server?</div>
+        <div class="faq-a">No. Processing happens through FFmpeg.wasm right in your browser — the file stays on your device and is never transmitted anywhere.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Will the sound be kept?</div>
+        <div class="faq-a">No, and that's not a limitation of the tool: the GIF format simply doesn't support sound at all. If you need animation with sound, use video in MP4 or WebM format.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why did the GIF come out so large?</div>
+        <div class="faq-a">Size grows from three things at once: duration, width, and frame rate. Try shortening the clip, reducing the width to 320 px, and lowering the frame rate to 10 — that's usually enough to get a reasonable size with no noticeable quality loss.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does processing take longer than trimming a video?</div>
+        <div class="faq-a">Because every frame is rebuilt from scratch here and a color palette is chosen — this is a full re-encode, not a stream copy. Plus the first run downloads the FFmpeg core, about 30 megabytes. After that it's served from cache.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Screen Recorder</span></a>
+      <a class="rel-card" href="/en/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Video Converter</span></a>
+      <a class="rel-card" href="/en/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Trim Video</span></a>
+      <a class="rel-card" href="/en/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extract Audio from Video</span></a>
+      <a class="rel-card" href="/en/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Speech to Text (Transcription)</span></a>
+      <a class="rel-card" href="/en/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Remove Audio from Video</span></a>
+    </div>
+    <p class="related-note">The "Video & Audio" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-to-gif.js?v=20261208"></script>
+</body>
+</html>

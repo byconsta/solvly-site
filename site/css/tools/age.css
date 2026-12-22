@@ -1,0 +1,13 @@
+/* ===== AGE ===== */
+.ag-wrap { display: flex; flex-direction: column; gap: 16px; max-width: 640px; margin: 0 auto; }
+.ag-form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ag-field { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.ag-field input { width: 100%; box-sizing: border-box; padding: 11px 12px; font-family: 'Inter', sans-serif; font-size: 16px; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 10px; outline: none; }
+.ag-field input:focus { border-color: var(--accent); }
+.ag-main { background: var(--accent-light, #eff4ff); border-radius: var(--radius); padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+.ag-main span, .ag-card span { font-size: 12px; font-weight: 600; color: var(--muted); }
+.ag-main b { font-size: 26px; font-weight: 800; color: var(--accent); }
+.ag-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ag-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.ag-card b { font-size: 18px; font-weight: 800; color: var(--text); }
+@media (max-width: 520px) { .ag-form, .ag-cards { grid-template-columns: 1fr; } }

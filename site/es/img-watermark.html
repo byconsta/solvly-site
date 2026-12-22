@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Marca de Agua en Foto Online — Añadir Texto o Logotipo | Solvly</title>
+  <meta name="description" content="Añade una marca de agua a una foto: texto o logotipo, arrastra con el ratón, procesamiento por lotes. Los archivos no se suben a ningún servidor.">
+  <meta name="keywords" content="marca de agua en foto, añadir texto a imagen, watermark online, logotipo en foto, firmar una imagen, proteger foto">
+  <link rel="canonical" href="https://solvly.xyz/es/img-watermark.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-watermark.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-watermark.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-watermark.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-watermark.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-watermark.html">
+  <meta property="og:title" content="Marca de Agua en Foto — Solvly">
+  <meta property="og:description" content="Texto o logotipo en una foto, arrastra con el ratón, procesamiento por lotes. Todo en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/img-watermark.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-watermark.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Marca de Agua en Foto Online — Añadir Texto o Logotipo">
+  <meta name="twitter:description" content="Añade una marca de agua a una foto: texto o logotipo, arrastra con el ratón, procesamiento por lotes. Los archivos no se suben a ningún servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/img-watermark.html#app",
+      "name": "Marca de agua en foto",
+      "url": "https://solvly.xyz/es/img-watermark.html",
+      "description": "Añade una marca de agua a una foto: texto o logotipo, arrastra con el ratón, procesamiento por lotes. Los archivos no se suben a ningún servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Imágenes",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Marca de agua en foto",
+          "item": "https://solvly.xyz/es/img-watermark.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/img-watermark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Las fotos se suben a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El procesamiento se hace mediante Canvas directamente en el navegador — las fotos no salen de tu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo procesar varias fotos a la vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Sube incluso una decena — los ajustes se aplican a todas, y el resultado se descarga como un archivo ZIP. La posición de la marca se define en porcentajes, así que queda igual en fotos de cualquier tamaño."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La marca protege la foto contra el robo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nada da protección total: una marca en la esquina se recorta, una semitransparente se elimina con un editor. Pero aumenta notablemente el esfuerzo necesario y ayuda a confirmar la autoría en caso de disputa. Cuanto más grande sea la marca y más cerca del centro, más difícil es quitarla — pero más molesta al mirar la foto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito una marca de agua en un PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para documentos hay una herramienta aparte — Marca de agua en PDF. Trabaja con páginas vectoriales y no convierte el texto del documento en una imagen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el logotipo se ve como un rectángulo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Significa que el archivo tiene fondo opaco — es lo que ocurre con JPG, que no admite transparencia en absoluto. Usa un logotipo en formato PNG con fondo transparente, o elimina el fondo con la herramienta de eliminar fondo."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Marca de agua en foto</span>
+    </nav>
+    <h1 class="tool-title">Marca de agua en foto</h1>
+    <p class="tool-desc">Añade texto o un logotipo sobre las imágenes — arrastra la marca con el ratón hasta el lugar que quieras. Puedes procesar varias fotos a la vez.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple>
+      <div class="img-dropzone-icon">🖼️</div>
+      <div class="img-dropzone-title">Arrastra las fotos aquí</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP · varias a la vez · o pega con Ctrl+V</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir archivos</button>
+    </div>
+
+    <!-- PANEL -->
+    <div class="iw-panel" id="panel" style="display:none;">
+
+      <div class="iw-layout">
+
+        <!-- Vista previa -->
+        <div class="iw-preview-col">
+          <div class="iw-preview-head">
+            <span class="iw-col-label">Vista previa — arrastra la marca con el ratón</span>
+            <span class="iw-file-name" id="file-name"></span>
+          </div>
+
+          <div class="iw-preview-box">
+            <div class="iw-stage" id="stage">
+              <canvas id="canvas"></canvas>
+              <div class="iw-mark" id="mark"></div>
+            </div>
+          </div>
+
+          <!-- Lista de archivos -->
+          <div class="iw-files" id="files"></div>
+        </div>
+
+        <!-- Ajustes -->
+        <div class="iw-settings-col">
+
+          <!-- Tipo de marca -->
+          <div class="iw-group">
+            <span class="iw-label">Tipo de marca</span>
+            <div class="vat-mode-tabs" id="type-tabs">
+              <button class="vat-mode-tab active" data-type="text">Texto</button>
+              <button class="vat-mode-tab" data-type="logo">Logotipo</button>
+            </div>
+          </div>
+
+          <!-- Texto -->
+          <div class="iw-group" id="grp-text">
+            <label class="iw-label" for="f-text">Texto</label>
+            <input type="text" id="f-text" class="iw-input" value="© Tu nombre" maxlength="60" spellcheck="false">
+            <div class="iw-row iw-row--tight">
+              <div class="select-wrap iw-font-select">
+                <select id="f-font">
+                  <option value="Inter, sans-serif" selected>Inter</option>
+                  <option value="Arial, sans-serif">Arial</option>
+                  <option value="Georgia, serif">Georgia</option>
+                  <option value="'Times New Roman', serif">Times</option>
+                  <option value="'Courier New', monospace">Courier</option>
+                  <option value="Impact, sans-serif">Impact</option>
+                </select>
+              </div>
+              <label class="pwd-check iw-bold">
+                <input type="checkbox" id="f-bold" checked>
+                <span class="pwd-check-box"></span>
+                <span class="pwd-check-label">Negrita</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Logotipo -->
+          <div class="iw-group" id="grp-logo" style="display:none;">
+            <span class="iw-label">Archivo de logotipo</span>
+            <div class="iw-logo-drop" id="logo-drop">
+              <input type="file" id="logo-input" accept="image/png,image/svg+xml,image/webp,image/jpeg">
+              <span id="logo-label">Elige un PNG con fondo transparente</span>
+            </div>
+          </div>
+
+          <div class="iw-group">
+            <label class="iw-label">Tamaño: <strong id="size-val">6</strong>%</label>
+            <input type="range" id="f-size" class="img-range iw-range" min="2" max="30" step="1" value="6">
+            <div class="iw-hint">En porcentaje del ancho de la foto — la marca se ajusta a cualquier tamaño</div>
+          </div>
+
+          <div class="iw-group">
+            <label class="iw-label">Opacidad: <strong id="opacity-val">70</strong>%</label>
+            <input type="range" id="f-opacity" class="img-range iw-range" min="5" max="100" step="5" value="70">
+          </div>
+
+          <div class="iw-group">
+            <label class="iw-label">Inclinación: <strong id="angle-val">0</strong>°</label>
+            <input type="range" id="f-angle" class="img-range iw-range" min="-90" max="90" step="5" value="0">
+          </div>
+
+          <!-- Color (para texto) -->
+          <div class="iw-group" id="grp-color">
+            <span class="iw-label">Color y contorno</span>
+            <div class="iw-color-row">
+              <input type="color" id="f-color" class="iw-color" value="#FFFFFF">
+              <button class="format-copy" data-color="#FFFFFF">Blanco</button>
+              <button class="format-copy" data-color="#000000">Negro</button>
+              <button class="format-copy" data-color="#FF0000">Rojo</button>
+            </div>
+            <label class="pwd-check iw-shadow-check">
+              <input type="checkbox" id="f-shadow" checked>
+              <span class="pwd-check-box"></span>
+              <span class="pwd-check-label">Sombra (se lee sobre cualquier fondo)</span>
+            </label>
+          </div>
+
+          <!-- Posiciones rápidas -->
+          <div class="iw-group">
+            <span class="iw-label">Posición rápida</span>
+            <div class="iw-pos-grid">
+              <button class="iw-pos" data-pos="tl"></button>
+              <button class="iw-pos" data-pos="tc"></button>
+              <button class="iw-pos" data-pos="tr"></button>
+              <button class="iw-pos" data-pos="ml"></button>
+              <button class="iw-pos" data-pos="mc"></button>
+              <button class="iw-pos" data-pos="mr"></button>
+              <button class="iw-pos" data-pos="bl"></button>
+              <button class="iw-pos" data-pos="bc"></button>
+              <button class="iw-pos active" data-pos="br"></button>
+            </div>
+            <div class="iw-hint">O simplemente arrastra la marca con el ratón sobre la vista previa</div>
+          </div>
+
+          <!-- Formato -->
+          <div class="iw-group">
+            <span class="iw-label">Formato de salida</span>
+            <div class="img-format-tabs" id="fmt-tabs">
+              <button class="img-format-tab active" data-fmt="original">Igual que el original</button>
+              <button class="img-format-tab" data-fmt="jpeg">JPG</button>
+              <button class="img-format-tab" data-fmt="png">PNG</button>
+              <button class="img-format-tab" data-fmt="webp">WebP</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="iw-actions">
+        <button class="btn-action" id="btn-save">Descargar actual</button>
+        <button class="btn-action" id="btn-save-all" style="display:none;">Descargar todo (ZIP)</button>
+        <button class="btn-action-outline" id="btn-clear">Limpiar</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué poner una marca de agua en una foto</h2>
+    <p>Una marca de agua es una firma sobre una imagen. Los fotógrafos la usan para que su trabajo no se haga pasar por ajeno, las tiendas marcan las fotos de productos, y los diseñadores envían al cliente una vista previa etiquetada antes del pago. La herramienta aplica la marca directamente en el navegador mediante Canvas: las fotos no se suben a ningún servidor y permanecen en tu dispositivo.</p>
+
+    <h3>Texto o logotipo</h3>
+    <ul>
+      <li><strong>Texto</strong> — un nombre, un sitio web o un aviso de copyright. Rápido, no hay que preparar nada.</li>
+      <li><strong>Logotipo</strong> — una imagen sobre la foto. Es mejor usar un PNG con fondo transparente, o el logotipo quedará como un rectángulo blanco.</li>
+    </ul>
+
+    <h3>Cómo hacer la marca visible sin que estorbe</h3>
+    <p>El principal problema de una marca de agua es la legibilidad sobre fondos distintos: el texto blanco se pierde en una foto clara, el negro en una oscura. Por eso la sombra está activada por defecto — añade un contorno que mantiene el texto visible sobre cualquier imagen. Una opacidad del 60–80% suele ser lo óptimo: la marca se nota, pero no satura la foto. Si quieres la marca como protección real y no solo como firma, hazla más grande y colócala más cerca del centro — una esquina se recorta fácilmente.</p>
+
+    <h3>Tamaño en porcentaje, no en píxeles</h3>
+    <p>El tamaño se define como una fracción del ancho de la foto — es una decisión intencionada. Si la marca se midiera en píxeles, en una foto de 6000 píxeles se convertiría en un punto casi invisible, y en una vista previa de 800 píxeles taparía la mitad del encuadre. En porcentaje, la misma marca se ve igual en cualquier tamaño, algo especialmente importante al procesar por lotes fotos de dimensiones distintas.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Las fotos se suben a un servidor?</div>
+        <div class="faq-a">No. El procesamiento se hace mediante Canvas directamente en el navegador — las fotos no salen de tu dispositivo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo procesar varias fotos a la vez?</div>
+        <div class="faq-a">Sí. Sube incluso una decena — los ajustes se aplican a todas, y el resultado se descarga como un archivo ZIP. La posición de la marca se define en porcentajes, así que queda igual en fotos de cualquier tamaño.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿La marca protege la foto contra el robo?</div>
+        <div class="faq-a">Nada da protección total: una marca en la esquina se recorta, una semitransparente se elimina con un editor. Pero aumenta notablemente el esfuerzo necesario y ayuda a confirmar la autoría en caso de disputa. Cuanto más grande sea la marca y más cerca del centro, más difícil es quitarla — pero más molesta al mirar la foto.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Necesito una marca de agua en un PDF?</div>
+        <div class="faq-a">Para documentos hay una herramienta aparte — <a href="https://solvly.xyz/es/pdf-watermark.html">Marca de agua en PDF</a>. Trabaja con páginas vectoriales y no convierte el texto del documento en una imagen.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué el logotipo se ve como un rectángulo?</div>
+        <div class="faq-a">Significa que el archivo tiene fondo opaco — es lo que ocurre con JPG, que no admite transparencia en absoluto. Usa un logotipo en formato PNG con fondo transparente, o elimina el fondo con la herramienta de <a href="https://solvly.xyz/es/bg-remove.html">eliminar fondo</a>.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/img-resize.html"><span class="rel-icon">📐</span><span class="rel-name">Cambiar tamaño de foto</span></a>
+      <a class="rel-card" href="/es/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar imagen</span></a>
+      <a class="rel-card" href="/es/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Anotar foto</span></a>
+      <a class="rel-card" href="/es/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Girar foto</span></a>
+      <a class="rel-card" href="/es/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Imagen a texto (OCR)</span></a>
+      <a class="rel-card" href="/es/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Aumentar resolución de imagen</span></a>
+    </div>
+    <p class="related-note">La sección «Imágenes» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/img-watermark.js?v=20261208"></script>
+</body>
+</html>

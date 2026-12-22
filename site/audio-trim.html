@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обрезать MP3 онлайн — вырезать фрагмент из аудио | Solvly</title>
+  <meta name="description" content="Обрежьте MP3, WAV, M4A, OGG или FLAC прямо в браузере. Без пересжатия и потери качества, со звуковой волной. Файл не уходит на сервер.">
+  <meta name="keywords" content="обрезать mp3 онлайн, обрезка аудио, вырезать фрагмент из песни, обрезать музыку, рингтон из песни, обрезать wav">
+  <link rel="canonical" href="https://solvly.xyz/audio-trim.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/audio-trim.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/audio-trim.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/audio-trim.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/audio-trim.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/audio-trim.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/audio-trim.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Обрезать MP3 онлайн — вырезать фрагмент из аудио">
+  <meta property="og:description" content="Обрежьте MP3, WAV, M4A, OGG или FLAC прямо в браузере. Без пересжатия и потери качества, со звуковой волной. Файл не уходит на сервер.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/audio-trim.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Обрезать MP3 онлайн — вырезать фрагмент из аудио">
+  <meta name="twitter:description" content="Обрежьте MP3, WAV, M4A, OGG или FLAC прямо в браузере. Без пересжатия и потери качества, со звуковой волной. Файл не уходит на сервер.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/audio-trim.html#app",
+      "name": "Обрезать аудио",
+      "url": "https://solvly.xyz/audio-trim.html",
+      "description": "Обрежьте MP3, WAV, M4A, OGG или FLAC прямо в браузере. Без пересжатия и потери качества, со звуковой волной. Файл не уходит на сервер.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Видео и аудио",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Обрезать аудио",
+          "item": "https://solvly.xyz/audio-trim.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/audio-trim.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Файл загружается на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Обработка идёт прямо в браузере: FFmpeg собран под WebAssembly и работает на вашем устройстве. Файл никуда не отправляется, очереди нет, водяных знаков нет, ограничения по размеру ставит только память вашего устройства."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Портится ли качество при обрезке?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В режиме без пересжатия — нет. Звук переносится в новый файл как есть, байт в байт, поэтому качество остаётся ровно исходным, а обработка занимает секунды. В режиме с перекодированием звук пережимается заново, и качество немного снижается: повторное сжатие уже сжатого звука всегда что-то отнимает. Выбирайте его, только когда нужен точный рез, другой формат или сглаженные края."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему рез сдвинулся на доли секунды?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сжатый звук хранится не сплошным потоком, а кадрами примерно по 26 миллисекунд. Без пересжатия резать можно только по границе кадра, поэтому начало и конец могут сдвинуться на сотые доли секунды. На слух это незаметно. Если нужна точность до заданного мгновения, переключитесь на режим с перекодированием — там рез идёт ровно по времени."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что делать, если на резе слышен щелчок?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Щелчок возникает, когда фрагмент обрывается на середине звуковой волны. Включите «плавное начало и конец» в режиме с перекодированием: полсекунды нарастания в начале и затухания в конце убирают обрыв. Для очень коротких фрагментов длительность сглаживания уменьшается автоматически, чтобы затухание не съело весь кусок."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему не рисуется звуковая волна?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Две причины. Для записей длиннее получаса мы её не строим намеренно: чтобы нарисовать волну, звук нужно развернуть в несжатый вид, а часовая запись заняла бы сотни мегабайт памяти и могла бы уронить вкладку. Вторая причина — браузер не умеет разбирать этот формат. В обоих случаях обрезка работает как обычно, просто фрагмент задаётся ползунками и полями времени."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Первый запуск долгий — это нормально?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. При первой обрезке браузер скачивает FFmpeg — около 25 мегабайт. Дальше он остаётся в кеше браузера, и следующие обрезки начинаются сразу."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Обрезать аудио</span>
+    </nav>
+    <h1 class="tool-title">Обрезать MP3 и другое аудио</h1>
+    <p class="tool-desc">Вырежьте нужный кусок из песни, лекции или подкаста. Без пересжатия качество не меняется вовсе. Файл обрабатывается на вашем устройстве и никуда не отправляется.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ЗАГРУЗКА -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.opus,.flac">
+      <div class="img-dropzone-icon">✂️</div>
+      <div class="img-dropzone-title">Перетащите звуковой файл сюда</div>
+      <div class="img-dropzone-sub">MP3, WAV, M4A, AAC, OGG, FLAC · обработка идёт на вашем устройстве</div>
+      <button class="btn-action" style="pointer-events:none;">Выбрать файл</button>
+    </div>
+
+    <!-- РЕДАКТОР -->
+    <div class="at-editor" id="editor" style="display:none;">
+
+      <div class="at-file" id="file-meta"></div>
+
+      <div class="at-wave-wrap">
+        <canvas id="wave" class="at-wave"></canvas>
+      </div>
+      <div class="at-wave-note" id="wave-note"></div>
+
+      <div class="at-audio-wrap">
+        <audio id="preview" controls preload="metadata"></audio>
+      </div>
+
+      <div class="at-timeline-box">
+        <div class="at-range-label">
+          <span class="textarea-label">Фрагмент</span>
+          <span class="at-duration" id="clip-duration"></span>
+        </div>
+
+        <div class="at-sliders">
+          <div class="at-slider-row">
+            <span class="at-slider-name">Начало</span>
+            <input type="range" id="start-range" class="img-range at-range" min="0" max="100" step="0.1" value="0">
+            <input type="text" id="start-time" class="at-time-input" value="0:00.0">
+          </div>
+          <div class="at-slider-row">
+            <span class="at-slider-name">Конец</span>
+            <input type="range" id="end-range" class="img-range at-range" min="0" max="100" step="0.1" value="100">
+            <input type="text" id="end-time" class="at-time-input" value="0:00.0">
+          </div>
+        </div>
+
+        <div class="at-quick">
+          <button class="format-copy" id="btn-set-start">Начало = текущая точка</button>
+          <button class="format-copy" id="btn-set-end">Конец = текущая точка</button>
+          <button class="format-copy" id="btn-play-clip">▶ Проиграть фрагмент</button>
+        </div>
+      </div>
+
+      <div class="at-mode-box">
+        <span class="textarea-label">Режим обрезки</span>
+        <div class="at-mode-tabs" id="mode-tabs">
+          <button class="at-mode-tab active" data-mode="copy">Без пересжатия</button>
+          <button class="at-mode-tab" data-mode="encode">С перекодированием</button>
+        </div>
+        <div class="at-mode-hint" id="mode-hint">
+          Вырезает фрагмент без пересжатия — занимает секунды, качество не меняется ни на йоту.
+          Рез идёт по границе звукового кадра, поэтому может сдвинуться на сотые доли секунды. Формат сохраняется исходный.
+        </div>
+
+        <div class="at-encode-opts" id="encode-opts" style="display:none;">
+          <div class="at-opt-row">
+            <label class="at-opt-label" for="out-format">Формат</label>
+            <select id="out-format" class="at-select">
+              <option value="mp3">MP3 — универсальный</option>
+              <option value="m4a">M4A — то же сжатие, чуть лучше звук</option>
+              <option value="wav">WAV — без сжатия, файл тяжёлый</option>
+            </select>
+          </div>
+          <div class="at-opt-row" id="quality-row">
+            <label class="at-opt-label" for="out-quality">Качество</label>
+            <select id="out-quality" class="at-select">
+              <option value="high">Высокое — 320 кбит/с</option>
+              <option value="medium" selected>Обычное — 192 кбит/с</option>
+              <option value="low">Экономное — 128 кбит/с</option>
+            </select>
+          </div>
+          <label class="at-check">
+            <input type="checkbox" id="use-fade">
+            <span>Плавное начало и конец — убирает щелчок на резе</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="at-actions">
+        <button class="btn-action" id="btn-trim">Обрезать</button>
+        <button class="btn-action-outline" id="btn-reset">Другой файл</button>
+      </div>
+    </div>
+
+    <!-- ПРОГРЕСС -->
+    <div class="at-progress" id="progress" style="display:none;">
+      <div class="at-progress-bar"><div class="at-progress-fill" id="progress-fill"></div></div>
+      <div class="at-progress-text" id="progress-text">Загружаем FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Отмена</button>
+    </div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="at-result" id="result" style="display:none;">
+      <div class="at-result-info" id="result-info"></div>
+      <div class="at-audio-wrap">
+        <audio id="result-audio" controls></audio>
+      </div>
+      <div class="at-actions">
+        <button class="btn-action" id="btn-download">Скачать фрагмент</button>
+        <button class="btn-action-outline" id="btn-again">Обрезать ещё раз</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как обрезать аудио</h2>
+    <p>Перетащите файл, отметьте начало и конец фрагмента и нажмите «Обрезать». Границы задаются тремя способами: ползунками, полями времени в формате <code>минуты:секунды.доли</code> или кнопками «Начало = текущая точка» — проиграйте запись, остановитесь в нужном месте и поставьте отметку. Кнопка «Проиграть фрагмент» даёт послушать выбранное перед обрезкой.</p>
+
+    <h3>Два режима и разница между ними</h3>
+    <ul>
+      <li><strong>Без пересжатия</strong> — звук переносится в новый файл как есть. Качество остаётся ровно исходным, обработка занимает секунды, формат сохраняется. Ограничение: резать можно только по границе звукового кадра, то есть с точностью около сотых долей секунды.</li>
+      <li><strong>С перекодированием</strong> — звук пережимается заново. Рез идёт ровно по заданному времени, можно сменить формат и сгладить края. Платой становится время обработки и небольшая потеря качества: повторное сжатие уже сжатого звука всегда что-то отнимает.</li>
+    </ul>
+    <p>По умолчанию стоит первый режим — в большинстве случаев он и нужен. Второй берите, когда важна точность до мгновения, нужен другой формат или на резе слышен щелчок.</p>
+
+    <h3>Зачем это нужно</h3>
+    <ul>
+      <li><strong>Рингтон</strong> — вырезать припев и поставить на звонок.</li>
+      <li><strong>Лекция или совещание</strong> — оставить нужные пятнадцать минут вместо трёхчасовой записи.</li>
+      <li><strong>Подкаст</strong> — вырезать фрагмент, чтобы поделиться цитатой.</li>
+      <li><strong>Монтаж</strong> — подготовить кусок для дальнейшей обработки в редакторе.</li>
+    </ul>
+
+    <h3>Честно об ограничениях</h3>
+    <p>Инструмент вырезает <em>один непрерывный кусок</em>. Склеивать несколько фрагментов, менять громкость и накладывать дорожки он не умеет — для этого нужен звуковой редактор.</p>
+    <p>Звуковая волна строится только для записей короче получаса. Чтобы её нарисовать, звук приходится развернуть в несжатый вид, и часовая запись заняла бы сотни мегабайт памяти — вкладка могла бы просто закрыться. Для длинных файлов волна не рисуется, но обрезка работает как обычно.</p>
+    <p>При первой обрезке браузер скачивает FFmpeg, около 25 мегабайт. Дальше он берётся из кеша, и запуск идёт сразу.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Файл загружается на сервер?</div>
+        <div class="faq-a">Нет. Обработка идёт прямо в браузере: FFmpeg собран под WebAssembly и работает на вашем устройстве. Файл никуда не отправляется, очереди нет, водяных знаков нет, ограничения по размеру ставит только память вашего устройства.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Портится ли качество при обрезке?</div>
+        <div class="faq-a">В режиме без пересжатия — нет. Звук переносится в новый файл как есть, байт в байт, поэтому качество остаётся ровно исходным, а обработка занимает секунды. В режиме с перекодированием звук пережимается заново, и качество немного снижается: повторное сжатие уже сжатого звука всегда что-то отнимает. Выбирайте его, только когда нужен точный рез, другой формат или сглаженные края.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему рез сдвинулся на доли секунды?</div>
+        <div class="faq-a">Сжатый звук хранится не сплошным потоком, а кадрами примерно по 26 миллисекунд. Без пересжатия резать можно только по границе кадра, поэтому начало и конец могут сдвинуться на сотые доли секунды. На слух это незаметно. Если нужна точность до заданного мгновения, переключитесь на режим с перекодированием — там рез идёт ровно по времени.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Что делать, если на резе слышен щелчок?</div>
+        <div class="faq-a">Щелчок возникает, когда фрагмент обрывается на середине звуковой волны. Включите «плавное начало и конец» в режиме с перекодированием: полсекунды нарастания в начале и затухания в конце убирают обрыв. Для очень коротких фрагментов длительность сглаживания уменьшается автоматически, чтобы затухание не съело весь кусок.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Почему не рисуется звуковая волна?</div>
+        <div class="faq-a">Две причины. Для записей длиннее получаса мы её не строим намеренно: чтобы нарисовать волну, звук нужно развернуть в несжатый вид, а часовая запись заняла бы сотни мегабайт памяти и могла бы уронить вкладку. Вторая причина — браузер не умеет разбирать этот формат. В обоих случаях обрезка работает как обычно, просто фрагмент задаётся ползунками и полями времени.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Первый запуск долгий — это нормально?</div>
+        <div class="faq-a">Да. При первой обрезке браузер скачивает FFmpeg — около 25 мегабайт. Дальше он остаётся в кеше браузера, и следующие обрезки начинаются сразу.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Извлечь звук из видео</span></a>
+      <a class="rel-card" href="video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Обрезать видео</span></a>
+      <a class="rel-card" href="video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Убрать звук из видео</span></a>
+      <a class="rel-card" href="transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Речь в текст</span></a>
+      <a class="rel-card" href="video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Конвертор видео</span></a>
+      <a class="rel-card" href="screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Запись экрана</span></a>
+    </div>
+    <p class="related-note">Раздел «Видео и аудио» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/audio-trim.js?v=20261208"></script>
+</body>
+</html>

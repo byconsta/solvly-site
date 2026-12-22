@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Visualization Online — Charts from CSV, JSON, Excel | Solvly</title>
+  <meta name="description" content="Free online data visualization tool. Upload CSV, JSON, TXT, or Excel — get beautiful charts and graphs.">
+  <link rel="canonical" href="https://solvly.xyz/en/data-viz.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/data-viz.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/data-viz.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/data-viz.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/data-viz.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/data-viz.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/data-viz.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Data Visualization Online — Charts from CSV, JSON, Excel">
+  <meta property="og:description" content="Free online data visualization tool. Upload CSV, JSON, TXT, or Excel — get beautiful charts and graphs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/data-viz.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Data Visualization Online — Charts from CSV, JSON, Excel">
+  <meta name="twitter:description" content="Free online data visualization tool. Upload CSV, JSON, TXT, or Excel — get beautiful charts and graphs.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/data-viz.html#app",
+      "name": "Data Visualization",
+      "url": "https://solvly.xyz/en/data-viz.html",
+      "description": "Free online data visualization tool. Upload CSV, JSON, TXT, or Excel — get beautiful charts and graphs.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Developer Tools",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Visualization",
+          "item": "https://solvly.xyz/en/data-viz.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/data-viz.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What CSV format is supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comma (,), semicolon (;), and tab are supported as separators. The first row must contain column headers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What JSON format is supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An array of objects: [{\"name\": \"A\", \"value\": 10}, {\"name\": \"B\", \"value\": 20}]. The first object's keys become the columns."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Data Visualization</span>
+    </nav>
+    <h1 class="tool-title">Data Visualization</h1>
+    <p class="tool-desc">Upload a file or paste data — get charts and graphs instantly. Supports CSV, JSON, TXT, Excel.</p>
+  </section>
+
+  <section class="converter">
+    <div class="viz-wrap">
+
+      <!-- STEP 1: DATA SOURCE -->
+      <div class="viz-step" id="step-source">
+        <div class="viz-step-title">1. Data source</div>
+
+        <div class="viz-source-tabs">
+          <button class="viz-source-tab active" data-source="file">📁 File</button>
+          <button class="viz-source-tab" data-source="paste">📋 Paste text</button>
+          <button class="viz-source-tab" data-source="url">🔗 URL</button>
+          <button class="viz-source-tab" data-source="sample">🎲 Sample</button>
+        </div>
+
+        <!-- File -->
+        <div class="viz-source-panel active" id="panel-file">
+          <div class="img-dropzone" id="viz-dropzone" style="padding:32px 24px;">
+            <input type="file" id="viz-file-input" accept=".csv,.json,.txt,.tsv,.xlsx,.xls">
+            <div class="img-dropzone-icon">📊</div>
+            <div class="img-dropzone-title">Drop a file here</div>
+            <div class="img-dropzone-sub">CSV, JSON, TXT, TSV, Excel (.xlsx)</div>
+            <button class="btn-action" style="pointer-events:none;">Choose file</button>
+          </div>
+        </div>
+
+        <!-- Paste -->
+        <div class="viz-source-panel" id="panel-paste">
+          <textarea id="viz-paste" class="json-textarea" style="height:180px;" placeholder="Paste CSV, JSON, or tab-separated data...
+CSV example:
+Month,Sales,Expenses
+January,120,80
+February,150,90
+March,200,110"></textarea>
+          <button class="btn-action" id="btn-parse-paste" style="margin-top:10px;">Parse →</button>
+        </div>
+
+        <!-- URL -->
+        <div class="viz-source-panel" id="panel-url">
+          <div style="display:flex;gap:10px;">
+            <input type="url" id="viz-url" class="slug-input" placeholder="https://example.com/data.csv" style="flex:1;">
+            <button class="btn-action" id="btn-load-url">⬇ Load</button>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin-top:8px;">Public CSV and JSON files are supported</div>
+        </div>
+
+        <!-- Sample -->
+        <div class="viz-source-panel" id="panel-sample">
+          <div class="viz-samples">
+            <button class="viz-sample-btn" data-sample="sales">📈 Monthly sales</button>
+            <button class="viz-sample-btn" data-sample="budget">💰 Budget by category</button>
+            <button class="viz-sample-btn" data-sample="population">🌍 City population</button>
+            <button class="viz-sample-btn" data-sample="temperature">🌡 Temperature by day</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: DATA PREVIEW -->
+      <div class="viz-step" id="step-preview" style="display:none;">
+        <div class="viz-step-header">
+          <div class="viz-step-title">2. Data</div>
+          <button class="btn-copy" id="btn-change-source">← Change</button>
+        </div>
+        <div class="viz-data-info" id="viz-data-info"></div>
+        <div class="viz-table-wrap" id="viz-table-wrap"></div>
+      </div>
+
+      <!-- STEP 3: CHART SETTINGS -->
+      <div class="viz-step" id="step-chart" style="display:none;">
+        <div class="viz-step-title">3. Chart settings</div>
+
+        <div class="viz-chart-settings">
+
+          <div class="img-setting-group">
+            <label class="img-setting-label">Chart type</label>
+            <div class="viz-chart-types">
+              <button class="viz-chart-type active" data-type="bar">
+                <span class="viz-chart-icon">📊</span>
+                <span>Bar</span>
+              </button>
+              <button class="viz-chart-type" data-type="line">
+                <span class="viz-chart-icon">📈</span>
+                <span>Line</span>
+              </button>
+              <button class="viz-chart-type" data-type="pie">
+                <span class="viz-chart-icon">🥧</span>
+                <span>Pie</span>
+              </button>
+              <button class="viz-chart-type" data-type="doughnut">
+                <span class="viz-chart-icon">🍩</span>
+                <span>Doughnut</span>
+              </button>
+              <button class="viz-chart-type" data-type="area">
+                <span class="viz-chart-icon">📉</span>
+                <span>Area</span>
+              </button>
+              <button class="viz-chart-type" data-type="radar">
+                <span class="viz-chart-icon">🕸</span>
+                <span>Radar</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="viz-axes-row">
+            <div class="img-setting-group" style="flex:1;">
+              <label class="img-setting-label">X axis / Labels</label>
+              <select id="viz-col-x" class="viz-select"></select>
+            </div>
+            <div class="img-setting-group" style="flex:1;" id="viz-y-group">
+              <label class="img-setting-label">Y axis / Values</label>
+              <select id="viz-col-y" class="viz-select" multiple size="4"></select>
+              <div style="font-size:11px;color:var(--muted);margin-top:4px;">Ctrl+click to select several</div>
+            </div>
+          </div>
+
+          <div class="img-setting-group">
+            <label class="img-setting-label">Chart title</label>
+            <input type="text" id="viz-title" class="slug-input" placeholder="Enter a title...">
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button class="btn-action" id="btn-build-chart">📊 Build chart</button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CHART -->
+      <div class="viz-step" id="step-result" style="display:none;">
+        <div class="viz-step-header">
+          <div class="viz-step-title">Chart</div>
+          <div style="display:flex;gap:8px;">
+            <button class="format-copy" id="btn-dl-png">⬇ PNG</button>
+            <button class="btn-copy" id="btn-rebuild">← Settings</button>
+          </div>
+        </div>
+        <div class="viz-chart-wrap">
+          <canvas id="viz-chart"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Data visualization online</h2>
+    <p>Upload any data file — the tool automatically recognizes the structure and offers to build charts. Everything happens in the browser, no data is sent to a server.</p>
+
+    <h3>Supported formats</h3>
+    <ul>
+      <li><strong>CSV</strong> — comma- or semicolon-separated data</li>
+      <li><strong>TSV</strong> — tab-separated data</li>
+      <li><strong>JSON</strong> — array of objects</li>
+      <li><strong>Excel (.xlsx)</strong> — Excel spreadsheets</li>
+      <li><strong>TXT</strong> — delimited text</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What CSV format is supported?</div>
+        <div class="faq-a">Comma (,), semicolon (;), and tab are supported as separators. The first row must contain column headers.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What JSON format is supported?</div>
+        <div class="faq-a">An array of objects: [{"name": "A", "value": 10}, {"name": "B", "value": 20}]. The first object's keys become the columns.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="code-tools.html"><span class="rel-icon">⚡</span><span class="rel-name">CSS & JS Minifier</span></a>
+      <a class="rel-card" href="json-explorer.html"><span class="rel-icon">🌳</span><span class="rel-name">JSON Explorer</span></a>
+      <a class="rel-card" href="json-tools.html"><span class="rel-icon">{ }</span><span class="rel-name">JSON Tools</span></a>
+      <a class="rel-card" href="csv-json.html"><span class="rel-icon">🔄</span><span class="rel-name">CSV ↔ JSON Converter</span></a>
+      <a class="rel-card" href="url-encode.html"><span class="rel-icon">🔗</span><span class="rel-name">URL Encode / Decode</span></a>
+      <a class="rel-card" href="case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+    </div>
+    <p class="related-note">The "Developer Tools" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/data-viz.js?v=20261208"></script>
+</body>
+</html>

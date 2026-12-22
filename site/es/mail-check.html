@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de SPF, DKIM y DMARC de un Dominio Online | Solvly</title>
+  <meta name="description" content="Comprueba los registros de correo de un dominio: SPF, DKIM, DMARC y MX. Contamos el límite de consultas DNS del SPF y analizamos la política DMARC. Gratis, sin registro.">
+  <meta name="keywords" content="verificar spf, verificar dmarc, verificar dkim, registro spf de dominio, dmarc online, registros de correo de dominio, correos van a spam">
+  <link rel="canonical" href="https://solvly.xyz/es/mail-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/mail-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/mail-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/mail-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/mail-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/mail-check.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/mail-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Verificación de SPF, DKIM y DMARC de un Dominio Online">
+  <meta property="og:description" content="Comprueba los registros de correo de un dominio: SPF, DKIM, DMARC y MX. Contamos el límite de consultas DNS del SPF y analizamos la política DMARC. Gratis, sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/mail-check.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificación de SPF, DKIM y DMARC de un Dominio Online">
+  <meta name="twitter:description" content="Comprueba los registros de correo de un dominio: SPF, DKIM, DMARC y MX. Contamos el límite de consultas DNS del SPF y analizamos la política DMARC. Gratis, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/mail-check.html#app",
+      "name": "Verificación de Registros de Correo",
+      "url": "https://solvly.xyz/es/mail-check.html",
+      "description": "Comprueba los registros de correo de un dominio: SPF, DKIM, DMARC y MX. Contamos el límite de consultas DNS del SPF y analizamos la política DMARC. Gratis, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificación de Registros de Correo",
+          "item": "https://solvly.xyz/es/mail-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/mail-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué no se encuentra el DKIM aunque está configurado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El selector DKIM es una palabra arbitraria elegida por el servicio de correo, y no hay forma de obtener la lista de selectores desde el DNS. Probamos los más habituales, pero esa lista no basta para una configuración no estándar. El selector exacto está en la cabecera de cualquiera de tus mensajes: abre el código fuente del correo y busca el parámetro s= en la línea DKIM-Signature — introdúcelo en el campo «selector personalizado»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es el límite de 10 consultas DNS del SPF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El estándar permite un máximo de diez consultas DNS al verificar el SPF. Cada mecanismo — include, a, mx, ptr, exists y redirect — consume una consulta, y se cuenta toda la cadena, incluidos los registros de servicios de envío de terceros. En la undécima consulta, el destinatario detiene la verificación con un error. El registro sigue pareciendo correcto, pero el SPF no funciona — por eso desplegamos toda la cadena y mostramos el número."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es suficiente con el SPF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El SPF solo verifica la dirección del servidor que envía el correo y se rompe al reenviar un mensaje. El DKIM firma el propio mensaje y sobrevive al reenvío. El DMARC los une y le dice al destinatario qué hacer con un correo que no pasa la verificación, además de enviar informes de intentos de suplantación. La protección completa solo se consigue con los tres juntos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían mis datos a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La verificación se ejecuta desde tu navegador mediante el DNS-over-HTTPS público de Google. Nuestro servidor no ve la solicitud ni guarda nada, pero el dominio que verificas es visible para Google — como en cualquier consulta a un DNS público. Todos los registros comprobados ya son públicos de por sí: es la parte abierta del DNS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por dónde empiezo si no hay nada configurado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Empieza con un SPF en modo de fallo suave (~all), enumerando todos los servicios que envían correo en tu nombre. Después activa el DKIM en el panel de tu proveedor de correo. Luego añade DMARC con política p=none y una dirección para los informes: durante un par de semanas simplemente observas quién envía correo desde tu dominio. Una vez seguro de que tu propio correo pasa la verificación, cambia la política a quarantine y después a reject. El orden importa: si empiezas con una política estricta, tus propios envíos acabarán en spam."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Verificación de Registros de Correo</span>
+    </nav>
+    <h1 class="tool-title">Verificación de Registros de Correo: SPF, DKIM, DMARC</h1>
+    <p class="tool-desc">Introduce un dominio — te mostramos quién puede enviar correo en su nombre, si los mensajes se firman y qué ocurre con las falsificaciones. La verificación se hace desde tu navegador, mediante DNS seguro.</p>
+  </section>
+
+  <section class="converter">
+    <div class="mc-wrap">
+
+      <div class="mc-input-row">
+        <input type="text" id="mc-domain" class="mc-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Comprobar</button>
+      </div>
+
+      <div class="mc-sel-row">
+        <label class="mc-sel-label" for="mc-selector">Selector DKIM personalizado (opcional)</label>
+        <input type="text" id="mc-selector" class="mc-input mc-input-sm" placeholder="por ejemplo, google o selector1" autocomplete="off" spellcheck="false">
+        <span class="mc-sel-hint">El selector no se puede averiguar desde el DNS. Sin él probamos opciones comunes, y no siempre funciona — búscalo en la cabecera del mensaje, el parámetro <code>s=</code> en la línea <code>DKIM-Signature</code>.</span>
+      </div>
+
+      <div id="mc-loading" class="mc-loading" style="display:none;">
+        <div class="mc-spinner"></div>
+        <span id="mc-loading-text">Consultando DNS…</span>
+      </div>
+
+      <div id="mc-error" class="mc-error" style="display:none;"></div>
+
+      <div id="mc-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué sirven SPF, DKIM y DMARC</h2>
+    <p>El correo electrónico se basa en la confianza: el campo «De» lo rellena el propio remitente, y sin registros adicionales nada impide poner ahí la dirección de otra persona. Tres registros DNS cierran esa brecha desde distintos ángulos — y solo funcionan en conjunto.</p>
+
+    <h3>Qué hace cada registro</h3>
+    <ul>
+      <li><strong>SPF</strong> — una lista de servidores autorizados a enviar correo en nombre del dominio. El destinatario compara la dirección del servidor emisor con la lista. Punto débil: al reenviar un mensaje la dirección cambia, y la verificación deja de pasar.</li>
+      <li><strong>DKIM</strong> — una firma digital del propio mensaje hecha con una clave privada; la clave pública está en el DNS. La firma sobrevive al reenvío porque va ligada al contenido, no al servidor.</li>
+      <li><strong>DMARC</strong> — una regla sobre qué hacer con el correo que no pasa la verificación: dejarlo pasar, marcarlo como spam o rechazarlo. Además de una dirección para enviar informes de suplantación. Sin DMARC, los otros dos registros quedan como una recomendación que el destinatario puede ignorar.</li>
+      <li><strong>MX</strong> — los servidores que reciben el correo del dominio. No tiene relación con la protección, pero se muestra aquí para completar el panorama.</li>
+    </ul>
+
+    <h3>Qué comprobamos</h3>
+    <ul>
+      <li>SPF: si existe un registro, si hay duplicados, qué tan estricto es el modo <code>all</code>, si se usa el mecanismo obsoleto <code>ptr</code></li>
+      <li>SPF: desplegamos toda la cadena de <code>include</code> y contamos las consultas DNS — superar diez rompe la verificación en el lado del destinatario aunque el registro parezca correcto</li>
+      <li>DKIM: probamos selectores comunes, revisamos la longitud de la clave y si ha sido revocada</li>
+      <li>DMARC: política, informes, porcentaje de cobertura, regla para subdominios</li>
+    </ul>
+
+    <h3>Lo que esta herramienta no hace</h3>
+    <p>Solo lee lo que está publicado en el DNS. No envía mensajes de prueba, así que no puede confirmar que el correo realmente llegue ni que la firma DKIM se aplique correctamente — publicar una clave y usarla realmente son cosas distintas. Que no se encuentre el DKIM tampoco demuestra nada: el selector puede ser cualquier palabra. Para una comprobación real, envía un mensaje y revisa la cabecera <code>Authentication-Results</code> en el destinatario.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué no se encuentra el DKIM aunque está configurado?</div>
+        <div class="faq-a">El selector DKIM es una palabra arbitraria elegida por el servicio de correo, y no hay forma de obtener la lista de selectores desde el DNS. Probamos los más habituales, pero esa lista no basta para una configuración no estándar. El selector exacto está en la cabecera de cualquiera de tus mensajes: abre el código fuente del correo y busca el parámetro s= en la línea DKIM-Signature — introdúcelo en el campo «selector personalizado».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es el límite de 10 consultas DNS del SPF?</div>
+        <div class="faq-a">El estándar permite un máximo de diez consultas DNS al verificar el SPF. Cada mecanismo — include, a, mx, ptr, exists y redirect — consume una consulta, y se cuenta toda la cadena, incluidos los registros de servicios de envío de terceros. En la undécima consulta, el destinatario detiene la verificación con un error. El registro sigue pareciendo correcto, pero el SPF no funciona — por eso desplegamos toda la cadena y mostramos el número.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es suficiente con el SPF?</div>
+        <div class="faq-a">No. El SPF solo verifica la dirección del servidor que envía el correo y se rompe al reenviar un mensaje. El DKIM firma el propio mensaje y sobrevive al reenvío. El DMARC los une y le dice al destinatario qué hacer con un correo que no pasa la verificación, además de enviar informes de intentos de suplantación. La protección completa solo se consigue con los tres juntos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían mis datos a algún sitio?</div>
+        <div class="faq-a">La verificación se ejecuta desde tu navegador mediante el DNS-over-HTTPS público de Google. Nuestro servidor no ve la solicitud ni guarda nada, pero el dominio que verificas es visible para Google — como en cualquier consulta a un DNS público. Todos los registros comprobados ya son públicos de por sí: es la parte abierta del DNS.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por dónde empiezo si no hay nada configurado?</div>
+        <div class="faq-a">Empieza con un SPF en modo de fallo suave (~all), enumerando todos los servicios que envían correo en tu nombre. Después activa el DKIM en el panel de tu proveedor de correo. Luego añade DMARC con política p=none y una dirección para los informes: durante un par de semanas simplemente observas quién envía correo desde tu dominio. Una vez seguro de que tu propio correo pasa la verificación, cambia la política a quarantine y después a reject. El orden importa: si empiezas con una política estricta, tus propios envíos acabarán en spam.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="dns-lookup.html"><span class="rel-icon">🔍</span><span class="rel-name">DNS Lookup</span></a>
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Verificación de Certificado SSL</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">Cabeceras HTTP y Redirecciones</span></a>
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">WHOIS de Dominio</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Verificación de Código y Enlaces</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/mail-check.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+/* ===== КОНСТРУКТОР РЕЗЮМЕ ===== */
+
+.rs-note {
+  padding: 14px 16px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 18px;
+}
+.rs-note strong { color: var(--text); }
+
+.rs-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.rs-actions-top { margin-bottom: 22px; }
+.rs-actions .btn-action,
+.rs-actions .btn-action-outline {
+  justify-content: center;
+  line-height: 1;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+
+.rs-save-note {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* Две колонки: слева форма, справа то, что получится. */
+.rs-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.rs-form { min-width: 0; }
+.rs-preview-col { min-width: 0; }
+
+.rs-h {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 26px 0 12px;
+}
+.rs-h:first-child { margin-top: 0; }
+
+.rs-grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.rs-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+  min-width: 0;
+}
+
+.rs-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.rs-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.rs-input:focus { border-color: var(--accent); }
+.rs-input::placeholder { color: var(--muted); }
+
+.rs-textarea {
+  resize: vertical;
+  line-height: 1.55;
+  min-height: 76px;
+}
+
+/* Карточка одной записи в списке (место работы, учёба, язык). */
+.rs-item {
+  padding: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+}
+
+.rs-item-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.rs-item-num {
+  flex: 1;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.rs-mini-btn {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: var(--muted);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+.rs-mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.rs-add {
+  width: 100%;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1.5px dashed var(--accent);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.rs-add:hover { background: #fff; }
+
+/* ---- Предпросмотр ----
+   Повторяет вид готового PDF: белый лист, те же отступы и порядок блоков.
+   Сам PDF собирается отдельно, через pdf-lib, — здесь только показ. */
+.rs-preview-wrap {
+  position: sticky;
+  top: 76px;                 /* ниже липкой шапки */
+  padding: 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+
+.rs-preview {
+  padding: 30px 28px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #1a1a1a;
+}
+
+.rs-p-name {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+.rs-p-dim { color: var(--muted); font-weight: 600; }
+
+.rs-p-role {
+  font-size: 14px;
+  color: #444;
+  margin-top: 2px;
+}
+
+.rs-p-contacts {
+  font-size: 11.5px;
+  color: #666;
+  margin-top: 4px;
+  word-break: break-word;
+}
+
+.rs-p-section {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #555;
+  margin: 20px 0 4px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #d5dae0;
+}
+
+.rs-p-block { margin-bottom: 12px; }
+
+.rs-p-line {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.rs-p-line strong { font-size: 13.5px; }
+
+.rs-p-period {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 11.5px;
+  color: #666;
+}
+
+.rs-p-sub {
+  font-size: 11.5px;
+  color: #666;
+  margin-top: 1px;
+}
+
+.rs-p-text {
+  font-size: 12.5px;
+  margin-top: 5px;
+  white-space: normal;
+}
+
+.rs-p-line-simple {
+  font-size: 12.5px;
+  margin-bottom: 3px;
+}
+
+@media (max-width: 900px) {
+  .rs-cols { grid-template-columns: 1fr; }
+  /* На узком экране лист не должен прилипать: он занял бы весь экран. */
+  .rs-preview-wrap { position: static; max-height: none; }
+}
+
+@media (max-width: 600px) {
+  .rs-grid2 { grid-template-columns: 1fr; }
+  .rs-preview { padding: 20px 18px; }
+}

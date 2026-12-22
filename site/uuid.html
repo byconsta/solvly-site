@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор UUID/GUID онлайн — v4, v1, NIL | Solvly</title>
+  <meta name="description" content="Бесплатный онлайн-генератор UUID и GUID. Версии v4 (случайный), v1 (по времени), NIL UUID. Массовая генерация. Без регистрации.">
+  <meta name="keywords" content="генератор uuid онлайн, генератор guid, uuid v4 generator, создать uuid бесплатно">
+  <link rel="canonical" href="https://solvly.xyz/uuid.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/uuid.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/uuid.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/uuid.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/uuid.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/uuid.html">
+  <meta property="og:title" content="Генератор UUID/GUID — Solvly">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/uuid.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:description" content="Бесплатный онлайн-генератор UUID и GUID. Версии v4 (случайный), v1 (по времени), NIL UUID. Массовая генерация. Без регистрации.">
+  <meta property="og:url" content="https://solvly.xyz/uuid.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Генератор UUID/GUID онлайн — v4, v1, NIL">
+  <meta name="twitter:description" content="Бесплатный онлайн-генератор UUID и GUID. Версии v4 (случайный), v1 (по времени), NIL UUID. Массовая генерация. Без регистрации.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uuid.html#app",
+      "name": "Генератор UUID / GUID",
+      "url": "https://solvly.xyz/uuid.html",
+      "description": "Бесплатный онлайн-генератор UUID и GUID. Версии v4 (случайный), v1 (по времени), NIL UUID. Массовая генерация. Без регистрации.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Генераторы",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Генератор UUID / GUID",
+          "item": "https://solvly.xyz/uuid.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uuid.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем отличается UUID от GUID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это синонимы. GUID (Globally Unique Identifier) — термин, используемый Microsoft, UUID — стандартное название в RFC 4122. Формат идентичен."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какова вероятность совпадения UUID v4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Вероятность коллизии настолько мала, что её можно считать практически нулевой — нужно сгенерировать миллиарды UUID в секунду на протяжении сотен лет чтобы получить 50% шанс хотя бы одного совпадения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Безопасно ли использовать UUID v4 для генерации паролей?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UUID v4 использует криптографически стойкий генератор случайных чисел браузера (Web Crypto API), поэтому подходит для API-ключей и токенов, но для паролей пользователей лучше использовать специализированный генератор паролей."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Отправляются ли сгенерированные UUID на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. UUID создаются в браузере на вашем устройстве и никуда не передаются."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Важен ли регистр букв в UUID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По RFC при выводе используют строчные буквы, а при чтении регистр не учитывается: f47a… и F47A… — один и тот же идентификатор. Если сравниваете UUID как строки, сначала приведите их к одному регистру."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Генератор UUID</span>
+    </nav>
+    <h1 class="tool-title">Генератор UUID / GUID</h1>
+    <p class="tool-desc">Генерация уникальных идентификаторов UUID v4, v1 и NIL. Один клик — готовый UUID в буфере обмена.</p>
+  </section>
+
+  <section class="converter">
+    <div class="uuid-wrap">
+
+      <!-- ГЛАВНЫЙ UUID -->
+      <div class="uuid-main">
+        <div class="uuid-display" id="uuid-display">
+          <span class="uuid-text" id="uuid-text"></span>
+          <div class="uuid-actions">
+            <button class="pwd-icon-btn" id="btn-copy" title="Копировать">⎘</button>
+            <button class="pwd-icon-btn" id="btn-refresh" title="Новый UUID">↻</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ВЕРСИЯ -->
+      <div class="img-setting-group">
+        <label class="img-setting-label">Версия</label>
+        <div class="img-format-tabs">
+          <button class="img-format-tab active" data-version="v4">v4 (случайный)</button>
+          <button class="img-format-tab" data-version="v1">v1 (по времени)</button>
+          <button class="img-format-tab" data-version="nil">NIL (нулевой)</button>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-top:6px;" id="version-desc"></div>
+      </div>
+
+      <!-- ФОРМАТ -->
+      <div class="img-setting-group">
+        <label class="img-setting-label">Формат вывода</label>
+        <div class="uuid-format-checks">
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-uppercase">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">ЗАГЛАВНЫЕ буквы</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-braces">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">В фигурных скобках {}</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-no-dashes">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">Без дефисов</span>
+          </label>
+          <label class="pwd-check">
+            <input type="checkbox" id="opt-quotes">
+            <span class="pwd-check-box"></span>
+            <span class="pwd-check-label">В кавычках "..."</span>
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-action" id="btn-generate" style="width:100%;">🔄 Сгенерировать новый</button>
+
+      <!-- МАССОВАЯ ГЕНЕРАЦИЯ -->
+      <div class="section-header" style="margin-top:32px;">
+        <span class="section-title">Несколько UUID сразу</span>
+        <div class="section-line"></div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <select id="bulk-count" class="select-wrap" style="padding:4px 10px;border:1.5px solid var(--border);border-radius:8px;font-family:Inter,sans-serif;font-size:13px;outline:none;">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+          <button class="btn-copy" id="btn-bulk-gen">Генерировать</button>
+          <button class="btn-copy" id="btn-bulk-copy">Копировать все</button>
+        </div>
+      </div>
+      <div class="uuid-bulk-list" id="uuid-bulk-list"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Что такое UUID</h2>
+    <p>UUID (Universally Unique Identifier) — 128-битный идентификатор, который с практически нулевой вероятностью совпадения используется для уникальной маркировки объектов в распределённых системах: записей баз данных, сессий, файлов, API-ключей.</p>
+
+    <h3>Версии UUID</h3>
+    <ul>
+      <li><strong>UUID v4</strong> — генерируется на основе случайных чисел. Самая распространённая версия, используется по умолчанию в большинстве систем.</li>
+      <li><strong>UUID v1</strong> — генерируется на основе текущего времени и MAC-адреса устройства (в браузере используется случайное значение вместо MAC).</li>
+      <li><strong>NIL UUID</strong> — особый UUID состоящий полностью из нулей (00000000-0000-0000-0000-000000000000), используется как «пустое» значение.</li>
+    </ul>
+
+    <!-- ENRICH-RU -->
+    <h3>Формат UUID</h3>
+    <p>UUID записывается как 32 шестнадцатеричные цифры в пяти группах 8-4-4-4-12, всего 36 символов с дефисами, например <code>f47ac10b-58cc-4372-a567-0e02b2c3d479</code>. В UUID v4 первая цифра третьей группы всегда 4 (это номер версии), а первая цифра четвёртой группы — 8, 9, a или b (вариант). Остальные 122 бита случайные.</p>
+
+    <h3>Где применяют UUID</h3>
+    <ul>
+      <li><strong>Первичные ключи в базах данных</strong>, когда записи создаются на разных серверах без общего счётчика.</li>
+      <li><strong>Идентификаторы запросов в логах</strong>, чтобы связать цепочку вызовов между сервисами.</li>
+      <li><strong>Ключи идемпотентности</strong> в платёжных и других API: повторный запрос с тем же UUID не создаст дубль.</li>
+      <li><strong>Имена загружаемых файлов</strong>, чтобы они не пересекались и не раскрывали исходное имя.</li>
+      <li><strong>Одноразовые ссылки и токены</strong> — только v4 из криптографически стойкого генератора и без расчёта на то, что UUID остаётся единственной защитой.</li>
+    </ul>
+
+    <h3>UUID как ключ в базе данных: на что обратить внимание</h3>
+    <p>Случайный v4 попадает в индекс в произвольное место, поэтому на больших таблицах индекс по первичному ключу фрагментируется и вставки замедляются. Для этого в RFC 9562 (2024, он заменил RFC 4122) добавили UUID v7: его первые 48 бит — время в миллисекундах, поэтому значения возрастают. Хранить UUID лучше в нативном типе (<code>uuid</code> в PostgreSQL, <code>BINARY(16)</code> в MySQL), а не строкой из 36 символов: так он занимает в два с лишним раза меньше места.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем отличается UUID от GUID?</div>
+        <div class="faq-a">Это синонимы. GUID (Globally Unique Identifier) — термин, используемый Microsoft, UUID — стандартное название в RFC 4122. Формат идентичен.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какова вероятность совпадения UUID v4?</div>
+        <div class="faq-a">Вероятность коллизии настолько мала, что её можно считать практически нулевой — нужно сгенерировать миллиарды UUID в секунду на протяжении сотен лет чтобы получить 50% шанс хотя бы одного совпадения.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Безопасно ли использовать UUID v4 для генерации паролей?</div>
+        <div class="faq-a">UUID v4 использует криптографически стойкий генератор случайных чисел браузера (Web Crypto API), поэтому подходит для API-ключей и токенов, но для паролей пользователей лучше использовать специализированный генератор паролей.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Отправляются ли сгенерированные UUID на сервер?</div>
+        <div class="faq-a">Нет. UUID создаются в браузере на вашем устройстве и никуда не передаются.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Важен ли регистр букв в UUID?</div>
+        <div class="faq-a">По RFC при выводе используют строчные буквы, а при чтении регистр не учитывается: f47a… и F47A… — один и тот же идентификатор. Если сравниваете UUID как строки, сначала приведите их к одному регистру.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">Генератор QR-кодов</span></a>
+      <a class="rel-card" href="qr-scan.html"><span class="rel-icon">🔍</span><span class="rel-name">Сканер QR-кода</span></a>
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Генератор паролей</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Проверка пароля</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Бросить кубик</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum (рыба)</span></a>
+    </div>
+    <p class="related-note">Раздел «Генераторы» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/uuid.js?v=20261208"></script>
+</body>
+</html>

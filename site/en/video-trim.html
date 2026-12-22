@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Trim Video Online — Cut a Clip by Time | Solvly</title>
+  <meta name="description" content="Free video trimming right in your browser. Cut the clip you need by time — fast with no quality loss, or exact with re-encoding. Nothing is uploaded to a server.">
+  <meta name="keywords" content="trim video online, cut video clip, free video trimming, trim video, video cutting in browser">
+  <link rel="canonical" href="https://solvly.xyz/en/video-trim.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-trim.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-trim.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-trim.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-trim.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-trim.html">
+  <meta property="og:title" content="Trim Video Online — Solvly">
+  <meta property="og:description" content="Cut a video clip by time right in your browser. No server upload.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/video-trim.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-trim.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trim Video Online — Cut a Clip by Time">
+  <meta name="twitter:description" content="Free video trimming right in your browser. Cut the clip you need by time — fast with no quality loss, or exact with re-encoding. Nothing is uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/video-trim.html#app",
+      "name": "Video Trimmer",
+      "url": "https://solvly.xyz/en/video-trim.html",
+      "description": "Free video trimming right in your browser. Cut the clip you need by time — fast with no quality loss, or exact with re-encoding. Nothing is uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Video Trimmer",
+          "item": "https://solvly.xyz/en/video-trim.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/video-trim.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the video uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Processing happens through FFmpeg.wasm right in your browser — the file stays on your device and is never transmitted anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the first run so slow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On first use, your browser downloads the FFmpeg core — about 30 megabytes, usually taking a few dozen seconds. After that it's served from cache and starts almost instantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What file size can it handle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It all depends on your device's memory, since video is processed locally. Clips up to a few hundred megabytes usually work fine; very large files may be too much for your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which mode should I choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you need a clip \"roughly from here to there,\" use the fast mode: it takes seconds and there's no quality loss. If frame-accurate timing matters, for example for editing, choose the exact mode and wait for re-encoding."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Video Trimmer</span>
+    </nav>
+    <h1 class="tool-title">Trim Video</h1>
+    <p class="tool-desc">Cut the clip you need from a video — set the start and end, choose fast or exact mode. Everything is processed in your browser, the file never leaves for a server.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🎬</div>
+      <div class="img-dropzone-title">Drop your video here</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI · processed on your device</div>
+      <button class="btn-action" style="pointer-events:none;">Choose Video</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div class="vt-editor" id="editor" style="display:none;">
+
+      <div class="vt-file" id="file-meta"></div>
+
+      <!-- Preview -->
+      <div class="vt-video-wrap">
+        <video id="preview" playsinline controls></video>
+      </div>
+
+      <!-- Timeline -->
+      <div class="vt-timeline-box">
+        <div class="vt-range-label">
+          <span class="textarea-label">Clip</span>
+          <span class="vt-duration" id="clip-duration"></span>
+        </div>
+
+        <div class="vt-sliders">
+          <div class="vt-slider-row">
+            <span class="vt-slider-name">Start</span>
+            <input type="range" id="start-range" class="img-range vt-range" min="0" max="100" step="0.1" value="0">
+            <input type="text" id="start-time" class="vt-time-input" value="00:00.0">
+          </div>
+          <div class="vt-slider-row">
+            <span class="vt-slider-name">End</span>
+            <input type="range" id="end-range" class="img-range vt-range" min="0" max="100" step="0.1" value="100">
+            <input type="text" id="end-time" class="vt-time-input" value="00:00.0">
+          </div>
+        </div>
+
+        <div class="vt-quick">
+          <button class="format-copy" id="btn-set-start">Start = current frame</button>
+          <button class="format-copy" id="btn-set-end">End = current frame</button>
+          <button class="format-copy" id="btn-play-clip">▶ Play clip</button>
+        </div>
+      </div>
+
+      <!-- Mode -->
+      <div class="vt-mode-box">
+        <span class="textarea-label">Trim mode</span>
+        <div class="vat-mode-tabs" id="mode-tabs">
+          <button class="vat-mode-tab active" data-mode="fast">Fast (no quality loss)</button>
+          <button class="vat-mode-tab" data-mode="exact">Exact (re-encoding)</button>
+        </div>
+        <div class="vt-mode-hint" id="mode-hint">
+          Copies the stream without re-encoding — takes seconds, quality does not change.
+          The cut "snaps" to the nearest keyframe, so the start may shift by a fraction of a second.
+        </div>
+      </div>
+
+      <div class="vt-actions">
+        <button class="btn-action" id="btn-trim">Trim and Download</button>
+        <button class="btn-action-outline" id="btn-clear">Load Another Video</button>
+      </div>
+
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="vt-progress" id="progress" style="display:none;">
+      <div class="vt-progress-bar"><div class="vt-progress-fill" id="progress-fill"></div></div>
+      <div class="vt-progress-text" id="progress-text">Loading FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Cancel</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="vt-result" id="result" style="display:none;">
+      <div class="vt-result-info" id="result-info"></div>
+      <div class="vt-video-wrap">
+        <video id="result-preview" playsinline controls></video>
+      </div>
+      <div class="vt-actions">
+        <button class="btn-action" id="btn-download">Download Clip</button>
+        <button class="btn-action-outline" id="btn-again">Trim Again</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to trim video in the browser</h2>
+    <p>This tool cuts a clip from a video file using FFmpeg compiled to WebAssembly. That means the video is processed right on your device: the file is never uploaded to a server, never sits in a queue, and gets no watermark. Set the start and end of the clip with the sliders or type the time manually — and get a ready clip.</p>
+
+    <h3>Two modes — what's the difference</h3>
+    <ul>
+      <li><strong>Fast</strong> — the stream is copied without re-encoding. Works in seconds, quality stays the original. But cuts can only happen at keyframes, so the start of the clip may shift by a fraction of a second from what you set.</li>
+      <li><strong>Exact</strong> — the video is re-encoded, so the cut lands exactly on the time you specified. Takes noticeably longer and slightly reduces quality, but the frame boundary is exact.</li>
+    </ul>
+
+    <h3>Why the fast mode isn't precise</h3>
+    <p>Video isn't stored frame by frame but in groups of frames: a full (key) frame, followed by several frames describing only the changes relative to it. Playback can't start from the middle of such a group — there's nothing to count from. That's why cutting without re-encoding always starts at the nearest keyframe. If you need frame-accurate timing, use the exact mode.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the video uploaded to a server?</div>
+        <div class="faq-a">No. Processing happens through FFmpeg.wasm right in your browser — the file stays on your device and is never transmitted anywhere.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why is the first run so slow?</div>
+        <div class="faq-a">On first use, your browser downloads the FFmpeg core — about 30 megabytes, usually taking a few dozen seconds. After that it's served from cache and starts almost instantly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What file size can it handle?</div>
+        <div class="faq-a">It all depends on your device's memory, since video is processed locally. Clips up to a few hundred megabytes usually work fine; very large files may be too much for your browser.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which mode should I choose?</div>
+        <div class="faq-a">If you need a clip "roughly from here to there," use the fast mode: it takes seconds and there's no quality loss. If frame-accurate timing matters, for example for editing, choose the exact mode and wait for re-encoding.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extract Audio from Video</span></a>
+      <a class="rel-card" href="/en/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Speech to Text (Transcription)</span></a>
+      <a class="rel-card" href="/en/video-mute.html"><span class="rel-icon">🔇</span><span class="rel-name">Remove Audio from Video</span></a>
+      <a class="rel-card" href="/en/video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Video to GIF</span></a>
+      <a class="rel-card" href="/en/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Screen Recorder</span></a>
+      <a class="rel-card" href="/en/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Video Converter</span></a>
+    </div>
+    <p class="related-note">The "Video & Audio" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-trim.js?v=20261208"></script>
+</body>
+</html>

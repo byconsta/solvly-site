@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Play Snake Online — Classic Game in Your Browser | Solvly</title>
+  <meta name="description" content="Classic Snake right in your browser: three speed levels, a wraparound-walls mode, arrow key and swipe controls. No install, no sign-up, your best score is saved.">
+  <meta name="keywords" content="play snake online, snake game free, snake game browser, classic snake, play snake no sign-up">
+  <link rel="canonical" href="https://solvly.xyz/en/snake.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/snake.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/snake.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/snake.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/snake.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/snake.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/snake.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Play Snake Online — Classic Game in Your Browser">
+  <meta property="og:description" content="Classic Snake right in your browser: three speed levels, a wraparound-walls mode, arrow key and swipe controls. No install, no sign-up, your best score is saved.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/snake.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Play Snake Online — Classic Game in Your Browser">
+  <meta name="twitter:description" content="Classic Snake right in your browser: three speed levels, a wraparound-walls mode, arrow key and swipe controls. No install, no sign-up, your best score is saved.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/snake.html#app",
+      "name": "Snake",
+      "url": "https://solvly.xyz/en/snake.html",
+      "description": "Classic Snake right in your browser: three speed levels, a wraparound-walls mode, arrow key and swipe controls. No install, no sign-up, your best score is saved.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Games",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Snake",
+          "item": "https://solvly.xyz/en/snake.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/snake.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my best score saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, your best score is stored in your browser and stays after you close the page. On another device or in incognito mode it'll start fresh — no data is sent anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the snake sometimes not turn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can't do a 180-degree turn — the game skips that input. If you pressed two arrow keys very fast, they play out one at a time: the first on this tick, the second on the next. That's intentional — otherwise a quick \"up, right\" combo would lose its first turn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the game run at the same speed on every computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Moves are timed, not tied to frames, so on a 144Hz monitor the snake moves exactly as fast as on a regular 60Hz one. Otherwise the game would run twice as fast on a faster screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if you fill the whole board?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's a win — the board has 400 cells, and filling all of them is extremely hard. The game recognizes that outcome and shows a separate message instead of the usual game-over screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, two ways: swipe across the board in the direction you want, or tap the on-screen buttons below it. The page won't scroll while you do, so it's comfortable to play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the game work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Once the page has loaded once, yes — everything runs in the browser. Nothing to download or install."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Snake</span>
+    </nav>
+    <h1 class="tool-title">Snake</h1>
+    <p class="tool-desc">That very game from feature phones. Eat food, grow longer, and don't crash — into a wall or into yourself. Three speeds, a wraparound-walls mode, and controls via arrow keys, WASD, or swipes on a phone. Your best score is saved in the browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="sn-bar">
+      <div class="sn-score-box">
+        <div class="sn-score"><b id="sn-score">0</b><span>score</span></div>
+        <div class="sn-score"><b id="sn-best">0</b><span>best</span></div>
+      </div>
+      <div class="sn-opts">
+        <label class="sn-field">
+          <span>Speed</span>
+          <select id="sn-speed">
+            <option value="easy">Relaxed</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Fast</option>
+          </select>
+        </label>
+        <label class="pwd-check sn-check">
+          <input type="checkbox" id="sn-walls">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Wraparound walls</span>
+        </label>
+        <button class="sn-btn" id="sn-restart" type="button">↻ Restart</button>
+      </div>
+    </div>
+
+    <div class="sn-wrap">
+      <div class="sn-board">
+        <canvas id="sn-canvas"></canvas>
+        <div class="sn-overlay" id="sn-overlay"></div>
+      </div>
+
+      <div class="sn-pad" id="sn-pad">
+        <button class="sn-dir sn-up" data-d="up" type="button">↑</button>
+        <button class="sn-dir sn-left" data-d="left" type="button">←</button>
+        <button class="sn-dir sn-down" data-d="down" type="button">↓</button>
+        <button class="sn-dir sn-right" data-d="right" type="button">→</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to play</h2>
+    <p>Controls are arrow keys or WASD, space to pause. On a phone, swipe across the board in the direction you want, or use the buttons below it. Every piece of food eaten grows the snake by one cell and adds a point, and every five points speeds the game up a bit.</p>
+    <p>You can't turn back on yourself: the snake can't move in the direction opposite to where it's heading, since that would instantly crash it into its own neck. But you can safely move into the cell currently occupied by the tip of the tail — by the time you arrive it will already have moved forward. That trick is what lets you survive once the board is nearly full.</p>
+
+    <h3>Wraparound-walls mode</h3>
+    <p>Turn this setting on and the snake stops crashing into the edges: leaving the right edge brings it back on the left, and leaving the top brings it out at the bottom. It makes the early game easier but the endgame harder — on a long snake, the walls no longer help you get your bearings, and it's easier to tangle yourself up in your own body.</p>
+
+    <h3>A couple of tricks for a high score</h3>
+    <p>Stick to the edges and travel along the walls, leaving the middle of the board free — that way you always have an escape route. Don't chase food in a straight line if it appears in a corner behind your body: go around it instead. And most important — don't think about where to turn right now, think about where you'll go after the next piece of food. Most losses don't come from missing a wall, but from cornering yourself three moves earlier.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is my best score saved?</div>
+        <div class="faq-a">Yes, your best score is stored in your browser and stays after you close the page. On another device or in incognito mode it'll start fresh — no data is sent anywhere.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Why does the snake sometimes not turn?</div>
+        <div class="faq-a">You can't do a 180-degree turn — the game skips that input. If you pressed two arrow keys very fast, they play out one at a time: the first on this tick, the second on the next. That's intentional — otherwise a quick "up, right" combo would lose its first turn.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the game run at the same speed on every computer?</div>
+        <div class="faq-a">Yes. Moves are timed, not tied to frames, so on a 144Hz monitor the snake moves exactly as fast as on a regular 60Hz one. Otherwise the game would run twice as fast on a faster screen.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What happens if you fill the whole board?</div>
+        <div class="faq-a">That's a win — the board has 400 cells, and filling all of them is extremely hard. The game recognizes that outcome and shows a separate message instead of the usual game-over screen.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I play on a phone?</div>
+        <div class="faq-a">Yes, two ways: swipe across the board in the direction you want, or tap the on-screen buttons below it. The page won't scroll while you do, so it's comfortable to play.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Does the game work offline?</div>
+        <div class="faq-a">Once the page has loaded once, yes — everything runs in the browser. Nothing to download or install.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="contrast-checker.html"><span class="rel-icon">◐</span><span class="rel-name">Contrast Checker</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">CSS Gradient Generator</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Balance a Reaction</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Color Converter HEX RGB</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Color Palette Generator</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Camera & Mic Test</span></a>
+    </div>
+    <p class="related-note">The "Games" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/snake.js?v=20261208"></script>
+</body>
+</html>

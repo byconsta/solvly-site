@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Resize Photo Online — Shrink or Enlarge an Image | Solvly</title>
+  <meta name="description" content="Free online image resizing tool. Set width and height in pixels or percent. No sign-up, files never uploaded to a server.">
+  <meta name="keywords" content="resize photo online, shrink image, resize image online, change photo resolution, scale an image">
+  <link rel="canonical" href="https://solvly.xyz/en/img-resize.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/img-resize.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/img-resize.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/img-resize.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/img-resize.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/img-resize.html">
+  <meta property="og:title" content="Resize Photo Online — Solvly">
+  <meta property="og:description" content="Resize a photo in pixels or percent right in your browser. No sign-up, files never go to a server.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/img-resize.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/img-resize.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Resize Photo Online — Shrink or Enlarge an Image">
+  <meta name="twitter:description" content="Free online image resizing tool. Set width and height in pixels or percent. No sign-up, files never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/img-resize.html#app",
+      "name": "Resize Photo",
+      "url": "https://solvly.xyz/en/img-resize.html",
+      "description": "Free online image resizing tool. Set width and height in pixels or percent. No sign-up, files never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Images",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resize Photo",
+          "item": "https://solvly.xyz/en/img-resize.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/img-resize.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are files uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Resizing happens through the Canvas API right in your browser. Your photos never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I enlarge an image?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technically yes — just enter a size larger than the original. But enlarging raster images always reduces quality, since the pixels get stretched. For enlarging, dedicated AI upscaling tools work better."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"keep proportions\" mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you change the width, the height is recalculated automatically so the aspect ratio stays the same. For example, for a 1920×1080 photo, setting the width to 960 will automatically make the height 540."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which format is best to save as?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG for photos, WebP for websites (smaller file size), PNG if you need transparency or exact colors with no loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What size should I use for high-density (Retina) screens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For sharp images on high-density screens, make the image twice as wide as it appears on the page: for a 600 px wide block, use a 1200 px wide image."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Resize Photo</span>
+    </nav>
+    <h1 class="tool-title">Resize Photo</h1>
+    <p class="tool-desc">Upload an image, set new dimensions in pixels or percent — the result downloads instantly. Files never leave your browser.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">📐</div>
+      <div class="img-dropzone-title">Drop an image here</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP, GIF · up to 30 MB</div>
+      <button class="btn-action" style="pointer-events:none;">Choose file</button>
+    </div>
+
+    <!-- EDITOR -->
+    <div id="resize-editor" style="display:none;">
+
+      <!-- Preview + info -->
+      <div class="resize-preview-wrap">
+        <div class="resize-preview-box">
+          <img id="preview-img" src="" alt="Preview">
+        </div>
+        <div class="resize-info">
+          <div class="resize-filename" id="resize-filename"></div>
+          <div class="resize-dims-orig" id="resize-dims-orig"></div>
+          <div class="resize-filesize" id="resize-filesize"></div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="resize-controls">
+
+        <!-- Mode tabs -->
+        <div class="resize-mode-tabs">
+          <button class="resize-mode-tab active" data-mode="px">Pixels</button>
+          <button class="resize-mode-tab" data-mode="pct">Percent</button>
+        </div>
+
+        <!-- Px mode -->
+        <div class="resize-inputs" id="mode-px">
+          <div class="resize-field">
+            <label class="resize-label">Width (px)</label>
+            <input type="number" id="inp-w" min="1" max="10000" class="resize-input">
+          </div>
+          <div class="resize-lock" id="lock-btn" title="Keep proportions">
+            🔒
+          </div>
+          <div class="resize-field">
+            <label class="resize-label">Height (px)</label>
+            <input type="number" id="inp-h" min="1" max="10000" class="resize-input">
+          </div>
+        </div>
+
+        <!-- Percent mode -->
+        <div class="resize-inputs" id="mode-pct" style="display:none;">
+          <div class="resize-field">
+            <label class="resize-label">Scale (%)</label>
+            <input type="number" id="inp-pct" min="1" max="1000" value="50" class="resize-input" style="max-width:140px;">
+          </div>
+          <div class="resize-result-dims" id="pct-result-dims"></div>
+        </div>
+
+        <!-- Quick presets -->
+        <div class="resize-presets" id="resize-presets">
+          <span class="resize-presets-label">Quick sizes:</span>
+          <button class="img-format-tab" data-pw="1920" data-ph="1080">1920×1080</button>
+          <button class="img-format-tab" data-pw="1280" data-ph="720">1280×720</button>
+          <button class="img-format-tab" data-pw="800" data-ph="600">800×600</button>
+          <button class="img-format-tab" data-pw="400" data-ph="400">400×400</button>
+          <button class="img-format-tab" data-pw="200" data-ph="200">200×200</button>
+        </div>
+
+        <!-- Format output -->
+        <div class="resize-row-inline">
+          <div class="img-setting-group">
+            <label class="img-setting-label">Save as</label>
+            <div class="img-format-tabs">
+              <button class="img-format-tab active" data-fmt="image/jpeg">JPG</button>
+              <button class="img-format-tab" data-fmt="image/png">PNG</button>
+              <button class="img-format-tab" data-fmt="image/webp">WebP</button>
+            </div>
+          </div>
+          <div class="img-setting-group" id="quality-group">
+            <label class="img-setting-label">Quality: <strong id="resize-q-val">90</strong>%</label>
+            <input type="range" id="resize-q" min="10" max="100" value="90" step="5" class="img-range">
+          </div>
+        </div>
+
+        <!-- New size preview -->
+        <div class="resize-new-dims" id="resize-new-dims"></div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn-action" id="btn-resize">📐 Resize</button>
+          <button class="btn-action-outline" id="btn-reset">Reset</button>
+        </div>
+
+      </div>
+
+      <!-- Result -->
+      <div id="resize-result" style="display:none;margin-top:24px;">
+        <div class="section-header">
+          <span class="section-title">Result</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="resize-result-wrap">
+          <div class="resize-result-preview">
+            <img id="result-img" src="" alt="Result">
+          </div>
+          <div class="resize-result-info">
+            <div class="resize-result-stat">
+              <span class="resize-stat-label">Size</span>
+              <span class="resize-stat-val" id="res-dims"></span>
+            </div>
+            <div class="resize-result-stat">
+              <span class="resize-stat-label">File</span>
+              <span class="resize-stat-val" id="res-size"></span>
+            </div>
+            <div class="resize-result-stat">
+              <span class="resize-stat-label">Savings</span>
+              <span class="resize-stat-val" id="res-saving"></span>
+            </div>
+            <button class="btn-action" id="btn-download" style="margin-top:12px;width:100%;">⬇ Download</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to resize a photo online</h2>
+    <p>The tool lets you set exact dimensions in pixels or scale an image by a percentage of the original. The "keep proportions" option won't let the image stretch out of shape — the height adjusts to the width automatically.</p>
+
+    <h3>When you need to resize</h3>
+    <ul>
+      <li>Uploading a photo to a website or social media with a pixel limit</li>
+      <li>Shrinking an avatar or thumbnail to the right format</li>
+      <li>Preparing images for an email newsletter</li>
+      <li>Creating thumbnails for a product catalog</li>
+      <li>Quickly shrinking a phone photo before sending it</li>
+    </ul>
+
+    <h3>Popular sizes</h3>
+    <ul>
+      <li><strong>1920×1080</strong> — Full HD, background images for websites</li>
+      <li><strong>1280×720</strong> — HD, banners and covers</li>
+      <li><strong>800×600</strong> — a classic size for articles</li>
+      <li><strong>400×400</strong> — social media avatars</li>
+      <li><strong>200×200</strong> — icons and thumbnails</li>
+    </ul>
+
+    <!-- ENRICH-EN -->
+    <h3>How to calculate the height for a given width</h3>
+    <p>New height = original height × new width ÷ original width. For example, for a 4000×3000 photo at 1200 px wide, the height is 3000 × 1200 ÷ 4000 = 900 px. Need other ratios such as 16:9 or 4:3? Use the <a href="aspect-ratio.html">Aspect Ratio Calculator</a>.</p>
+
+    <h3>Sizes for printing</h3>
+    <p>For print, pixels and resolution both matter: size in pixels = size in inches × DPI. At 300 DPI a 4×6 in print needs 1200×1800 px, a US Letter page (8.5×11 in) needs 2550×3300 px, and an A4 sheet (210×297 mm) needs 2480×3508 px. With fewer pixels the print will look soft.</p>
+
+    <h3>Workflow for the web</h3>
+    <p>Resize first, then shrink the file with the <a href="img-compress.html">Image Compressor</a>. Always resize from the original: each re-save of a JPG loses a little quality.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Are files uploaded to a server?</div>
+        <div class="faq-a">No. Resizing happens through the Canvas API right in your browser. Your photos never leave your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I enlarge an image?</div>
+        <div class="faq-a">Technically yes — just enter a size larger than the original. But enlarging raster images always reduces quality, since the pixels get stretched. For enlarging, dedicated AI upscaling tools work better.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What does "keep proportions" mean?</div>
+        <div class="faq-a">When you change the width, the height is recalculated automatically so the aspect ratio stays the same. For example, for a 1920×1080 photo, setting the width to 960 will automatically make the height 540.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Which format is best to save as?</div>
+        <div class="faq-a">JPG for photos, WebP for websites (smaller file size), PNG if you need transparency or exact colors with no loss.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">What size should I use for high-density (Retina) screens?</div>
+        <div class="faq-a">For sharp images on high-density screens, make the image twice as wide as it appears on the page: for a 600 px wide block, use a 1200 px wide image.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/img-crop.html"><span class="rel-icon">✂️</span><span class="rel-name">Crop Image</span></a>
+      <a class="rel-card" href="/en/img-annotate.html"><span class="rel-icon">✏️</span><span class="rel-name">Annotate Photo</span></a>
+      <a class="rel-card" href="/en/img-rotate.html"><span class="rel-icon">🔄</span><span class="rel-name">Rotate Photo</span></a>
+      <a class="rel-card" href="/en/img-to-text.html"><span class="rel-icon">🔍</span><span class="rel-name">Image to Text (OCR)</span></a>
+      <a class="rel-card" href="/en/img-upscale.html"><span class="rel-icon">🔍</span><span class="rel-name">Image Upscaler</span></a>
+      <a class="rel-card" href="/en/img-to-svg.html"><span class="rel-icon">✏️</span><span class="rel-name">Image to SVG Vector</span></a>
+    </div>
+    <p class="related-note">The "Images" section and other categories are on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+    <script src="/js/img-resize.js?v=20261208"></script>
+</body>
+</html>

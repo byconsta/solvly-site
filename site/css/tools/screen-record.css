@@ -1,0 +1,176 @@
+/* ===== ЗАПИСЬ ЭКРАНА ===== */
+/* Общее из tool-base.css: .btn-action, .btn-action-outline, .pwd-check, .toast */
+
+.sr-support {
+  display: none;
+  padding: 13px 16px;
+  margin-bottom: 16px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  border-radius: 10px;
+}
+.sr-support.is-bad {
+  display: block;
+  color: #92400E;
+  background: #FFFBEB;
+  border: 1.5px solid #FDE68A;
+}
+
+/* --- панель --- */
+.sr-panel {
+  padding: 26px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.2s, background 0.2s;
+}
+.sr-panel.is-recording {
+  background: #FEF2F2;
+  border-color: #FCA5A5;
+}
+.sr-panel.is-paused {
+  background: #FFFBEB;
+  border-color: #FDE68A;
+}
+
+/* --- таймер --- */
+.sr-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.sr-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--border);
+  flex-shrink: 0;
+}
+.is-recording .sr-dot {
+  background: #DC2626;
+  animation: sr-pulse 1.2s infinite;
+}
+.is-paused .sr-dot { background: #F59E0B; animation: none; }
+@keyframes sr-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.85); }
+}
+.sr-timer {
+  font-size: 38px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+.is-recording .sr-timer { color: #DC2626; }
+
+/* --- кнопки --- */
+.sr-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.sr-start { min-width: 200px; }
+.sr-controls .btn-action-outline { padding: 12px 20px; }
+.sr-controls button:disabled { opacity: 0.45; cursor: default; }
+.sr-stop:not(:disabled) { color: #DC2626; border-color: #FECACA; }
+.sr-stop:not(:disabled):hover { background: #FEF2F2; border-color: #EF4444; }
+
+/* --- опции --- */
+.sr-opts {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.sr-hint {
+  margin: 0 0 20px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  text-align: center;
+}
+
+.sr-selects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+.sr-field { display: flex; flex-direction: column; gap: 5px; }
+.sr-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sr-field select {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.sr-field select:focus { border-color: var(--accent); }
+.sr-field select option:disabled { color: #B0B7C3; }
+
+/* --- результат --- */
+.sr-result { display: none; margin-top: 22px; }
+.sr-result.show { display: block; }
+#preview {
+  width: 100%;
+  max-height: 460px;
+  background: #0F172A;
+  border-radius: var(--radius);
+  display: block;
+}
+.sr-result-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.sr-result-meta { font-size: 13.5px; font-weight: 600; color: var(--muted); }
+.sr-result-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.sr-result-btns .btn-action-outline { padding: 12px 18px; }
+
+/* --- обратный отсчёт --- */
+.sr-countdown {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 130px;
+  font-weight: 800;
+  color: #fff;
+  background: rgba(15, 23, 42, 0.72);
+  z-index: 9999;
+}
+.sr-countdown.show { display: flex; }
+
+/* --- мобильные --- */
+@media (max-width: 600px) {
+  .sr-panel { padding: 20px 16px; }
+  .sr-timer { font-size: 30px; }
+  .sr-controls { flex-direction: column; }
+  .sr-controls button { width: 100%; min-width: 0; }
+  .sr-opts { gap: 12px; flex-direction: column; align-items: flex-start; }
+  .sr-result-btns { width: 100%; }
+  .sr-result-btns button { flex: 1; }
+  .sr-countdown { font-size: 90px; }
+}

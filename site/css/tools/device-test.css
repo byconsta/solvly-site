@@ -1,0 +1,219 @@
+/* ===== DEVICE TEST (камера + микрофон) ===== */
+
+/* Надёжное скрытие: [hidden] по умолчанию имеет нулевую специфичность
+   и перебивается любым .class{display:flex}. Форсируем на элементах инструмента. */
+.converter [hidden],
+.dt-panel [hidden],
+.dt-alert[hidden] { display: none !important; }
+
+/* Баннер приватности */
+.dt-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--accent-light);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+.dt-privacy-icon { flex-shrink: 0; font-size: 16px; }
+
+/* Алерт (не-HTTPS / нет поддержки) */
+.dt-alert {
+  background: #FEF2F2;
+  border: 1.5px solid #FECACA;
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #B91C1C;
+  margin-bottom: 20px;
+}
+
+/* Сетка из двух панелей */
+.dt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.dt-panel {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dt-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dt-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+.dt-panel-ico { font-size: 18px; }
+
+/* Статус-бейдж */
+.dt-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.dt-status[data-state="idle"] { color: var(--muted);  background: #fff; border: 1px solid var(--border); }
+.dt-status[data-state="wait"] { color: #B45309;        background: #FFFBEB; border: 1px solid #FDE68A; }
+.dt-status[data-state="ok"]   { color: #16A34A;        background: #F0FDF4; border: 1px solid #BBF7D0; }
+.dt-status[data-state="err"]  { color: #B91C1C;        background: #FEF2F2; border: 1px solid #FECACA; }
+
+/* Видео-превью */
+.dt-video-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #0F172A;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.dt-video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scaleX(-1); /* зеркалим как в вебкам-превью */
+}
+.dt-video-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #94A3B8;
+  font-size: 13px;
+  text-align: center;
+  padding: 20px;
+}
+.dt-video-ph-ico { font-size: 40px; opacity: 0.5; }
+
+/* Кнопки управления */
+.dt-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Строка выбора устройства */
+.dt-device-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dt-device-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.dt-device-row .select-wrap { width: 100%; }
+.dt-device-row .select-wrap select { width: 100%; }
+
+/* Мета камеры (разрешение/fps) */
+.dt-meta {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* Снимок */
+.dt-shot-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dt-shot-row img {
+  width: 100%;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  transform: scaleX(-1);
+}
+
+/* ===== VU-метр микрофона ===== */
+.dt-meter-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dt-meter {
+  position: relative;
+  width: 100%;
+  height: 20px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.dt-meter-fill {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 0%;
+  background: linear-gradient(90deg, #22C55E 0%, #22C55E 60%, #EAB308 80%, #EF4444 100%);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.05s linear;
+}
+.dt-meter-peak {
+  position: absolute;
+  top: -2px; bottom: -2px;
+  left: 0%;
+  width: 2px;
+  background: var(--text);
+  opacity: 0.55;
+  transition: left 0.08s linear;
+}
+.dt-meter-scale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+}
+.dt-meter-hint {
+  font-size: 13px;
+  color: var(--muted);
+  transition: color 0.2s;
+}
+.dt-meter-hint.ok { color: #16A34A; font-weight: 600; }
+
+/* «Слышать себя» */
+.dt-echo-check { margin-top: -4px; }
+.dt-echo-warn {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #B45309;
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+
+/* Мобильные */
+@media (max-width: 720px) {
+  .dt-grid { grid-template-columns: 1fr; }
+}

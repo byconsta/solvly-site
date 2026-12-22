@@ -1,0 +1,208 @@
+/* ===== VAT CALCULATOR ===== */
+.vat-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.vat-mode-tabs {
+  display: flex;
+  gap: 0;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 4px;
+  border: 1.5px solid var(--border);
+  width: fit-content;
+}
+
+.vat-mode-tab {
+  padding: 10px 24px;
+  background: none;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.vat-mode-tab.active {
+  background: #fff;
+  color: var(--accent);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.vat-mode-desc {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: -12px;
+}
+
+.vat-inputs {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.vat-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.vat-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.vat-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.vat-input {
+  width: 100%;
+  padding: 14px 44px 14px 18px;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.vat-input:focus { border-color: var(--accent); }
+.vat-input::-webkit-outer-spin-button,
+.vat-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.vat-input[type=number] { -moz-appearance: textfield; }
+
+.vat-input-suffix {
+  position: absolute;
+  right: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.vat-rate-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.vat-rate-presets {
+  display: flex;
+  gap: 6px;
+}
+
+/* RESULT CARDS */
+.vat-result-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.vat-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px 18px;
+  border: 1.5px solid var(--border);
+  position: relative;
+}
+
+.vat-card.accent {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.vat-card-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.vat-card.accent .vat-card-label { color: var(--accent); }
+
+.vat-card-value {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+  word-break: break-all;
+}
+
+.vat-card.accent .vat-card-value { color: var(--accent); }
+
+.vat-copy-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+
+.vat-copy-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: #fff;
+}
+
+/* FORMULA */
+.vat-formula {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+.vat-formula-part {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.vat-formula-part.accent { color: var(--accent); }
+
+.vat-formula-op {
+  font-size: 18px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+@media (max-width: 600px) {
+  .vat-result-cards { grid-template-columns: 1fr; }
+  .vat-card-value { font-size: 18px; }
+  .vat-mode-tab { padding: 8px 16px; font-size: 13px; }
+}

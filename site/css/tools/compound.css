@@ -1,0 +1,28 @@
+/* ===== COMPOUND INTEREST ===== */
+.ci-wrap { display: flex; flex-direction: column; gap: 18px; max-width: 760px; margin: 0 auto; }
+.ci-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.ci-field { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.ci-wide { grid-column: 1 / -1; }
+.ci-field input, .ci-field select { width: 100%; box-sizing: border-box; padding: 11px 12px; font-family: 'Inter', sans-serif; font-size: 16px; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 10px; outline: none; }
+.ci-field input:focus, .ci-field select:focus { border-color: var(--accent); }
+.ci-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.ci-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ci-card span { font-size: 12px; font-weight: 600; color: var(--muted); }
+.ci-card b { font-size: 20px; font-weight: 800; color: var(--text); word-break: break-word; }
+.ci-main { background: var(--accent-light, #eff4ff); border-color: transparent; }
+.ci-main b { color: var(--accent); font-size: 24px; }
+.ci-bar { display: flex; height: 16px; border-radius: 999px; overflow: hidden; background: var(--border); }
+.ci-bar-inv { background: var(--accent); transition: width .3s; }
+.ci-bar-int { background: #22c55e; transition: width .3s; }
+.ci-legend { display: flex; gap: 18px; font-size: 13px; color: var(--muted); justify-content: center; }
+.ci-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.ci-dot-inv { background: var(--accent); }
+.ci-dot-int { background: #22c55e; }
+.ci-tbl-title { font-size: 16px; font-weight: 700; margin: 8px 0 0; }
+.ci-tbl-wrap { overflow-x: auto; border: 1.5px solid var(--border); border-radius: var(--radius); }
+.ci-tbl { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 14px; }
+.ci-tbl th, .ci-tbl td { padding: 9px 14px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.ci-tbl th:first-child, .ci-tbl td:first-child { text-align: left; }
+.ci-tbl th { font-size: 12px; font-weight: 700; color: var(--muted); background: var(--surface); }
+.ci-tbl tbody tr:last-child td { border-bottom: none; font-weight: 700; }
+@media (max-width: 640px) { .ci-cards { grid-template-columns: 1fr; } .ci-form { grid-template-columns: 1fr; } }

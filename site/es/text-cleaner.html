@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Limpiar Texto Online — Quitar HTML, Espacios Extra y Caracteres Invisibles | Solvly</title>
+  <meta name="description" content="Limpieza de texto gratuita: elimina etiquetas HTML, espacios extra, líneas vacías, caracteres invisibles y saltos de línea. Todo se procesa en el navegador.">
+  <meta name="keywords" content="limpiar texto online, quitar etiquetas html del texto, eliminar espacios extra, quitar saltos de línea, limpiar formato de texto, caracteres invisibles">
+  <link rel="canonical" href="https://solvly.xyz/es/text-cleaner.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/text-cleaner.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/text-cleaner.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/text-cleaner.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/text-cleaner.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/text-cleaner.html">
+  <meta property="og:title" content="Limpiar Texto Online — Solvly">
+  <meta property="og:description" content="Quita HTML, espacios extra, caracteres invisibles y saltos de línea — el texto quedará limpio.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/text-cleaner.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/text-cleaner.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Limpiar Texto Online — Quitar HTML, Espacios Extra y Caracteres Invisibles">
+  <meta name="twitter:description" content="Limpieza de texto gratuita: elimina etiquetas HTML, espacios extra, líneas vacías, caracteres invisibles y saltos de línea. Todo se procesa en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/text-cleaner.html#app",
+      "name": "Limpiar texto",
+      "url": "https://solvly.xyz/es/text-cleaner.html",
+      "description": "Limpieza de texto gratuita: elimina etiquetas HTML, espacios extra, líneas vacías, caracteres invisibles y saltos de línea. Todo se procesa en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Texto",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Limpiar texto",
+          "item": "https://solvly.xyz/es/text-cleaner.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/text-cleaner.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿El texto se envía a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todo el procesamiento ocurre en tu navegador, en tu dispositivo. Puedes limpiar documentos de trabajo y correspondencia sin problema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el texto pegado desde un PDF queda cortado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los PDF no tienen párrafos en el sentido habitual — tienen líneas colocadas por coordenadas. Al copiarlas, cada línea se convierte en una línea aparte, y las palabras partidas por un guion al final de línea quedan rotas. El preset «Texto de PDF» une esas palabras y reagrupa las líneas en párrafos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia «quitar etiquetas HTML» de «decodificar entidades»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo primero elimina las propias etiquetas, como <p> y <div>. Lo segundo convierte las entidades codificadas en caracteres normales: &nbsp; se convierte en un espacio, &amp; en un ampersand, &quot; en una comilla. A menudo hacen falta las dos reglas a la vez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede deshacer la limpieza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El texto original permanece intacto en el campo izquierdo — desmarca las casillas y el resultado se recalcula. No se pierde nada: las reglas se vuelven a aplicar al original cada vez que cambia algo."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Limpiar texto</span>
+    </nav>
+    <h1 class="tool-title">Limpiar texto</h1>
+    <p class="tool-desc">Quita etiquetas HTML, espacios extra, caracteres invisibles y saltos de línea de tu texto. Elige las reglas que necesites — el resultado se actualiza al instante.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- PRESETS -->
+    <div class="tc-presets">
+      <span class="tc-presets-label">Presets rápidos:</span>
+      <button class="format-copy" data-preset="web">Texto de un sitio web</button>
+      <button class="format-copy" data-preset="pdf">Texto de PDF</button>
+      <button class="format-copy" data-preset="soft">Limpieza ligera</button>
+      <button class="format-copy" data-preset="hard">Solo letras</button>
+      <button class="format-copy" data-preset="none">Restablecer</button>
+    </div>
+
+    <!-- REGLAS -->
+    <div class="tc-rules">
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Marcado y caracteres</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="html" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar etiquetas HTML</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="entities">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Decodificar entidades HTML (&amp;nbsp; → espacio)</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="invisible" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar caracteres invisibles</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="emoji">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar emojis</span>
+        </label>
+      </div>
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Espacios y líneas</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="spaces" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Colapsar espacios repetidos</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="trim" checked>
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar espacios en los bordes de las líneas</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="empty">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Eliminar líneas vacías</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="breaks">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Unir en un solo párrafo (quitar saltos de línea)</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="hyphen">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Unir palabras partidas por un guion</span>
+        </label>
+      </div>
+
+      <div class="tc-rule-group">
+        <span class="tc-group-title">Contenido</span>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="urls">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar enlaces</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="numbers">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar números</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="punct">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Quitar signos de puntuación</span>
+        </label>
+        <label class="pwd-check tc-rule">
+          <input type="checkbox" class="rule" data-rule="quotes">
+          <span class="pwd-check-box"></span>
+          <span class="pwd-check-label">Normalizar comillas y guiones</span>
+        </label>
+      </div>
+
+    </div>
+
+    <!-- CAMPOS -->
+    <div class="tc-panes">
+      <div class="tc-pane">
+        <div class="tc-pane-head">
+          <span class="textarea-label">Texto original</span>
+          <button class="format-copy" id="btn-clear-in">Borrar</button>
+        </div>
+        <textarea id="input" class="tc-textarea" spellcheck="false" placeholder="Pega el texto aquí…"></textarea>
+        <div class="tc-stat" id="stat-in">0 caracteres</div>
+      </div>
+
+      <div class="tc-pane">
+        <div class="tc-pane-head">
+          <span class="textarea-label">Resultado</span>
+          <div class="tc-pane-actions">
+            <button class="format-copy" id="btn-copy">Copiar</button>
+            <button class="format-copy" id="btn-download">Descargar .txt</button>
+          </div>
+        </div>
+        <textarea id="output" class="tc-textarea tc-textarea--out" spellcheck="false" readonly placeholder="Aquí aparecerá el texto limpio"></textarea>
+        <div class="tc-stat" id="stat-out">0 caracteres</div>
+      </div>
+    </div>
+
+    <!-- RESUMEN -->
+    <div class="tc-summary" id="summary" style="display:none;"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Para qué limpiar el texto</h2>
+    <p>El texto copiado desde un navegador, un PDF o un documento rara vez está limpio. Junto con las letras llegan etiquetas HTML, espacios de no separación, guiones suaves, sangrías dobles y caracteres invisibles que no se ven en el editor pero que rompen la maquetación, la búsqueda y la importación de datos. Esta herramienta elimina la suciedad según las reglas que elijas — directamente en el navegador, sin enviar el texto a ningún servidor.</p>
+
+    <h3>Qué son los caracteres invisibles</h3>
+    <p>Son caracteres sin forma gráfica: espacios de no separación, espacios de ancho cero, guiones suaves, marcas de dirección de escritura. El texto se ve normal, pero una búsqueda de una palabra no encuentra coincidencias, y al importarlo a una base de datos aparecen valores extraños. Esto ocurre con especial frecuencia al copiar desde páginas web y desde PDF.</p>
+
+    <h3>Presets listos para usar</h3>
+    <ul>
+      <li><strong>Texto de un sitio web</strong> — quita el marcado, los caracteres invisibles y los espacios sobrantes. Adecuado cuando copiaste un artículo directamente del navegador.</li>
+      <li><strong>Texto de PDF</strong> — además une las palabras partidas por un guion al final de línea y reagrupa las líneas en párrafos. Los PDF rompen el texto línea por línea, y sin esto el resultado queda irregular.</li>
+      <li><strong>Limpieza ligera</strong> — solo espacios y bordes de línea, el contenido no se toca.</li>
+      <li><strong>Solo letras</strong> — limpieza máxima: sin números, signos de puntuación ni enlaces. Necesario para análisis lingüístico y preparación de listas de palabras.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿El texto se envía a un servidor?</div>
+        <div class="faq-a">No. Todo el procesamiento ocurre en tu navegador, en tu dispositivo. Puedes limpiar documentos de trabajo y correspondencia sin problema.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué el texto pegado desde un PDF queda cortado?</div>
+        <div class="faq-a">Los PDF no tienen párrafos en el sentido habitual — tienen líneas colocadas por coordenadas. Al copiarlas, cada línea se convierte en una línea aparte, y las palabras partidas por un guion al final de línea quedan rotas. El preset «Texto de PDF» une esas palabras y reagrupa las líneas en párrafos.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿En qué se diferencia «quitar etiquetas HTML» de «decodificar entidades»?</div>
+        <div class="faq-a">Lo primero elimina las propias etiquetas, como &lt;p&gt; y &lt;div&gt;. Lo segundo convierte las entidades codificadas en caracteres normales: &amp;nbsp; se convierte en un espacio, &amp;amp; en un ampersand, &amp;quot; en una comilla. A menudo hacen falta las dos reglas a la vez.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede deshacer la limpieza?</div>
+        <div class="faq-a">El texto original permanece intacto en el campo izquierdo — desmarca las casillas y el resultado se recalcula. No se pierde nada: las reglas se vuelven a aplicar al original cada vez que cambia algo.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="typograf.html"><span class="rel-icon">«»</span><span class="rel-name">Corrector tipográfico</span></a>
+      <a class="rel-card" href="editor.html"><span class="rel-icon">✏️</span><span class="rel-name">Editor de texto</span></a>
+      <a class="rel-card" href="spellcheck.html"><span class="rel-icon">✍️</span><span class="rel-name">Corrector ortográfico</span></a>
+      <a class="rel-card" href="counter.html"><span class="rel-icon">🔢</span><span class="rel-name">Contador de caracteres y palabras</span></a>
+      <a class="rel-card" href="/es/text-diff.html"><span class="rel-icon">🔀</span><span class="rel-name">Comparar textos (diff)</span></a>
+      <a class="rel-card" href="/es/translate.html"><span class="rel-icon">🌐</span><span class="rel-name">Traductor de texto</span></a>
+    </div>
+    <p class="related-note">La sección «Texto» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/text-cleaner.js?v=20261208"></script>
+</body>
+</html>

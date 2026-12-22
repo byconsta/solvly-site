@@ -1,0 +1,175 @@
+/* ===== PDF В КАРТИНКИ ===== */
+
+.pi-settings,
+.pi-progress,
+.pi-result {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.pi-file {
+  font-size: 13px;
+  color: var(--muted);
+  word-break: break-all;
+  margin-bottom: 22px;
+}
+.pi-file strong { color: var(--text); }
+
+.pi-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.pi-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.pi-input {
+  width: 100%;
+  max-width: 380px;
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.pi-input:focus { border-color: var(--accent); }
+.pi-input::placeholder { color: var(--muted); }
+
+.pi-select {
+  width: 100%;
+  max-width: 380px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+.pi-select:focus { border-color: var(--accent); }
+
+.pi-hint {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.pi-hint code {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 12px;
+  padding: 1px 5px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+/* Разбор выбора страниц не удался — подсказка становится тревожной.
+   Отдельный цвет, а не всплывающее окно: человек правит строку тут же. */
+.pi-hint.err  { color: #B91C1C; font-weight: 500; }
+.pi-hint.warn { color: #92400E; font-weight: 500; }
+
+.pi-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.pi-actions .btn-action,
+.pi-actions .btn-action-outline {
+  justify-content: center;
+  line-height: 1;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+
+/* Прогресс */
+.pi-progress { text-align: center; }
+
+.pi-progress-bar {
+  height: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pi-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.pi-progress-text {
+  margin: 12px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Результат */
+.pi-result-info {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+/* Сетка подстраивается сама: на телефоне один столбец, на широком экране
+   столько, сколько влезет по 190 пикселей. */
+.pi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.pi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* Тень и белая подложка: страницы документа обычно белые, и без них
+   картинка сливалась бы с карточкой. */
+.pi-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.pi-meta {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.pi-card .format-copy {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .pi-input,
+  .pi-select { max-width: 100%; }
+  .pi-grid   { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+}

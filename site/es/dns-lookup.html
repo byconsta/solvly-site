@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DNS Lookup Online — Verificar Registros DNS de un Dominio (A, MX, TXT, NS) | Solvly</title>
+  <meta name="description" content="Verificación gratuita de registros DNS de un dominio online. Consulta registros A, AAAA, MX, TXT, NS, CNAME, SOA, CAA con TTL y prioridades. Sin registro.">
+  <meta name="keywords" content="dns lookup online, verificar registros dns, mx lookup, consultar dns de un dominio, registro a de dominio, verificar registro txt">
+  <link rel="canonical" href="https://solvly.xyz/es/dns-lookup.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/dns-lookup.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/dns-lookup.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/dns-lookup.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/dns-lookup.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/dns-lookup.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/dns-lookup.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="DNS Lookup Online — Verificar Registros DNS de un Dominio (A, MX, TXT, NS)">
+  <meta property="og:description" content="Verificación gratuita de registros DNS de un dominio online. Consulta registros A, AAAA, MX, TXT, NS, CNAME, SOA, CAA con TTL y prioridades. Sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/dns-lookup.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DNS Lookup Online — Verificar Registros DNS de un Dominio (A, MX, TXT, NS)">
+  <meta name="twitter:description" content="Verificación gratuita de registros DNS de un dominio online. Consulta registros A, AAAA, MX, TXT, NS, CNAME, SOA, CAA con TTL y prioridades. Sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/dns-lookup.html#app",
+      "name": "DNS Lookup",
+      "url": "https://solvly.xyz/es/dns-lookup.html",
+      "description": "Verificación gratuita de registros DNS de un dominio online. Consulta registros A, AAAA, MX, TXT, NS, CNAME, SOA, CAA con TTL y prioridades. Sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "DNS Lookup",
+          "item": "https://solvly.xyz/es/dns-lookup.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/dns-lookup.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué significa la prioridad de los registros MX?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La prioridad determina el orden en que se usan los servidores de correo. Un número menor (por ejemplo, 10) indica mayor prioridad — ese servidor se usa primero. Si no está disponible, el correo va al servidor con la siguiente prioridad (por ejemplo, 20)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es el TTL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El TTL (Time To Live) es el tiempo, en segundos, que un registro se guarda en caché en los servidores DNS. Por ejemplo, un TTL de 3600 significa que los cambios del registro no se aplicarán antes de una hora."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué los cambios de DNS no se ven de inmediato?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Debido al caché por TTL, los cambios en los registros DNS se propagan gradualmente — normalmente desde unos minutos hasta 48 horas. Nuestra herramienta consulta los registros directamente, por lo que muestra los datos actuales más rápido."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>DNS Lookup</span>
+    </nav>
+    <h1 class="tool-title">DNS Lookup</h1>
+    <p class="tool-desc">Introduce un dominio y obtén sus registros DNS: direcciones IP, servidores de correo, registros TXT y más. La verificación se hace mediante DNS seguro directamente en el navegador.</p>
+  </section>
+
+  <section class="converter">
+    <div class="dns-wrap">
+
+      <!-- Entrada -->
+      <div class="dns-input-row">
+        <input type="text" id="dns-domain" class="dns-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-lookup">Comprobar</button>
+      </div>
+
+      <!-- Tipos de registro -->
+      <div class="dns-types" id="dns-types">
+        <button class="dns-type-btn active" data-type="ALL">ALL</button>
+        <button class="dns-type-btn" data-type="A">A</button>
+        <button class="dns-type-btn" data-type="AAAA">AAAA</button>
+        <button class="dns-type-btn" data-type="MX">MX</button>
+        <button class="dns-type-btn" data-type="CNAME">CNAME</button>
+        <button class="dns-type-btn" data-type="NS">NS</button>
+        <button class="dns-type-btn" data-type="TXT">TXT</button>
+        <button class="dns-type-btn" data-type="SOA">SOA</button>
+        <button class="dns-type-btn" data-type="CAA">CAA</button>
+      </div>
+
+      <!-- Carga -->
+      <div id="dns-loading" class="dns-loading" style="display:none;">
+        <div class="spell-spinner"></div>
+        <span>Consultando DNS...</span>
+      </div>
+
+      <!-- Error -->
+      <div id="dns-error" class="dns-error" style="display:none;"></div>
+
+      <!-- Resultados -->
+      <div id="dns-results" style="display:none;"></div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué son los registros DNS</h2>
+    <p>DNS (Domain Name System) es un sistema que vincula nombres de dominio con direcciones IP y otra información sobre el dominio. Los registros DNS son configuraciones que determinan a dónde apunta el dominio, qué servidores gestionan el correo y cómo se verifica la autenticidad.</p>
+
+    <h3>Tipos de registros DNS</h3>
+    <ul>
+      <li><strong>A</strong> — dirección IPv4 del servidor donde está alojado el sitio</li>
+      <li><strong>AAAA</strong> — dirección IPv6 del servidor</li>
+      <li><strong>MX</strong> — servidores de correo del dominio y sus prioridades</li>
+      <li><strong>CNAME</strong> — alias que apunta a otro dominio</li>
+      <li><strong>NS</strong> — servidores DNS que gestionan el dominio</li>
+      <li><strong>TXT</strong> — registros de texto (SPF, DKIM, verificaciones)</li>
+      <li><strong>SOA</strong> — información básica sobre la zona DNS</li>
+      <li><strong>CAA</strong> — qué autoridades de certificación pueden emitir SSL para el dominio</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significa la prioridad de los registros MX?</div>
+        <div class="faq-a">La prioridad determina el orden en que se usan los servidores de correo. Un número menor (por ejemplo, 10) indica mayor prioridad — ese servidor se usa primero. Si no está disponible, el correo va al servidor con la siguiente prioridad (por ejemplo, 20).</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es el TTL?</div>
+        <div class="faq-a">El TTL (Time To Live) es el tiempo, en segundos, que un registro se guarda en caché en los servidores DNS. Por ejemplo, un TTL de 3600 significa que los cambios del registro no se aplicarán antes de una hora.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué los cambios de DNS no se ven de inmediato?</div>
+        <div class="faq-a">Debido al caché por TTL, los cambios en los registros DNS se propagan gradualmente — normalmente desde unos minutos hasta 48 horas. Nuestra herramienta consulta los registros directamente, por lo que muestra los datos actuales más rápido.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="ssl-check.html"><span class="rel-icon">🔒</span><span class="rel-name">Verificación de Certificado SSL</span></a>
+      <a class="rel-card" href="security-check.html"><span class="rel-icon">🛡️</span><span class="rel-name">Verificación de Código y Enlaces</span></a>
+      <a class="rel-card" href="http-headers.html"><span class="rel-icon">📡</span><span class="rel-name">Cabeceras HTTP y Redirecciones</span></a>
+      <a class="rel-card" href="cms-detect.html"><span class="rel-icon">🔎</span><span class="rel-name">Detectar CMS del Sitio</span></a>
+      <a class="rel-card" href="uptime.html"><span class="rel-icon">🩺</span><span class="rel-name">Disponibilidad del Sitio</span></a>
+      <a class="rel-card" href="port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Verificación de Puerto</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/dns-lookup.js?v=20261208"></script>
+</body>
+</html>

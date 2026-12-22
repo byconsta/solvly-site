@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Verificador de contraste de colores online — WCAG AA y AAA | Solvly</title>
+  <meta name="description" content="Verificador gratuito de contraste entre texto y fondo según el estándar WCAG. Coeficiente de contraste, calificaciones AA y AAA, vista previa en vivo y sugerencia de tonos aprobados.">
+  <meta name="keywords" content="verificador de contraste, contraste de colores wcag, coeficiente de contraste, accesibilidad de texto, contrast checker online, legibilidad de texto">
+  <link rel="canonical" href="https://solvly.xyz/es/contrast-checker.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/contrast-checker.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/contrast-checker.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/contrast-checker.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/contrast-checker.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/contrast-checker.html">
+  <meta property="og:title" content="Verificador de contraste de colores — Solvly">
+  <meta property="og:description" content="Comprueba el contraste entre texto y fondo según WCAG: coeficiente, calificaciones AA/AAA, vista previa en vivo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/contrast-checker.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/contrast-checker.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Verificador de contraste de colores online — WCAG AA y AAA">
+  <meta name="twitter:description" content="Verificador gratuito de contraste entre texto y fondo según el estándar WCAG. Coeficiente de contraste, calificaciones AA y AAA, vista previa en vivo y sugerencia de tonos aprobados.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/contrast-checker.html#app",
+      "name": "Verificador de contraste",
+      "url": "https://solvly.xyz/es/contrast-checker.html",
+      "description": "Verificador gratuito de contraste entre texto y fondo según el estándar WCAG. Coeficiente de contraste, calificaciones AA y AAA, vista previa en vivo y sugerencia de tonos aprobados.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Diseño",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verificador de contraste",
+          "item": "https://solvly.xyz/es/contrast-checker.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/contrast-checker.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué significan AA y AAA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son niveles de conformidad del estándar de accesibilidad WCAG. AA es el nivel habitual al que aspira la mayoría de los sitios, y el que suelen citar las leyes de accesibilidad. AAA es un nivel más exigente: es más difícil de cumplir y se justifica cuando la audiencia incluye a personas con discapacidad visual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué se considera texto grande?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según el estándar, a partir de 24px en peso normal o 18.66px en negrita. El umbral es más flexible para ese texto porque las letras grandes se leen bien incluso con menos contraste."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el amarillo sobre blanco no aprueba la verificación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque el contraste se calcula a partir del brillo, no de la diferencia de matiz. El amarillo es muy claro — su brillo es cercano al del blanco — aunque los colores parezcan distintos. El ojo los distingue por el tono, pero leer ese texto resulta difícil, y el estándar lo refleja."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay que verificar también iconos y bordes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, para los elementos de interfaz existe un requisito aparte: los elementos gráficos significativos y los bordes de los campos deben tener un contraste de al menos 3. De lo contrario, el usuario simplemente no verá dónde termina un campo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se envían los datos a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El cálculo se realiza directamente en el navegador según la fórmula de la especificación — los colores nunca se envían a ningún sitio."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Verificador de contraste</span>
+    </nav>
+    <h1 class="tool-title">Verificador de contraste</h1>
+    <p class="tool-desc">Comprueba si el texto se lee bien sobre un fondo dado: coeficiente de contraste, calificaciones según el estándar WCAG y vista previa en vivo. Todo se calcula en el navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- SELECCIÓN DE COLORES -->
+    <div class="cc-colors">
+      <div class="cc-color-field">
+        <label class="cc-label" for="fg-text">Color del texto</label>
+        <div class="cc-color-row">
+          <input type="color" id="fg-picker" class="cc-picker" value="#64748B">
+          <input type="text" id="fg-text" class="cc-input" value="#64748B" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+
+      <button class="cc-swap" id="btn-swap" title="Intercambiar">⇄</button>
+
+      <div class="cc-color-field">
+        <label class="cc-label" for="bg-text">Color de fondo</label>
+        <div class="cc-color-row">
+          <input type="color" id="bg-picker" class="cc-picker" value="#FFFFFF">
+          <input type="text" id="bg-text" class="cc-input" value="#FFFFFF" spellcheck="false" autocomplete="off">
+        </div>
+      </div>
+    </div>
+
+    <!-- VISTA PREVIA -->
+    <div class="cc-preview-wrap">
+      <span class="textarea-label">Cómo se ve</span>
+      <div class="cc-preview" id="preview">
+        <div class="cc-prev-large" id="prev-large">Título grande</div>
+        <div class="cc-prev-normal" id="prev-normal">Texto normal de párrafo — aquí es donde más suele fallar la legibilidad. Comprueba si es cómodo de leer.</div>
+        <div class="cc-prev-small" id="prev-small">Texto pequeño: notas, leyendas, avisos secundarios</div>
+      </div>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="cc-ratio-box" id="ratio-box">
+      <div class="cc-ratio-main">
+        <div class="cc-ratio-num" id="ratio-num">4.6</div>
+        <div class="cc-ratio-label">coeficiente de contraste</div>
+      </div>
+      <div class="cc-verdict" id="verdict"></div>
+    </div>
+
+    <!-- CALIFICACIONES -->
+    <div class="cc-grades" id="grades"></div>
+
+    <!-- SUGERENCIA -->
+    <div class="cc-fix" id="fix-box" style="display:none;">
+      <div class="cc-fix-head">
+        <span class="textarea-label">Tonos aprobados más cercanos</span>
+        <span class="cc-fix-hint">Encontramos un color de texto que aprueba la norma sobre tu fondo</span>
+      </div>
+      <div class="cc-fix-items" id="fix-items"></div>
+    </div>
+
+    <!-- EJEMPLOS -->
+    <div class="cc-presets">
+      <span class="cc-presets-label">Ejemplos:</span>
+      <button class="format-copy" data-fg="#000000" data-bg="#FFFFFF">Negro sobre blanco</button>
+      <button class="format-copy" data-fg="#64748B" data-bg="#FFFFFF">Gris sobre blanco</button>
+      <button class="format-copy" data-fg="#FFFFFF" data-bg="#2563EB">Blanco sobre azul</button>
+      <button class="format-copy" data-fg="#FFFF00" data-bg="#FFFFFF">Amarillo sobre blanco</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es el contraste y por qué es importante</h2>
+    <p>El contraste es la diferencia de brillo entre el texto y el fondo que hay detrás. Cuanto mayor sea, más fácil resulta leer. A un diseñador un texto gris claro sobre blanco puede parecerle elegante, pero para una persona con visión reducida, en un monitor barato o simplemente al sol, ese mismo texto se vuelve ilegible. El estándar WCAG establece un umbral medible: el contraste se expresa con un número de 1 (colores idénticos) a 21 (negro sobre blanco).</p>
+
+    <h3>Qué normas hay que cumplir</h3>
+    <ul>
+      <li><strong>AA para texto normal — a partir de 4.5</strong>. El requisito básico al que conviene aspirar en cualquier sitio.</li>
+      <li><strong>AA para texto grande — a partir de 3</strong>. Se considera grande el texto a partir de 24px, o de 18.66px si es negrita.</li>
+      <li><strong>AAA para texto normal — a partir de 7</strong>. Requisito más exigente: sitios gubernamentales, salud, audiencias de mayor edad.</li>
+      <li><strong>AAA para texto grande — a partir de 4.5</strong>.</li>
+    </ul>
+
+    <h3>Cómo se calcula el coeficiente</h3>
+    <p>La fórmula de la especificación W3C no se basa solo en la diferencia de colores, sino en la luminosidad relativa de cada uno. Los valores de cada canal se convierten a una escala lineal y luego se combinan con distintos pesos: el verde aporta más, el azul menos, porque así es como el ojo humano percibe realmente el brillo. Por eso el amarillo sobre blanco da un contraste bajo aunque visualmente los colores parezcan muy distintos, mientras que el azul sobre blanco da un buen resultado.</p>
+
+    <h3>Qué tener en cuenta en la práctica</h3>
+    <ul>
+      <li><strong>Verifica pares reales.</strong> El texto en un botón, en un banner, sobre un bloque de color — cada uno tiene su propio fondo.</li>
+      <li><strong>El texto sobre una imagen</strong> no se puede verificar formalmente: el fondo cambia de píxel a píxel. La solución es una capa de fondo u oscurecer la zona bajo el texto.</li>
+      <li><strong>Los marcadores de posición y las leyendas</strong> son lo que más se olvida verificar: suelen hacerse pálidos, pero siguen siendo texto que hay que leer.</li>
+      <li><strong>El contraste no es el único requisito de accesibilidad</strong>, pero es el más simple y medible.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significan AA y AAA?</div>
+        <div class="faq-a">Son niveles de conformidad del estándar de accesibilidad WCAG. AA es el nivel habitual al que aspira la mayoría de los sitios, y el que suelen citar las leyes de accesibilidad. AAA es un nivel más exigente: es más difícil de cumplir y se justifica cuando la audiencia incluye a personas con discapacidad visual.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué se considera texto grande?</div>
+        <div class="faq-a">Según el estándar, a partir de 24px en peso normal o 18.66px en negrita. El umbral es más flexible para ese texto porque las letras grandes se leen bien incluso con menos contraste.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué el amarillo sobre blanco no aprueba la verificación?</div>
+        <div class="faq-a">Porque el contraste se calcula a partir del brillo, no de la diferencia de matiz. El amarillo es muy claro — su brillo es cercano al del blanco — aunque los colores parezcan distintos. El ojo los distingue por el tono, pero leer ese texto resulta difícil, y el estándar lo refleja.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Hay que verificar también iconos y bordes?</div>
+        <div class="faq-a">Sí, para los elementos de interfaz existe un requisito aparte: los elementos gráficos significativos y los bordes de los campos deben tener un contraste de al menos 3. De lo contrario, el usuario simplemente no verá dónde termina un campo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se envían los datos a un servidor?</div>
+        <div class="faq-a">No. El cálculo se realiza directamente en el navegador según la fórmula de la especificación — los colores nunca se envían a ningún sitio.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Generador de gradientes CSS</span></a>
+      <a class="rel-card" href="color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Conversor de colores HEX RGB</span></a>
+      <a class="rel-card" href="color-palette.html"><span class="rel-icon">🎨</span><span class="rel-name">Generador de paletas de colores</span></a>
+      <a class="rel-card" href="device-test.html"><span class="rel-icon">🎧</span><span class="rel-name">Prueba de cámara y micrófono</span></a>
+      <a class="rel-card" href="sysinfo.html"><span class="rel-icon">💻</span><span class="rel-name">Información del sistema</span></a>
+      <a class="rel-card" href="molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Masa molar</span></a>
+    </div>
+    <p class="related-note">La sección «Diseño» y otras categorías están en la <a href="/es/">página de inicio de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/contrast-checker.js?v=20261208"></script>
+</body>
+</html>

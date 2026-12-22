@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Comprobación de Puerto Online — ¿Está Abierto en el Servidor? | Solvly</title>
+  <meta name="description" content="Comprueba si un puerto está abierto en tu servidor. Verificación de un puerto desde nuestro servidor, más una referencia de puertos: para qué sirven el 22, 443, 3306 y otros.">
+  <meta name="keywords" content="comprobar puerto online, puerto abierto, verificar puerto del servidor, comprobación puerto 443, referencia de puertos, qué puertos se usan">
+  <link rel="canonical" href="https://solvly.xyz/es/port-check.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/port-check.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/port-check.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/port-check.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/port-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/port-check.html">
+  <meta property="og:title" content="Comprobación de Puerto Online — Solvly">
+  <meta property="og:description" content="Comprueba si un puerto de tu servidor está accesible y descubre para qué sirve cada puerto.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/port-check.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/port-check.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Comprobación de Puerto Online — ¿Está Abierto en el Servidor?">
+  <meta name="twitter:description" content="Comprueba si un puerto está abierto en tu servidor. Verificación de un puerto desde nuestro servidor, más una referencia de puertos: para qué sirven el 22, 443, 3306 y otros.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/port-check.html#app",
+      "name": "Comprobación de Puerto",
+      "url": "https://solvly.xyz/es/port-check.html",
+      "description": "Comprueba si un puerto está abierto en tu servidor. Verificación de un puerto desde nuestro servidor, más una referencia de puertos: para qué sirven el 22, 443, 3306 y otros.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Webmaster",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Comprobación de Puerto",
+          "item": "https://solvly.xyz/es/port-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/port-check.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "El puerto está abierto, pero el servicio no funciona — ¿por qué?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un puerto abierto solo significa que se acepta la conexión. Más allá de eso, el problema puede estar en el propio servicio: configuración incorrecta, error de autorización, certificado caducado. La comprobación de puerto solo responde a la pregunta \"¿conseguimos conectar siquiera?\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi puerto \"no responde\" aunque el servicio esté en marcha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Normalmente el culpable es un firewall: descarta los paquetes en silencio, así que en vez de un rechazo se produce un tiempo de espera agotado. Revisa las reglas del servidor y del panel de tu hosting o nube. La segunda causa habitual es que el servicio solo escucha en localhost, no en la dirección externa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo comprobar mi ordenador doméstico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si tienes una IP externa y has configurado la redirección de puertos en tu router. Así es exactamente como se comprueba si un servidor doméstico o un host de juego es visible desde internet. Las direcciones locales como 192.168.x.x no se pueden comprobar — no existen fuera de tu propia red."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué puertos se pueden comprobar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cualquiera a partir del 1024 — son los puertos de aplicaciones de usuario: servidores de desarrollo, bases de datos, paneles de control, servidores de juegos. De los puertos del sistema (1–1023) solo están disponibles los conocidos, como 22, 25, 80 y 443. Esta limitación es intencionada: la herramienta ayuda a diagnosticar tus propios servicios, no debe convertirse en una forma de explorar la infraestructura de otros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es esa cadena que aparece junto al resultado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Algunos servicios se identifican nada más conectar — envían el llamado banner con un nombre y una versión. Si existe, la herramienta lo muestra: esto ayuda a confirmar que en ese puerto realmente se ejecuta el servicio que esperas."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Comprobación de Puerto</span>
+    </nav>
+    <h1 class="tool-title">Comprobación de Puerto</h1>
+    <p class="tool-desc">Descubre si un puerto está abierto en tu servidor — la comprobación se hace desde fuera, desde nuestro servidor. Más abajo, una referencia de para qué sirve cada puerto.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- Aviso de transferencia de datos -->
+    <div class="pc-notice-server">
+      <span class="pc-notice-icon">ℹ️</span>
+      <span>La comprobación se ejecuta desde nuestro servidor — la dirección que introduces se envía a él. Comprueba solo servidores que te pertenezcan o que tengas permiso para verificar.</span>
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="pc-form">
+      <div class="pc-field pc-field--host">
+        <label class="pc-label" for="host-input">Host o IP</label>
+        <input type="text" id="host-input" class="pc-input" placeholder="example.com o 93.184.216.34" autocomplete="off">
+      </div>
+      <div class="pc-field pc-field--port">
+        <label class="pc-label" for="port-input">Puerto</label>
+        <input type="text" id="port-input" class="pc-input pc-input--port" placeholder="443" inputmode="numeric" autocomplete="off">
+      </div>
+      <button class="btn-action" id="btn-check">Comprobar</button>
+    </div>
+
+    <div class="pc-port-note">Están disponibles todos los puertos a partir del 1024, y entre los del sistema, los conocidos (22, 25, 80, 443, etc.).</div>
+
+    <!-- Selección rápida -->
+    <div class="pc-quick">
+      <span class="pc-quick-label">Puertos frecuentes:</span>
+      <button class="format-copy pc-quick-btn" data-port="80">80 HTTP</button>
+      <button class="format-copy pc-quick-btn" data-port="443">443 HTTPS</button>
+      <button class="format-copy pc-quick-btn" data-port="22">22 SSH</button>
+      <button class="format-copy pc-quick-btn" data-port="21">21 FTP</button>
+      <button class="format-copy pc-quick-btn" data-port="3306">3306 MySQL</button>
+      <button class="format-copy pc-quick-btn" data-port="25">25 SMTP</button>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="pc-result" id="result" style="display:none;"></div>
+
+    <!-- REFERENCIA -->
+    <div class="pc-ref">
+      <div class="pc-ref-head">
+        <span class="textarea-label">Referencia de puertos</span>
+        <input type="text" id="ref-search" class="pc-input pc-ref-search" placeholder="Buscar: puerto, servicio…" autocomplete="off">
+      </div>
+
+      <div class="pc-ref-tabs" id="ref-tabs">
+        <button class="vat-mode-tab active" data-group="all">Todos</button>
+        <button class="vat-mode-tab" data-group="web">Web</button>
+        <button class="vat-mode-tab" data-group="mail">Correo</button>
+        <button class="vat-mode-tab" data-group="db">Bases de datos</button>
+        <button class="vat-mode-tab" data-group="remote">Acceso remoto</button>
+        <button class="vat-mode-tab" data-group="other">Otros</button>
+      </div>
+
+      <div class="pc-table-wrap">
+        <table class="pc-table">
+          <thead>
+            <tr>
+              <th class="pc-th-port">Puerto</th>
+              <th class="pc-th-name">Servicio</th>
+              <th class="pc-th-desc">Para qué se usa</th>
+              <th class="pc-th-act"></th>
+            </tr>
+          </thead>
+          <tbody id="ref-body"></tbody>
+        </table>
+      </div>
+      <div class="pc-ref-empty" id="ref-empty" style="display:none;">No se encontró nada</div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es un puerto y por qué comprobarlo</h2>
+    <p>Un puerto es un número mediante el cual el servidor sabe a qué programa va dirigida una solicitud entrante. El mismo servidor puede servir un sitio web en el puerto 443, recibir correo en el 25 y permitir conexiones SSH en el 22 al mismo tiempo — la dirección es la misma, pero los puertos son distintos. La comprobación muestra si el servidor acepta conexiones en un puerto concreto desde fuera: es lo primero que hay que averiguar cuando un servicio "parece estar en marcha pero no funciona".</p>
+
+    <h3>Qué significa el resultado</h3>
+    <ul>
+      <li><strong>Puerto abierto</strong> — la conexión se estableció, el servicio está escuchando y es accesible desde internet.</li>
+      <li><strong>Conexión rechazada</strong> — el servidor respondió, pero nadie escucha en ese puerto. Normalmente significa que el servicio no está en marcha, o que solo escucha en una dirección local.</li>
+      <li><strong>Tiempo de espera agotado</strong> — no hay ninguna respuesta. Lo más habitual es que un firewall descarte los paquetes en silencio, o que el servidor no esté disponible.</li>
+    </ul>
+
+    <h3>Por qué la comprobación se hace desde el servidor y no desde tu navegador</h3>
+    <p>Un navegador no puede abrir conexiones TCP arbitrarias — es una restricción de seguridad deliberada, de lo contrario cualquier sitio web podría explorar tu red doméstica. Por eso la comprobación se ejecuta desde nuestro servidor: intenta conectarse a la dirección indicada e informa del resultado. Esto también significa que la comprobación muestra la disponibilidad del puerto desde internet, no desde tu red local.</p>
+
+    <h3>Limitaciones de la herramienta</h3>
+    <ul>
+      <li>Comprueba <strong>un puerto a la vez</strong> — no es un escáner, no admite comprobaciones masivas.</li>
+      <li>Están disponibles <strong>todos los puertos a partir del 1024</strong> — ahí funcionan las aplicaciones, servidores de desarrollo y bases de datos.</li>
+      <li>De los <strong>puertos del sistema</strong> (1–1023), solo están abiertos los conocidos: 22, 25, 80, 443 y similares, de la tabla de referencia.</li>
+      <li>Comprobar servidores ajenos sin permiso del propietario no está permitido y es ilegal en muchos países.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El puerto está abierto, pero el servicio no funciona — ¿por qué?</div>
+        <div class="faq-a">Un puerto abierto solo significa que se acepta la conexión. Más allá de eso, el problema puede estar en el propio servicio: configuración incorrecta, error de autorización, certificado caducado. La comprobación de puerto solo responde a la pregunta "¿conseguimos conectar siquiera?".</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué mi puerto "no responde" aunque el servicio esté en marcha?</div>
+        <div class="faq-a">Normalmente el culpable es un firewall: descarta los paquetes en silencio, así que en vez de un rechazo se produce un tiempo de espera agotado. Revisa las reglas del servidor y del panel de tu hosting o nube. La segunda causa habitual es que el servicio solo escucha en localhost, no en la dirección externa.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo comprobar mi ordenador doméstico?</div>
+        <div class="faq-a">Sí, si tienes una IP externa y has configurado la redirección de puertos en tu router. Así es exactamente como se comprueba si un servidor doméstico o un host de juego es visible desde internet. Las direcciones locales como 192.168.x.x no se pueden comprobar — no existen fuera de tu propia red.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué puertos se pueden comprobar?</div>
+        <div class="faq-a">Cualquiera a partir del 1024 — son los puertos de aplicaciones de usuario: servidores de desarrollo, bases de datos, paneles de control, servidores de juegos. De los puertos del sistema (1–1023) solo están disponibles los conocidos, como 22, 25, 80 y 443. Esta limitación es intencionada: la herramienta ayuda a diagnosticar tus propios servicios, no debe convertirse en una forma de explorar la infraestructura de otros.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué es esa cadena que aparece junto al resultado?</div>
+        <div class="faq-a">Algunos servicios se identifican nada más conectar — envían el llamado banner con un nombre y una versión. Si existe, la herramienta lo muestra: esto ayuda a confirmar que en ese puerto realmente se ejecuta el servicio que esperas.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois de Dominio</span></a>
+      <a class="rel-card" href="ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Mi IP y Geolocalización</span></a>
+      <a class="rel-card" href="subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Calculadora de Subredes</span></a>
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Generador de Slugs de URL</span></a>
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">Generador de Etiquetas UTM</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">Generador de robots.txt</span></a>
+    </div>
+    <p class="related-note">La sección "Webmaster" y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/port-check.js?v=20261208"></script>
+</body>
+</html>

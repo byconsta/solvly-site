@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PDF Page Numbers Online — Add Page Numbers | Solvly</title>
+  <meta name="description" content="Add page numbers to a PDF right in your browser: choose the position, format and font, and the starting page. The file is never uploaded to a server.">
+  <meta name="keywords" content="pdf page numbers, add page numbers, number pdf pages online, free pdf page numbers">
+  <link rel="canonical" href="https://solvly.xyz/en/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/pdf-page-numbers.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/pdf-page-numbers.html">
+  <meta property="og:title" content="PDF Page Numbers — Solvly">
+  <meta property="og:description" content="Add page numbers to a PDF: position, format, font. All in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/en/pdf-page-numbers.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/pdf-page-numbers.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDF Page Numbers Online — Add Page Numbers">
+  <meta name="twitter:description" content="Add page numbers to a PDF right in your browser: choose the position, format and font, and the starting page. The file is never uploaded to a server.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/en/pdf-page-numbers.html#app",
+      "name": "PDF Page Numbers",
+      "url": "https://solvly.xyz/en/pdf-page-numbers.html",
+      "description": "Add page numbers to a PDF right in your browser: choose the position, format and font, and the starting page. The file is never uploaded to a server.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "PDF",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solvly.xyz/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF Page Numbers",
+          "item": "https://solvly.xyz/en/pdf-page-numbers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/en/pdf-page-numbers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the file uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The numbers are drawn right in your browser using pdf-lib — the document's content never leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I skip numbering the title page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Set \"Start from page\" to 2 — the title page stays clean. If the second page should then be numbered 1, set \"First number\" to 1 as well."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Won't the number cover the document's text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool draws the number in the page margin, but it doesn't know your layout. If the document has narrow margins or already has a header/footer, the number might overlap it. Check the preview and, if needed, increase the margin from the edge or change the position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the numbers be removed later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — the number becomes part of the page's content, as if it had been there from the start. Keep the original file if you might need it later."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/en/">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>PDF Page Numbers</span>
+    </nav>
+    <h1 class="tool-title">PDF Page Numbers</h1>
+    <p class="tool-desc">Add page numbers to the document: choose the position, format and size. The preview shows the result before you save.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="application/pdf,.pdf">
+      <div class="img-dropzone-icon">🔢</div>
+      <div class="img-dropzone-title">Drop a PDF here</div>
+      <div class="img-dropzone-sub">Numbers will be added on top of the pages, the content stays unchanged</div>
+      <button class="btn-action" style="pointer-events:none;">Choose PDF</button>
+    </div>
+
+    <!-- УВЕДОМЛЕНИЕ -->
+    <div class="pn-notice" id="notice" style="display:none;"></div>
+
+    <!-- ЗАГРУЗКА -->
+    <div class="pn-loading" id="loading" style="display:none;">
+      <div class="pn-loading-text">Reading the document…</div>
+    </div>
+
+    <!-- ПАНЕЛЬ -->
+    <div class="pn-panel" id="panel" style="display:none;">
+
+      <div class="pn-file" id="file-meta"></div>
+
+      <div class="pn-layout">
+
+        <!-- Превью -->
+        <div class="pn-preview-col">
+          <span class="pn-col-label">Preview</span>
+          <div class="pn-preview-box">
+            <div class="pn-preview" id="preview">
+              <div class="pn-num-mark" id="num-mark">1</div>
+            </div>
+          </div>
+          <div class="pn-preview-nav">
+            <button class="format-copy" id="btn-prev">← Back</button>
+            <span class="pn-preview-page" id="preview-page">Page 1</span>
+            <button class="format-copy" id="btn-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Настройки -->
+        <div class="pn-settings-col">
+
+          <div class="pn-group">
+            <span class="pn-col-label">Position on the page</span>
+            <div class="pn-pos-grid" id="pos-grid">
+              <button class="pn-pos" data-pos="tl" title="Top left"></button>
+              <button class="pn-pos" data-pos="tc" title="Top center"></button>
+              <button class="pn-pos" data-pos="tr" title="Top right"></button>
+              <button class="pn-pos" data-pos="bl" title="Bottom left"></button>
+              <button class="pn-pos active" data-pos="bc" title="Bottom center"></button>
+              <button class="pn-pos" data-pos="br" title="Bottom right"></button>
+            </div>
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label" for="f-format">Number format</label>
+            <div class="select-wrap">
+              <select id="f-format">
+                <option value="n" selected>1</option>
+                <option value="n_total">1 / 12</option>
+                <option value="dash">— 1 —</option>
+                <option value="dot">1.</option>
+                <option value="page_en">Page 1</option>
+                <option value="page_of_en">Page 1 of 12</option>
+              </select>
+            </div>
+            <div class="pn-hint" id="format-hint">Just the digit — the most universal option.</div>
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label">Size: <strong id="size-val">11</strong> pt</label>
+            <input type="range" id="f-size" class="img-range pn-range" min="7" max="20" step="1" value="11">
+          </div>
+
+          <div class="pn-group">
+            <label class="pn-label">Margin from the edge: <strong id="margin-val">28</strong> pt</label>
+            <input type="range" id="f-margin" class="img-range pn-range" min="10" max="60" step="2" value="28">
+          </div>
+
+          <div class="pn-row">
+            <div class="pn-group pn-group--half">
+              <label class="pn-label" for="f-start">Start from page</label>
+              <input type="number" id="f-start" class="pn-input" value="1" min="1" step="1">
+            </div>
+            <div class="pn-group pn-group--half">
+              <label class="pn-label" for="f-first">First number</label>
+              <input type="number" id="f-first" class="pn-input" value="1" min="0" step="1">
+            </div>
+          </div>
+          <div class="pn-hint">For example: number starting from page 3, but count it as the first one.</div>
+
+          <div class="pn-group">
+            <label class="pn-label" for="f-color">Color</label>
+            <div class="pn-color-row">
+              <input type="color" id="f-color" class="pn-color" value="#333333">
+              <button class="format-copy" data-color="#333333">Dark</button>
+              <button class="format-copy" data-color="#888888">Gray</button>
+              <button class="format-copy" data-color="#2563EB">Blue</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="pn-actions">
+        <button class="btn-action" id="btn-save">Add numbers and download</button>
+        <button class="btn-action-outline" id="btn-clear">Upload another PDF</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>How to number PDF pages</h2>
+    <p>The tool adds numbers on top of the finished document using the pdf-lib library right in your browser. The pages' content isn't redrawn: text stays selectable, images keep their quality — the number is simply drawn on top. The document isn't uploaded to a server, so it's fine to work with any file, confidential ones included.</p>
+
+    <h3>What you can adjust</h3>
+    <ul>
+      <li><strong>Position</strong> — six spots: three at the top and three at the bottom. The classic choice for documents is bottom-center or bottom-right.</li>
+      <li><strong>Format</strong> — just a digit, "1 / 12" with the total count, the number between dashes, or with a period.</li>
+      <li><strong>Starting page</strong> — if the title page shouldn't be numbered, start from the second or third page.</li>
+      <li><strong>First number</strong> — you can start counting from something other than 1: handy when the document continues another one.</li>
+    </ul>
+
+    <h3>About Cyrillic in the numbers</h3>
+    <p>The word-based formats are available only in English, and there's a technical reason for that. The standard fonts built into the PDF format don't include Cyrillic characters: writing "Страница 5" would require embedding an entire font file, adding several hundred kilobytes to every document. That's why the text-based options stay in English, and purely numeric formats — universal and adding no weight — are the better fit for Russian documents.</p>
+
+    <h3>Where to put the number</h3>
+    <p>For documents that will be bound or stapled, the number usually goes bottom-center — that way it won't land under a staple or get trimmed. For reports and presentations, the bottom-right corner is more common: your eye naturally lands there when flipping through pages. Keep the margin from the edge at least 20 points, or a printer might trim the number off.</p>
+
+    <div class="faq">
+      <h3>Frequently asked questions</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Is the file uploaded to a server?</div>
+        <div class="faq-a">No. The numbers are drawn right in your browser using pdf-lib — the document's content never leaves your device.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can I skip numbering the title page?</div>
+        <div class="faq-a">Yes. Set "Start from page" to 2 — the title page stays clean. If the second page should then be numbered 1, set "First number" to 1 as well.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Won't the number cover the document's text?</div>
+        <div class="faq-a">The tool draws the number in the page margin, but it doesn't know your layout. If the document has narrow margins or already has a header/footer, the number might overlap it. Check the preview and, if needed, increase the margin from the edge or change the position.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Can the numbers be removed later?</div>
+        <div class="faq-a">No — the number becomes part of the page's content, as if it had been there from the start. Keep the original file if you might need it later.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Related tools</h2>
+      <a class="related-all" href="/en/">All tools →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/en/pdf-watermark.html"><span class="rel-icon">💧</span><span class="rel-name">Watermark PDF</span></a>
+      <a class="rel-card" href="pdf-to-text.html"><span class="rel-icon">📄</span><span class="rel-name">PDF to Text</span></a>
+      <a class="rel-card" href="viewer.html"><span class="rel-icon">📂</span><span class="rel-name">Open File (viewer)</span></a>
+      <a class="rel-card" href="compress-pdf.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compress PDF</span></a>
+      <a class="rel-card" href="pdf-merge.html"><span class="rel-icon">📎</span><span class="rel-name">Merge PDF</span></a>
+      <a class="rel-card" href="img-to-pdf.html"><span class="rel-icon">🖼️</span><span class="rel-name">Images to PDF</span></a>
+    </div>
+    <p class="related-note">The "PDF" category and more — on the <a href="/en/">Solvly homepage</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/pdf-page-numbers.js?v=20261208" type="module"></script>
+</body>
+</html>

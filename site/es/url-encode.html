@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Encode / Decode online — codificar enlaces y parámetros | Solvly</title>
+  <meta name="description" content="Codifica y decodifica URLs online. Percent-encoding para enlaces, parámetros de consulta y caracteres acentuados. Analiza los parámetros de una URL. Todo en el navegador.">
+  <meta name="keywords" content="url encode online, url decode, codificar enlace, percent encoding, decodificar url">
+  <link rel="canonical" href="https://solvly.xyz/es/url-encode.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/url-encode.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/url-encode.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/url-encode.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/url-encode.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/url-encode.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/url-encode.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="URL Encode / Decode online — codificar enlaces y parámetros">
+  <meta property="og:description" content="Codifica y decodifica URLs online. Percent-encoding para enlaces, parámetros de consulta y caracteres acentuados. Analiza los parámetros de una URL. Todo en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/url-encode.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="URL Encode / Decode online — codificar enlaces y parámetros">
+  <meta name="twitter:description" content="Codifica y decodifica URLs online. Percent-encoding para enlaces, parámetros de consulta y caracteres acentuados. Analiza los parámetros de una URL. Todo en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/url-encode.html#app",
+      "name": "URL encode / decode",
+      "url": "https://solvly.xyz/es/url-encode.html",
+      "description": "Codifica y decodifica URLs online. Percent-encoding para enlaces, parámetros de consulta y caracteres acentuados. Analiza los parámetros de una URL. Todo en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "URL encode / decode",
+          "item": "https://solvly.xyz/es/url-encode.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/url-encode.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué modo debo elegir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si codificas el valor de un solo parámetro (por ejemplo una búsqueda), elige «Componente». Si codificas un enlace completo y quieres conservar su estructura, elige «URL completa»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué los caracteres acentuados se convierten en códigos largos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada carácter se codifica en bytes UTF-8, y cada byte se escribe como %XX. Muchas letras acentuadas ocupan dos bytes, así que una letra genera dos códigos de porcentaje — por ejemplo, «é» se convierte en %C3%A9."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significa + en un enlace?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En los parámetros de un formulario (formato application/x-www-form-urlencoded) el espacio a veces se escribe como +. Al decodificar, la herramienta reconoce ambos casos — %20 y el signo más."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>URL encode / decode</span>
+    </nav>
+    <h1 class="tool-title">URL encode / decode</h1>
+    <p class="tool-desc">Codifica enlaces y parámetros para transmitirlos de forma segura en una URL, o decodifica direcciones ya codificadas.</p>
+  </section>
+
+  <section class="converter">
+    <div class="ue-wrap">
+
+      <!-- Направление -->
+      <div class="ue-direction">
+        <button class="ue-dir-btn active" data-dir="encode">🔒 Codificar</button>
+        <button class="ue-dir-btn" data-dir="decode">🔓 Decodificar</button>
+      </div>
+
+      <!-- Режим кодирования -->
+      <div class="ue-mode" id="ue-mode-block">
+        <div class="ue-mode-label">Modo:</div>
+        <div class="ue-mode-btns">
+          <button class="ue-mode-btn active" data-mode="component">
+            <span class="ue-mode-name">Componente</span>
+            <span class="ue-mode-desc">codifica &amp; / ? : = — para valores de parámetros</span>
+          </button>
+          <button class="ue-mode-btn" data-mode="full">
+            <span class="ue-mode-name">URL completa</span>
+            <span class="ue-mode-desc">no toca la estructura del enlace</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Панели -->
+      <div class="ue-panes">
+        <div class="ue-pane">
+          <div class="ue-pane-head">
+            <span class="ue-pane-title" id="in-title">Texto original</span>
+            <div class="ue-pane-actions">
+              <button class="btn-copy" id="btn-sample">Ejemplo</button>
+              <button class="btn-copy" id="btn-paste">📋</button>
+              <button class="btn-copy" id="btn-clear">✕</button>
+            </div>
+          </div>
+          <textarea id="ue-input" class="ue-textarea" spellcheck="false" placeholder="Introduce texto o una URL..."></textarea>
+          <div class="ue-pane-foot"><span id="in-stats">0 caracteres</span></div>
+        </div>
+
+        <div class="ue-pane">
+          <div class="ue-pane-head">
+            <span class="ue-pane-title" id="out-title">Resultado</span>
+            <div class="ue-pane-actions">
+              <button class="btn-copy" id="btn-copy-out">Copiar</button>
+              <button class="btn-copy" id="btn-swap" title="Mover el resultado a la entrada">⇄</button>
+            </div>
+          </div>
+          <textarea id="ue-output" class="ue-textarea ue-out" spellcheck="false" readonly placeholder="El resultado aparecerá aquí..."></textarea>
+          <div class="ue-pane-foot"><span id="out-stats">—</span></div>
+        </div>
+      </div>
+
+      <div class="ue-error" id="ue-error" style="display:none;"></div>
+
+      <!-- Разбор параметров URL -->
+      <div id="ue-params-block" style="display:none;">
+        <div class="section-header" style="margin-top:24px;">
+          <span class="section-title">Parámetros del enlace</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="ue-params" id="ue-params"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es la codificación de URL</h2>
+    <p>La codificación de URL (percent-encoding) reemplaza los caracteres no permitidos en una dirección por combinaciones con el signo de porcentaje. Por ejemplo, un espacio se convierte en %20, y una letra acentuada como «é» se convierte en %C3%A9. Esto es necesario para que los navegadores y servidores interpreten el enlace correctamente.</p>
+
+    <h3>Dos modos de codificación</h3>
+    <ul>
+      <li><strong>Componente</strong> — codifica los caracteres reservados <code>&amp; / ? : = #</code>. Úsalo para valores de parámetros, así no rompen la estructura del enlace.</li>
+      <li><strong>URL completa</strong> — deja intactos los caracteres estructurales, y solo codifica espacios, caracteres acentuados y símbolos especiales. Úsalo para una dirección completa.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué modo debo elegir?</div>
+        <div class="faq-a">Si codificas el valor de un solo parámetro (por ejemplo una búsqueda), elige «Componente». Si codificas un enlace completo y quieres conservar su estructura, elige «URL completa».</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué los caracteres acentuados se convierten en códigos largos?</div>
+        <div class="faq-a">Cada carácter se codifica en bytes UTF-8, y cada byte se escribe como %XX. Muchas letras acentuadas ocupan dos bytes, así que una letra genera dos códigos de porcentaje — por ejemplo, «é» se convierte en %C3%A9.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significa + en un enlace?</div>
+        <div class="faq-a">En los parámetros de un formulario (formato application/x-www-form-urlencoded) el espacio a veces se escribe como +. Al decodificar, la herramienta reconoce ambos casos — %20 y el signo más.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/case-convert.html"><span class="rel-icon">🐍</span><span class="rel-name">camelCase / snake_case</span></a>
+      <a class="rel-card" href="/es/cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Expresiones Cron</span></a>
+      <a class="rel-card" href="/es/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compresor ZIP y 7z</span></a>
+      <a class="rel-card" href="/es/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF a WOFF (fuentes)</span></a>
+      <a class="rel-card" href="/es/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS a CSS</span></a>
+    </div>
+    <p class="related-note">La sección «Herramientas para desarrolladores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/url-encode.js?v=20261208"></script>
+</body>
+</html>

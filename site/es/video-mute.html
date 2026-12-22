@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Quitar Audio de Video Online — Silenciar un Video | Solvly</title>
+  <meta name="description" content="Quita el sonido de un video directamente en tu navegador — rápido y sin pérdida de calidad. El video no se recodifica, nada se sube a un servidor.">
+  <meta name="keywords" content="quitar audio de video, eliminar pista de audio, silenciar video online, mute video, quitar sonido de un video">
+  <link rel="canonical" href="https://solvly.xyz/es/video-mute.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/video-mute.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/video-mute.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/video-mute.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/video-mute.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/video-mute.html">
+  <meta property="og:title" content="Quitar Audio de Video — Solvly">
+  <meta property="og:description" content="Elimina la pista de audio de un video en segundos, sin pérdida de calidad. Todo en tu navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/video-mute.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/video-mute.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quitar Audio de Video Online — Silenciar un Video">
+  <meta name="twitter:description" content="Quita el sonido de un video directamente en tu navegador — rápido y sin pérdida de calidad. El video no se recodifica, nada se sube a un servidor.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/video-mute.html#app",
+      "name": "Quitar Audio de Video",
+      "url": "https://solvly.xyz/es/video-mute.html",
+      "description": "Quita el sonido de un video directamente en tu navegador — rápido y sin pérdida de calidad. El video no se recodifica, nada se sube a un servidor.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Video & Audio",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Quitar Audio de Video",
+          "item": "https://solvly.xyz/es/video-mute.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/video-mute.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se sube el video a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El procesamiento ocurre mediante FFmpeg.wasm directamente en tu navegador — el archivo permanece en tu dispositivo y nunca se transmite a ningún lugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se perderá calidad de video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La secuencia de video se copia tal cual, sin recodificar — la imagen queda exactamente igual que la original. Lo único que cambia es que el archivo ya no tiene pista de audio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la primera vez es lenta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el primer uso, tu navegador descarga el núcleo de FFmpeg — unos 30 megabytes. Después se sirve desde la caché y el procesamiento tarda solo unos segundos. Si ya usaste otras herramientas de video del sitio, el núcleo se cargará al instante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo recuperar el sonido después?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El archivo procesado ya no tiene audio — no se puede recuperar de él. Tu video original queda intacto, así que consérvalo si crees que podrías necesitarlo más adelante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y si necesito guardar el audio por separado primero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primero extrae la pista de audio con la herramienta Extraer Audio de Video — se guardará en MP3 o WAV. Después puedes quitar el sonido del video aquí."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Quitar Audio de Video</span>
+    </nav>
+    <h1 class="tool-title">Quitar Audio de Video</h1>
+    <p class="tool-desc">Elimina la pista de audio de un archivo de video — el video conservará su calidad original porque no se recodifica. Todo ocurre en tu navegador.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- DROPZONE -->
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="video/*">
+      <div class="img-dropzone-icon">🔇</div>
+      <div class="img-dropzone-title">Suelta tu video aquí</div>
+      <div class="img-dropzone-sub">MP4, WebM, MOV, AVI, MKV · procesado en tu dispositivo</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir Video</button>
+    </div>
+
+    <!-- CONFIGURACIÓN -->
+    <div class="vm-panel" id="panel" style="display:none;">
+
+      <div class="vm-file" id="file-meta"></div>
+
+      <div class="vm-video-wrap">
+        <video id="preview" playsinline controls></video>
+      </div>
+
+      <div class="vm-note" id="audio-note"></div>
+
+      <div class="vm-actions">
+        <button class="btn-action" id="btn-mute">Quitar Audio</button>
+        <button class="btn-action-outline" id="btn-clear">Cargar Otro Video</button>
+      </div>
+
+    </div>
+
+    <!-- PROGRESO -->
+    <div class="vm-progress" id="progress" style="display:none;">
+      <div class="vm-progress-bar"><div class="vm-progress-fill" id="progress-fill"></div></div>
+      <div class="vm-progress-text" id="progress-text">Cargando FFmpeg…</div>
+      <button class="btn-copy" id="btn-cancel">Cancelar</button>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="vm-result" id="result" style="display:none;">
+      <div class="vm-result-info" id="result-info"></div>
+      <div class="vm-video-wrap">
+        <video id="result-preview" playsinline controls></video>
+      </div>
+      <div class="vm-actions">
+        <button class="btn-action" id="btn-download">Descargar Video</button>
+        <button class="btn-action-outline" id="btn-again">Procesar Otro</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo quitar el audio de un video</h2>
+    <p>Esta herramienta elimina la pista de audio de un archivo de video usando FFmpeg compilado para WebAssembly. En el proceso, la secuencia de video se copia sin cambios — sin recodificar, sin volver a comprimir, sin pérdida de calidad. Por eso el procesamiento tarda segundos incluso con archivos grandes: el programa simplemente no traslada el audio al nuevo archivo. Todo ocurre en tu dispositivo, nada se sube a un servidor.</p>
+
+    <h3>Por qué quitar el audio</h3>
+    <ul>
+      <li><strong>Ruido no deseado en la grabación</strong> — viento, conversaciones fuera de cámara, zumbido de equipos. Es más fácil quitar la pista entera que limpiarla.</li>
+      <li><strong>Reemplazar el sonido con música</strong> — si vas a poner tu propia banda sonora sobre el video, el audio original solo estorba.</li>
+      <li><strong>Derechos de autor</strong> — la música de fondo puede hacer que bloqueen el video en plataformas de video.</li>
+      <li><strong>Tamaño del archivo</strong> — sin audio, el video pesa un poco menos.</li>
+      <li><strong>Videos de fondo en una web</strong> — se reproducen sin sonido de todas formas, así que la pista sobra.</li>
+    </ul>
+
+    <h3>Por qué es tan rápido</h3>
+    <p>La conversión de video normal requiere decodificar cada fotograma y volver a codificarlo — un trabajo lento para el procesador. Aquí no pasa nada de eso: la secuencia de video se traslada al nuevo archivo byte a byte, y la de audio simplemente se ignora. El formato se mantiene igual, y la calidad no cambia ni un por ciento.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se sube el video a un servidor?</div>
+        <div class="faq-a">No. El procesamiento ocurre mediante FFmpeg.wasm directamente en tu navegador — el archivo permanece en tu dispositivo y nunca se transmite a ningún lugar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se perderá calidad de video?</div>
+        <div class="faq-a">No. La secuencia de video se copia tal cual, sin recodificar — la imagen queda exactamente igual que la original. Lo único que cambia es que el archivo ya no tiene pista de audio.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué la primera vez es lenta?</div>
+        <div class="faq-a">En el primer uso, tu navegador descarga el núcleo de FFmpeg — unos 30 megabytes. Después se sirve desde la caché y el procesamiento tarda solo unos segundos. Si ya usaste otras herramientas de video del sitio, el núcleo se cargará al instante.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Puedo recuperar el sonido después?</div>
+        <div class="faq-a">El archivo procesado ya no tiene audio — no se puede recuperar de él. Tu video original queda intacto, así que consérvalo si crees que podrías necesitarlo más adelante.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Y si necesito guardar el audio por separado primero?</div>
+        <div class="faq-a">Primero extrae la pista de audio con la herramienta <a href="https://solvly.xyz/es/video-to-audio.html">Extraer Audio de Video</a> — se guardará en MP3 o WAV. Después puedes quitar el sonido del video aquí.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/video-to-gif.html"><span class="rel-icon">🎞️</span><span class="rel-name">Video a GIF</span></a>
+      <a class="rel-card" href="/es/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Grabadora de Pantalla</span></a>
+      <a class="rel-card" href="/es/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Convertidor de Video</span></a>
+      <a class="rel-card" href="/es/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Recortar Video</span></a>
+      <a class="rel-card" href="/es/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extraer Audio de Video</span></a>
+      <a class="rel-card" href="/es/transcribe.html"><span class="rel-icon">🎙️</span><span class="rel-name">Voz a Texto (Transcripción)</span></a>
+    </div>
+    <p class="related-note">La categoría "Video y Audio" y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/video-mute.js?v=20261208"></script>
+</body>
+</html>

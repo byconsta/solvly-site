@@ -1,0 +1,56 @@
+/* ===== UUID GENERATOR ===== */
+.uuid-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.uuid-main { }
+
+.uuid-display {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.uuid-display:hover { border-color: var(--accent); background: var(--accent-light); }
+
+.uuid-text {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+.uuid-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.uuid-format-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.uuid-bulk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .uuid-text { font-size: 13px; }
+  .uuid-format-checks { grid-template-columns: 1fr; }
+}

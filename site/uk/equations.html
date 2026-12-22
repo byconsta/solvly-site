@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Розв’язування рівнянь онлайн — квадратні та системи з ходом розв’язання | Solvly</title>
+  <meta name="description" content="Квадратне рівняння з дискримінантом, коренями, розкладом на множники та вершиною параболи. Системи лінійних рівнянь до чотирьох невідомих із точними дробами та перевіркою підстановкою.">
+  <meta name="keywords" content="розв’язування квадратного рівняння онлайн, дискримінант калькулятор, система лінійних рівнянь розв’язати, метод гауса онлайн, корені рівняння, математика розв’язання з поясненням">
+  <link rel="canonical" href="https://solvly.xyz/uk/equations.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/equations.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/equations.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/equations.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/equations.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/equations.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/equations.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Розв’язування рівнянь онлайн — квадратні та системи з ходом розв’язання">
+  <meta property="og:description" content="Квадратне рівняння з дискримінантом, коренями, розкладом на множники та вершиною параболи. Системи лінійних рівнянь до чотирьох невідомих із точними дробами та перевіркою підстановкою.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/equations.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Розв’язування рівнянь онлайн — квадратні та системи з ходом розв’язання">
+  <meta name="twitter:description" content="Квадратне рівняння з дискримінантом, коренями, розкладом на множники та вершиною параболи. Системи лінійних рівнянь до чотирьох невідомих із точними дробами та перевіркою підстановкою.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/equations.html#app",
+      "name": "Розв’язування рівнянь",
+      "url": "https://solvly.xyz/uk/equations.html",
+      "description": "Квадратне рівняння з дискримінантом, коренями, розкладом на множники та вершиною параболи. Системи лінійних рівнянь до чотирьох невідомих із точними дробами та перевіркою підстановкою.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Науки",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Розв’язування рівнянь",
+          "item": "https://solvly.xyz/uk/equations.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/equations.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Що буде, якщо коефіцієнт a дорівнює нулю?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Рівняння перестає бути квадратним і стає лінійним. Інструмент не видає помилку, а розв’язує його як лінійне й пояснює, чому. Якщо і a, і b нульові, розглядаються обидва варіанти: або розв’язків немає зовсім, або підходить будь-яке число."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Навіщо потрібна перевірка підстановкою?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Знайдені значення підставляються назад у вихідні рівняння, і результат показується порядково. Це не прикраса: так видно, що відповідь справді правильна, а перевірку зручно переписати до зошита — вчителі часто вимагають саме її."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна вводити дробові коефіцієнти?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так, у двох виглядах: десяткові через кому або крапку та звичайні через похилу риску, наприклад 3/4. Десяткові теж перетворюються на точні дроби, тому 0,1 лишається рівно однією десятою, а не наближеним значенням."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи розв’язуються рівняння вище другого степеня?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Поки що ні, лише квадратні та лінійні системи. Кубічні та рівняння старших степенів потребують інших методів — якщо вони вам потрібні, напишіть нам, додамо."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що означає запис x₁ + x₂ і x₁·x₂ у відповіді?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Це теорема Вієта: сума коренів дорівнює −b/a, а добуток дорівнює c/a. Її зручно використовувати для швидкої перевірки: якщо корені знайдено правильно, сума й добуток зійдуться з коефіцієнтами без жодних обчислень."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи надсилаються дані на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, усе обчислюється прямо в браузері. Сторінка працює й без інтернету, якщо її колись було відкрито."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Рівняння</span></nav>
+    <h1 class="tool-title">Розв’язування рівнянь</h1>
+    <p class="tool-desc">Квадратне рівняння — з дискримінантом, коренями, розкладом на множники та вершиною параболи. Система лінійних рівнянь — до чотирьох невідомих, із точними дробами у відповіді та перевіркою підстановкою. Показується хід розв’язання, а не лише результат.</p>
+  </section>
+
+  <section class="converter">
+
+    <h2 class="mt-h2">Квадратне рівняння</h2>
+    <p class="mt-lead">Вигляду ax² + bx + c = 0. Дробові коефіцієнти можна писати через кому або крапку.</p>
+
+    <div class="q-form">
+      <label class="q-field"><span>a</span><input type="text" id="q-a" inputmode="decimal" placeholder="1"></label>
+      <span class="q-lbl">x² +</span>
+      <label class="q-field"><span>b</span><input type="text" id="q-b" inputmode="decimal" placeholder="0"></label>
+      <span class="q-lbl">x +</span>
+      <label class="q-field"><span>c</span><input type="text" id="q-c" inputmode="decimal" placeholder="0"></label>
+      <span class="q-lbl">= 0</span>
+      <button class="btn-action" id="q-solve" type="button">Розв’язати</button>
+    </div>
+
+    <div class="mt-examples">
+      <span class="mt-ex-label">Приклади:</span>
+      <button class="q-ex" data-a="1" data-b="-5" data-c="6" type="button">x² − 5x + 6</button>
+      <button class="q-ex" data-a="1" data-b="-4" data-c="4" type="button">повний квадрат</button>
+      <button class="q-ex" data-a="1" data-b="2" data-c="5" type="button">без коренів</button>
+      <button class="q-ex" data-a="2" data-b="-7" data-c="3" type="button">2x² − 7x + 3</button>
+    </div>
+
+    <div class="mt-result" id="q-result"></div>
+
+    <h2 class="mt-h2 mt-h2-sep">Система лінійних рівнянь</h2>
+    <p class="mt-lead">Введіть коефіцієнти. Порожня клітинка вважається нулем, можна вводити дроби виду 3/4.</p>
+
+    <div class="s-controls">
+      <label class="s-size-field"><span>Невідомих</span> <select id="s-size"> <option value="2" selected>2</option> <option value="3">3</option> <option value="4">4</option> </select></label>
+      <div class="mt-examples s-examples">
+        <span class="mt-ex-label">Приклади:</span>
+        <button class="s-ex" data-m="[[1,1,10],[1,-1,2]]" type="button">проста</button>
+        <button class="s-ex" data-m="[[1,1,1,6],[0,2,5,-4],[2,5,-1,27]]" type="button">три невідомі</button>
+        <button class="s-ex" data-m="[[1,3,1],[2,1,1]]" type="button">дробова відповідь</button>
+        <button class="s-ex" data-m="[[1,1,2],[1,1,3]]" type="button">без розв’язків</button>
+      </div>
+    </div>
+
+    <div class="s-grid" id="s-grid"></div>
+
+    <div class="s-actions">
+      <button class="btn-action" id="s-solve" type="button">Розв’язати систему</button>
+      <button class="mt-btn" id="s-clear" type="button">Очистити</button>
+    </div>
+
+    <div class="mt-result" id="s-result"></div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Чому відповіді у вигляді дробів</h2>
+    <p>Системи рівнянь тут розв’язуються точною арифметикою: замість звичних комп’ютеру десяткових чисел використовуються звичайні дроби з цілими чисельником і знаменником. Тому відповідь виглядає як 2/5, а не як 0,4000000000000001, і повністю збігається з тим, що ви отримаєте, розв’язуючи систему на папері.</p>
+    <p>У точності є й другий, важливіший наслідок. Чисельні методи погано розрізняють систему, у якої розв’язку немає, і систему, де він є, але коефіцієнти майже пропорційні: через накопичену похибку округлення вироджений випадок легко сприйняти за звичайний і видати безглузду відповідь. Точні дроби такої помилки не допускають принципово — нуль тут завжди справжній нуль.</p>
+
+    <h3>Три результати системи рівнянь</h3>
+    <p>Єдиний розв’язок — найзвичайніший випадок, коли прямі перетинаються в одній точці. Розв’язків немає — прямі паралельні: після перетворень з’являється рядок виду «нуль дорівнює одиниці», тобто умови суперечать одна одній. Розв’язків безліч — прямі збігаються: одне з рівнянь повторює інше, незалежних умов виявляється менше, ніж невідомих. Інструмент розрізняє всі три випадки й пояснює, що саме сталося, а не пише «помилка».</p>
+
+    <h3>Що показує дискримінант</h3>
+    <p>Дискримінант відповідає на запитання, скільки разів парабола перетинає вісь X. Якщо він додатний — два корені, якщо дорівнює нулю — один двократний, парабола торкається осі вершиною. За від’ємного дискримінанта дійсних коренів немає, але комплексні існують завжди, і вони теж показані: у старших класах і в виші вони вже потрібні. Заодно виводиться вершина параболи — точка, де функція досягає мінімуму або максимуму.</p>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що буде, якщо коефіцієнт a дорівнює нулю?</div>
+        <div class="faq-a">Рівняння перестає бути квадратним і стає лінійним. Інструмент не видає помилку, а розв’язує його як лінійне й пояснює, чому. Якщо і a, і b нульові, розглядаються обидва варіанти: або розв’язків немає зовсім, або підходить будь-яке число.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Навіщо потрібна перевірка підстановкою?</div>
+        <div class="faq-a">Знайдені значення підставляються назад у вихідні рівняння, і результат показується порядково. Це не прикраса: так видно, що відповідь справді правильна, а перевірку зручно переписати до зошита — вчителі часто вимагають саме її.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи можна вводити дробові коефіцієнти?</div>
+        <div class="faq-a">Так, у двох виглядах: десяткові через кому або крапку та звичайні через похилу риску, наприклад 3/4. Десяткові теж перетворюються на точні дроби, тому 0,1 лишається рівно однією десятою, а не наближеним значенням.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи розв’язуються рівняння вище другого степеня?</div>
+        <div class="faq-a">Поки що ні, лише квадратні та лінійні системи. Кубічні та рівняння старших степенів потребують інших методів — якщо вони вам потрібні, напишіть нам, додамо.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що означає запис x₁ + x₂ і x₁·x₂ у відповіді?</div>
+        <div class="faq-a">Це теорема Вієта: сума коренів дорівнює −b/a, а добуток дорівнює c/a. Її зручно використовувати для швидкої перевірки: якщо корені знайдено правильно, сума й добуток зійдуться з коефіцієнтами без жодних обчислень.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чи надсилаються дані на сервер?</div>
+        <div class="faq-a">Ні, усе обчислюється прямо в браузері. Сторінка працює й без інтернету, якщо її колись було відкрито.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/dna.html"><span class="rel-icon">🧬</span><span class="rel-name">ДНК і генетичний код</span></a> <a class="rel-card" href="/uk/balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Зрівняти реакцію</span></a> <a class="rel-card" href="/uk/molar-mass.html"><span class="rel-icon">⚗️</span><span class="rel-name">Молярна маса</span></a> <a class="rel-card" href="/uk/physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Фізика: формули та константи</span></a> <a class="rel-card" href="/uk/periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Таблиця Менделєєва</span></a> <a class="rel-card" href="/uk/color-converter.html"><span class="rel-icon">🖌️</span><span class="rel-name">Конвертер кольорів HEX RGB</span></a></div>
+    <p class="related-note">Розділ «Науки» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/equations.js?v=20261208"></script>
+</body>
+</html>

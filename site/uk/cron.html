@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cron-вирази: розшифрування та генератор онлайн | Solvly</title>
+  <meta name="description" content="Розшифруйте cron-вираз людською мовою або складіть власний розклад. Показує найближчі запуски. Безкоштовно, у браузері.">
+  <meta name="keywords" content="cron вираз розшифрування, генератор cron, crontab онлайн, cron розклад приклади">
+  <link rel="canonical" href="https://solvly.xyz/uk/cron.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/cron.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/cron.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/cron.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/cron.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/cron.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/cron.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Cron-вирази: розшифрування та генератор онлайн">
+  <meta property="og:description" content="Розшифруйте cron-вираз людською мовою або складіть власний розклад. Показує найближчі запуски. Безкоштовно, у браузері.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/cron.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cron-вирази: розшифрування та генератор онлайн">
+  <meta name="twitter:description" content="Розшифруйте cron-вираз людською мовою або складіть власний розклад. Показує найближчі запуски. Безкоштовно, у браузері.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/cron.html#app",
+      "name": "Cron-вирази",
+      "url": "https://solvly.xyz/uk/cron.html",
+      "description": "Розшифруйте cron-вираз людською мовою або складіть власний розклад. Показує найближчі запуски. Безкоштовно, у браузері.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Розробникам",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cron-вирази",
+          "item": "https://solvly.xyz/uk/cron.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/cron.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Що означає зірочка?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Зірочка означає «будь-яке значення». Вираз * * * * * запускає завдання щохвилини, бо підходить будь-яка хвилина, будь-яка година тощо."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Як задати «кожні 15 хвилин»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Використайте крок: */15 * * * *. Завдання виконається о 0, 15, 30 і 45 хвилині кожної години."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що, якщо задати і день місяця, і день тижня?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "У класичному cron ці поля об’єднуються за принципом «або»: завдання спрацює, якщо збігається хоча б одна з умов. Наприклад, 0 0 1 * 1 запуститься і першого числа місяця, і щопонеділка."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Cron-вирази</span></nav>
+    <h1 class="tool-title">Cron-вирази</h1>
+    <p class="tool-desc">Введіть розклад — отримайте розшифрування простою мовою та найближчі дати запуску.</p>
+  </section>
+
+  <section class="converter">
+    <div class="cr-wrap">
+
+      <!-- Ввод -->
+      <div class="cr-input-block">
+        <label class="cr-label">Cron-вираз</label>
+        <input type="text" id="cr-input" class="cr-input" value="0 9 * * 1-5" spellcheck="false" autocomplete="off">
+        <div class="cr-fields-hint"><span>хвилина</span><span>година</span><span>день місяця</span><span>місяць</span><span>день тижня</span></div>
+      </div>
+
+      <!-- Расшифровка -->
+      <div class="cr-result" id="cr-result"></div>
+
+      <!-- Ближайшие запуски -->
+      <div id="cr-next-block" style="display:none;">
+        <div class="section-header" style="margin-top:8px;"><span class="section-title">Найближчі 5 запусків</span> <div class="section-line"></div></div>
+        <div class="cr-next" id="cr-next"></div>
+      </div>
+
+      <!-- Готовые шаблоны -->
+      <div class="section-header" style="margin-top:8px;"><span class="section-title">Готові розклади</span> <div class="section-line"></div></div>
+      <div class="cr-presets" id="cr-presets"></div>
+
+      <!-- Шпаргалка -->
+      <div class="section-header" style="margin-top:8px;"><span class="section-title">Шпаргалка із синтаксису</span> <div class="section-line"></div></div>
+      <div class="cr-cheat">
+        <div class="cr-cheat-row"><code>*</code><span>будь-яке значення</span></div>
+        <div class="cr-cheat-row"><code>5</code><span>конкретне значення</span></div>
+        <div class="cr-cheat-row"><code>1,3,5</code><span>перелік</span></div>
+        <div class="cr-cheat-row"><code>1-5</code><span>діапазон</span></div>
+        <div class="cr-cheat-row"><code>*/15</code><span>кожні 15 одиниць</span></div>
+        <div class="cr-cheat-row"><code>10-30/5</code><span>кожні 5 у діапазоні 10–30</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що таке cron</h2>
+    <p>Cron — планувальник завдань у Unix-системах. Розклад задається рядком із п’яти полів: хвилина, година, день місяця, місяць і день тижня. Такий формат використовують crontab, systemd-таймери, CI/CD-системи та хмарні планувальники.</p>
+
+    <h3>Структура виразу</h3>
+    <ul>
+      <li><strong>Хвилина</strong> — від 0 до 59</li>
+      <li><strong>Година</strong> — від 0 до 23</li>
+      <li><strong>День місяця</strong> — від 1 до 31</li>
+      <li><strong>Місяць</strong> — від 1 до 12</li>
+      <li><strong>День тижня</strong> — від 0 до 6, де 0 і 7 — це неділя</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що означає зірочка?</div>
+        <div class="faq-a">Зірочка означає «будь-яке значення». Вираз <code>* * * * *</code> запускає завдання щохвилини, бо підходить будь-яка хвилина, будь-яка година тощо.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Як задати «кожні 15 хвилин»?</div>
+        <div class="faq-a">Використайте крок: <code>*/15 * * * *</code>. Завдання виконається о 0, 15, 30 і 45 хвилині кожної години.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що, якщо задати і день місяця, і день тижня?</div>
+        <div class="faq-a">У класичному cron ці поля об’єднуються за принципом «або»: завдання спрацює, якщо збігається хоча б одна з умов. Наприклад, <code>0 0 1 * 1</code> запуститься і першого числа місяця, і щопонеділка.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a> <a class="rel-card" href="/uk/archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Архіватор ZIP та 7z</span></a> <a class="rel-card" href="/uk/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF у WOFF (шрифти)</span></a> <a class="rel-card" href="/uk/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS у CSS</span></a> <a class="rel-card" href="/uk/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Конвертер Unix Timestamp</span></a> <a class="rel-card" href="/uk/base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Системи числення</span></a></div>
+    <p class="related-note">Розділ «Розробникам» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/cron.js?v=20261208"></script>
+</body>
+</html>

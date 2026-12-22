@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculadora de masa molar online — a partir de la fórmula | Solvly</title>
+  <meta name="description" content="Introduce una fórmula y obtén la masa molar, el porcentaje en masa de cada elemento y la conversión de gramos a moles. Entiende paréntesis, complejos e hidratos como CuSO4·5H2O. Gratis, sin registro.">
+  <meta name="keywords" content="calculadora de masa molar online, calcular masa molar, porcentaje en masa de un elemento, gramos a moles, masa molecular de un compuesto, calculadora de química">
+  <link rel="canonical" href="https://solvly.xyz/es/molar-mass.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/molar-mass.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/molar-mass.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/molar-mass.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/molar-mass.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/molar-mass.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/molar-mass.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Calculadora de masa molar online — a partir de la fórmula">
+  <meta property="og:description" content="Introduce una fórmula y obtén la masa molar, el porcentaje en masa de cada elemento y la conversión de gramos a moles. Entiende paréntesis, complejos e hidratos como CuSO4·5H2O. Gratis, sin registro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/molar-mass.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de masa molar online — a partir de la fórmula">
+  <meta name="twitter:description" content="Introduce una fórmula y obtén la masa molar, el porcentaje en masa de cada elemento y la conversión de gramos a moles. Entiende paréntesis, complejos e hidratos como CuSO4·5H2O. Gratis, sin registro.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/molar-mass.html#app",
+      "name": "Masa molar",
+      "url": "https://solvly.xyz/es/molar-mass.html",
+      "description": "Introduce una fórmula y obtén la masa molar, el porcentaje en masa de cada elemento y la conversión de gramos a moles. Entiende paréntesis, complejos e hidratos como CuSO4·5H2O. Gratis, sin registro.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Ciencias",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Masa molar",
+          "item": "https://solvly.xyz/es/molar-mass.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/molar-mass.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿De dónde salen las masas atómicas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son los valores adoptados por la IUPAC, los mismos que aparecen en nuestra tabla periódica. Son decimales porque tienen en cuenta la abundancia natural de los isótopos: la del cloro es unos 35,45, porque en la mezcla natural hay tanto cloro-35 como cloro-37."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi resultado difiere un poco del libro de texto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una diferencia en las centésimas suele deberse al redondeo de las masas atómicas. En los ejercicios escolares se suelen usar valores redondeados — hidrógeno 1, oxígeno 16 — y el resultado sale ligeramente distinto. Aquí se usan los valores completos, así que el resultado es más preciso, pero puede no coincidir con el libro en la última cifra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Entiende la herramienta los subíndices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, puedes pegar la fórmula directamente desde un documento o una página web: algo como H₂SO₄ con subíndices reales se reconoce igual que el H2SO4 normal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si dice «elemento desconocido»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comprueba las mayúsculas: un símbolo de elemento empieza con mayúscula, y la segunda letra, si la hay, va en minúscula. Un error frecuente es escribir el agua como h2o, o el sodio como NA en vez de Na. La herramienta muestra exactamente qué fragmento no pudo reconocer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede calcular la masa para varios moles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, para eso hay un bloque de conversión: introduce una cantidad de moles y obtén la masa en gramos, o al revés. Se recalcula al instante al escribir, en ambas direcciones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se tiene en cuenta la carga de un ion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, la carga prácticamente no afecta a la masa: la diferencia de unos pocos electrones queda muy por debajo de la precisión de este cálculo. No hace falta escribir la carga en la fórmula — basta con la composición, por ejemplo SO4 en vez de SO4²⁻."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Masa molar</span>
+    </nav>
+    <h1 class="tool-title">Masa molar</h1>
+    <p class="tool-desc">Introduce la fórmula de una sustancia y obtén la masa molar, el porcentaje en masa de cada elemento y la conversión de gramos a moles. Entiende paréntesis con cualquier nivel de anidamiento, corchetes de compuestos complejos e hidratos escritos con un punto.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="mm-form">
+      <input type="text" id="mm-input" class="mm-input" placeholder="Por ejemplo: CuSO4·5H2O" autocomplete="off" spellcheck="false">
+      <button class="btn-action" id="mm-calc" type="button">Calcular</button>
+    </div>
+
+    <div class="mm-error" id="mm-error"></div>
+
+    <div class="mm-examples" id="mm-examples">
+      <span class="mm-ex-label">Ejemplos:</span>
+      <button class="mm-ex" data-f="H2O" type="button">H2O</button>
+      <button class="mm-ex" data-f="NaCl" type="button">NaCl</button>
+      <button class="mm-ex" data-f="H2SO4" type="button">H2SO4</button>
+      <button class="mm-ex" data-f="C6H12O6" type="button">C6H12O6</button>
+      <button class="mm-ex" data-f="Ca(OH)2" type="button">Ca(OH)2</button>
+      <button class="mm-ex" data-f="CuSO4·5H2O" type="button">CuSO4·5H2O</button>
+      <button class="mm-ex" data-f="KMnO4" type="button">KMnO4</button>
+      <button class="mm-ex" data-f="K4[Fe(CN)6]" type="button">K4[Fe(CN)6]</button>
+    </div>
+
+    <div class="mm-result" id="mm-result"></div>
+
+    <div class="mm-convert" id="mm-convert">
+      <div class="mm-conv-title">Gramos ↔ moles</div>
+      <div class="mm-conv-row">
+        <label class="mm-conv-field">
+          <span>Masa, g</span>
+          <input type="text" id="mm-g" inputmode="decimal" placeholder="0">
+        </label>
+        <span class="mm-conv-eq">↔</span>
+        <label class="mm-conv-field">
+          <span>Cantidad de sustancia, mol</span>
+          <input type="text" id="mm-n" inputmode="decimal" placeholder="0">
+        </label>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es la masa molar</h2>
+    <p>La masa molar es la masa de un mol de una sustancia, es decir, de la cantidad que contiene unas 6,022×10²³ unidades estructurales. Numéricamente coincide con la masa molecular relativa, pero se mide en gramos por mol. Se calcula de forma sencilla: se suman las masas atómicas de todos los átomos de la fórmula. En el agua, por ejemplo, son dos masas de hidrógeno más una de oxígeno — unos 18 g/mol.</p>
+    <p>El sentido práctico está en que la masa molar conecta dos magnitudes que un químico mide de forma distinta: la masa se puede pesar en una balanza, pero las sustancias reaccionan en proporciones fijas por número de moles. Convertir entre una y otra es la base de los cálculos con ecuaciones de reacción.</p>
+
+    <h3>Cómo escribir las fórmulas</h3>
+    <p>Los símbolos de los elementos se escriben como en la tabla periódica: primera letra mayúscula, segunda minúscula. Aquí las mayúsculas importan — CO es monóxido de carbono, formado por dos elementos distintos, mientras que Co es cobalto. Los subíndices son cifras normales justo después del elemento o de un paréntesis de cierre: Ca(OH)2, Fe2(SO4)3. También funcionan los corchetes para compuestos complejos como K4[Fe(CN)6]. Los hidratos se escriben con un punto o un signo de multiplicación: CuSO4·5H2O, Na2CO3*10H2O. También se entiende un coeficiente delante de la fórmula: 2H2O son dos moles de agua.</p>
+
+    <h3>Porcentaje en masa de cada elemento</h3>
+    <p>Además de la masa total, la herramienta muestra qué parte de la sustancia representa cada elemento. Esto sirve, por ejemplo, para estimar el contenido de nitrógeno en un fertilizante, el de metal en un mineral o el de principio activo en una sal. Las filas están ordenadas de mayor a menor porcentaje, y la barra al lado da una idea visual rápida de la proporción. En el sulfato de cobre, CuSO4·5H2O, el cobre en sí solo supone alrededor de una cuarta parte de la masa — el resto es el grupo sulfato y el agua.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿De dónde salen las masas atómicas?</div>
+        <div class="faq-a">Son los valores adoptados por la IUPAC, los mismos que aparecen en nuestra tabla periódica. Son decimales porque tienen en cuenta la abundancia natural de los isótopos: la del cloro es unos 35,45, porque en la mezcla natural hay tanto cloro-35 como cloro-37.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Por qué mi resultado difiere un poco del libro de texto?</div>
+        <div class="faq-a">Una diferencia en las centésimas suele deberse al redondeo de las masas atómicas. En los ejercicios escolares se suelen usar valores redondeados — hidrógeno 1, oxígeno 16 — y el resultado sale ligeramente distinto. Aquí se usan los valores completos, así que el resultado es más preciso, pero puede no coincidir con el libro en la última cifra.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Entiende la herramienta los subíndices?</div>
+        <div class="faq-a">Sí, puedes pegar la fórmula directamente desde un documento o una página web: algo como H₂SO₄ con subíndices reales se reconoce igual que el H2SO4 normal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué hago si dice «elemento desconocido»?</div>
+        <div class="faq-a">Comprueba las mayúsculas: un símbolo de elemento empieza con mayúscula, y la segunda letra, si la hay, va en minúscula. Un error frecuente es escribir el agua como h2o, o el sodio como NA en vez de Na. La herramienta muestra exactamente qué fragmento no pudo reconocer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede calcular la masa para varios moles?</div>
+        <div class="faq-a">Sí, para eso hay un bloque de conversión: introduce una cantidad de moles y obtén la masa en gramos, o al revés. Se recalcula al instante al escribir, en ambas direcciones.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se tiene en cuenta la carga de un ion?</div>
+        <div class="faq-a">No, la carga prácticamente no afecta a la masa: la diferencia de unos pocos electrones queda muy por debajo de la precisión de este cálculo. No hace falta escribir la carga en la fórmula — basta con la composición, por ejemplo SO4 en vez de SO4²⁻.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="physics.html"><span class="rel-icon">⚛️</span><span class="rel-name">Física: fórmulas y constantes</span></a>
+      <a class="rel-card" href="periodic-table.html"><span class="rel-icon">🧪</span><span class="rel-name">Tabla periódica</span></a>
+      <a class="rel-card" href="equations.html"><span class="rel-icon">📐</span><span class="rel-name">Resolver ecuaciones</span></a>
+      <a class="rel-card" href="dna.html"><span class="rel-icon">🧬</span><span class="rel-name">ADN y código genético</span></a>
+      <a class="rel-card" href="balance.html"><span class="rel-icon">🧬</span><span class="rel-name">Igualar una reacción</span></a>
+      <a class="rel-card" href="css-gradient.html"><span class="rel-icon">🌈</span><span class="rel-name">Generador de gradientes CSS</span></a>
+    </div>
+    <p class="related-note">La sección «Ciencias» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/molar-mass.js?v=20261208"></script>
+</body>
+</html>

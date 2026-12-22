@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expresiones Cron: decodificador y generador online | Solvly</title>
+  <meta name="description" content="Decodifica una expresión cron en lenguaje sencillo o crea tu propio horario. Muestra las próximas ejecuciones. Gratis, en el navegador.">
+  <meta name="keywords" content="decodificar expresión cron, generador cron, crontab online, ejemplos de horarios cron">
+  <link rel="canonical" href="https://solvly.xyz/es/cron.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/cron.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/cron.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/cron.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/cron.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/cron.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/cron.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Expresiones Cron: decodificador y generador online">
+  <meta property="og:description" content="Decodifica una expresión cron en lenguaje sencillo o crea tu propio horario. Muestra las próximas ejecuciones. Gratis, en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/cron.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Expresiones Cron: decodificador y generador online">
+  <meta name="twitter:description" content="Decodifica una expresión cron en lenguaje sencillo o crea tu propio horario. Muestra las próximas ejecuciones. Gratis, en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/cron.html#app",
+      "name": "Expresiones Cron",
+      "url": "https://solvly.xyz/es/cron.html",
+      "description": "Decodifica una expresión cron en lenguaje sencillo o crea tu propio horario. Muestra las próximas ejecuciones. Gratis, en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Herramientas para desarrolladores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Expresiones Cron",
+          "item": "https://solvly.xyz/es/cron.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/cron.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué significa el asterisco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El asterisco significa «cualquier valor». La expresión * * * * * ejecuta una tarea cada minuto, porque coincide con cualquier minuto, cualquier hora, etc."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo indico «cada 15 minutos»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usa un paso: */15 * * * *. La tarea se ejecutará en los minutos 0, 15, 30 y 45 de cada hora."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si defino tanto el día del mes como el día de la semana?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el cron clásico, estos dos campos se combinan con OR: la tarea se ejecuta si se cumple al menos una de las condiciones. Por ejemplo, 0 0 1 * 1 se ejecutará tanto el día 1 del mes como cada lunes."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Expresiones Cron</span>
+    </nav>
+    <h1 class="tool-title">Expresiones Cron</h1>
+    <p class="tool-desc">Introduce un horario — obtén una explicación en lenguaje sencillo y las próximas fechas de ejecución.</p>
+  </section>
+
+  <section class="converter">
+    <div class="cr-wrap">
+
+      <!-- Ввод -->
+      <div class="cr-input-block">
+        <label class="cr-label">Expresión cron</label>
+        <input type="text" id="cr-input" class="cr-input" value="0 9 * * 1-5" spellcheck="false" autocomplete="off">
+        <div class="cr-fields-hint">
+          <span>minuto</span><span>hora</span><span>día del mes</span><span>mes</span><span>día de la semana</span>
+        </div>
+      </div>
+
+      <!-- Расшифровка -->
+      <div class="cr-result" id="cr-result"></div>
+
+      <!-- Ближайшие запуски -->
+      <div id="cr-next-block" style="display:none;">
+        <div class="section-header" style="margin-top:8px;">
+          <span class="section-title">Próximas 5 ejecuciones</span>
+          <div class="section-line"></div>
+        </div>
+        <div class="cr-next" id="cr-next"></div>
+      </div>
+
+      <!-- Готовые шаблоны -->
+      <div class="section-header" style="margin-top:8px;">
+        <span class="section-title">Horarios predefinidos</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="cr-presets" id="cr-presets"></div>
+
+      <!-- Шпаргалка -->
+      <div class="section-header" style="margin-top:8px;">
+        <span class="section-title">Chuleta de sintaxis</span>
+        <div class="section-line"></div>
+      </div>
+      <div class="cr-cheat">
+        <div class="cr-cheat-row"><code>*</code><span>cualquier valor</span></div>
+        <div class="cr-cheat-row"><code>5</code><span>un valor específico</span></div>
+        <div class="cr-cheat-row"><code>1,3,5</code><span>una lista</span></div>
+        <div class="cr-cheat-row"><code>1-5</code><span>un rango</span></div>
+        <div class="cr-cheat-row"><code>*/15</code><span>cada 15 unidades</span></div>
+        <div class="cr-cheat-row"><code>10-30/5</code><span>cada 5 dentro del rango 10–30</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Qué es cron</h2>
+    <p>Cron es el planificador de tareas en los sistemas Unix. Un horario se define con una cadena de cinco campos: minuto, hora, día del mes, mes y día de la semana. Este formato lo usan crontab, los temporizadores de systemd, los sistemas CI/CD y los planificadores en la nube.</p>
+
+    <h3>Estructura de la expresión</h3>
+    <ul>
+      <li><strong>Minuto</strong> — de 0 a 59</li>
+      <li><strong>Hora</strong> — de 0 a 23</li>
+      <li><strong>Día del mes</strong> — de 1 a 31</li>
+      <li><strong>Mes</strong> — de 1 a 12</li>
+      <li><strong>Día de la semana</strong> — de 0 a 6, donde 0 y 7 son domingo</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué significa el asterisco?</div>
+        <div class="faq-a">El asterisco significa «cualquier valor». La expresión <code>* * * * *</code> ejecuta una tarea cada minuto, porque coincide con cualquier minuto, cualquier hora, etc.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo indico «cada 15 minutos»?</div>
+        <div class="faq-a">Usa un paso: <code>*/15 * * * *</code>. La tarea se ejecutará en los minutos 0, 15, 30 y 45 de cada hora.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Qué pasa si defino tanto el día del mes como el día de la semana?</div>
+        <div class="faq-a">En el cron clásico, estos dos campos se combinan con OR: la tarea se ejecuta si se cumple al menos una de las condiciones. Por ejemplo, <code>0 0 1 * 1</code> se ejecutará tanto el día 1 del mes como cada lunes.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/hash.html"><span class="rel-icon">🔐</span><span class="rel-name">MD5, SHA-1, SHA-256, Base64</span></a>
+      <a class="rel-card" href="archiver.html"><span class="rel-icon">🗜️</span><span class="rel-name">Compresor ZIP y 7z</span></a>
+      <a class="rel-card" href="/es/ttf-to-woff.html"><span class="rel-icon">🔤</span><span class="rel-name">TTF a WOFF (fuentes)</span></a>
+      <a class="rel-card" href="/es/scss-to-css.html"><span class="rel-icon">🎨</span><span class="rel-name">SCSS a CSS</span></a>
+      <a class="rel-card" href="/es/timestamp.html"><span class="rel-icon">⏱️</span><span class="rel-name">Convertidor de Unix Timestamp</span></a>
+      <a class="rel-card" href="base-convert.html"><span class="rel-icon">🔢</span><span class="rel-name">Sistemas numéricos</span></a>
+    </div>
+    <p class="related-note">La sección «Herramientas para desarrolladores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/cron.js?v=20261208"></script>
+</body>
+</html>

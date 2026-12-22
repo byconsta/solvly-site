@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор сложных процентов онлайн — вклад с капитализацией | Solvly</title>
+  <meta name="description" content="Рассчитайте рост вклада или накоплений со сложными процентами: начальная сумма, ежемесячное пополнение, ставка, срок и капитализация. Таблица по годам и график.">
+  <meta name="keywords" content="калькулятор сложных процентов, сложный процент, вклад с капитализацией, калькулятор накоплений, расчёт вклада, формула сложного процента, инвестиционный калькулятор">
+  <link rel="canonical" href="https://solvly.xyz/compound.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/compound.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/compound.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/compound.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/compound.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/compound.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/compound.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Калькулятор сложных процентов онлайн — вклад с капитализацией">
+  <meta property="og:description" content="Рассчитайте рост вклада или накоплений со сложными процентами: начальная сумма, ежемесячное пополнение, ставка, срок и капитализация. Таблица по годам и график.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/compound.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор сложных процентов онлайн — вклад с капитализацией">
+  <meta name="twitter:description" content="Рассчитайте рост вклада или накоплений со сложными процентами: начальная сумма, ежемесячное пополнение, ставка, срок и капитализация. Таблица по годам и график.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/compound.html#app",
+      "name": "Калькулятор сложных процентов",
+      "url": "https://solvly.xyz/compound.html",
+      "description": "Рассчитайте рост вклада или накоплений со сложными процентами: начальная сумма, ежемесячное пополнение, ставка, срок и капитализация. Таблица по годам и график.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Числа",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькулятор сложных процентов",
+          "item": "https://solvly.xyz/compound.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/compound.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "В чём разница между простыми и сложными процентами?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При простых проценты начисляются только на начальную сумму, при сложных — на всю накопленную, включая ранее начисленные проценты. Поэтому со временем сложные проценты растут быстрее."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как часто лучше капитализировать проценты?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Чем чаще, тем выше итог, но разница между ежемесячной и ежедневной капитализацией обычно невелика. Гораздо сильнее влияют ставка и срок."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда вносится ежемесячное пополнение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В конце каждого месяца, после начисления процентов за этот месяц."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Это гарантированная доходность?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Расчёт предполагает постоянную ставку и не учитывает налоги, комиссии и инфляцию. Это иллюстрация, а не инвестиционная рекомендация."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Калькулятор сложных процентов</span>
+    </nav>
+    <h1 class="tool-title">Калькулятор сложных процентов</h1>
+    <p class="tool-desc">Узнайте, во что вырастут накопления с учётом процентов на проценты: задайте сумму, пополнения, ставку и срок — расчёт обновляется сразу.</p>
+  </section>
+
+  <section class="converter">
+    <div class="pc-grid">
+    <div class="ci-wrap">
+      <div class="ci-form">
+        <label class="ci-field"><span>Начальная сумма</span><input type="text" id="ci-init" inputmode="decimal" value="100000"></label>
+        <label class="ci-field"><span>Ежемесячное пополнение</span><input type="text" id="ci-monthly" inputmode="decimal" value="10000"></label>
+        <label class="ci-field"><span>Годовая ставка, %</span><input type="text" id="ci-rate" inputmode="decimal" value="8"></label>
+        <label class="ci-field"><span>Срок, лет</span><input type="number" id="ci-years" min="1" max="60" value="10" inputmode="numeric"></label>
+        <label class="ci-field ci-wide"><span>Капитализация</span><select id="ci-freq"><option value="365">Ежедневно</option><option value="12" selected>Ежемесячно</option><option value="4">Ежеквартально</option><option value="2">Раз в полгода</option><option value="1">Раз в год</option></select></label>
+      </div>
+      <div class="ci-cards">
+        <div class="ci-card ci-main"><span>Итоговая сумма</span><b id="ci-final">—</b></div>
+        <div class="ci-card"><span>Внесено</span><b id="ci-inv">—</b></div>
+        <div class="ci-card"><span>Проценты</span><b id="ci-int">—</b></div>
+      </div>
+      <div class="ci-bar" aria-hidden="true"><div class="ci-bar-inv" id="ci-bar-inv"></div><div class="ci-bar-int" id="ci-bar-int"></div></div>
+      <div class="ci-legend"><span><i class="ci-dot ci-dot-inv"></i>Внесено</span><span><i class="ci-dot ci-dot-int"></i>Проценты</span></div>
+      <h2 class="ci-tbl-title">Рост по годам</h2>
+      <div class="ci-tbl-wrap"><table class="ci-tbl"><thead><tr><th>Год</th><th>Внесено</th><th>Проценты</th><th>Баланс</th></tr></thead><tbody id="ci-rows"></tbody></table></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Как работают сложные проценты</h2>
+    <p>При простых процентах доход начисляется только на первоначальную сумму. При сложных проценты прибавляются к балансу, и в следующем периоде доход начисляется уже на увеличенную сумму — «проценты на проценты». Чем дольше срок, тем сильнее эффект: за десятки лет он обгоняет сами взносы.</p>
+
+    <h3>Формула</h3>
+    <p>Для суммы P, годовой ставки r, числа капитализаций в год n и срока t лет итог равен P × (1 + r/n)^(n·t). Если вы ещё и регулярно пополняете счёт, калькулятор считает рост помесячно: сначала начисляются проценты за месяц, затем добавляется взнос.</p>
+
+    <h3>Что влияет сильнее всего</h3>
+    <ul>
+      <li>Срок: лишние 5–10 лет дают больше, чем повышение ставки на пару пунктов.</li>
+      <li>Регулярность взносов: небольшие ежемесячные суммы со временем дают основную часть результата.</li>
+      <li>Частота капитализации: переход с годовой на ежемесячную даёт прирост, но заметно меньший, чем изменение ставки или срока.</li>
+    </ul>
+
+    <h3>Что не учитывает расчёт</h3>
+    <p>Налоги, комиссии и инфляция. Реальная покупательная способность итоговой суммы будет ниже номинальной, а доходность вложений в реальности колеблется: расчёт показывает сценарий при постоянной ставке, а не прогноз.</p>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">В чём разница между простыми и сложными процентами?</div>
+        <div class="faq-a">При простых проценты начисляются только на начальную сумму, при сложных — на всю накопленную, включая ранее начисленные проценты. Поэтому со временем сложные проценты растут быстрее.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Как часто лучше капитализировать проценты?</div>
+        <div class="faq-a">Чем чаще, тем выше итог, но разница между ежемесячной и ежедневной капитализацией обычно невелика. Гораздо сильнее влияют ставка и срок.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Когда вносится ежемесячное пополнение?</div>
+        <div class="faq-a">В конце каждого месяца, после начисления процентов за этот месяц.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Это гарантированная доходность?</div>
+        <div class="faq-a">Нет. Расчёт предполагает постоянную ставку и не учитывает налоги, комиссии и инфляцию. Это иллюстрация, а не инвестиционная рекомендация.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="percent.html"><span class="rel-icon">％</span><span class="rel-name">Калькулятор процентов</span></a>
+      <a class="rel-card" href="loan.html"><span class="rel-icon">💳</span><span class="rel-name">Кредитный калькулятор</span></a>
+      <a class="rel-card" href="vat.html"><span class="rel-icon">🧾</span><span class="rel-name">Калькулятор НДС</span></a>
+      <a class="rel-card" href="calculator.html"><span class="rel-icon">🧮</span><span class="rel-name">Калькулятор</span></a>
+      <a class="rel-card" href="date-diff.html"><span class="rel-icon">📅</span><span class="rel-name">Разница дат и возраст</span></a>
+      <a class="rel-card" href="timer.html"><span class="rel-icon">⏱️</span><span class="rel-name">Таймер и секундомер</span></a>
+    </div>
+    <p class="related-note">Раздел «Числа» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/compound.js?v=20261208"></script>
+</body>
+</html>

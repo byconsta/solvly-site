@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перевірка доступності сайту онлайн — пінг, відгук, трасування | Solvly</title>
+  <meta name="description" content="Перевірте, чи доступний сайт: ICMP-пінг, час відгуку за етапами (DNS, TCP, TLS, TTFB) і трасування маршруту. Безкоштовно, онлайн.">
+  <meta name="keywords" content="перевірка доступності сайту, сайт не працює, пінг сайту онлайн, час відгуку сервера, трасування маршруту, is it down">
+  <link rel="canonical" href="https://solvly.xyz/uk/uptime.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/uptime.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/uptime.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/uptime.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/uptime.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/uptime.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/uptime.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Перевірка доступності сайту онлайн — пінг, відгук, трасування">
+  <meta property="og:description" content="Перевірте, чи доступний сайт: ICMP-пінг, час відгуку за етапами (DNS, TCP, TLS, TTFB) і трасування маршруту. Безкоштовно, онлайн.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/uk/uptime.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Перевірка доступності сайту онлайн — пінг, відгук, трасування">
+  <meta name="twitter:description" content="Перевірте, чи доступний сайт: ICMP-пінг, час відгуку за етапами (DNS, TCP, TLS, TTFB) і трасування маршруту. Безкоштовно, онлайн.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/uk/uptime.html#app",
+      "name": "Перевірка доступності сайту",
+      "url": "https://solvly.xyz/uk/uptime.html",
+      "description": "Перевірте, чи доступний сайт: ICMP-пінг, час відгуку за етапами (DNS, TCP, TLS, TTFB) і трасування маршруту. Безкоштовно, онлайн.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмайстер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "uk-UA",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "UAH"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://solvly.xyz/uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Перевірка доступності сайту",
+          "item": "https://solvly.xyz/uk/uptime.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/uk/uptime.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Сайт доступний у мене, але інструмент пише «не працює»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Перевірка йде з нашого сервера, а не з вашого пристрою. Якщо сайт доступний у вас, але недоступний ззовні — можливо, проблема в блокуванні за регіоном, файрволі сервера або в тому, що сайт відкрито лише у вашій локальній мережі."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чому пінг не проходить, а сайт відкривається?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Багато серверів навмисно блокують ICMP-пінг з міркувань безпеки, водночас продовжуючи відповідати на HTTP-запити. Тому основний показник доступності — саме HTTP-код відповіді, а не пінг."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що таке трасування маршруту?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Це список проміжних вузлів (роутерів), через які проходить запит від нашого сервера до сайту. Допомагає зрозуміти, на якій ділянці мережі виникає затримка чи обрив."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb"><a href="https://solvly.xyz/uk/">Головна</a> <span class="breadcrumb-sep">›</span> <span>Доступність сайту</span></nav>
+    <h1 class="tool-title">Перевірка доступності сайту</h1>
+    <p class="tool-desc">Дізнайтеся, чи працює сайт, наскільки швидко він відповідає і як проходить маршрут до сервера.</p>
+  </section>
+
+  <section class="converter">
+    <div class="up-wrap">
+
+      <!-- Уведомление -->
+      <div class="up-notice">
+        <span class="up-notice-icon">ℹ️</span>
+        <div class="up-notice-text"><strong>Як це працює:</strong> перевірка виконується з нашого сервера — введений домен пінгується й опитується з боку Solvly, а не з вашого браузера. Тому результат показує доступність сайту «ззовні», а не з вашого підключення.</div>
+      </div>
+
+      <!-- Ввод -->
+      <div class="up-input-row">
+        <input type="text" id="up-domain" class="up-input" placeholder="example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-action" id="btn-check">Перевірити</button>
+      </div>
+
+      <!-- Загрузка -->
+      <div id="up-loading" class="up-loading" style="display:none;"><div class="spell-spinner"></div> <span id="up-loading-text">Перевіряємо доступність...</span></div>
+
+      <!-- Ошибка -->
+      <div id="up-error" class="up-error" style="display:none;"></div>
+
+      <!-- Результат -->
+      <div id="up-result" style="display:none;">
+
+        <!-- Статус -->
+        <div class="up-status-card" id="up-status-card">
+          <div class="up-status-icon" id="up-status-icon"></div>
+          <div class="up-status-info">
+            <div class="up-status-title" id="up-status-title"></div>
+            <div class="up-status-sub" id="up-status-sub"></div>
+          </div>
+        </div>
+
+        <!-- Тайминги -->
+        <div class="section-header" style="margin-top:24px;"><span class="section-title">Час відгуку за етапами</span> <div class="section-line"></div></div>
+        <div class="up-timings" id="up-timings"></div>
+
+        <!-- Пинг -->
+        <div class="section-header" style="margin-top:24px;"><span class="section-title">ICMP-пінг</span> <div class="section-line"></div></div>
+        <div class="up-ping" id="up-ping"></div>
+
+        <!-- Трассировка -->
+        <div class="section-header" style="margin-top:24px;"><span class="section-title">Трасування маршруту</span> <div class="section-line"></div></div>
+        <div id="up-trace-block">
+          <button class="btn-action-outline" id="btn-trace">🛰 Побудувати маршрут</button>
+          <div id="up-trace-loading" class="up-loading" style="display:none;"><div class="spell-spinner"></div> <span>Трасуємо маршрут (може тривати до хвилини)...</span></div>
+          <div class="up-trace" id="up-trace"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="seo-section">
+    <h2>Що показує перевірка</h2>
+    <p>Інструмент перевіряє доступність сайту одразу кількома способами та показує, де саме виникає затримка: у системі доменних імен, під час встановлення зʼєднання чи на боці сервера.</p>
+
+    <h3>Етапи відгуку</h3>
+    <ul>
+      <li><strong>DNS lookup</strong> — час визначення IP-адреси за іменем домену</li>
+      <li><strong>TCP connect</strong> — встановлення зʼєднання із сервером</li>
+      <li><strong>TLS handshake</strong> — узгодження шифрування для HTTPS</li>
+      <li><strong>TTFB</strong> — час до першого байта відповіді, відображає швидкість самого сервера</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Поширені запитання</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Сайт доступний у мене, але інструмент пише «не працює»?</div>
+        <div class="faq-a">Перевірка йде з нашого сервера, а не з вашого пристрою. Якщо сайт доступний у вас, але недоступний ззовні — можливо, проблема в блокуванні за регіоном, файрволі сервера або в тому, що сайт відкрито лише у вашій локальній мережі.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чому пінг не проходить, а сайт відкривається?</div>
+        <div class="faq-a">Багато серверів навмисно блокують ICMP-пінг з міркувань безпеки, водночас продовжуючи відповідати на HTTP-запити. Тому основний показник доступності — саме HTTP-код відповіді, а не пінг.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Що таке трасування маршруту?</div>
+        <div class="faq-a">Це список проміжних вузлів (роутерів), через які проходить запит від нашого сервера до сайту. Допомагає зрозуміти, на якій ділянці мережі виникає затримка чи обрив.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Схожі інструменти</h2>
+      <a class="related-all" href="/uk/">Усі інструменти →</a>
+    </div>
+    <div class="related-grid"><a class="rel-card" href="/uk/port-check.html"><span class="rel-icon">🔌</span><span class="rel-name">Перевірка порту</span></a> <a class="rel-card" href="/uk/whois.html"><span class="rel-icon">📋</span><span class="rel-name">Whois домену</span></a> <a class="rel-card" href="/uk/ip-info.html"><span class="rel-icon">🌐</span><span class="rel-name">Мій IP і геолокація</span></a> <a class="rel-card" href="/uk/subnet-calculator.html"><span class="rel-icon">🖧</span><span class="rel-name">Калькулятор підмереж</span></a> <a class="rel-card" href="/uk/slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Генератор URL-слагів</span></a> <a class="rel-card" href="/uk/utm.html"><span class="rel-icon">📊</span><span class="rel-name">Генератор UTM-міток</span></a></div>
+    <p class="related-note">Розділ «Вебмайстер» та інші категорії — на <a href="/uk/">головній сторінці Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/uptime.js?v=20261208"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Калькулятор подсетей онлайн — расчёт сети по IP и маске | Solvly</title>
+  <meta name="description" content="Рассчитайте адрес сети, broadcast, диапазон хостов и количество адресов по IP и маске подсети. Поддержка CIDR и десятичной маски. Всё в браузере.">
+  <meta name="keywords" content="калькулятор подсетей, расчёт подсети, ip маска сети, cidr калькулятор, subnet calculator онлайн, broadcast адрес расчёт">
+  <link rel="canonical" href="https://solvly.xyz/subnet-calculator.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/subnet-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/subnet-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/subnet-calculator.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/subnet-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/subnet-calculator.html">
+  <meta property="og:title" content="Калькулятор подсетей — Solvly">
+  <meta property="og:description" content="Адрес сети, broadcast, диапазон хостов и маска по IP и CIDR. Всё считается в браузере.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/subnet-calculator.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/subnet-calculator.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор подсетей онлайн — расчёт сети по IP и маске">
+  <meta name="twitter:description" content="Рассчитайте адрес сети, broadcast, диапазон хостов и количество адресов по IP и маске подсети. Поддержка CIDR и десятичной маски. Всё в браузере.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/subnet-calculator.html#app",
+      "name": "Калькулятор подсетей",
+      "url": "https://solvly.xyz/subnet-calculator.html",
+      "description": "Рассчитайте адрес сети, broadcast, диапазон хостов и количество адресов по IP и маске подсети. Поддержка CIDR и десятичной маски. Всё в браузере.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Вебмастер",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ru-RU",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://solvly.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Калькулятор подсетей",
+          "item": "https://solvly.xyz/subnet-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/subnet-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем отличается маска от префикса?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это одно и то же, записанное по-разному. Префикс /24 говорит, что под сеть отведены первые 24 бита. Маска 255.255.255.0 выражает ту же мысль в десятичном виде: три полных байта из единиц и один из нулей. Инструмент принимает оба формата."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие адреса считаются приватными?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Диапазоны 10.0.0.0/8, 172.16.0.0/12 и 192.168.0.0/16 зарезервированы для локальных сетей и не маршрутизируются в интернете. Именно их выдают домашние роутеры. Инструмент подписывает тип адреса, если он попадает в такой диапазон."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Актуально ли деление на классы A, B и C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Исторически адреса делили на классы с фиксированными масками, но с 1993 года используется бесклассовая адресация CIDR, где префикс может быть любым. Класс показывается справочно — на практике сегодня опираются именно на префикс."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные передаются на сервер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Это чистая арифметика над битами адреса — всё считается прямо в браузере, ничего никуда не отправляется."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Калькулятор подсетей</span>
+    </nav>
+    <h1 class="tool-title">Калькулятор подсетей</h1>
+    <p class="tool-desc">Введите IP и маску — получите адрес сети, broadcast, диапазон хостов и количество адресов. Всё считается в браузере.</p>
+  </section>
+
+  <section class="converter">
+
+    <!-- ВВОД -->
+    <div class="sn-form">
+      <div class="sn-field sn-field--ip">
+        <label class="sn-label" for="ip-input">IP-адрес</label>
+        <input type="text" id="ip-input" class="sn-input" value="192.168.1.10" spellcheck="false" autocomplete="off" placeholder="192.168.1.10">
+      </div>
+      <div class="sn-field sn-field--mask">
+        <label class="sn-label" for="mask-input">Маска или префикс</label>
+        <input type="text" id="mask-input" class="sn-input" value="24" spellcheck="false" autocomplete="off" placeholder="24 или 255.255.255.0">
+      </div>
+    </div>
+
+    <div class="sn-hint-row">Можно вводить префикс (24), маску (255.255.255.0) или сразу CIDR в поле IP (192.168.1.10/24).</div>
+
+    <!-- Быстрый выбор префикса -->
+    <div class="sn-quick">
+      <span class="sn-quick-label">Частые:</span>
+      <button class="format-copy" data-cidr="8">/8</button>
+      <button class="format-copy" data-cidr="16">/16</button>
+      <button class="format-copy" data-cidr="24">/24</button>
+      <button class="format-copy" data-cidr="25">/25</button>
+      <button class="format-copy" data-cidr="26">/26</button>
+      <button class="format-copy" data-cidr="27">/27</button>
+      <button class="format-copy" data-cidr="28">/28</button>
+      <button class="format-copy" data-cidr="30">/30</button>
+    </div>
+
+    <!-- ОШИБКА -->
+    <div class="sn-error" id="error" style="display:none;"></div>
+
+    <!-- РЕЗУЛЬТАТ -->
+    <div class="sn-result" id="result">
+
+      <!-- Главные карточки -->
+      <div class="sn-cards">
+        <div class="sn-card accent">
+          <div class="sn-card-label">Адрес сети</div>
+          <div class="sn-card-val" id="r-network">—</div>
+        </div>
+        <div class="sn-card">
+          <div class="sn-card-label">Broadcast</div>
+          <div class="sn-card-val" id="r-broadcast">—</div>
+        </div>
+        <div class="sn-card">
+          <div class="sn-card-label">Хостов доступно</div>
+          <div class="sn-card-val" id="r-hosts">—</div>
+        </div>
+      </div>
+
+      <!-- Диапазон -->
+      <div class="sn-range-box">
+        <span class="sn-range-label">Диапазон хостов</span>
+        <div class="sn-range-val" id="r-range">—</div>
+      </div>
+
+      <!-- Детали -->
+      <div class="sn-details">
+        <div class="sn-row"><span class="sn-row-k">Маска подсети</span><span class="sn-row-v" id="r-mask">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Префикс CIDR</span><span class="sn-row-v" id="r-cidr">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Wildcard-маска</span><span class="sn-row-v" id="r-wildcard">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Всего адресов</span><span class="sn-row-v" id="r-total">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Тип адреса</span><span class="sn-row-v" id="r-type">—</span></div>
+        <div class="sn-row"><span class="sn-row-k">Класс сети</span><span class="sn-row-v" id="r-class">—</span></div>
+      </div>
+
+      <!-- Биты -->
+      <div class="sn-bits-box">
+        <span class="sn-range-label">Двоичное представление</span>
+        <div class="sn-bits" id="r-bits"></div>
+        <div class="sn-bits-legend">
+          <span class="sn-legend-item"><span class="sn-legend-dot sn-legend-dot--net"></span>биты сети</span>
+          <span class="sn-legend-item"><span class="sn-legend-dot sn-legend-dot--host"></span>биты хоста</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Как устроена подсеть</h2>
+    <p>IP-адрес состоит из двух частей: одна определяет сеть, другая — конкретное устройство внутри неё. Где проходит граница, задаёт маска подсети. Запись 192.168.1.10/24 означает, что первые 24 бита адреса относятся к сети, а оставшиеся 8 — к хостам. Именно поэтому в такой сети помещается 254 устройства: 256 комбинаций восьми бит минус адрес сети и broadcast.</p>
+
+    <h3>Что означают результаты</h3>
+    <ul>
+      <li><strong>Адрес сети</strong> — первый адрес диапазона. Обозначает саму сеть, устройству его назначить нельзя.</li>
+      <li><strong>Broadcast</strong> — последний адрес. Пакет на него получают все хосты сети сразу, поэтому он тоже занят.</li>
+      <li><strong>Диапазон хостов</strong> — адреса между этими двумя. Только их можно раздавать устройствам.</li>
+      <li><strong>Wildcard-маска</strong> — инвертированная маска. Используется в списках доступа Cisco и некоторых правилах маршрутизации.</li>
+    </ul>
+
+    <h3>Почему хостов на два меньше</h3>
+    <p>В обычной сети два адреса всегда служебные: первый обозначает саму сеть, последний используется для широковещательной рассылки. Исключение — сеть /31, где по стандарту оба адреса можно отдать устройствам: такие сети применяют для соединения двух маршрутизаторов «точка-точка». Сеть /32 — это вообще один-единственный адрес, обычно так описывают конкретный хост в правилах фаервола.</p>
+
+    <h3>Частые префиксы и их размер</h3>
+    <ul>
+      <li><strong>/24</strong> — 254 хоста. Классическая офисная или домашняя сеть.</li>
+      <li><strong>/25</strong> — 126 хостов, <strong>/26</strong> — 62, <strong>/27</strong> — 30, <strong>/28</strong> — 14. Каждый шаг делит сеть пополам.</li>
+      <li><strong>/30</strong> — 2 хоста. Классический вариант для канала между роутерами.</li>
+      <li><strong>/16</strong> — 65 534 хоста, <strong>/8</strong> — более 16 миллионов. Такие диапазоны обычно делят на подсети поменьше.</li>
+    </ul>
+
+    <div class="faq">
+      <h3>Частые вопросы</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Чем отличается маска от префикса?</div>
+        <div class="faq-a">Это одно и то же, записанное по-разному. Префикс /24 говорит, что под сеть отведены первые 24 бита. Маска 255.255.255.0 выражает ту же мысль в десятичном виде: три полных байта из единиц и один из нулей. Инструмент принимает оба формата.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Какие адреса считаются приватными?</div>
+        <div class="faq-a">Диапазоны 10.0.0.0/8, 172.16.0.0/12 и 192.168.0.0/16 зарезервированы для локальных сетей и не маршрутизируются в интернете. Именно их выдают домашние роутеры. Инструмент подписывает тип адреса, если он попадает в такой диапазон.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Актуально ли деление на классы A, B и C?</div>
+        <div class="faq-a">Исторически адреса делили на классы с фиксированными масками, но с 1993 года используется бесклассовая адресация CIDR, где префикс может быть любым. Класс показывается справочно — на практике сегодня опираются именно на префикс.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">Данные передаются на сервер?</div>
+        <div class="faq-a">Нет. Это чистая арифметика над битами адреса — всё считается прямо в браузере, ничего никуда не отправляется.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Похожие инструменты</h2>
+      <a class="related-all" href="/">Все инструменты →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="slug.html"><span class="rel-icon">🔗</span><span class="rel-name">Генератор URL-слагов</span></a>
+      <a class="rel-card" href="utm.html"><span class="rel-icon">📊</span><span class="rel-name">Генератор UTM-меток</span></a>
+      <a class="rel-card" href="robots-generator.html"><span class="rel-icon">🤖</span><span class="rel-name">Генератор robots.txt</span></a>
+      <a class="rel-card" href="sitemap-generator.html"><span class="rel-icon">🗺️</span><span class="rel-name">Генератор sitemap.xml</span></a>
+      <a class="rel-card" href="punycode.html"><span class="rel-icon">🌐</span><span class="rel-name">Punycode конвертор</span></a>
+      <a class="rel-card" href="yadisk.html"><span class="rel-icon">☁️</span><span class="rel-name">Скачать с Яндекс Диска</span></a>
+    </div>
+    <p class="related-note">Раздел «Вебмастер» и другие категории — на <a href="/">главной странице Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/subnet-calculator.js?v=20261208"></script>
+</body>
+</html>

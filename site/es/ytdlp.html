@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de comandos yt-dlp — construye la línea | Solvly</title>
+  <meta name="description" content="Arma un comando de yt-dlp con clics: calidad, solo audio, subtítulos, un fragmento, cookies del navegador. El sitio no descarga nada — solo te da un comando listo para la terminal.">
+  <meta name="keywords" content="comando yt-dlp, generador de comandos yt-dlp, ejemplos yt-dlp, cómo usar yt-dlp, flags de yt-dlp, constructor yt-dlp">
+  <link rel="canonical" href="https://solvly.xyz/es/ytdlp.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/ytdlp.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/ytdlp.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/ytdlp.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/ytdlp.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/ytdlp.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/ytdlp.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Generador de comandos yt-dlp — construye la línea">
+  <meta property="og:description" content="Arma un comando de yt-dlp con clics: calidad, solo audio, subtítulos, un fragmento, cookies del navegador. El sitio no descarga nada — solo te da un comando listo para la terminal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/ytdlp.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de comandos yt-dlp — construye la línea">
+  <meta name="twitter:description" content="Arma un comando de yt-dlp con clics: calidad, solo audio, subtítulos, un fragmento, cookies del navegador. El sitio no descarga nada — solo te da un comando listo para la terminal.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/ytdlp.html#app",
+      "name": "Generador de comandos yt-dlp",
+      "url": "https://solvly.xyz/es/ytdlp.html",
+      "description": "Arma un comando de yt-dlp con clics: calidad, solo audio, subtítulos, un fragmento, cookies del navegador. El sitio no descarga nada — solo te da un comando listo para la terminal.",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Desarrollo",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Generador de comandos yt-dlp",
+          "item": "https://solvly.xyz/es/ytdlp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/ytdlp.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Esta herramienta descarga algo por sí misma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La página arma una cadena de texto y nada más: el enlace nunca se envía a ningún sitio, ni se guarda ni se procesa en nuestro servidor. La descarga la hace el programa yt-dlp en tu propio ordenador, cuando ejecutas ese comando en una terminal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo instalo yt-dlp y para qué necesito ffmpeg?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Windows lo más fácil es con un gestor de paquetes: winget install yt-dlp.yt-dlp y winget install Gyan.FFmpeg. En macOS con Homebrew: brew install yt-dlp ffmpeg. En Linux, desde el repositorio de tu distro o con pipx. FFmpeg hace falta porque la alta calidad se guarda por separado: la pista de video por un lado, la de audio por otro. yt-dlp descarga ambas y las une justamente con ffmpeg. Sin él obtendrías video sin sonido, o una calidad limitada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Para qué necesito las cookies del navegador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parte del contenido solo se entrega a quien ha iniciado sesión: videos privados, con restricción de edad, casi todo en Instagram. El flag --cookies-from-browser toma los datos de inicio de sesión de tu propio navegador en tu propio ordenador. Es mejor cerrar el navegador antes, o el archivo de cookies puede estar bloqueado. Ten en cuenta que actúas con tu propia cuenta, y la plataforma lo sabe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El comando dejó de funcionar, ¿qué hago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primero actualiza el programa: yt-dlp -U. Las plataformas cambian con frecuencia cómo entregan el video, y las versiones antiguas dejan de poder seguirles el ritmo — es la causa más común. Si no ayuda, prueba a añadir cookies del navegador. Ten en cuenta también que yt-dlp puede necesitar componentes adicionales para superar ciertas comprobaciones, y te lo indicará en su salida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es legal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de qué descargues y para qué. Guardar contenido ajeno suele ir en contra de las reglas de las propias plataformas, y distribuir video protegido por derechos de autor infringe la ley. También hay casos claramente aceptables: tus propias subidas, material con licencia libre, permiso del autor. La responsabilidad de esa decisión recae en quien ejecuta el comando. Nosotros ofrecemos un constructor de comandos, no acceso a contenido ajeno."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Generador de comandos yt-dlp</span>
+    </nav>
+    <h1 class="tool-title">Generador de comandos yt-dlp</h1>
+    <p class="tool-desc">Descargar video de YouTube e Instagram lo hace el programa gratuito yt-dlp — hay que instalarlo una sola vez en tu ordenador. Esta página te arma el comando exacto: solo te queda copiarlo y pegarlo. Tres pasos, y luego todo funciona solo.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="yd-note">
+      <strong>Cómo funciona.</strong> El sitio no descarga nada y nunca envía tu enlace a ningún sitio.
+      Solo escribe el texto del comando. Quien descarga es el programa
+      <a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">yt-dlp</a>
+      en tu propio ordenador. Qué descargar exactamente lo decides tú, y también eres tú quien responde por ello.
+    </div>
+
+    <!-- PASO 1 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">1</span>
+        <h2 class="yd-step-title">Instala el programa</h2></div>
+      <p class="yd-step-text">
+        Se hace una sola vez y tarda un minuto. Instalamos dos cosas: <strong>yt-dlp</strong> — la que descarga,
+        y <strong>ffmpeg</strong> — la que une la imagen con el sonido.
+        Sin ffmpeg el video se descarga sin sonido, no es opcional.
+      </p>
+
+      <div class="yd-os-tabs" id="os-tabs">
+        <button class="yd-os-tab active" type="button" data-os="win">Windows</button>
+        <button class="yd-os-tab" type="button" data-os="mac">macOS</button>
+        <button class="yd-os-tab" type="button" data-os="linux">Linux</button>
+      </div>
+
+      <div class="yd-os-body" data-os-body="win">
+        <p class="yd-step-text">Pulsa «Inicio», escribe <strong>PowerShell</strong>, ábrelo. Pega esta línea y pulsa Enter:</p>
+        <div class="yd-cmd-line"><code>winget install yt-dlp.yt-dlp</code><button class="yd-copy-line" type="button">Copiar</button></div>
+        <p class="yd-step-text">Después la segunda:</p>
+        <div class="yd-cmd-line"><code>winget install Gyan.FFmpeg</code><button class="yd-copy-line" type="button">Copiar</button></div>
+        <p class="yd-step-text yd-muted">Tras instalar, cierra la ventana de PowerShell y ábrela de nuevo — si no, no verá los programas nuevos.</p>
+      </div>
+
+      <div class="yd-os-body" data-os-body="mac" style="display:none;">
+        <p class="yd-step-text">Abre «Terminal». Si no tienes Homebrew, instálalo primero desde <a href="https://brew.sh" target="_blank" rel="noopener">brew.sh</a>. Luego, una línea:</p>
+        <div class="yd-cmd-line"><code>brew install yt-dlp ffmpeg</code><button class="yd-copy-line" type="button">Copiar</button></div>
+      </div>
+
+      <div class="yd-os-body" data-os-body="linux" style="display:none;">
+        <p class="yd-step-text">Ubuntu y Debian:</p>
+        <div class="yd-cmd-line"><code>sudo apt install yt-dlp ffmpeg</code><button class="yd-copy-line" type="button">Copiar</button></div>
+        <p class="yd-step-text">Si la versión de tu distro es antigua, esto es más fiable:</p>
+        <div class="yd-cmd-line"><code>pipx install yt-dlp</code><button class="yd-copy-line" type="button">Copiar</button></div>
+      </div>
+
+      <p class="yd-step-text">Para comprobar que quedó instalado, escribe <code>yt-dlp --version</code>. Si aparecen números, está listo.</p>
+    </div>
+
+    <!-- PASO 2 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">2</span>
+        <h2 class="yd-step-title">Elige el navegador donde iniciaste sesión</h2></div>
+      <p class="yd-step-text">
+        Este es un <strong>paso obligatorio</strong>, no un ajuste fino. YouTube e Instagram comprueban
+        si has iniciado sesión. El programa tomará los datos de acceso directamente de tu navegador
+        en tu propio ordenador, sin enviarlos a ningún sitio. Sin esto, Instagram no entregará nada,
+        y YouTube rechazará muchos videos.
+      </p>
+      <p class="yd-step-text yd-muted">
+        Elige el navegador donde normalmente usas YouTube. Es mejor cerrarlo antes de ejecutar el comando.
+      </p>
+    </div>
+
+    <!-- PASO 3 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">3</span>
+        <h2 class="yd-step-title">Pega el enlace y elige lo que necesitas</h2></div>
+
+      <label class="yd-label" for="yd-url">Enlace del video</label>
+      <input type="text" id="yd-url" class="yd-input" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off" spellcheck="false">
+
+      <label class="yd-label yd-label-mt" for="cookies">Navegador donde iniciaste sesión</label>
+      <select id="cookies" class="yd-select">
+        <option value="">Sin elegir — mucho no se podrá descargar</option>
+        <option value="firefox">Firefox</option>
+        <option value="chrome">Chrome</option>
+        <option value="edge">Edge</option>
+        <option value="brave">Brave</option>
+        <option value="safari">Safari</option>
+      </select>
+
+      <div class="yd-presets">
+        <span class="yd-presets-label">Qué descargar:</span>
+        <button class="yd-preset" type="button" data-preset="video">Video 1080p</button>
+        <button class="yd-preset" type="button" data-preset="best">Máxima calidad</button>
+        <button class="yd-preset" type="button" data-preset="audio">Solo audio en MP3</button>
+      </div>
+    </div>
+
+    <details class="yd-more">
+      <summary>Ajuste fino — si necesitas algo especial</summary>
+      <div class="yd-grid">
+
+      <div class="yd-field">
+        <label class="yd-label" for="mode">Qué descargar</label>
+        <select id="mode" class="yd-select">
+          <option value="video">Video con audio</option>
+          <option value="audio">Solo audio</option>
+        </select>
+      </div>
+
+      <div id="video-opts" class="yd-sub">
+        <div class="yd-field">
+          <label class="yd-label" for="quality">Calidad</label>
+          <select id="quality" class="yd-select">
+            <option value="best">Máxima disponible</option>
+            <option value="2160">Hasta 2160p (4K)</option>
+            <option value="1440">Hasta 1440p</option>
+            <option value="1080" selected>Hasta 1080p</option>
+            <option value="720">Hasta 720p</option>
+            <option value="480">Hasta 480p</option>
+          </select>
+        </div>
+        <div class="yd-field">
+          <label class="yd-label" for="container">Contenedor</label>
+          <select id="container" class="yd-select">
+            <option value="mp4">MP4 — se abre en todas partes</option>
+            <option value="mkv">MKV — sin recompresión</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="audio-opts" class="yd-sub" style="display:none;">
+        <div class="yd-field">
+          <label class="yd-label" for="audio-format">Formato de audio</label>
+          <select id="audio-format" class="yd-select">
+            <option value="mp3">MP3 — universal</option>
+            <option value="m4a">M4A — sin recompresión extra</option>
+            <option value="opus">Opus — igual que en la plataforma</option>
+            <option value="wav">WAV — sin compresión</option>
+          </select>
+        </div>
+      </div>
+
+
+      <div class="yd-field">
+        <label class="yd-label" for="playlist">Si el enlace lleva a una lista de reproducción</label>
+        <select id="playlist" class="yd-select">
+          <option value="auto">Lo decide yt-dlp</option>
+          <option value="no">Solo este video</option>
+          <option value="yes">Toda la lista</option>
+        </select>
+      </div>
+
+      <div class="yd-checks">
+        <label class="yd-check">
+          <input type="checkbox" id="use-subs">
+          <span>Subtítulos</span>
+        </label>
+        <div class="yd-row" id="subs-row" style="display:none;">
+          <input type="text" id="sub-langs" class="yd-input yd-input-sm" value="es,en" spellcheck="false">
+          <label class="yd-check">
+            <input type="checkbox" id="embed-subs" checked>
+            <span>incrustar en el archivo</span>
+          </label>
+        </div>
+
+        <label class="yd-check">
+          <input type="checkbox" id="use-section">
+          <span>Solo un fragmento del video</span>
+        </label>
+        <div class="yd-row" id="sec-row" style="display:none;">
+          <input type="text" id="sec-from" class="yd-input yd-input-sm" placeholder="desde 1:30" spellcheck="false">
+          <input type="text" id="sec-to" class="yd-input yd-input-sm" placeholder="hasta 2:45" spellcheck="false">
+        </div>
+
+        <label class="yd-check">
+          <input type="checkbox" id="use-thumb">
+          <span>Incrustar miniatura y descripción</span>
+        </label>
+
+        <label class="yd-check">
+          <input type="checkbox" id="use-sponsor">
+          <span>Quitar segmentos de patrocinio (SponsorBlock, solo YouTube)</span>
+        </label>
+      </div>
+
+      <div class="yd-field">
+        <label class="yd-label" for="out-name">Plantilla del nombre de archivo</label>
+        <input type="text" id="out-name" class="yd-input" placeholder="%(title)s [%(id)s].%(ext)s" spellcheck="false">
+        <span class="yd-hint">Vacío = nombre por defecto. Marcadores útiles: <code>%(title)s</code>, <code>%(id)s</code>, <code>%(uploader)s</code>, <code>%(upload_date)s</code>, <code>%(ext)s</code>.</span>
+      </div>
+
+      <div class="yd-field">
+        <label class="yd-label" for="out-dir">Carpeta de guardado</label>
+        <input type="text" id="out-dir" class="yd-input" placeholder="C:\\Videos" spellcheck="false">
+      </div>
+
+      <div class="yd-field">
+        <label class="yd-label" for="limit-rate">Limitar velocidad</label>
+        <input type="text" id="limit-rate" class="yd-input yd-input-sm" placeholder="por ejemplo, 5M" spellcheck="false">
+        <span class="yd-hint">Para que la descarga no acapare toda tu conexión. Vacío = sin límite.</span>
+      </div>
+
+    </div>
+
+    </details>
+
+    <!-- PASO 4 -->
+    <div class="yd-step">
+      <div class="yd-step-head"><span class="yd-step-num">4</span>
+        <h2 class="yd-step-title">Copia la línea y pégala en la ventana negra</h2></div>
+      <p class="yd-step-text">
+        Windows — PowerShell, macOS y Linux — Terminal. Pega, pulsa Enter y espera.
+        El archivo aparecerá en la carpeta en la que estés, a menos que indiques otra.
+      </p>
+    </div>
+
+    <label class="yd-label" for="yd-command">Comando listo</label>
+    <pre class="yd-command" id="yd-command"></pre>
+    <div class="yd-warn" id="yd-warn" style="display:none;"></div>
+    <div class="yd-actions">
+      <button class="btn-action" id="btn-copy">Copiar comando</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Cómo usarlo</h2>
+    <p>Instala yt-dlp y ffmpeg, arma el comando en esta página, cópialo y pégalo en una terminal. El resto lo hace tu ordenador — el sitio no participa en la descarga ni guarda tu enlace.</p>
+
+    <h3>Instalación</h3>
+    <ul>
+      <li><strong>Windows</strong> — en PowerShell: <code>winget install yt-dlp.yt-dlp</code> y <code>winget install Gyan.FFmpeg</code></li>
+      <li><strong>macOS</strong> — con Homebrew: <code>brew install yt-dlp ffmpeg</code></li>
+      <li><strong>Linux</strong> — desde el repositorio de tu distro o <code>pipx install yt-dlp</code>, más ffmpeg</li>
+    </ul>
+    <p>FFmpeg no es un capricho: las plataformas guardan la alta calidad por separado — imagen por un lado, sonido por otro. yt-dlp descarga ambas pistas y las une justamente con ffmpeg. Sin él obtendrás video sin sonido, o una calidad notablemente peor.</p>
+
+    <h3>Qué hacen los flags</h3>
+    <ul>
+      <li><code>-f</code> — qué pistas tomar. Algo como <code>bv*+ba/b</code> significa «el mejor video más el mejor audio, y si no hay pistas separadas, el mejor archivo combinado»</li>
+      <li><code>--merge-output-format</code> — en qué contenedor unir el resultado</li>
+      <li><code>-x --audio-format</code> — extraer solo el audio y convertirlo al formato que quieras</li>
+      <li><code>--cookies-from-browser</code> — tomar los datos de acceso de tu propio navegador</li>
+      <li><code>--download-sections</code> — descargar solo un fragmento; va junto con <code>--force-keyframes-at-cuts</code>, o el corte se desplaza al fotograma clave más cercano</li>
+      <li><code>-o</code> y <code>-P</code> — plantilla de nombre y carpeta</li>
+    </ul>
+
+    <h3>Siendo honestos sobre los límites</h3>
+    <p>Esta página no da acceso a contenido ajeno ni evita nada. Solo ahorra tiempo buscando flags — nada más. Que el comando funcione depende de la versión de yt-dlp: las plataformas cambian cómo entregan el contenido, y las versiones antiguas dejan de poder seguirles el ritmo. Si algo se rompe, ejecuta primero <code>yt-dlp -U</code>.</p>
+    <p>Algunas comprobaciones de la plataforma pueden requerir componentes adicionales — yt-dlp te lo dirá en su salida e indicará qué falta. Y recuerda: las reglas de las plataformas y los derechos de autor aplican sin importar cómo se obtuvo el archivo. Son claramente aceptables tus propias subidas, material con licencia libre y el permiso directo del autor.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Esta herramienta descarga algo por sí misma?</div>
+        <div class="faq-a">No. La página arma una cadena de texto y nada más: el enlace nunca se envía a ningún sitio, ni se guarda ni se procesa en nuestro servidor. La descarga la hace el programa yt-dlp en tu propio ordenador, cuando ejecutas ese comando en una terminal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Cómo instalo yt-dlp y para qué necesito ffmpeg?</div>
+        <div class="faq-a">En Windows lo más fácil es con un gestor de paquetes: winget install yt-dlp.yt-dlp y winget install Gyan.FFmpeg. En macOS con Homebrew: brew install yt-dlp ffmpeg. En Linux, desde el repositorio de tu distro o con pipx. FFmpeg hace falta porque la alta calidad se guarda por separado: la pista de video por un lado, la de audio por otro. yt-dlp descarga ambas y las une justamente con ffmpeg. Sin él obtendrías video sin sonido, o una calidad limitada.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Para qué necesito las cookies del navegador?</div>
+        <div class="faq-a">Parte del contenido solo se entrega a quien ha iniciado sesión: videos privados, con restricción de edad, casi todo en Instagram. El flag --cookies-from-browser toma los datos de inicio de sesión de tu propio navegador en tu propio ordenador. Es mejor cerrar el navegador antes, o el archivo de cookies puede estar bloqueado. Ten en cuenta que actúas con tu propia cuenta, y la plataforma lo sabe.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El comando dejó de funcionar, ¿qué hago?</div>
+        <div class="faq-a">Primero actualiza el programa: yt-dlp -U. Las plataformas cambian con frecuencia cómo entregan el video, y las versiones antiguas dejan de poder seguirles el ritmo — es la causa más común. Si no ayuda, prueba a añadir cookies del navegador. Ten en cuenta también que yt-dlp puede necesitar componentes adicionales para superar ciertas comprobaciones, y te lo indicará en su salida.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Es legal?</div>
+        <div class="faq-a">Depende de qué descargues y para qué. Guardar contenido ajeno suele ir en contra de las reglas de las propias plataformas, y distribuir video protegido por derechos de autor infringe la ley. También hay casos claramente aceptables: tus propias subidas, material con licencia libre, permiso del autor. La responsabilidad de esa decisión recae en quien ejecuta el comando. Nosotros ofrecemos un constructor de comandos, no acceso a contenido ajeno.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="/es/video-convert.html"><span class="rel-icon">🎬</span><span class="rel-name">Convertidor de video</span></a>
+      <a class="rel-card" href="/es/audio-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Cortar audio</span></a>
+      <a class="rel-card" href="/es/video-trim.html"><span class="rel-icon">✂️</span><span class="rel-name">Cortar video</span></a>
+      <a class="rel-card" href="/es/video-to-audio.html"><span class="rel-icon">🎵</span><span class="rel-name">Extraer audio de video</span></a>
+      <a class="rel-card" href="/es/screen-record.html"><span class="rel-icon">⏺️</span><span class="rel-name">Grabar pantalla</span></a>
+      <a class="rel-card" href="/es/cron.html"><span class="rel-icon">⏰</span><span class="rel-name">Constructor de Cron</span></a>
+    </div>
+    <p class="related-note">La categoría «Video y audio» y más — en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/ytdlp.js?v=20261208"></script>
+</body>
+</html>

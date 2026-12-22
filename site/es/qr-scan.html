@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Escáner de código QR desde una imagen — ver adónde lleva el enlace | Solvly</title>
+  <meta name="description" content="Sube una imagen o captura de pantalla con un código QR y mira qué contiene antes de abrirlo. La herramienta revisa el enlace en busca de suplantación de dominio, acortadores y otras técnicas de phishing por QR. Gratis, en el navegador.">
+  <meta name="keywords" content="escáner de código qr online, leer código qr desde imagen, qué contiene un código qr, comprobar código qr por estafa, leer código qr de una foto, escáner qr sin app">
+  <link rel="canonical" href="https://solvly.xyz/es/qr-scan.html">
+  <link rel="alternate" hreflang="ru" href="https://solvly.xyz/qr-scan.html">
+  <link rel="alternate" hreflang="en" href="https://solvly.xyz/en/qr-scan.html">
+  <link rel="alternate" hreflang="es" href="https://solvly.xyz/es/qr-scan.html">
+  <link rel="alternate" hreflang="uk" href="https://solvly.xyz/uk/qr-scan.html">
+  <link rel="alternate" hreflang="x-default" href="https://solvly.xyz/qr-scan.html">
+
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tool-base.min.css?v=20261208">
+  <link rel="stylesheet" href="/css/tools/qr-scan.css?v=20261208">
+<!-- SEO-OG:start -->
+  <meta property="og:title" content="Escáner de código QR desde una imagen — ver adónde lleva el enlace">
+  <meta property="og:description" content="Sube una imagen o captura de pantalla con un código QR y mira qué contiene antes de abrirlo. La herramienta revisa el enlace en busca de suplantación de dominio, acortadores y otras técnicas de phishing por QR. Gratis, en el navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solvly.xyz/es/qr-scan.html">
+  <meta property="og:site_name" content="Solvly">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://solvly.xyz/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Escáner de código QR desde una imagen — ver adónde lleva el enlace">
+  <meta name="twitter:description" content="Sube una imagen o captura de pantalla con un código QR y mira qué contiene antes de abrirlo. La herramienta revisa el enlace en busca de suplantación de dominio, acortadores y otras técnicas de phishing por QR. Gratis, en el navegador.">
+  <meta name="twitter:image" content="https://solvly.xyz/img/og-cover.png">
+<!-- SEO-OG:end -->
+<!-- SEO-LD:start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://solvly.xyz/es/qr-scan.html#app",
+      "name": "Escáner de código QR",
+      "url": "https://solvly.xyz/es/qr-scan.html",
+      "description": "Sube una imagen o captura de pantalla con un código QR y mira qué contiene antes de abrirlo. La herramienta revisa el enlace en busca de suplantación de dominio, acortadores y otras técnicas de phishing por QR. Gratis, en el navegador.",
+      "applicationCategory": "UtilityApplication",
+      "applicationSubCategory": "Generadores",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "es-ES",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://solvly.xyz/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://solvly.xyz/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Escáner de código QR",
+          "item": "https://solvly.xyz/es/qr-scan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://solvly.xyz/es/qr-scan.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se sube la imagen a un servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El reconocimiento ocurre directamente en tu navegador, la imagen nunca se envía a ningún sitio. Esto importa porque por este escáner suelen pasar recibos y documentos de pago."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿«No se encontraron indicios de suplantación» significa que el sitio es seguro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, y la herramienta lo dice claramente. Solo se comprueba la dirección en sí: una falsificación puede vivir en un dominio técnicamente impecable registrado hace una hora. La mejor protección es confirmar que el dominio es realmente el que esperabas y no introducir datos de tarjeta en una página abierta desde un código de una pegatina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El código no se reconoce, ¿qué hago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo más habitual es que estorben los bordes recortados, los reflejos, una inclinación fuerte o un código demasiado pequeño dentro de una captura grande. Prueba con una toma más grande y más recta. La herramienta reintenta automáticamente con distintas escalas y colores invertidos, pero no puede recuperar un código dañado físicamente o tapado a medias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Lee códigos de barras de productos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, solo códigos QR: cuadrados, con tres cuadrados grandes en las esquinas. Los códigos de barras lineales de los envases funcionan de otra forma y aquí no se reconocen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede escanear con la cámara?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, hay un botón para activar la cámara, y en el móvil es lo más cómodo. El navegador pedirá permiso, la imagen de la cámara se procesa en el dispositivo y no se envía a ningún sitio, y en cuanto se reconoce el código la cámara se apaga sola."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede crear mi propio código QR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, en el sitio hay un generador de códigos QR aparte que crea códigos para enlaces, texto, Wi-Fi y tarjetas de contacto."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<!-- SEO-LD:end -->
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <section class="tool-hero">
+    <nav class="breadcrumb">
+      <a href="https://solvly.xyz/es/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Escáner de código QR</span>
+    </nav>
+    <h1 class="tool-title">Escáner de código QR</h1>
+    <p class="tool-desc">Sube una imagen, captura de pantalla o foto con un código QR y verás qué contiene antes de ir a ningún sitio. Si es un enlace, la herramienta analiza la dirección y te avisa de señales de suplantación: el nombre de un banco en un dominio ajeno, letras de otro alfabeto, acortadores de enlaces. Nada se abre hasta que tú lo pulses. La imagen se procesa en el navegador y nunca se envía a ningún sitio.</p>
+  </section>
+
+  <section class="converter">
+
+    <div class="img-dropzone" id="dropzone">
+      <input type="file" id="file-input" accept="image/*">
+      <div class="img-dropzone-icon">🔍</div>
+      <div class="img-dropzone-title">Arrastra aquí una imagen con un código QR</div>
+      <div class="img-dropzone-sub">JPG, PNG, WebP o una captura de pantalla · también puedes pegar directamente desde el portapapeles (Ctrl+V)</div>
+      <button class="btn-action" style="pointer-events:none;">Elegir imagen</button>
+    </div>
+
+    <div class="qr-cam" id="cam-wrap">
+      <video id="cam-video" playsinline muted></video>
+      <div class="qr-cam-hint">Apunta la cámara al código</div>
+      <button class="btn-action-outline qr-cam-stop" id="btn-cam-stop" type="button">■ Detener</button>
+    </div>
+
+    <div class="qr-camrow">
+      <button class="btn-action-outline" id="btn-camera" type="button">📷 Escanear con la cámara</button>
+    </div>
+
+    <div class="qr-stage" id="qr-stage">
+      <div class="qr-grid">
+        <div class="qr-preview" id="qr-preview"></div>
+        <div class="qr-result" id="qr-result"></div>
+      </div>
+      <button class="btn-action-outline qr-new" id="btn-new" type="button">Otra imagen</button>
+    </div>
+
+  </section>
+
+  <section class="seo-section">
+    <h2>Por qué conviene revisar un código QR antes de abrirlo</h2>
+    <p>Un código QR es ilegible a simple vista, y eso es a la vez su comodidad y su punto débil. Los estafadores se aprovechan justo de eso: pegan una pegatina con un código en un parquímetro, un recibo, un cartel en un portal o la carta de un bar. La persona apunta la cámara, el teléfono abre una página indistinguible de la de un banco o un organismo oficial, y los datos de la tarjeta acaban en manos ajenas. La técnica hasta tiene nombre: «quishing» (phishing por QR).</p>
+    <p>Este escáner funciona al revés: no abre nada por su cuenta. Primero muestra el contenido del código y, si es un enlace, resalta aparte el dominio — la parte de la dirección que realmente importa — y lo analiza en busca de señales de falsificación. El botón para visitarlo aparece al lado, pero lo pulsas tú, ya sabiendo adónde vas.</p>
+
+    <h3>Qué comprueba la herramienta en un enlace</h3>
+    <p>El nombre de un servicio conocido en el lugar equivocado: en una dirección como sabadell.com.pay-verify.top el dominio real es pay-verify.top, y la palabra familiar solo está en un subdominio como cebo. Dominios escritos con letras de otro alfabeto: una «а» cirílica y una «a» latina son indistinguibles en pantalla, así que el aviso muestra cómo es el dominio en realidad. La herramienta también marca enlaces acortados que ocultan la dirección real, conexiones sin cifrar, un usuario y contraseña escondidos en la dirección, y una IP en lugar de un dominio.</p>
+
+    <h3>Qué más puede haber en un código QR</h3>
+    <p>Además de enlaces, los códigos pueden contener datos de una red Wi-Fi — mostrando el nombre de la red, la contraseña y el tipo de cifrado; tarjetas de contacto con nombre, teléfono y correo; direcciones de correo y números de teléfono; coordenadas geográficas; eventos de calendario; y direcciones de monederos cripto. Todo esto se reconoce y se muestra desglosado por campos, no como un bloque de texto plano.</p>
+
+    <div class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se sube la imagen a un servidor?</div>
+        <div class="faq-a">No. El reconocimiento ocurre directamente en tu navegador, la imagen nunca se envía a ningún sitio. Esto importa porque por este escáner suelen pasar recibos y documentos de pago.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿«No se encontraron indicios de suplantación» significa que el sitio es seguro?</div>
+        <div class="faq-a">No, y la herramienta lo dice claramente. Solo se comprueba la dirección en sí: una falsificación puede vivir en un dominio técnicamente impecable registrado hace una hora. La mejor protección es confirmar que el dominio es realmente el que esperabas y no introducir datos de tarjeta en una página abierta desde un código de una pegatina.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">El código no se reconoce, ¿qué hago?</div>
+        <div class="faq-a">Lo más habitual es que estorben los bordes recortados, los reflejos, una inclinación fuerte o un código demasiado pequeño dentro de una captura grande. Prueba con una toma más grande y más recta. La herramienta reintenta automáticamente con distintas escalas y colores invertidos, pero no puede recuperar un código dañado físicamente o tapado a medias.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Lee códigos de barras de productos?</div>
+        <div class="faq-a">No, solo códigos QR: cuadrados, con tres cuadrados grandes en las esquinas. Los códigos de barras lineales de los envases funcionan de otra forma y aquí no se reconocen.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede escanear con la cámara?</div>
+        <div class="faq-a">Sí, hay un botón para activar la cámara, y en el móvil es lo más cómodo. El navegador pedirá permiso, la imagen de la cámara se procesa en el dispositivo y no se envía a ningún sitio, y en cuanto se reconoce el código la cámara se apaga sola.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">¿Se puede crear mi propio código QR?</div>
+        <div class="faq-a">Sí, en el sitio hay un generador de códigos QR aparte que crea códigos para enlaces, texto, Wi-Fi y tarjetas de contacto.</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <!-- SEO-RELATED:start -->
+  <section class="related">
+    <div class="related-head">
+      <h2 class="related-title">Herramientas relacionadas</h2>
+      <a class="related-all" href="/es/">Todas las herramientas →</a>
+    </div>
+    <div class="related-grid">
+      <a class="rel-card" href="password.html"><span class="rel-icon">🔑</span><span class="rel-name">Generador de contraseñas</span></a>
+      <a class="rel-card" href="password-strength.html"><span class="rel-icon">🛡️</span><span class="rel-name">Comprobar contraseña</span></a>
+      <a class="rel-card" href="dice.html"><span class="rel-icon">🎲</span><span class="rel-name">Tirar un dado</span></a>
+      <a class="rel-card" href="lorem.html"><span class="rel-icon">📄</span><span class="rel-name">Lorem Ipsum</span></a>
+      <a class="rel-card" href="uuid.html"><span class="rel-icon">🆔</span><span class="rel-name">Generador de UUID/GUID</span></a>
+      <a class="rel-card" href="qr.html"><span class="rel-icon">📱</span><span class="rel-name">Generador de códigos QR</span></a>
+    </div>
+    <p class="related-note">La sección «Generadores» y otras categorías están en la <a href="/es/">página principal de Solvly</a>.</p>
+  </section>
+<!-- SEO-RELATED:end -->
+<div id="site-footer"></div>
+
+  <script src="/js/i18n.min.js?v=20261208"></script>
+  <script src="/js/components.min.js?v=20261208"></script>
+  <script src="/js/qr-scan.js?v=20261208"></script>
+</body>
+</html>

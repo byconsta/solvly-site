@@ -1,0 +1,165 @@
+/* ===== ПОМЕТКИ НА ФОТО ===== */
+/* Общее из tool-base.css: .img-dropzone, .btn-action, .btn-action-outline, .toast */
+
+.an-stage { display: none; }
+.an-stage.show { display: block; }
+
+/* --- панель инструментов --- */
+.an-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.an-tools { display: flex; gap: 5px; flex-wrap: wrap; }
+.an-tool {
+  width: 38px;
+  height: 38px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.an-tool:hover { border-color: var(--accent); color: var(--accent); }
+.an-tool.is-on {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.an-styles { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.an-swatches { display: flex; gap: 5px; }
+.an-swatch {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px var(--border);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.15s;
+}
+.an-swatch:hover { transform: scale(1.15); }
+
+#an-color {
+  width: 34px;
+  height: 30px;
+  padding: 0;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.an-size { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); }
+.an-size input { width: 100px; accent-color: var(--accent); }
+
+/* --- холст --- */
+.an-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+#an-canvas {
+  max-width: 100%;
+  max-height: 72vh;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.12);
+  cursor: crosshair;
+  touch-action: none;      /* иначе жест рисования прокручивает страницу */
+}
+
+.an-textinput {
+  display: none;
+  position: absolute;
+  z-index: 5;
+  min-width: 120px;
+  padding: 3px 7px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px dashed var(--accent);
+  border-radius: 6px;
+  outline: none;
+}
+
+/* --- действия --- */
+.an-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.an-spacer { flex: 1; }
+
+.an-btn {
+  padding: 10px 15px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s, opacity 0.15s;
+}
+.an-btn:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+.an-btn:disabled { opacity: 0.4; cursor: default; }
+.an-btn-danger:hover:not(:disabled) { color: #DC2626; border-color: #FECACA; background: #FEF2F2; }
+
+#sel-format {
+  padding: 10px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+}
+.an-actions .btn-action { padding: 11px 20px; }
+.an-actions .btn-action-outline { padding: 10px 16px; font-size: 13.5px; }
+
+.an-hint {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* --- мобильные --- */
+@media (max-width: 700px) {
+  .an-bar { flex-direction: column; align-items: stretch; gap: 12px; }
+  .an-tools { justify-content: space-between; }
+  .an-tool { flex: 1; min-width: 38px; }
+  .an-styles { justify-content: space-between; }
+  .an-size input { width: 80px; }
+  .an-wrap { padding: 8px; }
+  #an-canvas { max-height: 56vh; }
+  .an-actions { gap: 6px; }
+  .an-btn { flex: 1; padding: 10px 8px; font-size: 12.5px; }
+  .an-spacer { display: none; }
+  .an-actions .btn-action { flex: 1 1 100%; }
+  .an-actions .btn-action-outline { flex: 1 1 100%; }
+}
